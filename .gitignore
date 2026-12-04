@@ -1,4 +1,4 @@
-build/
+/build/
 *.xcarchive/
 *.ipa
 *_BurstDebugInformation_DoNotShip/
