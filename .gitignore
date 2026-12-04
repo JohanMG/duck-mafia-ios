@@ -1,0 +1,6 @@
+build/
+*.xcarchive/
+*.ipa
+*_BurstDebugInformation_DoNotShip/
+.DS_Store
+xcuserdata/

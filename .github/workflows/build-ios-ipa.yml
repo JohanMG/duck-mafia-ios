@@ -1,0 +1,48 @@
+name: Build iOS Unsigned IPA
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    name: Archive & Package Unsigned IPA
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout Xcode Project
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Fix Execute Permissions on Scripts
+        run: |
+          chmod +x process_symbols.sh process_symbols_il2cpp.sh validate-tbd.sh || true
+          find . -name "*.sh" -exec chmod +x {} +
+
+      - name: Build & Archive (Unsigned)
+        run: |
+          xcodebuild archive \
+            -project "Unity-iPhone.xcodeproj" \
+            -scheme "Unity-iPhone" \
+            -configuration Release \
+            -sdk iphoneos \
+            -archivePath "build/DuckMafiaBag.xcarchive" \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            ONLY_ACTIVE_ARCH=NO
+
+      - name: Package Unsigned IPA
+        run: |
+          mkdir -p build/Payload
+          cp -R "build/DuckMafiaBag.xcarchive/Products/Applications/"*.app "build/Payload/"
+          cd build
+          zip -r -y DuckMafiaBag.ipa Payload
+
+      - name: Upload Unsigned IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DuckMafiaBag-iOS-IPA
+          path: build/DuckMafiaBag.ipa
