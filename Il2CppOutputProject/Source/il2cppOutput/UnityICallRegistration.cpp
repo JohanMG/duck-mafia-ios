@@ -2578,6 +2578,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Object_ForceLoadFromInstanceID_Injected();
 		Register_UnityEngine_Object_ForceLoadFromInstanceID_Injected();
 
+		//System.IntPtr UnityEngine.Object::Internal_CloneSingleWithParent_Injected(System.IntPtr,System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Object_Internal_CloneSingleWithParent_Injected();
+		Register_UnityEngine_Object_Internal_CloneSingleWithParent_Injected();
+
 		//System.IntPtr UnityEngine.Object::Internal_CloneSingle_Injected(System.IntPtr)
 		void Register_UnityEngine_Object_Internal_CloneSingle_Injected();
 		Register_UnityEngine_Object_Internal_CloneSingle_Injected();
@@ -2694,10 +2698,6 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Physics2D_GetRayIntersectionAll_Internal_Injected();
 		Register_UnityEngine_Physics2D_GetRayIntersectionAll_Internal_Injected();
 
-		//UnityEngine.Collider2D[] UnityEngine.Physics2D::OverlapPointAll_Internal_Injected(UnityEngine.PhysicsScene2D&,UnityEngine.Vector2&,UnityEngine.ContactFilter2D&)
-		void Register_UnityEngine_Physics2D_OverlapPointAll_Internal_Injected();
-		Register_UnityEngine_Physics2D_OverlapPointAll_Internal_Injected();
-
 	//End Registrations for type : UnityEngine.Physics2D
 
 	//Start Registrations for type : UnityEngine.PhysicsScene
@@ -2721,6 +2721,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Int32 UnityEngine.PhysicsScene2D::GetRayIntersectionArray_Internal_Injected(UnityEngine.PhysicsScene2D&,UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_PhysicsScene2D_GetRayIntersectionArray_Internal_Injected();
 		Register_UnityEngine_PhysicsScene2D_GetRayIntersectionArray_Internal_Injected();
+
+		//System.Int32 UnityEngine.PhysicsScene2D::OverlapPointList_Internal_Injected(UnityEngine.PhysicsScene2D&,UnityEngine.Vector2&,UnityEngine.ContactFilter2D&,System.Collections.Generic.List`1<UnityEngine.Collider2D>)
+		void Register_UnityEngine_PhysicsScene2D_OverlapPointList_Internal_Injected();
+		Register_UnityEngine_PhysicsScene2D_OverlapPointList_Internal_Injected();
 
 		//System.Int32 UnityEngine.PhysicsScene2D::RaycastArray_Internal_Injected(UnityEngine.PhysicsScene2D&,UnityEngine.Vector2&,UnityEngine.Vector2&,System.Single,UnityEngine.ContactFilter2D&,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_PhysicsScene2D_RaycastArray_Internal_Injected();
