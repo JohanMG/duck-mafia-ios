@@ -917,7 +917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSimulatorParameterExtensions_Modi
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99111
+// Method Definition Index: 99118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter__ctor_m1C1F1DE480ACF4649C0FADEE890B26BD670CD772 (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 ___0_networkDriver, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -981,7 +981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter__ctor_m1C1F1DE480ACF4649C0FA
 		return;
 	}
 }
-// Method Definition Index: 99112
+// Method Definition Index: 99119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C Utp2Adapter_get_Metadata_m4DBF4F5FC37CF951E5E38F247D8985B71EF0E759 (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -990,7 +990,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA
 		return L_0;
 	}
 }
-// Method Definition Index: 99114
+// Method Definition Index: 99121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Utp2Adapter_get_IsConnected_mE183BB7050C86F0B02EF48F27C173CCA90D89B1F (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1023,7 +1023,7 @@ IL_001a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 99115
+// Method Definition Index: 99122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* Utp2Adapter_get_NetworkParameters_m0465C89E24532BB72CDAD43895E499BFD53D66BA (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1100,7 +1100,7 @@ IL_0057:
 		return L_17;
 	}
 }
-// Method Definition Index: 99116
+// Method Definition Index: 99123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_set_NetworkParameters_mD9E0A1DAD299E48A65B2D7D876D42822315FA3AC (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1172,7 +1172,7 @@ IL_0075:
 		return;
 	}
 }
-// Method Definition Index: 99117
+// Method Definition Index: 99124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_SimulateDisconnect_m31E4D17BCC1FB2D06FEAC201710EB3F25FC15B7D (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE V_0;
@@ -1195,7 +1195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_SimulateDisconnect_m31E4D17B
 		return;
 	}
 }
-// Method Definition Index: 99118
+// Method Definition Index: 99125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_SimulateReconnect_mC99A90DBBFE21253AD6E48AA83DA1C41B187E6DC (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE V_0;
@@ -1221,7 +1221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_SimulateReconnect_mC99A90DBB
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 98844
+// Method Definition Index: 98851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageInfo_set_PackageName_m4C3C99A67E7207816E29753EA8BF6929A7BDFFBC_inline (PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1232,7 +1232,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageInfo_set_PackageName_
 		return;
 	}
 }
-// Method Definition Index: 98848
+// Method Definition Index: 98855
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Major_m33BBAB043C0941D6322AD836155277E89E446C39_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1242,7 +1242,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Major_m33
 		return;
 	}
 }
-// Method Definition Index: 98850
+// Method Definition Index: 98857
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Minor_mCD9F86C1313356CF15011DC546A740670F8C9F2E_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1252,7 +1252,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Minor_mCD
 		return;
 	}
 }
-// Method Definition Index: 98852
+// Method Definition Index: 98859
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Patch_mED2C68A9692D6F70E03492607EC261FE73D5032F_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1262,7 +1262,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Patch_mED
 		return;
 	}
 }
-// Method Definition Index: 98854
+// Method Definition Index: 98861
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_PreRelease_m6582E1D99BC222292ADEF9E0E7334CF11E25B204_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1273,7 +1273,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_PreReleas
 		return;
 	}
 }
-// Method Definition Index: 98846
+// Method Definition Index: 98853
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageInfo_set_Version_m1B2F5AD4FB93053657CF44643BB7A9B7278CBCF5_inline (PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16* __this, PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1284,7 +1284,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageInfo_set_Version_m1B2
 		return;
 	}
 }
-// Method Definition Index: 98842
+// Method Definition Index: 98849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdapterMetadata_set_PackageInfo_m22DC288563D80DABBABD14A6F2CEAB9D9551A6C6_inline (AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C* __this, PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1298,7 +1298,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdapterMetadata_set_PackageI
 		return;
 	}
 }
-// Method Definition Index: 98801
+// Method Definition Index: 98808
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketDelayMilliseconds_mB138341BA0927679437A9D19CA8F73B44DFE0B35_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1308,7 +1308,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_Packet
 		return;
 	}
 }
-// Method Definition Index: 98803
+// Method Definition Index: 98810
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketDelayRangeMilliseconds_m3241EE3EC4531A1D1D5A426F269ECE40FBCCAC33_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1318,7 +1318,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_Packet
 		return;
 	}
 }
-// Method Definition Index: 98805
+// Method Definition Index: 98812
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketLossIntervalMilliseconds_m441C6473074F34E448ACE19C9ACE7FF874F60791_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1328,7 +1328,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_Packet
 		return;
 	}
 }
-// Method Definition Index: 98807
+// Method Definition Index: 98814
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketLossPercent_m09624851096F61A539AFE43802276E9E3384D556_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1338,7 +1338,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_Packet
 		return;
 	}
 }
-// Method Definition Index: 98800
+// Method Definition Index: 98807
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketDelayMilliseconds_m7FE0A35FEA6F3B163CD481247C04C6119F5693F0_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1347,7 +1347,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_Pac
 		return L_0;
 	}
 }
-// Method Definition Index: 98802
+// Method Definition Index: 98809
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketDelayRangeMilliseconds_mC7196D7DE9EB2D874EFEE453A6BDCBDDE25FEC5D_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1356,7 +1356,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_Pac
 		return L_0;
 	}
 }
-// Method Definition Index: 98804
+// Method Definition Index: 98811
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketLossIntervalMilliseconds_mEB4CF9275B609EDC051CFCB0A6A2F3F2F7E07E86_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1365,7 +1365,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_Pac
 		return L_0;
 	}
 }
-// Method Definition Index: 98806
+// Method Definition Index: 98813
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketLossPercent_m495F614D7E3759E7E3AD1E5E16F04840C91F3920_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{

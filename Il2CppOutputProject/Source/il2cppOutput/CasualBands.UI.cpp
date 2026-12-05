@@ -723,7 +723,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_op_Equality_mF2A038255C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99011
+// Method Definition Index: 99018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavTabEntry__ctor_m6601B6970B37B1F113E4C3917A38E481C99450D3 (BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -740,7 +740,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavTabEntry__ctor_m6601B6970B37B1F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99012
+// Method Definition Index: 99019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BottomNavBarController_get_SelectedIndex_m170C77C8C2701F974BA444D3245DED6EC12FDD83 (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -749,7 +749,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BottomNavBarController_get_SelectedIn
 		return L_0;
 	}
 }
-// Method Definition Index: 99013
+// Method Definition Index: 99020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController_add_OnTabSelected_m4C6D5664A053B09C96C533FCB359480B8027C6D8 (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -793,7 +793,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 99014
+// Method Definition Index: 99021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController_remove_OnTabSelected_m726BE1ECE894125C62E321E2FDB60DDCDD50C951 (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -837,7 +837,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 99015
+// Method Definition Index: 99022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController_Awake_m462E39A2865D6BF9FD654FB116D0463E6CD03190 (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -975,7 +975,7 @@ IL_0089:
 		return;
 	}
 }
-// Method Definition Index: 99016
+// Method Definition Index: 99023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController_Start_mD803FBA3B1520F3F8E34006ABA4FB9534BC182DC (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1003,7 +1003,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 99017
+// Method Definition Index: 99024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController_Update_m2C42006CB2C6A4A7A4941064EA164286407F5EA5 (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1359,7 +1359,7 @@ IL_0175:
 		return;
 	}
 }
-// Method Definition Index: 99018
+// Method Definition Index: 99025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController_SelectTab_m87F78A2A64469C1FD8ABCF8EB4E0E76C240F54B8 (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, int32_t ___0_index, bool ___1_instant, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1792,7 +1792,7 @@ IL_017c:
 		return;
 	}
 }
-// Method Definition Index: 99019
+// Method Definition Index: 99026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController__ctor_mBA31C7102A3A401295A0B558248679F41E3EE395 (BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1833,7 +1833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BottomNavBarController__ctor_mBA31C7102A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99020
+// Method Definition Index: 99027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass17_0__ctor_m64EB19B65725A233A9A6748FE510C750B7A6613D (U3CU3Ec__DisplayClass17_0_t108863E6525A3CD7D51E9012FDD56F6D307C0465* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1842,7 +1842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass17_0__ctor_m64EB19B
 		return;
 	}
 }
-// Method Definition Index: 99021
+// Method Definition Index: 99028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass17_0_U3CAwakeU3Eb__0_m44FD78A266822607228031D9E0755F80E8DA0F4D (U3CU3Ec__DisplayClass17_0_t108863E6525A3CD7D51E9012FDD56F6D307C0465* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1862,7 +1862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass17_0_U3CAwakeU3Eb__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99022
+// Method Definition Index: 99029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeAreaFitter_Awake_m4FDD1230A4D8C47E27F083CCF98F0A60B27A7B59 (SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1883,7 +1883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeAreaFitter_Awake_m4FDD1230A4D8C47E27
 		return;
 	}
 }
-// Method Definition Index: 99023
+// Method Definition Index: 99030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeAreaFitter_Update_m9B4EC14EF94AB44E13DE9210423895CB0E4B63F0 (SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1940,7 +1940,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 99024
+// Method Definition Index: 99031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeAreaFitter_Apply_mC6C31B0E14CCEAA44FD69208562A10912D3FF583 (SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2086,7 +2086,7 @@ IL_002b:
 		return;
 	}
 }
-// Method Definition Index: 99025
+// Method Definition Index: 99032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeAreaFitter__ctor_mDFBAE5224064A80E6D7BC7E16140371823E59843 (SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

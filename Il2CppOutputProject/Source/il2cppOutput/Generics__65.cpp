@@ -28750,7 +28750,7 @@ IL2CPP_EXTERN_C  void InspectedTypeScope_1_Dispose_m59F33FE5783A60AF674C2CA01677
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95459
+// Method Definition Index: 95466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntFlagEnumUtils_1__cctor_m8D6384B5541CBA131DA96C15DBBD8A25A51E2440_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28820,7 +28820,7 @@ IL_0040:
 		return;
 	}
 }
-// Method Definition Index: 95460
+// Method Definition Index: 95467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAny_m64622CE4D694A00DACB9310C75EBF569F9F717CD_gshared (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -28834,7 +28834,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAny_m64622CE4
 		return (bool)((!(((uint32_t)((int32_t)(L_1&L_3))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 95461
+// Method Definition Index: 95468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAll_mCD08C2A6708EA00BBB1833BAAAF3364EF8BFEB98_gshared (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -28851,7 +28851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAll_mCD08C2A6
 		return (bool)((((int32_t)((int32_t)(L_1&L_3))) == ((int32_t)L_5))? 1 : 0);
 	}
 }
-// Method Definition Index: 95462
+// Method Definition Index: 95469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntFlagEnumUtils_1_SetFlags_mAABEFCF27630191C0AAA40C1BD9EEE4648F30A35_gshared (int32_t ___0_a, int32_t ___1_b, bool ___2_value, const RuntimeMethod* method) 
 {
 	int32_t G_B3_0 = 0;
@@ -28902,7 +28902,7 @@ IL_0020:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95459
+// Method Definition Index: 95466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntFlagEnumUtils_1__cctor_m96DFD9078EB06899D3B9755963FCCAC42F6B32B4_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28972,7 +28972,7 @@ IL_0040:
 		return;
 	}
 }
-// Method Definition Index: 95460
+// Method Definition Index: 95467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAny_mBC130C316F0DF832566AE052A91167E2D7CDCDC5_gshared (Il2CppFullySharedGenericStruct ___0_a, Il2CppFullySharedGenericStruct ___1_b, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TEnum_tF3C11D66995CABFF950190007A8EA8CCF13128E1 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 5));
@@ -28989,7 +28989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAny_mBC130C31
 		return (bool)((!(((uint32_t)((int32_t)(L_1&L_3))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 95461
+// Method Definition Index: 95468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAll_m1A4FA9E63BA02049A6896E4A7B3061C1EB90C727_gshared (Il2CppFullySharedGenericStruct ___0_a, Il2CppFullySharedGenericStruct ___1_b, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TEnum_tF3C11D66995CABFF950190007A8EA8CCF13128E1 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 5));
@@ -29010,7 +29010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntFlagEnumUtils_1_ContainsAll_m1A4FA9E6
 		return (bool)((((int32_t)((int32_t)(L_1&L_3))) == ((int32_t)L_5))? 1 : 0);
 	}
 }
-// Method Definition Index: 95462
+// Method Definition Index: 95469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntFlagEnumUtils_1_SetFlags_mF1AAB7A010CB65955A7D456B6D256BF575F3C2DA_gshared (Il2CppFullySharedGenericStruct ___0_a, Il2CppFullySharedGenericStruct ___1_b, bool ___2_value, Il2CppFullySharedGenericStruct* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TEnum_tF3C11D66995CABFF950190007A8EA8CCF13128E1 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 5));

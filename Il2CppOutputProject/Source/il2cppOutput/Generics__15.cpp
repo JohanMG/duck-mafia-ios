@@ -25953,7 +25953,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CheckExceedsDirtinessThresholdDelegate_E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95457
+// Method Definition Index: 95464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CheckedEnumUtils_2__cctor_m68747C6EC4F0A99B5430E4B76E8F90ACD30A73E7_gshared (const RuntimeMethod* method) 
 {
 	{
@@ -25989,7 +25989,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 95458
+// Method Definition Index: 95465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CheckedEnumUtils_2_CheckedCastToUnderlying_mDA5B9B0AA9CAD828154752F5AD9C308EE460726C_gshared (int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26008,7 +26008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CheckedEnumUtils_2_CheckedCastToUnder
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95457
+// Method Definition Index: 95464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CheckedEnumUtils_2__cctor_m2C3ACB5D3641B41CAAFD55DA67A9AA14B95245FD_gshared (const RuntimeMethod* method) 
 {
 	{
@@ -26044,7 +26044,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 95458
+// Method Definition Index: 95465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CheckedEnumUtils_2_CheckedCastToUnderlying_m209EAED61A56AAAE7B3FB84847AFD5542CB02153_gshared (Il2CppFullySharedGenericStruct ___0_value, Il2CppFullySharedGenericStruct* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TEnum_t96B812539E3D9989EB926CFB94447B7140E8F203 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 4));

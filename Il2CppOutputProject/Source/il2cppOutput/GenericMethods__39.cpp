@@ -26723,7 +26723,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PathVisitor_VisitPath_TisIl2CppFullyShar
 		return;
 	}
 }
-// Method Definition Index: 94837
+// Method Definition Index: 94844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlacedPiecePublicNet_NetworkSerialize_TisBufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_m8105FAC4BBEDF2EE74FED7ADD5D6861074EF7342_gshared (PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD* __this, BufferSerializer_1_t8B54D07A3EDD3D37E1369C511353FC3344A0FF3B ___0_serializer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -26761,7 +26761,7 @@ IL2CPP_EXTERN_C  void PlacedPiecePublicNet_NetworkSerialize_TisBufferSerializerR
 	_thisAdjusted = reinterpret_cast<PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD*>(__this + _offset);
 	PlacedPiecePublicNet_NetworkSerialize_TisBufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_m8105FAC4BBEDF2EE74FED7ADD5D6861074EF7342(_thisAdjusted, ___0_serializer, method);
 }
-// Method Definition Index: 94837
+// Method Definition Index: 94844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlacedPiecePublicNet_NetworkSerialize_TisBufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_mF76A9C97559F4734CFB35AB474D67ED98E6EB7A4_gshared (PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD* __this, BufferSerializer_1_tB07CC05C8821999D2912FC2880FC1CAF4094FEF0 ___0_serializer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -26799,7 +26799,7 @@ IL2CPP_EXTERN_C  void PlacedPiecePublicNet_NetworkSerialize_TisBufferSerializerW
 	_thisAdjusted = reinterpret_cast<PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD*>(__this + _offset);
 	PlacedPiecePublicNet_NetworkSerialize_TisBufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_mF76A9C97559F4734CFB35AB474D67ED98E6EB7A4(_thisAdjusted, ___0_serializer, method);
 }
-// Method Definition Index: 94837
+// Method Definition Index: 94844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlacedPiecePublicNet_NetworkSerialize_TisIl2CppFullySharedGenericAny_m1954B4DF8FA0C2E3F8E5BB8B8026AC3A29651AA6_gshared (PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD* __this, BufferSerializer_1_tC485B3539F0BCD2241145A679FB202806C206C10 ___0_serializer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -28374,7 +28374,7 @@ IL_012a:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_63, method);
 	}
 }
-// Method Definition Index: 99066
+// Method Definition Index: 99073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t ProfilerUtility_GetProfilerMarkerDataType_TisIl2CppFullySharedGenericAny_m52FCF8AA54650C16BCF4EEC8F21C66757AEB72B1_gshared (const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
