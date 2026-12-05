@@ -34,17 +34,17 @@ static Il2CppMethodPointer s_methodPointers[11] =
 };
 static const int32_t s_InvokerIndices[11] = 
 {
-	24001,
-	22859,
-	22859,
-	24001,
-	22859,
-	24001,
-	24001,
-	22859,
-	22842,
-	22842,
-	22842,
+	24431,
+	23289,
+	23289,
+	24431,
+	23289,
+	24431,
+	24431,
+	23289,
+	23272,
+	23272,
+	23272,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_IdentifiersModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_IdentifiersModule_CodeGenModule = 
