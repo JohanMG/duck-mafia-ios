@@ -22141,7 +22141,7 @@ inline void List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95343
+// Method Definition Index: 95355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DiscontinuousEnumException_2__ctor_mB02FD2C17E04E4F835AA3141821B5E2EA2E03981_gshared (DiscontinuousEnumException_2_t667FEF67392C9295CF27677E6409283B44229DD3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37342,7 +37342,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyData__cctor_m8B40D3C1F5727150086953
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95341
+// Method Definition Index: 95353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyEnumException_2__ctor_m8B0AEF4054EC801F7A947C91063C6F40DC8B4895_gshared (EmptyEnumException_2_t7C467A08EE28C833555ADB1CD2A3B5D7DDFC470F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

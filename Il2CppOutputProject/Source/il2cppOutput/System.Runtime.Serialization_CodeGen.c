@@ -40,20 +40,20 @@ static Il2CppMethodPointer s_methodPointers[14] =
 };
 static const int32_t s_InvokerIndices[14] = 
 {
-	14969,
-	14554,
-	11503,
-	14969,
-	14758,
-	11503,
-	14678,
-	14554,
-	11295,
-	14554,
-	11295,
-	14969,
-	14758,
-	11503,
+	14970,
+	14555,
+	11504,
+	14970,
+	14759,
+	11504,
+	14679,
+	14555,
+	11296,
+	14555,
+	11296,
+	14970,
+	14759,
+	11504,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_Runtime_Serialization_CodeGenModule;
 const Il2CppCodeGenModule g_System_Runtime_Serialization_CodeGenModule = 

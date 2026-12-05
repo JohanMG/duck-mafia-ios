@@ -10844,7 +10844,7 @@ IL_0066:
 		return L_20;
 	}
 }
-// Method Definition Index: 98288
+// Method Definition Index: 98304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Ngo1Adapter_GetComponent_TisRuntimeObject_m098D96F130356955E77017E82D4660F97F00F5E1_gshared (Ngo1Adapter_t17BF957315AB4FF0E0B5182B6158C0C305D47CC8* __this, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -12170,7 +12170,7 @@ IL_0017:
 		return L_5;
 	}
 }
-// Method Definition Index: 98342
+// Method Definition Index: 98358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_CountEventBytesForObjects_TisNetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_m319B2AB17DB373D41A110CA92B656639D3C996D4_gshared (RuntimeObject* ___0_events, int32_t ___1_direction, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___2_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12312,7 +12312,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 98342
+// Method Definition Index: 98358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_CountEventBytesForObjects_TisObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_m1E33FDFD07232416BB235DC61379F5834E877828_gshared (RuntimeObject* ___0_events, int32_t ___1_direction, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___2_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12454,7 +12454,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 98342
+// Method Definition Index: 98358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_CountEventBytesForObjects_TisObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_m12E8A53BC5220820516B4758FB3668A9B49EBA42_gshared (RuntimeObject* ___0_events, int32_t ___1_direction, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___2_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12596,7 +12596,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 98342
+// Method Definition Index: 98358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_CountEventBytesForObjects_TisOwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_m31BFBED13F1F929AA921C21FE3E20DEF74638A62_gshared (RuntimeObject* ___0_events, int32_t ___1_direction, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___2_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12738,7 +12738,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 98342
+// Method Definition Index: 98358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_CountEventBytesForObjects_TisRpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_m2F177E7CF936AD19A11ED87AE4E1A02C5749590C_gshared (RuntimeObject* ___0_events, int32_t ___1_direction, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___2_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12880,7 +12880,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 98342
+// Method Definition Index: 98358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_CountEventBytesForObjects_TisIl2CppFullySharedGenericAny_mDEF630102FF69911B1DCEB749D97076B4C99D068_gshared (RuntimeObject* ___0_events, int32_t ___1_direction, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___2_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -13025,7 +13025,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 98341
+// Method Definition Index: 98357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes_TisNetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_mAFE07D40CACE397A182440E30A30870F3D22D836_gshared (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, int32_t ___1_direction, int32_t ___2_metricType, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___3_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -13062,7 +13062,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes
 		return;
 	}
 }
-// Method Definition Index: 98341
+// Method Definition Index: 98357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes_TisObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_m7A840E21C782F580BB59A62EF2BDF31CC6E88677_gshared (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, int32_t ___1_direction, int32_t ___2_metricType, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___3_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -13099,7 +13099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes
 		return;
 	}
 }
-// Method Definition Index: 98341
+// Method Definition Index: 98357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes_TisObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_m1F4AF845359DF27637E8E6332F91CC81D1EC2201_gshared (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, int32_t ___1_direction, int32_t ___2_metricType, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___3_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -13136,7 +13136,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes
 		return;
 	}
 }
-// Method Definition Index: 98341
+// Method Definition Index: 98357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes_TisOwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_mF4B9A38623DA0D1FF71CA7F7CEEB006B0F5F6CFF_gshared (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, int32_t ___1_direction, int32_t ___2_metricType, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___3_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -13173,7 +13173,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes
 		return;
 	}
 }
-// Method Definition Index: 98341
+// Method Definition Index: 98357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes_TisRpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_m484EA496E7A70683C9B97367AA512B093AE38980_gshared (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, int32_t ___1_direction, int32_t ___2_metricType, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___3_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -13210,7 +13210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes
 		return;
 	}
 }
-// Method Definition Index: 98341
+// Method Definition Index: 98357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectBandwidthCache_LookupAndCountBytes_TisIl2CppFullySharedGenericAny_m64DECE49C3B693714F204B1DCBFABFAA3503419C_gshared (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, int32_t ___1_direction, int32_t ___2_metricType, Dictionary_2_tE9D36EFF185B40C3173347616DF047678D7C7477* ___3_bandwidthBuffer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -13983,7 +13983,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 95261
+// Method Definition Index: 94839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpponentBoardSnapshotNet_NetworkSerialize_TisBufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_m9136C32E1908B3BAB385B0CC988BDA5AC6A46BCB_gshared (OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A* __this, BufferSerializer_1_t8B54D07A3EDD3D37E1369C511353FC3344A0FF3B ___0_serializer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -14229,7 +14229,7 @@ IL2CPP_EXTERN_C  void OpponentBoardSnapshotNet_NetworkSerialize_TisBufferSeriali
 	_thisAdjusted = reinterpret_cast<OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A*>(__this + _offset);
 	OpponentBoardSnapshotNet_NetworkSerialize_TisBufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_m9136C32E1908B3BAB385B0CC988BDA5AC6A46BCB(_thisAdjusted, ___0_serializer, method);
 }
-// Method Definition Index: 95261
+// Method Definition Index: 94839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpponentBoardSnapshotNet_NetworkSerialize_TisBufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_mE6B74E59A53F3E7CF2552CEF87BDC24B89D68F92_gshared (OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A* __this, BufferSerializer_1_tB07CC05C8821999D2912FC2880FC1CAF4094FEF0 ___0_serializer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -14475,7 +14475,7 @@ IL2CPP_EXTERN_C  void OpponentBoardSnapshotNet_NetworkSerialize_TisBufferSeriali
 	_thisAdjusted = reinterpret_cast<OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A*>(__this + _offset);
 	OpponentBoardSnapshotNet_NetworkSerialize_TisBufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_mE6B74E59A53F3E7CF2552CEF87BDC24B89D68F92(_thisAdjusted, ___0_serializer, method);
 }
-// Method Definition Index: 95261
+// Method Definition Index: 94839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpponentBoardSnapshotNet_NetworkSerialize_TisIl2CppFullySharedGenericAny_m10F9E5574DD6ECE5896D5399FE5C3F10F78776F4_gshared (OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A* __this, BufferSerializer_1_tC485B3539F0BCD2241145A679FB202806C206C10 ___0_serializer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -32953,7 +32953,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkTransformState_Get
 		return L_0;
 	}
 }
-// Method Definition Index: 98459
+// Method Definition Index: 98475
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D NetworkVariableEvent_get_NetworkId_m5BB4D012ADF39604BE4238E4480F2C620E3CCEFD_inline (NetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32962,7 +32962,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBE
 		return L_0;
 	}
 }
-// Method Definition Index: 98454
+// Method Definition Index: 98470
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t NetworkObjectIdentifier_get_NetworkId_m45691DBACD4797C759E249A97C89E1A16CD16A90_inline (NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32971,7 +32971,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t NetworkObjectIdentifier_
 		return L_0;
 	}
 }
-// Method Definition Index: 98462
+// Method Definition Index: 98478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t NetworkVariableEvent_get_BytesCount_m69973F758324DAB51CADCA4F585A8A5E68655B9E_inline (NetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32980,7 +32980,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t NetworkVariableEvent_get_
 		return L_0;
 	}
 }
-// Method Definition Index: 98466
+// Method Definition Index: 98482
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D ObjectDestroyedEvent_get_NetworkId_mCF296F416F30AB1624CAFA3FCD091B890DCC5E7D_inline (ObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32989,7 +32989,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBE
 		return L_0;
 	}
 }
-// Method Definition Index: 98467
+// Method Definition Index: 98483
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t ObjectDestroyedEvent_get_BytesCount_mC65F0B80527B89E9055E18E5DCA2BFC0A6803B94_inline (ObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32998,7 +32998,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t ObjectDestroyedEvent_get_
 		return L_0;
 	}
 }
-// Method Definition Index: 98471
+// Method Definition Index: 98487
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D ObjectSpawnedEvent_get_NetworkId_mF9AEF687A7A0FFAA5A5C38B8EB87BBFEA36CA37F_inline (ObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33007,7 +33007,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBE
 		return L_0;
 	}
 }
-// Method Definition Index: 98472
+// Method Definition Index: 98488
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t ObjectSpawnedEvent_get_BytesCount_m0EDA75D9432BB97740F82E797656F005361F8B42_inline (ObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33016,7 +33016,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t ObjectSpawnedEvent_get_By
 		return L_0;
 	}
 }
-// Method Definition Index: 98476
+// Method Definition Index: 98492
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D OwnershipChangeEvent_get_NetworkId_mB32631BDD680F33AD51F1951A4EC9B4E1650D1E7_inline (OwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33025,7 +33025,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBE
 		return L_0;
 	}
 }
-// Method Definition Index: 98477
+// Method Definition Index: 98493
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t OwnershipChangeEvent_get_BytesCount_mDE7EDCC7A7E5F8D81919F8D59B053155ECE17995_inline (OwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33034,7 +33034,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t OwnershipChangeEvent_get_
 		return L_0;
 	}
 }
-// Method Definition Index: 98482
+// Method Definition Index: 98498
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D RpcEvent_get_NetworkId_m68FD602CFF40B2E8D8B7386CC5E520C2AA052D0E_inline (RpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33043,7 +33043,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkObjectIdentifier_t79018FBE
 		return L_0;
 	}
 }
-// Method Definition Index: 98485
+// Method Definition Index: 98501
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t RpcEvent_get_BytesCount_m7F28B0564C17EDDB50021846EA854E8C2BB03316_inline (RpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA* __this, const RuntimeMethod* method) 
 {
 	{

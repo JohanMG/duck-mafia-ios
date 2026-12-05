@@ -36031,7 +36031,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* NetcodeObserver_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 98415
+// Method Definition Index: 98431
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConnectionInfo__ctor_m0266CCD547B8F2BC1240715467020A1919C99F68_inline (ConnectionInfo_tD9AB508BCCD592888F5A190D257AFE29BC27D285* __this, uint64_t ___0_id, const RuntimeMethod* method) 
 {
 	{
@@ -37140,7 +37140,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 94856
+// Method Definition Index: 95037
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Metric_1_set_ShouldResetOnDispatch_m8B4615652D218B6E839AD241DA7C5CC2D50ACDE3_gshared_inline (Metric_1_tAC80D0B795895C4298E15D4CD7FAB14EAA01D334* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -37150,7 +37150,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Metric_1_set_ShouldResetOnDi
 		return;
 	}
 }
-// Method Definition Index: 94856
+// Method Definition Index: 95037
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Metric_1_set_ShouldResetOnDispatch_mCB4FA2B0BA338E2FFC35EED45101F1258335FAA4_gshared_inline (Metric_1_t33DDF1E9BC33571E392F46497B6E77D909E63390* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{

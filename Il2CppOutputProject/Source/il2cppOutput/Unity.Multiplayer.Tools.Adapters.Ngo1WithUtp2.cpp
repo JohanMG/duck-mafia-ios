@@ -1034,7 +1034,7 @@ inline void Dictionary_2__ctor_m3EF9127828AC92FFFB2899320BDA01ED6F1EC133 (Dictio
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99211
+// Method Definition Index: 99227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_InitializeAdapter_m4B60A4320F9BC257F98480406B58D8B167184EF6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1092,7 +1092,7 @@ IL_0029:
 		return;
 	}
 }
-// Method Definition Index: 99212
+// Method Definition Index: 99228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_AddAdapter_mE2173ADD84361F91766E57CF58FCDB6506941B80 (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_entityId, NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 ___1_networkDriver, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1145,7 +1145,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 99213
+// Method Definition Index: 99229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m3ADAC1D18F14724B3A10E50530E2D8DA4DD1D27E (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_entityId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1190,7 +1190,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 99214
+// Method Definition Index: 99230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer__cctor_m6A17980B8B43AB8D97292B2A0425BCD956EE3C56 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1218,7 +1218,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer__cctor_m6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99215
+// Method Definition Index: 99231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkVariableSerializationHelper_InitializeSerialization_mE85497859622E01EF6B7CD79D1E18ABBEE218864 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

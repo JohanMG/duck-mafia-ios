@@ -12211,7 +12211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Buffer_Memmove_TisPolygonGeometryElement
 		return;
 	}
 }
-// Method Definition Index: 94971
+// Method Definition Index: 95152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerReader_SerializeNetworkSerializable_TisIl2CppFullySharedGenericAny_m855BA7B967D6498B2022F1CC7990230327E9E9E8_gshared (BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3* __this, Il2CppFullySharedGenericAny* ___0_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -12231,7 +12231,7 @@ IL2CPP_EXTERN_C  void BufferSerializerReader_SerializeNetworkSerializable_TisIl2
 	_thisAdjusted = reinterpret_cast<BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3*>(__this + _offset);
 	BufferSerializerReader_SerializeNetworkSerializable_TisIl2CppFullySharedGenericAny_m855BA7B967D6498B2022F1CC7990230327E9E9E8(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 94970
+// Method Definition Index: 95151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerReader_SerializeValue_TisIl2CppFullySharedGenericStruct_m5C5A0CCD5217CF93642C7084D6F83A4FEB2BEAF3_gshared (BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3* __this, Il2CppFullySharedGenericStruct* ___0_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -12251,7 +12251,7 @@ IL2CPP_EXTERN_C  void BufferSerializerReader_SerializeValue_TisIl2CppFullyShared
 	_thisAdjusted = reinterpret_cast<BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3*>(__this + _offset);
 	BufferSerializerReader_SerializeValue_TisIl2CppFullySharedGenericStruct_m5C5A0CCD5217CF93642C7084D6F83A4FEB2BEAF3(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 94968
+// Method Definition Index: 95149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerReader_SerializeValue_TisIl2CppFullySharedGenericStruct_mFC8F345D3646B06556A28FA29ED3D55EEAFAFB64_gshared (BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3* __this, __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1** ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -12271,9 +12271,9 @@ IL2CPP_EXTERN_C  void BufferSerializerReader_SerializeValue_TisIl2CppFullyShared
 	_thisAdjusted = reinterpret_cast<BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3*>(__this + _offset);
 	BufferSerializerReader_SerializeValue_TisIl2CppFullySharedGenericStruct_mFC8F345D3646B06556A28FA29ED3D55EEAFAFB64(_thisAdjusted, ___0_array, method);
 }
-// Method Definition Index: 94970
-// Method Definition Index: 94968
-// Method Definition Index: 94976
+// Method Definition Index: 95151
+// Method Definition Index: 95149
+// Method Definition Index: 95157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerReader_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_m144D032995A0C034313A7FB790622A91580C3AD2_gshared (BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3* __this, Il2CppFullySharedGenericStruct* ___0_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -12293,7 +12293,7 @@ IL2CPP_EXTERN_C  void BufferSerializerReader_SerializeValuePreChecked_TisIl2CppF
 	_thisAdjusted = reinterpret_cast<BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3*>(__this + _offset);
 	BufferSerializerReader_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_m144D032995A0C034313A7FB790622A91580C3AD2(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 94974
+// Method Definition Index: 95155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerReader_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_mC94F2C7CE625CFC9055ECF68037CD35408017482_gshared (BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3* __this, __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1** ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -12313,8 +12313,8 @@ IL2CPP_EXTERN_C  void BufferSerializerReader_SerializeValuePreChecked_TisIl2CppF
 	_thisAdjusted = reinterpret_cast<BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3*>(__this + _offset);
 	BufferSerializerReader_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_mC94F2C7CE625CFC9055ECF68037CD35408017482(_thisAdjusted, ___0_array, method);
 }
-// Method Definition Index: 94976
-// Method Definition Index: 94974
+// Method Definition Index: 95157
+// Method Definition Index: 95155
 // Method Definition Index: 66135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerReader_SerializeNetworkSerializable_TisHalfVector4_t493672846617D0E05AE7C0B3E38E7B460948A1BD_m02F45F0389973342AA3A103A346A6126B553BF38_gshared (BufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091* __this, HalfVector4_t493672846617D0E05AE7C0B3E38E7B460948A1BD* ___0_value, const RuntimeMethod* method) 
 {
@@ -13222,7 +13222,7 @@ IL2CPP_EXTERN_C  void BufferSerializerReader_SerializeValuePreChecked_TisIl2CppF
 	BufferSerializerReader_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_m0B9F9FBFF74B0986692251459539F3070148D961(_thisAdjusted, ___0_value, ___1_allocator, ___2_unused, method);
 }
 // Method Definition Index: 66145
-// Method Definition Index: 94986
+// Method Definition Index: 95167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerWriter_SerializeNetworkSerializable_TisIl2CppFullySharedGenericAny_m370920187744503F1F372F57E1FF9EEA40E960D7_gshared (BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231* __this, Il2CppFullySharedGenericAny* ___0_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -13242,7 +13242,7 @@ IL2CPP_EXTERN_C  void BufferSerializerWriter_SerializeNetworkSerializable_TisIl2
 	_thisAdjusted = reinterpret_cast<BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231*>(__this + _offset);
 	BufferSerializerWriter_SerializeNetworkSerializable_TisIl2CppFullySharedGenericAny_m370920187744503F1F372F57E1FF9EEA40E960D7(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 94985
+// Method Definition Index: 95166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerWriter_SerializeValue_TisIl2CppFullySharedGenericStruct_m43998002883487AB59153CBF047FCE8F7C78F82F_gshared (BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231* __this, Il2CppFullySharedGenericStruct* ___0_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -13262,7 +13262,7 @@ IL2CPP_EXTERN_C  void BufferSerializerWriter_SerializeValue_TisIl2CppFullyShared
 	_thisAdjusted = reinterpret_cast<BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231*>(__this + _offset);
 	BufferSerializerWriter_SerializeValue_TisIl2CppFullySharedGenericStruct_m43998002883487AB59153CBF047FCE8F7C78F82F(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 94983
+// Method Definition Index: 95164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerWriter_SerializeValue_TisIl2CppFullySharedGenericStruct_m738B1E1C5F8A687E072C29D2509070AAA5EC6979_gshared (BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231* __this, __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1** ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -13283,9 +13283,9 @@ IL2CPP_EXTERN_C  void BufferSerializerWriter_SerializeValue_TisIl2CppFullyShared
 	_thisAdjusted = reinterpret_cast<BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231*>(__this + _offset);
 	BufferSerializerWriter_SerializeValue_TisIl2CppFullySharedGenericStruct_m738B1E1C5F8A687E072C29D2509070AAA5EC6979(_thisAdjusted, ___0_array, method);
 }
-// Method Definition Index: 94985
-// Method Definition Index: 94983
-// Method Definition Index: 94991
+// Method Definition Index: 95166
+// Method Definition Index: 95164
+// Method Definition Index: 95172
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerWriter_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_m1697C7CE590696A6E47716048740FA9DF62CB70D_gshared (BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231* __this, Il2CppFullySharedGenericStruct* ___0_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -13305,7 +13305,7 @@ IL2CPP_EXTERN_C  void BufferSerializerWriter_SerializeValuePreChecked_TisIl2CppF
 	_thisAdjusted = reinterpret_cast<BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231*>(__this + _offset);
 	BufferSerializerWriter_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_m1697C7CE590696A6E47716048740FA9DF62CB70D(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 94989
+// Method Definition Index: 95170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerWriter_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_mE8142E7C3089F97DC46AC1FB4351F8E5AEE9234E_gshared (BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231* __this, __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1** ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -13326,8 +13326,8 @@ IL2CPP_EXTERN_C  void BufferSerializerWriter_SerializeValuePreChecked_TisIl2CppF
 	_thisAdjusted = reinterpret_cast<BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231*>(__this + _offset);
 	BufferSerializerWriter_SerializeValuePreChecked_TisIl2CppFullySharedGenericStruct_mE8142E7C3089F97DC46AC1FB4351F8E5AEE9234E(_thisAdjusted, ___0_array, method);
 }
-// Method Definition Index: 94991
-// Method Definition Index: 94989
+// Method Definition Index: 95172
+// Method Definition Index: 95170
 // Method Definition Index: 66209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferSerializerWriter_SerializeNetworkSerializable_TisHalfVector4_t493672846617D0E05AE7C0B3E38E7B460948A1BD_mE50E011DBFD6CF5F9020471B4FD810F043F5FF88_gshared (BufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4* __this, HalfVector4_t493672846617D0E05AE7C0B3E38E7B460948A1BD* ___0_value, const RuntimeMethod* method) 
 {
@@ -17019,7 +17019,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ByteUnpacker_ToSingle_TisIl2CppFullySha
 		return L_1;
 	}
 }
-// Method Definition Index: 95571
+// Method Definition Index: 95583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BytesSentAndReceived_tA4A081F527BCFA0B5B6D5EBD55EEDEED4D5AFACC BytesSentAndReceivedExtensions_Sum_TisIl2CppFullySharedGenericAny_m2B107440D97850B81EEFD7C6D2B574E7AEC68406_gshared (RuntimeObject* ___0_ts, Func_2_tE3EFA8579598F492888FC89BB0A22617F425DF3B* ___1_f, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -26291,7 +26291,7 @@ IL_000d:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95264
+// Method Definition Index: 94842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CombatStartPayloadNet_NetworkSerialize_TisBufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_m407D6735A7BDD1E4BDB5D40AE74DFFFAFD1809C2_gshared (CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A* __this, BufferSerializer_1_t8B54D07A3EDD3D37E1369C511353FC3344A0FF3B ___0_serializer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -26326,7 +26326,7 @@ IL2CPP_EXTERN_C  void CombatStartPayloadNet_NetworkSerialize_TisBufferSerializer
 	_thisAdjusted = reinterpret_cast<CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A*>(__this + _offset);
 	CombatStartPayloadNet_NetworkSerialize_TisBufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_m407D6735A7BDD1E4BDB5D40AE74DFFFAFD1809C2(_thisAdjusted, ___0_serializer, method);
 }
-// Method Definition Index: 95264
+// Method Definition Index: 94842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CombatStartPayloadNet_NetworkSerialize_TisBufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_m47E8FFB8E0DFF7C6CB6A44FF936BCCD048997F4C_gshared (CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A* __this, BufferSerializer_1_tB07CC05C8821999D2912FC2880FC1CAF4094FEF0 ___0_serializer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -26361,7 +26361,7 @@ IL2CPP_EXTERN_C  void CombatStartPayloadNet_NetworkSerialize_TisBufferSerializer
 	_thisAdjusted = reinterpret_cast<CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A*>(__this + _offset);
 	CombatStartPayloadNet_NetworkSerialize_TisBufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_m47E8FFB8E0DFF7C6CB6A44FF936BCCD048997F4C(_thisAdjusted, ___0_serializer, method);
 }
-// Method Definition Index: 95264
+// Method Definition Index: 94842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CombatStartPayloadNet_NetworkSerialize_TisIl2CppFullySharedGenericAny_m2CA241DE7D0F8DC52C81B62DC78D9186A3F07CD6_gshared (CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A* __this, BufferSerializer_1_tC485B3539F0BCD2241145A679FB202806C206C10 ___0_serializer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32726,7 +32726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_RegisterServiceCompo
 		return;
 	}
 }
-// Method Definition Index: 96859
+// Method Definition Index: 96875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* CoreRegistryAdapter_GetServiceComponent_TisRuntimeObject_m4636ED87378C7E7275CC74579C43BA3358430731_gshared (CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430* __this, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32739,7 +32739,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* CoreRegistryAdapter_GetService
 		return L_1;
 	}
 }
-// Method Definition Index: 96859
+// Method Definition Index: 96875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_GetServiceComponent_TisIl2CppFullySharedGenericAny_mA9A9F9598CE59A45DBB0D0FD3B0CB19A972A9E36_gshared (CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32754,7 +32754,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_GetServiceComponent_
 		return;
 	}
 }
-// Method Definition Index: 96861
+// Method Definition Index: 96877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_RegisterService_TisRuntimeObject_m931700C364F6C3AE22F5223FBB42DACB7226AE49_gshared (CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430* __this, RuntimeObject* ___0_service, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32767,7 +32767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_RegisterService_TisR
 		return;
 	}
 }
-// Method Definition Index: 96861
+// Method Definition Index: 96877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_RegisterService_TisIl2CppFullySharedGenericAny_m5A738E7E602182E6BFCA52FB0949ADBC7D755B4E_gshared (CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430* __this, Il2CppFullySharedGenericAny ___0_service, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32782,7 +32782,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_RegisterService_TisI
 		return;
 	}
 }
-// Method Definition Index: 96860
+// Method Definition Index: 96876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoreRegistryAdapter_RegisterServiceComponent_TisIl2CppFullySharedGenericAny_m95B60B17785C767E8C2734E7F4375ABCB3693042_gshared (CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430* __this, Il2CppFullySharedGenericAny ___0_component, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);

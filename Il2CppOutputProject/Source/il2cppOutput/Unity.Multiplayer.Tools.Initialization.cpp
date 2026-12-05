@@ -264,7 +264,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_add_quitting_m5767AC63F23ABF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99237
+// Method Definition Index: 99253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* ContextsDefinition_GetContextsDefinitions_m601F9E5C49C5C39E4B7CEF0722842AA4E97018E6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -296,7 +296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039
 		return L_4;
 	}
 }
-// Method Definition Index: 99238
+// Method Definition Index: 99254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition_InitializeNetVisContexts_m50604EC7CC64F5B9B401486E7C02AB1A0C6067AB (RuntimeObject* ___0_runtimeUpdater, List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA* ___1_contexts, const RuntimeMethod* method) 
 {
 	{
@@ -312,7 +312,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition_InitializeNetVisConte
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99239
+// Method Definition Index: 99255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_ReinitializeEditorContexts_mF744268221B3C95417B37B67A0B9B986E20CB6A8 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -364,7 +364,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 99240
+// Method Definition Index: 99256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer__cctor_mE74764BE541A446B919854A4DE1EE0CE1FDB58FB (const RuntimeMethod* method) 
 {
 	{
@@ -374,7 +374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer__cctor_mE74764BE541A
 		return;
 	}
 }
-// Method Definition Index: 99241
+// Method Definition Index: 99257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableEditorContexts_m8FC064FA2B08C4E3DECFF0F9C05C9812E4FD8B10 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -441,7 +441,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 99242
+// Method Definition Index: 99258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableRuntimeContexts_m73426613931500F441DCC7C3948F4980D0D2E3FF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -518,7 +518,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 99243
+// Method Definition Index: 99259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_DisableRuntimeContexts_mD007C46B7C34B2311167F70AAE6A3FA436AF5ABD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

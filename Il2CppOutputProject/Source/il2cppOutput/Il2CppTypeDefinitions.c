@@ -7792,11 +7792,11 @@ extern Il2CppType BindingUpdater_VisitAtPath_mBF7B1FB98D6CD151FB1CF3CC8FC662B298
 Il2CppType BindingUpdater_VisitAtPath_mBF7B1FB98D6CD151FB1CF3CC8FC662B298D89DD6_gp_0_1_0_0 = { (void*)551, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_0_0_0;
-Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_0_0_0 = { (void*)4784, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_0_0_0 = { (void*)4787, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_1_0_2;
-Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_1_0_2 = { (void*)4784, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_1_0_2 = { (void*)4787, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_1_0_0;
-Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_1_0_0 = { (void*)4784, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BitReader_ReadPartialValue_m1F33805E99624B271B37E6115320701654FA6A05_gp_0_1_0_0 = { (void*)4787, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BitReader_ReadPartialValue_m172CCADF989B71F893A2A53467FAD326B3574654_gp_0_0_0_0;
 Il2CppType BitReader_ReadPartialValue_m172CCADF989B71F893A2A53467FAD326B3574654_gp_0_0_0_0 = { (void*)1669, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -7806,7 +7806,7 @@ extern Il2CppType BitReader_ReadPartialValue_m172CCADF989B71F893A2A53467FAD326B3
 Il2CppType BitReader_ReadPartialValue_m172CCADF989B71F893A2A53467FAD326B3574654_gp_0_1_0_0 = { (void*)1669, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BitWriter_WritePartialValue_mC9C141C8E023BE7754C96DB0205AABA9E465BDB2_gp_0_0_0_0;
-Il2CppType BitWriter_WritePartialValue_mC9C141C8E023BE7754C96DB0205AABA9E465BDB2_gp_0_0_0_0 = { (void*)4785, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BitWriter_WritePartialValue_mC9C141C8E023BE7754C96DB0205AABA9E465BDB2_gp_0_0_0_0 = { (void*)4788, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BitWriter_WritePartialValue_mE99CA91A23D86ADAE40F5B5FB524533A2480F5F7_gp_0_0_0_0;
 Il2CppType BitWriter_WritePartialValue_mE99CA91A23D86ADAE40F5B5FB524533A2480F5F7_gp_0_0_0_0 = { (void*)1670, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -7823,25 +7823,25 @@ extern Il2CppType Buffer_Memmove_mDB741BB8111937960386DBAE8A43C1158D2E21B1_gp_0_
 Il2CppType Buffer_Memmove_mDB741BB8111937960386DBAE8A43C1158D2E21B1_gp_0_1_0_0 = { (void*)257, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m88A856AD402608FF8B357A9D43A6DFECEB036265_gp_0_0_0_0;
-Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m88A856AD402608FF8B357A9D43A6DFECEB036265_gp_0_0_0_0 = { (void*)4794, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m88A856AD402608FF8B357A9D43A6DFECEB036265_gp_0_0_0_0 = { (void*)4797, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m88A856AD402608FF8B357A9D43A6DFECEB036265_gp_0_1_0_0;
-Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m88A856AD402608FF8B357A9D43A6DFECEB036265_gp_0_1_0_0 = { (void*)4794, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m88A856AD402608FF8B357A9D43A6DFECEB036265_gp_0_1_0_0 = { (void*)4797, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializerReader_SerializeValue_mC4FC64A3A50137F6933CD2886E4B878935FC592E_gp_0_0_0_0;
-Il2CppType BufferSerializerReader_SerializeValue_mC4FC64A3A50137F6933CD2886E4B878935FC592E_gp_0_0_0_0 = { (void*)4793, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeValue_mC4FC64A3A50137F6933CD2886E4B878935FC592E_gp_0_0_0_0 = { (void*)4796, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializerReader_SerializeValue_mC4FC64A3A50137F6933CD2886E4B878935FC592E_gp_0_1_0_0;
-Il2CppType BufferSerializerReader_SerializeValue_mC4FC64A3A50137F6933CD2886E4B878935FC592E_gp_0_1_0_0 = { (void*)4793, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeValue_mC4FC64A3A50137F6933CD2886E4B878935FC592E_gp_0_1_0_0 = { (void*)4796, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializerReader_SerializeValue_m2B373B192B27FDF6EE386B3BB8B51928D8E35A9C_gp_0_0_0_0;
-Il2CppType BufferSerializerReader_SerializeValue_m2B373B192B27FDF6EE386B3BB8B51928D8E35A9C_gp_0_0_0_0 = { (void*)4792, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeValue_m2B373B192B27FDF6EE386B3BB8B51928D8E35A9C_gp_0_0_0_0 = { (void*)4795, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializerReader_SerializeValuePreChecked_mE7E456F23A554FD9F5B15054EA2D0C311084F7E3_gp_0_0_0_0;
-Il2CppType BufferSerializerReader_SerializeValuePreChecked_mE7E456F23A554FD9F5B15054EA2D0C311084F7E3_gp_0_0_0_0 = { (void*)4796, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeValuePreChecked_mE7E456F23A554FD9F5B15054EA2D0C311084F7E3_gp_0_0_0_0 = { (void*)4799, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializerReader_SerializeValuePreChecked_mE7E456F23A554FD9F5B15054EA2D0C311084F7E3_gp_0_1_0_0;
-Il2CppType BufferSerializerReader_SerializeValuePreChecked_mE7E456F23A554FD9F5B15054EA2D0C311084F7E3_gp_0_1_0_0 = { (void*)4796, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeValuePreChecked_mE7E456F23A554FD9F5B15054EA2D0C311084F7E3_gp_0_1_0_0 = { (void*)4799, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializerReader_SerializeValuePreChecked_mF219B4BC2BDCAED07828FF2F6A0C779AD1E1520D_gp_0_0_0_0;
-Il2CppType BufferSerializerReader_SerializeValuePreChecked_mF219B4BC2BDCAED07828FF2F6A0C779AD1E1520D_gp_0_0_0_0 = { (void*)4795, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerReader_SerializeValuePreChecked_mF219B4BC2BDCAED07828FF2F6A0C779AD1E1520D_gp_0_0_0_0 = { (void*)4798, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m0DD17EB8A80D86481744E0E944084C546B94B7E9_gp_0_0_0_0;
 Il2CppType BufferSerializerReader_SerializeNetworkSerializable_m0DD17EB8A80D86481744E0E944084C546B94B7E9_gp_0_0_0_0 = { (void*)1703, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -7924,25 +7924,25 @@ extern Il2CppType BufferSerializerReader_SerializeValuePreChecked_mCAE204A695911
 Il2CppType BufferSerializerReader_SerializeValuePreChecked_mCAE204A695911D58BCFA7DED05EEFB0E0EB656BA_gp_0_0_0_0 = { (void*)1710, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_m86E74CD31ADAEEBB10E323FF52CE799826A71D0D_gp_0_0_0_0;
-Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_m86E74CD31ADAEEBB10E323FF52CE799826A71D0D_gp_0_0_0_0 = { (void*)4799, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_m86E74CD31ADAEEBB10E323FF52CE799826A71D0D_gp_0_0_0_0 = { (void*)4802, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_m86E74CD31ADAEEBB10E323FF52CE799826A71D0D_gp_0_1_0_0;
-Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_m86E74CD31ADAEEBB10E323FF52CE799826A71D0D_gp_0_1_0_0 = { (void*)4799, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_m86E74CD31ADAEEBB10E323FF52CE799826A71D0D_gp_0_1_0_0 = { (void*)4802, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializerWriter_SerializeValue_m3437EC8C6E6D860877F93466AC89EC022D9F8A72_gp_0_0_0_0;
-Il2CppType BufferSerializerWriter_SerializeValue_m3437EC8C6E6D860877F93466AC89EC022D9F8A72_gp_0_0_0_0 = { (void*)4798, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeValue_m3437EC8C6E6D860877F93466AC89EC022D9F8A72_gp_0_0_0_0 = { (void*)4801, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializerWriter_SerializeValue_m3437EC8C6E6D860877F93466AC89EC022D9F8A72_gp_0_1_0_0;
-Il2CppType BufferSerializerWriter_SerializeValue_m3437EC8C6E6D860877F93466AC89EC022D9F8A72_gp_0_1_0_0 = { (void*)4798, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeValue_m3437EC8C6E6D860877F93466AC89EC022D9F8A72_gp_0_1_0_0 = { (void*)4801, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializerWriter_SerializeValue_m4D8E1FFCBE9E1DCF29ABFD9BACFD21E5D80FEF54_gp_0_0_0_0;
-Il2CppType BufferSerializerWriter_SerializeValue_m4D8E1FFCBE9E1DCF29ABFD9BACFD21E5D80FEF54_gp_0_0_0_0 = { (void*)4797, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeValue_m4D8E1FFCBE9E1DCF29ABFD9BACFD21E5D80FEF54_gp_0_0_0_0 = { (void*)4800, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m605A11B42128180C9E938D8B3C4310796C4196CE_gp_0_0_0_0;
-Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m605A11B42128180C9E938D8B3C4310796C4196CE_gp_0_0_0_0 = { (void*)4801, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m605A11B42128180C9E938D8B3C4310796C4196CE_gp_0_0_0_0 = { (void*)4804, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m605A11B42128180C9E938D8B3C4310796C4196CE_gp_0_1_0_0;
-Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m605A11B42128180C9E938D8B3C4310796C4196CE_gp_0_1_0_0 = { (void*)4801, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m605A11B42128180C9E938D8B3C4310796C4196CE_gp_0_1_0_0 = { (void*)4804, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializerWriter_SerializeValuePreChecked_mE0E44E4524DD5CC4D75BEFDB1046BCF32DE53B57_gp_0_0_0_0;
-Il2CppType BufferSerializerWriter_SerializeValuePreChecked_mE0E44E4524DD5CC4D75BEFDB1046BCF32DE53B57_gp_0_0_0_0 = { (void*)4800, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializerWriter_SerializeValuePreChecked_mE0E44E4524DD5CC4D75BEFDB1046BCF32DE53B57_gp_0_0_0_0 = { (void*)4803, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_mF2836D329AAC9A3FF0172C0A565E2C6D89A09399_gp_0_0_0_0;
 Il2CppType BufferSerializerWriter_SerializeNetworkSerializable_mF2836D329AAC9A3FF0172C0A565E2C6D89A09399_gp_0_0_0_0 = { (void*)1723, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -8025,25 +8025,25 @@ extern Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m6BB0557E02DC3
 Il2CppType BufferSerializerWriter_SerializeValuePreChecked_m6BB0557E02DC38E11A453A542E4C7824691A417D_gp_0_0_0_0 = { (void*)1730, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mDFFE91B48BE8EA25C5E4AF14B6FB42A3CDB207B3_gp_0_0_0_0;
-Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mDFFE91B48BE8EA25C5E4AF14B6FB42A3CDB207B3_gp_0_0_0_0 = { (void*)4786, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mDFFE91B48BE8EA25C5E4AF14B6FB42A3CDB207B3_gp_0_0_0_0 = { (void*)4789, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mDFFE91B48BE8EA25C5E4AF14B6FB42A3CDB207B3_gp_0_1_0_0;
-Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mDFFE91B48BE8EA25C5E4AF14B6FB42A3CDB207B3_gp_0_1_0_0 = { (void*)4786, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mDFFE91B48BE8EA25C5E4AF14B6FB42A3CDB207B3_gp_0_1_0_0 = { (void*)4789, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_SerializeValue_mAF7C30C7A7593D498DB2392E3136052278D675A7_gp_0_0_0_0;
-Il2CppType BufferSerializer_1_SerializeValue_mAF7C30C7A7593D498DB2392E3136052278D675A7_gp_0_0_0_0 = { (void*)4788, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeValue_mAF7C30C7A7593D498DB2392E3136052278D675A7_gp_0_0_0_0 = { (void*)4791, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializer_1_SerializeValue_mAF7C30C7A7593D498DB2392E3136052278D675A7_gp_0_1_0_0;
-Il2CppType BufferSerializer_1_SerializeValue_mAF7C30C7A7593D498DB2392E3136052278D675A7_gp_0_1_0_0 = { (void*)4788, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeValue_mAF7C30C7A7593D498DB2392E3136052278D675A7_gp_0_1_0_0 = { (void*)4791, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_SerializeValue_m998D34508E511B7CD6BEB8D02A7A5B7C9D04ACA1_gp_0_0_0_0;
-Il2CppType BufferSerializer_1_SerializeValue_m998D34508E511B7CD6BEB8D02A7A5B7C9D04ACA1_gp_0_0_0_0 = { (void*)4787, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeValue_m998D34508E511B7CD6BEB8D02A7A5B7C9D04ACA1_gp_0_0_0_0 = { (void*)4790, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_SerializeValuePreChecked_mD5006DFC8DCA2232794557FA3D325DD7A916F268_gp_0_0_0_0;
-Il2CppType BufferSerializer_1_SerializeValuePreChecked_mD5006DFC8DCA2232794557FA3D325DD7A916F268_gp_0_0_0_0 = { (void*)4790, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeValuePreChecked_mD5006DFC8DCA2232794557FA3D325DD7A916F268_gp_0_0_0_0 = { (void*)4793, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializer_1_SerializeValuePreChecked_mD5006DFC8DCA2232794557FA3D325DD7A916F268_gp_0_1_0_0;
-Il2CppType BufferSerializer_1_SerializeValuePreChecked_mD5006DFC8DCA2232794557FA3D325DD7A916F268_gp_0_1_0_0 = { (void*)4790, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeValuePreChecked_mD5006DFC8DCA2232794557FA3D325DD7A916F268_gp_0_1_0_0 = { (void*)4793, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_SerializeValuePreChecked_m9EFA0DE22526E3E6E798E26D898AC031C49F8AE0_gp_0_0_0_0;
-Il2CppType BufferSerializer_1_SerializeValuePreChecked_m9EFA0DE22526E3E6E798E26D898AC031C49F8AE0_gp_0_0_0_0 = { (void*)4789, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializer_1_SerializeValuePreChecked_m9EFA0DE22526E3E6E798E26D898AC031C49F8AE0_gp_0_0_0_0 = { (void*)4792, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mE5FB1B64526B561735B996C850A0A9C56E6B2770_gp_0_0_0_0;
 Il2CppType BufferSerializer_1_SerializeNetworkSerializable_mE5FB1B64526B561735B996C850A0A9C56E6B2770_gp_0_0_0_0 = { (void*)1682, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -8368,7 +8368,7 @@ extern Il2CppType CollectionUtils_IsNullOrEmpty_m59E343869BF71BB3E13B72A76C23227
 Il2CppType CollectionUtils_IsNullOrEmpty_m59E343869BF71BB3E13B72A76C23227080D59510_gp_0_0_0_0 = { (void*)1158, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType CombatStartPayloadNet_NetworkSerialize_m06D7DB2184CCA0F11014A29921A52EC07522D690_gp_0_0_0_0;
-Il2CppType CombatStartPayloadNet_NetworkSerialize_m06D7DB2184CCA0F11014A29921A52EC07522D690_gp_0_0_0_0 = { (void*)4829, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType CombatStartPayloadNet_NetworkSerialize_m06D7DB2184CCA0F11014A29921A52EC07522D690_gp_0_0_0_0 = { (void*)4772, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType Component_GetComponent_mACB1A7904188907D9493548906C5F6770BD63C22_gp_0_0_0_0;
 Il2CppType Component_GetComponent_mACB1A7904188907D9493548906C5F6770BD63C22_gp_0_0_0_0 = { (void*)1956, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -8921,7 +8921,7 @@ extern Il2CppType EventCallbackRegistry_UnregisterCallback_m46FC137C3B3D1DF919B2
 Il2CppType EventCallbackRegistry_UnregisterCallback_m46FC137C3B3D1DF919B28FE26E9B42C5086B7EE4_gp_0_0_0_0 = { (void*)659, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType EventMetricFactory_RegisterType_m5DC4D2A362E20A9DB33640E0EB692957224AB9C5_gp_0_0_0_0;
-Il2CppType EventMetricFactory_RegisterType_m5DC4D2A362E20A9DB33640E0EB692957224AB9C5_gp_0_0_0_0 = { (void*)4775, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType EventMetricFactory_RegisterType_m5DC4D2A362E20A9DB33640E0EB692957224AB9C5_gp_0_0_0_0 = { (void*)4778, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType ExceptionBuilder__InvalidEnumArgumentException_mBDCAC06770E9DA9FFF41FE471BE65FFB92ECA19E_gp_0_0_0_0;
 Il2CppType ExceptionBuilder__InvalidEnumArgumentException_mBDCAC06770E9DA9FFF41FE471BE65FFB92ECA19E_gp_0_0_0_0 = { (void*)1483, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -9096,48 +9096,48 @@ extern Il2CppType FSharpUtils_BuildMapCreator_m78548F45D748E4391B8AF4B3F26614347
 Il2CppType FSharpUtils_BuildMapCreator_m78548F45D748E4391B8AF4B3F266143477A64910_gp_0_0_0_0 = { (void*)1198, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_0_0_0;
-Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_0_0_0 = { (void*)4803, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_0_0_0 = { (void*)4806, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_1_0_2;
-Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_1_0_2 = { (void*)4803, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_1_0_2 = { (void*)4806, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_1_0_0;
-Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_1_0_0 = { (void*)4803, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadNetworkSerializable_m0615AFDC6F5384CC9305F556FB1D8083D23A1E5D_gp_0_1_0_0 = { (void*)4806, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadNetworkSerializable_m26FC9D14FA403AEB91F1E735A7659CAA9FA320A6_gp_0_0_0_0;
-Il2CppType FastBufferReader_ReadNetworkSerializable_m26FC9D14FA403AEB91F1E735A7659CAA9FA320A6_gp_0_0_0_0 = { (void*)4804, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_ReadNetworkSerializable_m26FC9D14FA403AEB91F1E735A7659CAA9FA320A6_gp_0_0_0_0 = { (void*)4807, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferReader_ReadNetworkSerializable_m26FC9D14FA403AEB91F1E735A7659CAA9FA320A6_gp_0_1_0_0;
-Il2CppType FastBufferReader_ReadNetworkSerializable_m26FC9D14FA403AEB91F1E735A7659CAA9FA320A6_gp_0_1_0_0 = { (void*)4804, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadNetworkSerializable_m26FC9D14FA403AEB91F1E735A7659CAA9FA320A6_gp_0_1_0_0 = { (void*)4807, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_0_0_0;
-Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_0_0_0 = { (void*)4807, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_0_0_0 = { (void*)4810, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_1_0_2;
-Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_1_0_2 = { (void*)4807, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_1_0_2 = { (void*)4810, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_1_0_0;
-Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_1_0_0 = { (void*)4807, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadPartialValue_m1CD8A48E5A1768DBF9F03CB031186EBA49F50465_gp_0_1_0_0 = { (void*)4810, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_0_0_0;
-Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_0_0_0 = { (void*)4808, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_0_0_0 = { (void*)4811, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_1_0_2;
-Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_1_0_2 = { (void*)4808, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_1_0_2 = { (void*)4811, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_1_0_0;
-Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_1_0_0 = { (void*)4808, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadValue_m4DCA149AB963DBFDCD3553E30659F955777123FE_gp_0_1_0_0 = { (void*)4811, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadValue_m8EA945C15C099F7C9E2ED2EF3EA233BCCEF6608B_gp_0_0_0_0;
-Il2CppType FastBufferReader_ReadValue_m8EA945C15C099F7C9E2ED2EF3EA233BCCEF6608B_gp_0_0_0_0 = { (void*)4805, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_ReadValue_m8EA945C15C099F7C9E2ED2EF3EA233BCCEF6608B_gp_0_0_0_0 = { (void*)4808, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_0_0_0;
-Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_0_0_0 = { (void*)4809, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_0_0_0 = { (void*)4812, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_1_0_2;
-Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_1_0_2 = { (void*)4809, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_1_0_2 = { (void*)4812, 2, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_1_0_0;
-Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_1_0_0 = { (void*)4809, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_ReadValueSafe_mD74F80FF1E2E75E8AFAF31A81E23167F48068DAC_gp_0_1_0_0 = { (void*)4812, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadValueSafe_mB584D21D634FD0618798AB33CB59CC54C00AE0C1_gp_0_0_0_0;
-Il2CppType FastBufferReader_ReadValueSafe_mB584D21D634FD0618798AB33CB59CC54C00AE0C1_gp_0_0_0_0 = { (void*)4806, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_ReadValueSafe_mB584D21D634FD0618798AB33CB59CC54C00AE0C1_gp_0_0_0_0 = { (void*)4809, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferReader_TryBeginReadValue_m5B059B3C1FBF227A16E359169331C31606BFBE87_gp_0_0_0_0;
-Il2CppType FastBufferReader_TryBeginReadValue_m5B059B3C1FBF227A16E359169331C31606BFBE87_gp_0_0_0_0 = { (void*)4802, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferReader_TryBeginReadValue_m5B059B3C1FBF227A16E359169331C31606BFBE87_gp_0_0_0_0 = { (void*)4805, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferReader_TryBeginReadValue_m5B059B3C1FBF227A16E359169331C31606BFBE87_gp_0_1_0_1;
-Il2CppType FastBufferReader_TryBeginReadValue_m5B059B3C1FBF227A16E359169331C31606BFBE87_gp_0_1_0_1 = { (void*)4802, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferReader_TryBeginReadValue_m5B059B3C1FBF227A16E359169331C31606BFBE87_gp_0_1_0_1 = { (void*)4805, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferReader_ReadNetworkSerializable_m6520B552E1E88CDCD30EC07699CCEE18B1C6C8D9_gp_0_0_0_0;
 Il2CppType FastBufferReader_ReadNetworkSerializable_m6520B552E1E88CDCD30EC07699CCEE18B1C6C8D9_gp_0_0_0_0 = { (void*)1739, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -9329,47 +9329,47 @@ extern Il2CppType FastBufferReader_TryBeginReadValue_mB0881BCE89F56B1E446F850D3A
 Il2CppType FastBufferReader_TryBeginReadValue_mB0881BCE89F56B1E446F850D3A95C9E289D2C7D4_gp_0_1_0_1 = { (void*)1738, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferWriter_GetWriteSize_mAFC2BB2D1AC50D1AF9792E4B92F112DE11587007_gp_0_0_0_0;
-Il2CppType FastBufferWriter_GetWriteSize_mAFC2BB2D1AC50D1AF9792E4B92F112DE11587007_gp_0_0_0_0 = { (void*)4817, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_GetWriteSize_mAFC2BB2D1AC50D1AF9792E4B92F112DE11587007_gp_0_0_0_0 = { (void*)4820, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferWriter_GetWriteSize_mAFC2BB2D1AC50D1AF9792E4B92F112DE11587007_gp_0_1_0_1;
-Il2CppType FastBufferWriter_GetWriteSize_mAFC2BB2D1AC50D1AF9792E4B92F112DE11587007_gp_0_1_0_1 = { (void*)4817, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_GetWriteSize_mAFC2BB2D1AC50D1AF9792E4B92F112DE11587007_gp_0_1_0_1 = { (void*)4820, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferWriter_GetWriteSize_mF4CCAFB41E8DDAB7956B1A241B0215FDAA3E97B6_gp_0_0_0_0;
-Il2CppType FastBufferWriter_GetWriteSize_mF4CCAFB41E8DDAB7956B1A241B0215FDAA3E97B6_gp_0_0_0_0 = { (void*)4813, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_GetWriteSize_mF4CCAFB41E8DDAB7956B1A241B0215FDAA3E97B6_gp_0_0_0_0 = { (void*)4816, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferWriter_TryBeginWriteValue_m71E9A939322835694AC0645FCB18EE94A02C0FC4_gp_0_0_0_0;
-Il2CppType FastBufferWriter_TryBeginWriteValue_m71E9A939322835694AC0645FCB18EE94A02C0FC4_gp_0_0_0_0 = { (void*)4810, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_TryBeginWriteValue_m71E9A939322835694AC0645FCB18EE94A02C0FC4_gp_0_0_0_0 = { (void*)4813, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferWriter_TryBeginWriteValue_m71E9A939322835694AC0645FCB18EE94A02C0FC4_gp_0_1_0_1;
-Il2CppType FastBufferWriter_TryBeginWriteValue_m71E9A939322835694AC0645FCB18EE94A02C0FC4_gp_0_1_0_1 = { (void*)4810, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_TryBeginWriteValue_m71E9A939322835694AC0645FCB18EE94A02C0FC4_gp_0_1_0_1 = { (void*)4813, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_0_0_0;
-Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_0_0_0 = { (void*)4811, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_0_0_0 = { (void*)4814, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_1_0_1;
-Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_1_0_1 = { (void*)4811, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_1_0_1 = { (void*)4814, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_1_0_0;
-Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_1_0_0 = { (void*)4811, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_WriteNetworkSerializable_mF370AE628F52DC313625238E1854F5FAEB97567C_gp_0_1_0_0 = { (void*)4814, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferWriter_WritePartialValue_m9AEA45A3A71193B91E8DBEA9DA97B7244F00BDFB_gp_0_0_0_0;
-Il2CppType FastBufferWriter_WritePartialValue_m9AEA45A3A71193B91E8DBEA9DA97B7244F00BDFB_gp_0_0_0_0 = { (void*)4816, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_WritePartialValue_m9AEA45A3A71193B91E8DBEA9DA97B7244F00BDFB_gp_0_0_0_0 = { (void*)4819, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_0_0_0;
-Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_0_0_0 = { (void*)4819, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_0_0_0 = { (void*)4822, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_1_0_1;
-Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_1_0_1 = { (void*)4819, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_1_0_1 = { (void*)4822, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_1_0_0;
-Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_1_0_0 = { (void*)4819, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_WriteValue_mA97B4719D1019D1B080248BC8C77ADDA3DC48C3C_gp_0_1_0_0 = { (void*)4822, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferWriter_WriteValue_m812DDCFFEC1EC52CD403EF52997C34E59ED5D896_gp_0_0_0_0;
-Il2CppType FastBufferWriter_WriteValue_m812DDCFFEC1EC52CD403EF52997C34E59ED5D896_gp_0_0_0_0 = { (void*)4814, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_WriteValue_m812DDCFFEC1EC52CD403EF52997C34E59ED5D896_gp_0_0_0_0 = { (void*)4817, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_0_0_0;
-Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_0_0_0 = { (void*)4820, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_0_0_0 = { (void*)4823, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_1_0_1;
-Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_1_0_1 = { (void*)4820, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_1_0_1 = { (void*)4823, 1, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 extern Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_1_0_0;
-Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_1_0_0 = { (void*)4820, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType FastBufferWriter_WriteValueSafe_mD4C445BA4E737F43F89C15F9A45F20AB7B0EEE21_gp_0_1_0_0 = { (void*)4823, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType FastBufferWriter_WriteValueSafe_mA3E67AC417F7EEA8A47462C527E8EF5209C6CA35_gp_0_0_0_0;
-Il2CppType FastBufferWriter_WriteValueSafe_mA3E67AC417F7EEA8A47462C527E8EF5209C6CA35_gp_0_0_0_0 = { (void*)4815, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_WriteValueSafe_mA3E67AC417F7EEA8A47462C527E8EF5209C6CA35_gp_0_0_0_0 = { (void*)4818, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferWriter_GetWriteSize_m81CD3141DD1EEAF677EC7B7A3EBBB4CC97B4408D_gp_0_0_0_0;
 Il2CppType FastBufferWriter_GetWriteSize_m81CD3141DD1EEAF677EC7B7A3EBBB4CC97B4408D_gp_0_0_0_0 = { (void*)1785, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -12335,7 +12335,7 @@ extern Il2CppType INetworkHooks_OnBeforeSendMessage_m4953784A4CC3500788EB7C39BD2
 Il2CppType INetworkHooks_OnBeforeSendMessage_m4953784A4CC3500788EB7C39BD25A58F3DB4687D_gp_0_1_0_0 = { (void*)1558, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType INetworkSerializable_NetworkSerialize_mEEABBC3790647DB08A6C9DFE5A05222317B37C92_gp_0_0_0_0;
-Il2CppType INetworkSerializable_NetworkSerialize_mEEABBC3790647DB08A6C9DFE5A05222317B37C92_gp_0_0_0_0 = { (void*)4821, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType INetworkSerializable_NetworkSerialize_mEEABBC3790647DB08A6C9DFE5A05222317B37C92_gp_0_0_0_0 = { (void*)4824, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkSerializable_NetworkSerialize_m8536673072D0C5EC1D75B259F08B252C711D8964_gp_0_0_0_0;
 Il2CppType INetworkSerializable_NetworkSerialize_m8536673072D0C5EC1D75B259F08B252C711D8964_gp_0_0_0_0 = { (void*)1819, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -12363,25 +12363,25 @@ extern Il2CppType IPropertyVisitor_Visit_m2C0E8D47F65C48A78F4DE9DB9D4030A1D5D4A1
 Il2CppType IPropertyVisitor_Visit_m2C0E8D47F65C48A78F4DE9DB9D4030A1D5D4A101_gp_0_1_0_0 = { (void*)4585, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType IReaderWriter_SerializeNetworkSerializable_m3398DFB9C4A1210641597D48CEC8AD40113D4920_gp_0_0_0_0;
-Il2CppType IReaderWriter_SerializeNetworkSerializable_m3398DFB9C4A1210641597D48CEC8AD40113D4920_gp_0_0_0_0 = { (void*)4824, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType IReaderWriter_SerializeNetworkSerializable_m3398DFB9C4A1210641597D48CEC8AD40113D4920_gp_0_0_0_0 = { (void*)4827, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType IReaderWriter_SerializeNetworkSerializable_m3398DFB9C4A1210641597D48CEC8AD40113D4920_gp_0_1_0_0;
-Il2CppType IReaderWriter_SerializeNetworkSerializable_m3398DFB9C4A1210641597D48CEC8AD40113D4920_gp_0_1_0_0 = { (void*)4824, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType IReaderWriter_SerializeNetworkSerializable_m3398DFB9C4A1210641597D48CEC8AD40113D4920_gp_0_1_0_0 = { (void*)4827, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType IReaderWriter_SerializeValue_mDC1C751264CBD1EF058B1BE6767EEA0A5CBB5894_gp_0_0_0_0;
-Il2CppType IReaderWriter_SerializeValue_mDC1C751264CBD1EF058B1BE6767EEA0A5CBB5894_gp_0_0_0_0 = { (void*)4823, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType IReaderWriter_SerializeValue_mDC1C751264CBD1EF058B1BE6767EEA0A5CBB5894_gp_0_0_0_0 = { (void*)4826, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType IReaderWriter_SerializeValue_mDC1C751264CBD1EF058B1BE6767EEA0A5CBB5894_gp_0_1_0_0;
-Il2CppType IReaderWriter_SerializeValue_mDC1C751264CBD1EF058B1BE6767EEA0A5CBB5894_gp_0_1_0_0 = { (void*)4823, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType IReaderWriter_SerializeValue_mDC1C751264CBD1EF058B1BE6767EEA0A5CBB5894_gp_0_1_0_0 = { (void*)4826, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType IReaderWriter_SerializeValue_m416FB89358C27DA9AA3FA9A6D9BE830CBA46E54E_gp_0_0_0_0;
-Il2CppType IReaderWriter_SerializeValue_m416FB89358C27DA9AA3FA9A6D9BE830CBA46E54E_gp_0_0_0_0 = { (void*)4822, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType IReaderWriter_SerializeValue_m416FB89358C27DA9AA3FA9A6D9BE830CBA46E54E_gp_0_0_0_0 = { (void*)4825, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType IReaderWriter_SerializeValuePreChecked_m1EE0B309D9AFAF3BD8DA4EC701CB43BA2A42A6AE_gp_0_0_0_0;
-Il2CppType IReaderWriter_SerializeValuePreChecked_m1EE0B309D9AFAF3BD8DA4EC701CB43BA2A42A6AE_gp_0_0_0_0 = { (void*)4826, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType IReaderWriter_SerializeValuePreChecked_m1EE0B309D9AFAF3BD8DA4EC701CB43BA2A42A6AE_gp_0_0_0_0 = { (void*)4829, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 extern Il2CppType IReaderWriter_SerializeValuePreChecked_m1EE0B309D9AFAF3BD8DA4EC701CB43BA2A42A6AE_gp_0_1_0_0;
-Il2CppType IReaderWriter_SerializeValuePreChecked_m1EE0B309D9AFAF3BD8DA4EC701CB43BA2A42A6AE_gp_0_1_0_0 = { (void*)4826, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
+Il2CppType IReaderWriter_SerializeValuePreChecked_m1EE0B309D9AFAF3BD8DA4EC701CB43BA2A42A6AE_gp_0_1_0_0 = { (void*)4829, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType IReaderWriter_SerializeValuePreChecked_mF7A60B05B30D8423310BB45CC188FF370056D6B1_gp_0_0_0_0;
-Il2CppType IReaderWriter_SerializeValuePreChecked_mF7A60B05B30D8423310BB45CC188FF370056D6B1_gp_0_0_0_0 = { (void*)4825, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType IReaderWriter_SerializeValuePreChecked_mF7A60B05B30D8423310BB45CC188FF370056D6B1_gp_0_0_0_0 = { (void*)4828, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType IReaderWriter_SerializeNetworkSerializable_m61A859D38CB03E22469B52BF7D393DA5E7794FDF_gp_0_0_0_0;
 Il2CppType IReaderWriter_SerializeNetworkSerializable_m61A859D38CB03E22469B52BF7D393DA5E7794FDF_gp_0_0_0_0 = { (void*)1831, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -13634,19 +13634,19 @@ extern Il2CppType MetricByteCounters_Sample_mF3B9994CED473C393C71A74FE66626C1884
 Il2CppType MetricByteCounters_Sample_mF3B9994CED473C393C71A74FE66626C188410C0E_gp_0_0_0_0 = { (void*)4936, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricCollection_GetPayloadEventOrDefault_m267DB5B60B2A6AE3CEF3B379272E3F3A5288A9E8_gp_0_0_0_0;
-Il2CppType MetricCollection_GetPayloadEventOrDefault_m267DB5B60B2A6AE3CEF3B379272E3F3A5288A9E8_gp_0_0_0_0 = { (void*)4771, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricCollection_GetPayloadEventOrDefault_m267DB5B60B2A6AE3CEF3B379272E3F3A5288A9E8_gp_0_0_0_0 = { (void*)4774, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricCollection_TryGetEvent_m70B9547E8C8606AFB4C422CA08CB3A594FB1370F_gp_0_0_0_0;
-Il2CppType MetricCollection_TryGetEvent_m70B9547E8C8606AFB4C422CA08CB3A594FB1370F_gp_0_0_0_0 = { (void*)4770, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricCollection_TryGetEvent_m70B9547E8C8606AFB4C422CA08CB3A594FB1370F_gp_0_0_0_0 = { (void*)4773, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricCollectionBuilder_WithMetricEvents_m4B051DB355187DE9BB35AE54965F95503C4FA1AF_gp_0_0_0_0;
-Il2CppType MetricCollectionBuilder_WithMetricEvents_m4B051DB355187DE9BB35AE54965F95503C4FA1AF_gp_0_0_0_0 = { (void*)4772, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricCollectionBuilder_WithMetricEvents_m4B051DB355187DE9BB35AE54965F95503C4FA1AF_gp_0_0_0_0 = { (void*)4775, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricCounters_Sample_mB4829EC2FC902AA69F753A147D9A4F0D70F4BB8D_gp_0_0_0_0;
 Il2CppType MetricCounters_Sample_mB4829EC2FC902AA69F753A147D9A4F0D70F4BB8D_gp_0_0_0_0 = { (void*)4937, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricDispatcherBuilder_WithMetricEvents_mD7FB6ABAD082186EFC07B0615B5CF69B3210F24C_gp_0_0_0_0;
-Il2CppType MetricDispatcherBuilder_WithMetricEvents_mD7FB6ABAD082186EFC07B0615B5CF69B3210F24C_gp_0_0_0_0 = { (void*)4773, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricDispatcherBuilder_WithMetricEvents_mD7FB6ABAD082186EFC07B0615B5CF69B3210F24C_gp_0_0_0_0 = { (void*)4776, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricEventCounters_Sample_mEF777249ADE7EBAB271E9A88FB4BC511568DA735_gp_0_0_0_0;
 Il2CppType MetricEventCounters_Sample_mEF777249ADE7EBAB271E9A88FB4BC511568DA735_gp_0_0_0_0 = { (void*)4938, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -13672,13 +13672,13 @@ extern Il2CppType MetricHooks_OnBeforeSendMessage_m6353C60CBF25114D7822E274FEB56
 Il2CppType MetricHooks_OnBeforeSendMessage_m6353C60CBF25114D7822E274FEB56CD32DA8B968_gp_0_1_0_0 = { (void*)1583, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType MetricId_Create_m1A8BE9876028064235DC3A2C4D7711BDD78B96AD_gp_0_0_0_0;
-Il2CppType MetricId_Create_m1A8BE9876028064235DC3A2C4D7711BDD78B96AD_gp_0_0_0_0 = { (void*)4780, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricId_Create_m1A8BE9876028064235DC3A2C4D7711BDD78B96AD_gp_0_0_0_0 = { (void*)4783, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricIdTypeLibrary_GetEnumMetadata_m8BB27841BFDF5F6FF5175082E322DE1835BFFC17_gp_0_0_0_0;
-Il2CppType MetricIdTypeLibrary_GetEnumMetadata_m8BB27841BFDF5F6FF5175082E322DE1835BFFC17_gp_0_0_0_0 = { (void*)4782, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricIdTypeLibrary_GetEnumMetadata_m8BB27841BFDF5F6FF5175082E322DE1835BFFC17_gp_0_0_0_0 = { (void*)4785, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricsCollectionExtensions_GetEventValues_mCED0592BCADE98D170369596A3C0FAFF7C8DD9C9_gp_0_0_0_0;
-Il2CppType MetricsCollectionExtensions_GetEventValues_mCED0592BCADE98D170369596A3C0FAFF7C8DD9C9_gp_0_0_0_0 = { (void*)4783, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricsCollectionExtensions_GetEventValues_mCED0592BCADE98D170369596A3C0FAFF7C8DD9C9_gp_0_0_0_0 = { (void*)4786, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MiscHelpers_EveryNth_mC20F92407672B80E197D030B9E68D5635E462B7D_gp_0_0_0_0;
 Il2CppType MiscHelpers_EveryNth_mC20F92407672B80E197D030B9E68D5635E462B7D_gp_0_0_0_0 = { (void*)1024, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -14529,7 +14529,7 @@ extern Il2CppType OnScreenControl_SendValueToControl_mC815458D4B0FC64859E9164813
 Il2CppType OnScreenControl_SendValueToControl_mC815458D4B0FC64859E9164813D4EB1EF8C6F2D5_gp_0_0_0_0 = { (void*)931, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType OpponentBoardSnapshotNet_NetworkSerialize_mC4E9DF5BC450B734256F828AD445072B4E944288_gp_0_0_0_0;
-Il2CppType OpponentBoardSnapshotNet_NetworkSerialize_mC4E9DF5BC450B734256F828AD445072B4E944288_gp_0_0_0_0 = { (void*)4828, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType OpponentBoardSnapshotNet_NetworkSerialize_mC4E9DF5BC450B734256F828AD445072B4E944288_gp_0_0_0_0 = { (void*)4771, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType OrderedEnumerable_1_System_Linq_IOrderedEnumerableU3CTElementU3E_CreateOrderedEnumerable_m4A7E64412BD4D7E5B971FCD3DD1E4591EA4A71E2_gp_0_0_0_0;
 Il2CppType OrderedEnumerable_1_System_Linq_IOrderedEnumerableU3CTElementU3E_CreateOrderedEnumerable_m4A7E64412BD4D7E5B971FCD3DD1E4591EA4A71E2_gp_0_0_0_0 = { (void*)3607, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -14572,7 +14572,7 @@ extern Il2CppType PathVisitor_VisitPath_m0BCAA30F801D7966D23CB3EACEFB44442F0C3E0
 Il2CppType PathVisitor_VisitPath_m0BCAA30F801D7966D23CB3EACEFB44442F0C3E0D_gp_0_1_0_0 = { (void*)4593, 0, IL2CPP_TYPE_MVAR, 0, 1, 0, 0 };
 
 extern Il2CppType PlacedPiecePublicNet_NetworkSerialize_m3BB87B164935C1A3270611FA0CCEC4F9C563C760_gp_0_0_0_0;
-Il2CppType PlacedPiecePublicNet_NetworkSerialize_m3BB87B164935C1A3270611FA0CCEC4F9C563C760_gp_0_0_0_0 = { (void*)4827, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType PlacedPiecePublicNet_NetworkSerialize_m3BB87B164935C1A3270611FA0CCEC4F9C563C760_gp_0_0_0_0 = { (void*)4770, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerInput_GetDevice_m0EE3C40D80BED54AC2DFD012C51373A44593347D_gp_0_0_0_0;
 Il2CppType PlayerInput_GetDevice_m0EE3C40D80BED54AC2DFD012C51373A44593347D_gp_0_0_0_0 = { (void*)930, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -16507,9 +16507,9 @@ extern Il2CppType BidirectionalDictionary_2_t75A123AAE37326C391563C03896F7A2E8E1
 Il2CppType BidirectionalDictionary_2_t75A123AAE37326C391563C03896F7A2E8E17787A_gp_0_1_0_0 = { (void*)1156, 0, IL2CPP_TYPE_VAR, 0, 1, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_gp_0_0_0_0;
-Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_gp_0_0_0_0 = { (void*)4791, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_gp_0_0_0_0 = { (void*)4794, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 extern Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_gp_0_0_0_1;
-Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_gp_0_0_0_1 = { (void*)4791, 1, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_gp_0_0_0_1 = { (void*)4794, 1, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializer_1_t0330E1118647C0703C2DD5AC82E3C60884B7DB28_gp_0_0_0_0;
 Il2CppType BufferSerializer_1_t0330E1118647C0703C2DD5AC82E3C60884B7DB28_gp_0_0_0_0 = { (void*)1691, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
@@ -16727,9 +16727,9 @@ extern Il2CppType EventHandler_1_t2DD4938A4ED9F3B3D5B26B3AF8B4C9292FCD0C4F_gp_0_
 Il2CppType EventHandler_1_t2DD4938A4ED9F3B3D5B26B3AF8B4C9292FCD0C4F_gp_0_0_0_0 = { (void*)106, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_gp_0_0_0_0;
-Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_gp_0_0_0_0 = { (void*)4774, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_gp_0_0_0_0 = { (void*)4777, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 extern Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_gp_0_1_0_0;
-Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_gp_0_1_0_0 = { (void*)4774, 0, IL2CPP_TYPE_VAR, 0, 1, 0, 0 };
+Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_gp_0_1_0_0 = { (void*)4777, 0, IL2CPP_TYPE_VAR, 0, 1, 0, 0 };
 
 extern Il2CppType Expression0_1_tCA9D6C916BE9C3F22F600BAA9DC45E4DAA26C960_gp_0_0_0_0;
 Il2CppType Expression0_1_tCA9D6C916BE9C3F22F600BAA9DC45E4DAA26C960_gp_0_0_0_0 = { (void*)3630, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
@@ -17080,7 +17080,7 @@ extern Il2CppType IEquatable_1_tFEFF3D0D9006789C86A917B9EE3BA20A6C63C82D_gp_0_0_
 Il2CppType IEquatable_1_tFEFF3D0D9006789C86A917B9EE3BA20A6C63C82D_gp_0_0_0_0 = { (void*)124, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType IEventMetric_1_tD4A5350398F67D5A41F0CA5947040778AF71691C_gp_0_0_0_0;
-Il2CppType IEventMetric_1_tD4A5350398F67D5A41F0CA5947040778AF71691C_gp_0_0_0_0 = { (void*)4777, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType IEventMetric_1_tD4A5350398F67D5A41F0CA5947040778AF71691C_gp_0_0_0_0 = { (void*)4780, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType IGrouping_2_tCCB7BDF08D3882A857E27C539155433BD09D8DC5_gp_0_0_0_0;
 Il2CppType IGrouping_2_tCCB7BDF08D3882A857E27C539155433BD09D8DC5_gp_0_0_0_0 = { (void*)3591, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
@@ -17128,7 +17128,7 @@ extern Il2CppType IList_1_t8C7C301DAF6E4E4DFA7504EF93E6E2C93AB33AE7_gp_0_0_0_0;
 Il2CppType IList_1_t8C7C301DAF6E4E4DFA7504EF93E6E2C93AB33AE7_gp_0_0_0_0 = { (void*)484, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType IMetric_1_t25CBD03909B29C95C515C9DF16F5820B509F6266_gp_0_0_0_0;
-Il2CppType IMetric_1_t25CBD03909B29C95C515C9DF16F5820B509F6266_gp_0_0_0_0 = { (void*)4778, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType IMetric_1_t25CBD03909B29C95C515C9DF16F5820B509F6266_gp_0_0_0_0 = { (void*)4781, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType INamedProperties_1_tA4312ACE8F5AB4F289BD0806A8A49EAF5625156E_gp_0_0_0_0;
 Il2CppType INamedProperties_1_tA4312ACE8F5AB4F289BD0806A8A49EAF5625156E_gp_0_0_0_0 = { (void*)4519, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
@@ -17455,15 +17455,15 @@ extern Il2CppType MethodCall_2_t3A23C35E40159B3743D5F8A074419E0DFC28C65C_gp_0_0_
 Il2CppType MethodCall_2_t3A23C35E40159B3743D5F8A074419E0DFC28C65C_gp_0_0_0_0 = { (void*)1216, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_0;
-Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_0 = { (void*)4779, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_0 = { (void*)4782, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 extern Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_1;
-Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_1 = { (void*)4779, 1, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_1 = { (void*)4782, 1, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 extern Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_33;
-Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_33 = { (void*)4779, 33, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_33 = { (void*)4782, 33, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 extern Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_4112;
-Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_4112 = { (void*)4779, 4112, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_0_0_4112 = { (void*)4782, 4112, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 extern Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_1_0_0;
-Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_1_0_0 = { (void*)4779, 0, IL2CPP_TYPE_VAR, 0, 1, 0, 0 };
+Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_gp_0_1_0_0 = { (void*)4782, 0, IL2CPP_TYPE_VAR, 0, 1, 0, 0 };
 
 extern Il2CppType MinimumBinaryHeap_1_t37ED37312921F6F3B0804DA2BCFC700038FC615A_gp_0_0_0_0;
 Il2CppType MinimumBinaryHeap_1_t37ED37312921F6F3B0804DA2BCFC700038FC615A_gp_0_0_0_0 = { (void*)4935, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
@@ -18730,7 +18730,7 @@ extern Il2CppType U3CU3Ec_t66B1439EEDEFD141E8C0E86798F1DCA046EBDE9D_gp_0_0_0_0;
 Il2CppType U3CU3Ec_t66B1439EEDEFD141E8C0E86798F1DCA046EBDE9D_gp_0_0_0_0 = { (void*)647, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType EventMetricFactoryImpl_1_tD5A7456014D5398C5431210979F9B9BA4A9B9CA4_gp_0_0_0_0;
-Il2CppType EventMetricFactoryImpl_1_tD5A7456014D5398C5431210979F9B9BA4A9B9CA4_gp_0_0_0_0 = { (void*)4776, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
+Il2CppType EventMetricFactoryImpl_1_tD5A7456014D5398C5431210979F9B9BA4A9B9CA4_gp_0_0_0_0 = { (void*)4779, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
 
 extern Il2CppType EventFunction_1_t5FBE12E5B72B99901CE6E492A232918CE0240A75_gp_0_0_0_0;
 Il2CppType EventFunction_1_t5FBE12E5B72B99901CE6E492A232918CE0240A75_gp_0_0_0_0 = { (void*)4276, 0, IL2CPP_TYPE_VAR, 0, 0, 0, 0 };
@@ -26246,16 +26246,16 @@ extern Il2CppType Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_0_0_1;
 Il2CppType Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_0_0_1 = { (void*)2446, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimatorStateInfoU26_t2E0D66B2AD3F37AEC4A35F810C78DDD426BF9017_1_0_2;
-Il2CppType AnimatorStateInfoU26_t2E0D66B2AD3F37AEC4A35F810C78DDD426BF9017_1_0_2 = { (void*)12213, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType AnimatorStateInfoU26_t2E0D66B2AD3F37AEC4A35F810C78DDD426BF9017_1_0_2 = { (void*)12215, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2_0_0_0;
-Il2CppType AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2_0_0_0 = { (void*)12213, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2_0_0_0 = { (void*)12215, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2_0_0_3;
-Il2CppType AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2_0_0_3 = { (void*)12213, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2_0_0_3 = { (void*)12215, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimatorTransitionInfoU26_t3492DDF9B4EFA8945E76D0AB8BFBA1822AE6EA3F_1_0_2;
-Il2CppType AnimatorTransitionInfoU26_t3492DDF9B4EFA8945E76D0AB8BFBA1822AE6EA3F_1_0_2 = { (void*)12214, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType AnimatorTransitionInfoU26_t3492DDF9B4EFA8945E76D0AB8BFBA1822AE6EA3F_1_0_2 = { (void*)12216, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType AnimatorTransitionInfo_t44894D5EDEACB368CDBA07458F6EE5F01A1F34AD_0_0_0;
-Il2CppType AnimatorTransitionInfo_t44894D5EDEACB368CDBA07458F6EE5F01A1F34AD_0_0_0 = { (void*)12214, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorTransitionInfo_t44894D5EDEACB368CDBA07458F6EE5F01A1F34AD_0_0_0 = { (void*)12216, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ApplicationMemoryUsageChangeU26_t3E3D549D0D016AD9A6E375BAB911A5C05D0A23AF_1_0_1;
 Il2CppType ApplicationMemoryUsageChangeU26_t3E3D549D0D016AD9A6E375BAB911A5C05D0A23AF_1_0_1 = { (void*)7851, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -26350,19 +26350,19 @@ extern Il2CppType BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_0_0_6
 Il2CppType BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_0_0_6 = { (void*)1723, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BagItemInstanceU26_t9824D4DD9685013F670822924898095918BB5DA5_1_0_2;
-Il2CppType BagItemInstanceU26_t9824D4DD9685013F670822924898095918BB5DA5_1_0_2 = { (void*)11918, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
+Il2CppType BagItemInstanceU26_t9824D4DD9685013F670822924898095918BB5DA5_1_0_2 = { (void*)11919, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
 extern Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_0;
-Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_0 = { (void*)11918, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_0 = { (void*)11919, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_1;
-Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_1 = { (void*)11918, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_1 = { (void*)11919, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_6;
-Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_6 = { (void*)11918, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_6 = { (void*)11919, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_33;
-Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_33 = { (void*)11918, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_33 = { (void*)11919, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_38;
-Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_38 = { (void*)11918, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_38 = { (void*)11919, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_4112;
-Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_4112 = { (void*)11918, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0_0_0_4112 = { (void*)11919, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BaseVisualElementPanelU26_t9FB6FC07DAA6E1E922817AB035E7B55E3A6ED107_1_0_2;
 Il2CppType BaseVisualElementPanelU26_t9FB6FC07DAA6E1E922817AB035E7B55E3A6ED107_1_0_2 = { (void*)2391, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
@@ -26381,15 +26381,15 @@ extern Il2CppType BatchRendererCullingOutput_t1BE6CDE8585B80F15D394EE66125879E39
 Il2CppType BatchRendererCullingOutput_t1BE6CDE8585B80F15D394EE66125879E391125D5_0_0_0 = { (void*)8420, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BigIntegerU26_t8DDF028E616F0AE85E96EAA22B2EA1227341AC15_1_0_0;
-Il2CppType BigIntegerU26_t8DDF028E616F0AE85E96EAA22B2EA1227341AC15_1_0_0 = { (void*)11992, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType BigIntegerU26_t8DDF028E616F0AE85E96EAA22B2EA1227341AC15_1_0_0 = { (void*)11994, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType BigIntegerU26_t8DDF028E616F0AE85E96EAA22B2EA1227341AC15_1_0_2;
-Il2CppType BigIntegerU26_t8DDF028E616F0AE85E96EAA22B2EA1227341AC15_1_0_2 = { (void*)11992, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType BigIntegerU26_t8DDF028E616F0AE85E96EAA22B2EA1227341AC15_1_0_2 = { (void*)11994, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_0;
-Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_0 = { (void*)11992, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_0 = { (void*)11994, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_1;
-Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_1 = { (void*)11992, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_1 = { (void*)11994, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_49;
-Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_49 = { (void*)11992, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BigInteger_tF7779A0AA6D6B9BE0E0C1C293E7708765DEF7D0F_0_0_49 = { (void*)11994, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BinaryTypeEnumU26_t0706A7B1A6BD9B55A474AA963E408B45BEABF2F4_1_0_2;
 Il2CppType BinaryTypeEnumU26_t0706A7B1A6BD9B55A474AA963E408B45BEABF2F4_1_0_2 = { (void*)988, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -26719,13 +26719,13 @@ extern Il2CppType CodePointIndexer_tDB29485BEDB55D414DA8F327ACDC24A37B5300EF_0_0
 Il2CppType CodePointIndexer_tDB29485BEDB55D414DA8F327ACDC24A37B5300EF_0_0_54 = { (void*)48, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ColliderU26_t434590579A5B3AC6839F39B67921F4A54ED9AE84_1_0_2;
-Il2CppType ColliderU26_t434590579A5B3AC6839F39B67921F4A54ED9AE84_1_0_2 = { (void*)12159, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
+Il2CppType ColliderU26_t434590579A5B3AC6839F39B67921F4A54ED9AE84_1_0_2 = { (void*)12161, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
 extern Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_0;
-Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_0 = { (void*)12159, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_0 = { (void*)12161, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_3;
-Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_3 = { (void*)12159, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_3 = { (void*)12161, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_6;
-Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_6 = { (void*)12159, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_0_0_6 = { (void*)12161, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ColorU26_t140B19C17ED4D05FFEDE873369D521A03725F60A_1_0_0;
 Il2CppType ColorU26_t140B19C17ED4D05FFEDE873369D521A03725F60A_1_0_0 = { (void*)7970, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -26839,9 +26839,9 @@ extern Il2CppType ConnectionToken_tC4332AD93CD9451E95FE2AD7805E547B2A2A9F52_0_0_
 Il2CppType ConnectionToken_tC4332AD93CD9451E95FE2AD7805E547B2A2A9F52_0_0_6 = { (void*)10116, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ConsentStateU26_tC9B457B22717E36E5C47BCEE2DF666AF370715BB_1_0_10;
-Il2CppType ConsentStateU26_tC9B457B22717E36E5C47BCEE2DF666AF370715BB_1_0_10 = { (void*)12716, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType ConsentStateU26_tC9B457B22717E36E5C47BCEE2DF666AF370715BB_1_0_10 = { (void*)12718, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType ConsentState_t20D6467F75E4F212880A838770B6584FD88FC8DF_0_0_0;
-Il2CppType ConsentState_t20D6467F75E4F212880A838770B6584FD88FC8DF_0_0_0 = { (void*)12716, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConsentState_t20D6467F75E4F212880A838770B6584FD88FC8DF_0_0_0 = { (void*)12718, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ConsoleScreenBufferInfoU26_t806D297354A0083E3952099442FADBF5E2A129DA_1_0_2;
 Il2CppType ConsoleScreenBufferInfoU26_t806D297354A0083E3952099442FADBF5E2A129DA_1_0_2 = { (void*)443, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -26858,25 +26858,25 @@ extern Il2CppType ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14_0_0_
 Il2CppType ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14_0_0_17 = { (void*)11233, 17, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContactPairU26_t97CF7928D5583DBB3801D455E24053CDAAB4AD28_1_0_0;
-Il2CppType ContactPairU26_t97CF7928D5583DBB3801D455E24053CDAAB4AD28_1_0_0 = { (void*)12167, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType ContactPairU26_t97CF7928D5583DBB3801D455E24053CDAAB4AD28_1_0_0 = { (void*)12169, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType ContactPairU26_t97CF7928D5583DBB3801D455E24053CDAAB4AD28_1_0_1;
-Il2CppType ContactPairU26_t97CF7928D5583DBB3801D455E24053CDAAB4AD28_1_0_1 = { (void*)12167, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType ContactPairU26_t97CF7928D5583DBB3801D455E24053CDAAB4AD28_1_0_1 = { (void*)12169, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType ContactPair_t096319945A27108A2DA384393A9ED390BE4356FD_0_0_0;
-Il2CppType ContactPair_t096319945A27108A2DA384393A9ED390BE4356FD_0_0_0 = { (void*)12167, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContactPair_t096319945A27108A2DA384393A9ED390BE4356FD_0_0_0 = { (void*)12169, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ContactPair_t096319945A27108A2DA384393A9ED390BE4356FD_0_0_1;
-Il2CppType ContactPair_t096319945A27108A2DA384393A9ED390BE4356FD_0_0_1 = { (void*)12167, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContactPair_t096319945A27108A2DA384393A9ED390BE4356FD_0_0_1 = { (void*)12169, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContactPairHeaderU26_t0875DA4475E7949A5088D7FD6A940BC3051603C2_1_0_1;
-Il2CppType ContactPairHeaderU26_t0875DA4475E7949A5088D7FD6A940BC3051603C2_1_0_1 = { (void*)12166, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType ContactPairHeaderU26_t0875DA4475E7949A5088D7FD6A940BC3051603C2_1_0_1 = { (void*)12168, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B_0_0_0;
-Il2CppType ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B_0_0_0 = { (void*)12166, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B_0_0_0 = { (void*)12168, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B_0_0_1;
-Il2CppType ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B_0_0_1 = { (void*)12166, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContactPairHeader_tA8C64AAEEF017149E77A6600B10A10F1A1C5648B_0_0_1 = { (void*)12168, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContactPairPointU26_t0CC483B4D6589974E6B88653FEBC51D0F050961E_1_0_0;
-Il2CppType ContactPairPointU26_t0CC483B4D6589974E6B88653FEBC51D0F050961E_1_0_0 = { (void*)12168, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType ContactPairPointU26_t0CC483B4D6589974E6B88653FEBC51D0F050961E_1_0_0 = { (void*)12170, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType ContactPairPoint_tEF790486AFD9D5C05672FE4F702A160FABF059C1_0_0_0;
-Il2CppType ContactPairPoint_tEF790486AFD9D5C05672FE4F702A160FABF059C1_0_0_0 = { (void*)12168, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContactPairPoint_tEF790486AFD9D5C05672FE4F702A160FABF059C1_0_0_0 = { (void*)12170, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContractionU26_t0875C8869EE4A14177A1E8A48408CB6A98C3D7B0_1_0_0;
 Il2CppType ContractionU26_t0875C8869EE4A14177A1E8A48408CB6A98C3D7B0_1_0_0 = { (void*)50, 0, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
@@ -26884,9 +26884,9 @@ extern Il2CppType Contraction_tAF10226C6FA2A0D9BE367AA4354E0145837F0540_0_0_0;
 Il2CppType Contraction_tAF10226C6FA2A0D9BE367AA4354E0145837F0540_0_0_0 = { (void*)50, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ControlHeaderU26_t3F9B0653DBB909E46329B38AAC7F0C2F80B2D12E_1_0_0;
-Il2CppType ControlHeaderU26_t3F9B0653DBB909E46329B38AAC7F0C2F80B2D12E_1_0_0 = { (void*)12290, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType ControlHeaderU26_t3F9B0653DBB909E46329B38AAC7F0C2F80B2D12E_1_0_0 = { (void*)12292, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType ControlHeader_t88FD879CA9C5610D6410BA56087244CEA5DE5A67_0_0_0;
-Il2CppType ControlHeader_t88FD879CA9C5610D6410BA56087244CEA5DE5A67_0_0_0 = { (void*)12290, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ControlHeader_t88FD879CA9C5610D6410BA56087244CEA5DE5A67_0_0_0 = { (void*)12292, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ConversionRegistryU26_t37A33C14589C3E6F66857A869DE50DDA17D83857_1_0_0;
 Il2CppType ConversionRegistryU26_t37A33C14589C3E6F66857A869DE50DDA17D83857_1_0_0 = { (void*)11150, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -27292,9 +27292,9 @@ extern Il2CppType Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB_0_0_33;
 Il2CppType Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB_0_0_33 = { (void*)11012, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventU26_t90F8963E1EB91860808E997C88D2C2FF8BF622A1_1_0_1;
-Il2CppType EventU26_t90F8963E1EB91860808E997C88D2C2FF8BF622A1_1_0_1 = { (void*)11950, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType EventU26_t90F8963E1EB91860808E997C88D2C2FF8BF622A1_1_0_1 = { (void*)11952, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_0_0_0;
-Il2CppType Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_0_0_0 = { (void*)11950, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_0_0_0 = { (void*)11952, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventCallbackFunctorBaseU26_t7FC729DC56B3339015B95D77FFB468DB9501DA0D_1_0_2;
 Il2CppType EventCallbackFunctorBaseU26_t7FC729DC56B3339015B95D77FFB468DB9501DA0D_1_0_2 = { (void*)2152, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
@@ -27393,13 +27393,13 @@ extern Il2CppType ExpressionMultiplier_tE91EF712DEC648CB4C4EB7657AF65BE9F6F1A8DB
 Il2CppType ExpressionMultiplier_tE91EF712DEC648CB4C4EB7657AF65BE9F6F1A8DB_0_0_6 = { (void*)3301, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FaceInfoU26_tC6E1654D307F31376DCC54A6A7F4D1D0D38A8D70_1_0_0;
-Il2CppType FaceInfoU26_tC6E1654D307F31376DCC54A6A7F4D1D0D38A8D70_1_0_0 = { (void*)12177, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType FaceInfoU26_tC6E1654D307F31376DCC54A6A7F4D1D0D38A8D70_1_0_0 = { (void*)12179, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType FaceInfoU26_tC6E1654D307F31376DCC54A6A7F4D1D0D38A8D70_1_0_1;
-Il2CppType FaceInfoU26_tC6E1654D307F31376DCC54A6A7F4D1D0D38A8D70_1_0_1 = { (void*)12177, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType FaceInfoU26_tC6E1654D307F31376DCC54A6A7F4D1D0D38A8D70_1_0_1 = { (void*)12179, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756_0_0_0;
-Il2CppType FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756_0_0_0 = { (void*)12177, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756_0_0_0 = { (void*)12179, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756_0_0_3;
-Il2CppType FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756_0_0_3 = { (void*)12177, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756_0_0_3 = { (void*)12179, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FastBufferReaderU26_tC57D8FB45FEB35EA3DEBCD8F2DBD3E31EF277120_1_0_0;
 Il2CppType FastBufferReaderU26_tC57D8FB45FEB35EA3DEBCD8F2DBD3E31EF277120_1_0_0 = { (void*)7561, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -27531,13 +27531,13 @@ extern Il2CppType Focusable_t39F2BAF0AF6CA465BC2BEDAF9B5B2CF379B846D0_0_0_6;
 Il2CppType Focusable_t39F2BAF0AF6CA465BC2BEDAF9B5B2CF379B846D0_0_0_6 = { (void*)2294, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FontU26_t0B0188F797B2E6033771C765290D98B7E80462C0_1_0_0;
-Il2CppType FontU26_t0B0188F797B2E6033771C765290D98B7E80462C0_1_0_0 = { (void*)12496, 0, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
+Il2CppType FontU26_t0B0188F797B2E6033771C765290D98B7E80462C0_1_0_0 = { (void*)12498, 0, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
 extern Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_0;
-Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_0 = { (void*)12496, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_0 = { (void*)12498, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_1;
-Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_1 = { (void*)12496, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_1 = { (void*)12498, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_6;
-Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_6 = { (void*)12496, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Font_tC95270EA3198038970422D78B74A7F2E218A96B6_0_0_6 = { (void*)12498, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FontAssetU26_tC181CE1456A8F9DA61728EABB6897959964A5BC1_1_0_0;
 Il2CppType FontAssetU26_tC181CE1456A8F9DA61728EABB6897959964A5BC1_1_0_0 = { (void*)9828, 0, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
@@ -27566,29 +27566,29 @@ extern Il2CppType FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_0_0_6
 Il2CppType FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_0_0_6 = { (void*)2470, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FontFaceHandleU26_t237C15F50EC739EC3F65AC111BAB066DA437CF91_1_0_0;
-Il2CppType FontFaceHandleU26_t237C15F50EC739EC3F65AC111BAB066DA437CF91_1_0_0 = { (void*)12191, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType FontFaceHandleU26_t237C15F50EC739EC3F65AC111BAB066DA437CF91_1_0_0 = { (void*)12193, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType FontFaceHandleU26_t237C15F50EC739EC3F65AC111BAB066DA437CF91_1_0_2;
-Il2CppType FontFaceHandleU26_t237C15F50EC739EC3F65AC111BAB066DA437CF91_1_0_2 = { (void*)12191, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType FontFaceHandleU26_t237C15F50EC739EC3F65AC111BAB066DA437CF91_1_0_2 = { (void*)12193, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType FontFaceHandle_tE1788E390E472BD94B1E62662F94ABB170561B4B_0_0_0;
-Il2CppType FontFaceHandle_tE1788E390E472BD94B1E62662F94ABB170561B4B_0_0_0 = { (void*)12191, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontFaceHandle_tE1788E390E472BD94B1E62662F94ABB170561B4B_0_0_0 = { (void*)12193, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FontFaceHandle_tE1788E390E472BD94B1E62662F94ABB170561B4B_0_0_1;
-Il2CppType FontFaceHandle_tE1788E390E472BD94B1E62662F94ABB170561B4B_0_0_1 = { (void*)12191, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontFaceHandle_tE1788E390E472BD94B1E62662F94ABB170561B4B_0_0_1 = { (void*)12193, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FontReferenceU26_t09F172E3058A4F8C822B9EA04B07EA052F103BFE_1_0_2;
-Il2CppType FontReferenceU26_t09F172E3058A4F8C822B9EA04B07EA052F103BFE_1_0_2 = { (void*)12187, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType FontReferenceU26_t09F172E3058A4F8C822B9EA04B07EA052F103BFE_1_0_2 = { (void*)12189, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType FontReference_t550791D5AA7787156C3A229C65D7E1AC4BF76172_0_0_0;
-Il2CppType FontReference_t550791D5AA7787156C3A229C65D7E1AC4BF76172_0_0_0 = { (void*)12187, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontReference_t550791D5AA7787156C3A229C65D7E1AC4BF76172_0_0_0 = { (void*)12189, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FontStyleU26_t3B508667CA150FC9607906B9F64EED4EBAD8CD99_1_0_0;
-Il2CppType FontStyleU26_t3B508667CA150FC9607906B9F64EED4EBAD8CD99_1_0_0 = { (void*)12482, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType FontStyleU26_t3B508667CA150FC9607906B9F64EED4EBAD8CD99_1_0_0 = { (void*)12484, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_0;
-Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_0 = { (void*)12482, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_0 = { (void*)12484, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_1;
-Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_1 = { (void*)12482, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_1 = { (void*)12484, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_6;
-Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_6 = { (void*)12482, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_6 = { (void*)12484, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_32854;
-Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_32854 = { (void*)12482, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_0_0_32854 = { (void*)12484, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GCHandleU26_t9E9302AE6867CC9DA0513719CC6E8B827FAC74B2_1_0_2;
 Il2CppType GCHandleU26_t9E9302AE6867CC9DA0513719CC6E8B827FAC74B2_1_0_2 = { (void*)1077, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -27624,27 +27624,27 @@ extern Il2CppType GPUDrivenRendererGroupDataNative_t0F3CB2B0F5060E3CFD77A1B09EAB
 Il2CppType GPUDrivenRendererGroupDataNative_t0F3CB2B0F5060E3CFD77A1B09EABB3CAE8DB65DC_0_0_0 = { (void*)8433, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GeneratorInstanceU26_t2F4A0F2C386FA9A2AB05979986A79AE4454EA2F0_1_0_1;
-Il2CppType GeneratorInstanceU26_t2F4A0F2C386FA9A2AB05979986A79AE4454EA2F0_1_0_1 = { (void*)12297, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType GeneratorInstanceU26_t2F4A0F2C386FA9A2AB05979986A79AE4454EA2F0_1_0_1 = { (void*)12299, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType GeneratorInstanceU26_t2F4A0F2C386FA9A2AB05979986A79AE4454EA2F0_1_0_2;
-Il2CppType GeneratorInstanceU26_t2F4A0F2C386FA9A2AB05979986A79AE4454EA2F0_1_0_2 = { (void*)12297, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType GeneratorInstanceU26_t2F4A0F2C386FA9A2AB05979986A79AE4454EA2F0_1_0_2 = { (void*)12299, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType GeneratorInstance_t2721F6826DF0F07285CF2F765C273DFD4D8201C2_0_0_0;
-Il2CppType GeneratorInstance_t2721F6826DF0F07285CF2F765C273DFD4D8201C2_0_0_0 = { (void*)12297, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GeneratorInstance_t2721F6826DF0F07285CF2F765C273DFD4D8201C2_0_0_0 = { (void*)12299, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphU26_t468F49818B203160F9ABD04C72C5D315A848E33B_1_0_2;
-Il2CppType GlyphU26_t468F49818B203160F9ABD04C72C5D315A848E33B_1_0_2 = { (void*)12181, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
+Il2CppType GlyphU26_t468F49818B203160F9ABD04C72C5D315A848E33B_1_0_2 = { (void*)12183, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
 extern Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_0;
-Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_0 = { (void*)12181, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_0 = { (void*)12183, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_3;
-Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_3 = { (void*)12181, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_3 = { (void*)12183, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_6;
-Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_6 = { (void*)12181, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F_0_0_6 = { (void*)12183, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GlyphMarshallingStructU26_t7726BD0B894169C0849CB84327CF65D7EFBD3326_1_0_0;
-Il2CppType GlyphMarshallingStructU26_t7726BD0B894169C0849CB84327CF65D7EFBD3326_1_0_0 = { (void*)12190, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType GlyphMarshallingStructU26_t7726BD0B894169C0849CB84327CF65D7EFBD3326_1_0_0 = { (void*)12192, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType GlyphMarshallingStructU26_t7726BD0B894169C0849CB84327CF65D7EFBD3326_1_0_2;
-Il2CppType GlyphMarshallingStructU26_t7726BD0B894169C0849CB84327CF65D7EFBD3326_1_0_2 = { (void*)12190, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType GlyphMarshallingStructU26_t7726BD0B894169C0849CB84327CF65D7EFBD3326_1_0_2 = { (void*)12192, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType GlyphMarshallingStruct_tB45F92185E1A4A7880004B36591D7C73E4A2B87C_0_0_0;
-Il2CppType GlyphMarshallingStruct_tB45F92185E1A4A7880004B36591D7C73E4A2B87C_0_0_0 = { (void*)12190, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphMarshallingStruct_tB45F92185E1A4A7880004B36591D7C73E4A2B87C_0_0_0 = { (void*)12192, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GuidU26_t1CABF923928DBE9E8956626D20A72059FF446FC2_1_0_2;
 Il2CppType GuidU26_t1CABF923928DBE9E8956626D20A72059FF446FC2_1_0_2 = { (void*)199, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -27666,13 +27666,13 @@ extern Il2CppType Guid_t_0_0_54;
 Il2CppType Guid_t_0_0_54 = { (void*)199, 54, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HandleU26_t58179AE5B79C61ADBE047029E23A5A4A34B60562_1_0_1;
-Il2CppType HandleU26_t58179AE5B79C61ADBE047029E23A5A4A34B60562_1_0_1 = { (void*)12313, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HandleU26_t58179AE5B79C61ADBE047029E23A5A4A34B60562_1_0_1 = { (void*)12315, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_0;
-Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_0 = { (void*)12313, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_0 = { (void*)12315, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_3;
-Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_3 = { (void*)12313, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_3 = { (void*)12315, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_35;
-Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_35 = { (void*)12313, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Handle_t5E550C52101EDD3CC66477987E73F87CCCFD5153_0_0_35 = { (void*)12315, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Hash128U26_tE974226A628735ECA3785832D83AA8A599CB9F94_1_0_0;
 Il2CppType Hash128U26_tE974226A628735ECA3785832D83AA8A599CB9F94_1_0_0 = { (void*)7961, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -27689,77 +27689,77 @@ extern Il2CppType HebrewNumberParsingContext_t24269EE9BFA992FFBDB9F20C1A0C51639A
 Il2CppType HebrewNumberParsingContext_t24269EE9BFA992FFBDB9F20C1A0C51639AD6FC09_0_0_0 = { (void*)1318, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyFlattenedNodeU26_tDE9C666377C71807B1104CCA2431AE3ED7FD16C1_1_0_0;
-Il2CppType HierarchyFlattenedNodeU26_tDE9C666377C71807B1104CCA2431AE3ED7FD16C1_1_0_0 = { (void*)12031, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyFlattenedNodeU26_tDE9C666377C71807B1104CCA2431AE3ED7FD16C1_1_0_0 = { (void*)12033, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyFlattenedNodeU26_tDE9C666377C71807B1104CCA2431AE3ED7FD16C1_1_0_1;
-Il2CppType HierarchyFlattenedNodeU26_tDE9C666377C71807B1104CCA2431AE3ED7FD16C1_1_0_1 = { (void*)12031, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyFlattenedNodeU26_tDE9C666377C71807B1104CCA2431AE3ED7FD16C1_1_0_1 = { (void*)12033, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_0;
-Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_0 = { (void*)12031, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_0 = { (void*)12033, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_1;
-Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_1 = { (void*)12031, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_1 = { (void*)12033, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_33;
-Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_33 = { (void*)12031, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_33 = { (void*)12033, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_49;
-Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_49 = { (void*)12031, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_0_0_49 = { (void*)12033, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_0;
-Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_0 = { (void*)12032, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_0 = { (void*)12034, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_1;
-Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_1 = { (void*)12032, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_1 = { (void*)12034, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_10;
-Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_10 = { (void*)12032, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyNodeU26_t213AD602655FFD9D6BEA0B0D248DE8C31F5519B2_1_0_10 = { (void*)12034, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_0;
-Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_0 = { (void*)12032, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_0 = { (void*)12034, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_1;
-Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_1 = { (void*)12032, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_1 = { (void*)12034, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_33;
-Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_33 = { (void*)12032, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_33 = { (void*)12034, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_49;
-Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_49 = { (void*)12032, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_0_0_49 = { (void*)12034, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyNodeChildrenU26_t889044469EE9427119E2E7D66D69AA720C9C4662_1_0_1;
-Il2CppType HierarchyNodeChildrenU26_t889044469EE9427119E2E7D66D69AA720C9C4662_1_0_1 = { (void*)12008, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyNodeChildrenU26_t889044469EE9427119E2E7D66D69AA720C9C4662_1_0_1 = { (void*)12010, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_0;
-Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_0 = { (void*)12008, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_0 = { (void*)12010, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_1;
-Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_1 = { (void*)12008, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_1 = { (void*)12010, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_33;
-Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_33 = { (void*)12008, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeChildren_t550A622C571274E0C78E7E1265D58E1D88C4E666_0_0_33 = { (void*)12010, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyNodeTypeU26_tE8223987C144884C16E842564D7D9FD23D7F93D3_1_0_0;
-Il2CppType HierarchyNodeTypeU26_tE8223987C144884C16E842564D7D9FD23D7F93D3_1_0_0 = { (void*)12034, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyNodeTypeU26_tE8223987C144884C16E842564D7D9FD23D7F93D3_1_0_0 = { (void*)12036, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyNodeTypeU26_tE8223987C144884C16E842564D7D9FD23D7F93D3_1_0_1;
-Il2CppType HierarchyNodeTypeU26_tE8223987C144884C16E842564D7D9FD23D7F93D3_1_0_1 = { (void*)12034, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyNodeTypeU26_tE8223987C144884C16E842564D7D9FD23D7F93D3_1_0_1 = { (void*)12036, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_0;
-Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_0 = { (void*)12034, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_0 = { (void*)12036, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_33;
-Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_33 = { (void*)12034, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_33 = { (void*)12036, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_49;
-Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_49 = { (void*)12034, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_0_0_49 = { (void*)12036, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyPropertyDescriptorU26_t9EC8B590764CC631FC81F7F8C39C2EBE41EABC0C_1_0_1;
-Il2CppType HierarchyPropertyDescriptorU26_t9EC8B590764CC631FC81F7F8C39C2EBE41EABC0C_1_0_1 = { (void*)12035, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyPropertyDescriptorU26_t9EC8B590764CC631FC81F7F8C39C2EBE41EABC0C_1_0_1 = { (void*)12037, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyPropertyDescriptor_t04AB141B618ECA05C1C7F26F03C11AC0D6FE6D7E_0_0_0;
-Il2CppType HierarchyPropertyDescriptor_t04AB141B618ECA05C1C7F26F03C11AC0D6FE6D7E_0_0_0 = { (void*)12035, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyDescriptor_t04AB141B618ECA05C1C7F26F03C11AC0D6FE6D7E_0_0_0 = { (void*)12037, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_0;
-Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_0 = { (void*)12036, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_0 = { (void*)12038, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_1;
-Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_1 = { (void*)12036, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_1 = { (void*)12038, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_10;
-Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_10 = { (void*)12036, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchyPropertyIdU26_tBF3F9D8E0FA09DC062F912D90F3EAD830E859733_1_0_10 = { (void*)12038, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_0;
-Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_0 = { (void*)12036, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_0 = { (void*)12038, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_35;
-Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_35 = { (void*)12036, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_35 = { (void*)12038, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_49;
-Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_49 = { (void*)12036, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyId_tB0BF8E7EFCFFCF17D6C03D45501A1057826CD521_0_0_49 = { (void*)12038, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchySearchFilterU26_t151CBC19E13058037341E77C139902E6ADD2BF3B_1_0_0;
-Il2CppType HierarchySearchFilterU26_t151CBC19E13058037341E77C139902E6ADD2BF3B_1_0_0 = { (void*)12039, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType HierarchySearchFilterU26_t151CBC19E13058037341E77C139902E6ADD2BF3B_1_0_0 = { (void*)12041, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_0_0_0;
-Il2CppType HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_0_0_0 = { (void*)12039, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_0_0_0 = { (void*)12041, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_0_0_49;
-Il2CppType HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_0_0_49 = { (void*)12039, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_0_0_49 = { (void*)12041, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HttpListenerU26_t357801BC62AAA367EBB4E77565B1B2BB1E6E3BC5_1_0_2;
 Il2CppType HttpListenerU26_t357801BC62AAA367EBB4E77565B1B2BB1E6E3BC5_1_0_2 = { (void*)5352, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
@@ -27801,9 +27801,9 @@ extern Il2CppType ILayoutElement_t075F0890682DB903AB79534D4BDC0C584FA8149A_0_0_0
 Il2CppType ILayoutElement_t075F0890682DB903AB79534D4BDC0C584FA8149A_0_0_0 = { (void*)9964, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMetricU26_t1EB8127E845E1E1651348DC5C2BF8631097D776D_1_0_2;
-Il2CppType IMetricU26_t1EB8127E845E1E1651348DC5C2BF8631097D776D_1_0_2 = { (void*)11775, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
+Il2CppType IMetricU26_t1EB8127E845E1E1651348DC5C2BF8631097D776D_1_0_2 = { (void*)11806, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
 extern Il2CppType IMetric_t2CBEDDDD9ACC19E0C54ADC458E7BA9F9E403B92C_0_0_0;
-Il2CppType IMetric_t2CBEDDDD9ACC19E0C54ADC458E7BA9F9E403B92C_0_0_0 = { (void*)11775, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetric_t2CBEDDDD9ACC19E0C54ADC458E7BA9F9E403B92C_0_0_0 = { (void*)11806, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkPrefabInstanceHandlerWithDataU26_t3B1F6480E95790A9BCA1DC3C99F09563C2DB06D3_1_0_2;
 Il2CppType INetworkPrefabInstanceHandlerWithDataU26_t3B1F6480E95790A9BCA1DC3C99F09563C2DB06D3_1_0_2 = { (void*)7581, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
@@ -29032,13 +29032,13 @@ extern Il2CppType ParsingInfo_t1717753431089DD2385D3739360CF85BDB410F89_0_0_0;
 Il2CppType ParsingInfo_t1717753431089DD2385D3739360CF85BDB410F89_0_0_0 = { (void*)193, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PenDataU26_t75C68338B24A3303E002D9081E47F00917AEE244_1_0_1;
-Il2CppType PenDataU26_t75C68338B24A3303E002D9081E47F00917AEE244_1_0_1 = { (void*)12321, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType PenDataU26_t75C68338B24A3303E002D9081E47F00917AEE244_1_0_1 = { (void*)12323, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType PenDataU26_t75C68338B24A3303E002D9081E47F00917AEE244_1_0_10;
-Il2CppType PenDataU26_t75C68338B24A3303E002D9081E47F00917AEE244_1_0_10 = { (void*)12321, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType PenDataU26_t75C68338B24A3303E002D9081E47F00917AEE244_1_0_10 = { (void*)12323, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945_0_0_0;
-Il2CppType PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945_0_0_0 = { (void*)12321, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945_0_0_0 = { (void*)12323, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945_0_0_1;
-Il2CppType PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945_0_0_1 = { (void*)12321, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945_0_0_1 = { (void*)12323, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PerSkinJobDataU26_tC22F758C079D6C2619A67F9443DCE3A2F917B2B1_1_0_1;
 Il2CppType PerSkinJobDataU26_tC22F758C079D6C2619A67F9443DCE3A2F917B2B1_1_0_1 = { (void*)11339, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -29138,9 +29138,9 @@ extern Il2CppType PhysicsRotate_tC2E9C9A6A76056D2DA0765D0FF6D3A4AA3EE0A0F_0_0_49
 Il2CppType PhysicsRotate_tC2E9C9A6A76056D2DA0765D0FF6D3A4AA3EE0A0F_0_0_49 = { (void*)11259, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PhysicsSceneU26_t32BC5F6ABAAFCF873F56FFD1C4775DE3D7B10C6B_1_0_1;
-Il2CppType PhysicsSceneU26_t32BC5F6ABAAFCF873F56FFD1C4775DE3D7B10C6B_1_0_1 = { (void*)12172, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType PhysicsSceneU26_t32BC5F6ABAAFCF873F56FFD1C4775DE3D7B10C6B_1_0_1 = { (void*)12174, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType PhysicsScene_t55222DD37072E8560EE054A07C0E3FE391D9D9DE_0_0_0;
-Il2CppType PhysicsScene_t55222DD37072E8560EE054A07C0E3FE391D9D9DE_0_0_0 = { (void*)12172, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PhysicsScene_t55222DD37072E8560EE054A07C0E3FE391D9D9DE_0_0_0 = { (void*)12174, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PhysicsScene2DU26_t70EEF89F9A0A4A44C08B275954A3E789428F7971_1_0_1;
 Il2CppType PhysicsScene2DU26_t70EEF89F9A0A4A44C08B275954A3E789428F7971_1_0_1 = { (void*)11229, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -29203,13 +29203,13 @@ extern Il2CppType Pixels_t2DAA64ED06CDBF7DF6B6DB9116CF840E50415A33_0_0_0;
 Il2CppType Pixels_t2DAA64ED06CDBF7DF6B6DB9116CF840E50415A33_0_0_0 = { (void*)11738, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PlacedPieceStateU26_t731B2236DB8C89C93230C79A5FFCBB45067DA0A0_1_0_2;
-Il2CppType PlacedPieceStateU26_t731B2236DB8C89C93230C79A5FFCBB45067DA0A0_1_0_2 = { (void*)12394, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
+Il2CppType PlacedPieceStateU26_t731B2236DB8C89C93230C79A5FFCBB45067DA0A0_1_0_2 = { (void*)12396, 2, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
 extern Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_0;
-Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_0 = { (void*)12394, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_0 = { (void*)12396, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_38;
-Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_38 = { (void*)12394, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_38 = { (void*)12396, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_4112;
-Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_4112 = { (void*)12394, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlacedPieceState_t71309E15153ECAED867D4AB3BD9DC412BE50ADAF_0_0_4112 = { (void*)12396, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlaneU26_tB7AA6B09A133BC7341CF2061A778F6772010E51A_1_0_1;
 Il2CppType PlaneU26_tB7AA6B09A133BC7341CF2061A778F6772010E51A_1_0_1 = { (void*)7882, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -29261,13 +29261,13 @@ extern Il2CppType PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_0_0_0;
 Il2CppType PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_0_0_0 = { (void*)3663, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PointerStateU26_tE6998CF3DA86BA730538880ACEF31950898A7C49_1_0_0;
-Il2CppType PointerStateU26_tE6998CF3DA86BA730538880ACEF31950898A7C49_1_0_0 = { (void*)11984, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType PointerStateU26_tE6998CF3DA86BA730538880ACEF31950898A7C49_1_0_0 = { (void*)11986, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType PointerStateU26_tE6998CF3DA86BA730538880ACEF31950898A7C49_1_0_1;
-Il2CppType PointerStateU26_tE6998CF3DA86BA730538880ACEF31950898A7C49_1_0_1 = { (void*)11984, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType PointerStateU26_tE6998CF3DA86BA730538880ACEF31950898A7C49_1_0_1 = { (void*)11986, 1, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_0_0_0;
-Il2CppType PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_0_0_0 = { (void*)11984, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_0_0_0 = { (void*)11986, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_0_0_1;
-Il2CppType PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_0_0_1 = { (void*)11984, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_0_0_1 = { (void*)11986, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PoseU26_tB28E3455B30F43E32FCB8E60E4CCC6A1A717BC95_1_0_0;
 Il2CppType PoseU26_tB28E3455B30F43E32FCB8E60E4CCC6A1A717BC95_1_0_0 = { (void*)8113, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -29419,11 +29419,11 @@ extern Il2CppType Ray2D_t48EB7C703F8A2363D8A8F4A05D58640BD5721C7A_0_0_0;
 Il2CppType Ray2D_t48EB7C703F8A2363D8A8F4A05D58640BD5721C7A_0_0_0 = { (void*)7884, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RaycastHitU26_tA2C52524089183A84BB5DC4FBE9C68B8E5473BB2_1_0_0;
-Il2CppType RaycastHitU26_tA2C52524089183A84BB5DC4FBE9C68B8E5473BB2_1_0_0 = { (void*)12173, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType RaycastHitU26_tA2C52524089183A84BB5DC4FBE9C68B8E5473BB2_1_0_0 = { (void*)12175, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType RaycastHitU26_tA2C52524089183A84BB5DC4FBE9C68B8E5473BB2_1_0_2;
-Il2CppType RaycastHitU26_tA2C52524089183A84BB5DC4FBE9C68B8E5473BB2_1_0_2 = { (void*)12173, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType RaycastHitU26_tA2C52524089183A84BB5DC4FBE9C68B8E5473BB2_1_0_2 = { (void*)12175, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5_0_0_0;
-Il2CppType RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5_0_0_0 = { (void*)12173, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5_0_0_0 = { (void*)12175, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RaycastHit2DU26_t1956FF209889203C32DDD485A90096D7183683B1_1_0_10;
 Il2CppType RaycastHit2DU26_t1956FF209889203C32DDD485A90096D7183683B1_1_0_10 = { (void*)11236, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -30291,17 +30291,17 @@ extern Il2CppType TempMeshAllocator_tD37C436C57799A8137298056D60932C14639361C_0_
 Il2CppType TempMeshAllocator_tD37C436C57799A8137298056D60932C14639361C_0_0_6 = { (void*)2430, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TextAnchorU26_t03A5203AD0F8DA051EDE5CAD640E1AB8FE9712B6_1_0_0;
-Il2CppType TextAnchorU26_t03A5203AD0F8DA051EDE5CAD640E1AB8FE9712B6_1_0_0 = { (void*)12487, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType TextAnchorU26_t03A5203AD0F8DA051EDE5CAD640E1AB8FE9712B6_1_0_0 = { (void*)12489, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_0;
-Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_0 = { (void*)12487, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_0 = { (void*)12489, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_1;
-Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_1 = { (void*)12487, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_1 = { (void*)12489, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_4;
-Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_4 = { (void*)12487, 4, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_4 = { (void*)12489, 4, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_6;
-Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_6 = { (void*)12487, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_6 = { (void*)12489, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_32854;
-Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_32854 = { (void*)12487, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_0_0_32854 = { (void*)12489, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TextAutoSizeU26_t4D8B95418F1E2259411F50B9B60D892C11F8D986_1_0_0;
 Il2CppType TextAutoSizeU26_t4D8B95418F1E2259411F50B9B60D892C11F8D986_1_0_0 = { (void*)2902, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -30334,13 +30334,13 @@ extern Il2CppType TextCoreVertex_t012334F340F916622ED5237971E8BA32198060E4_0_0_6
 Il2CppType TextCoreVertex_t012334F340F916622ED5237971E8BA32198060E4_0_0_6 = { (void*)9843, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TextGenerationErrorU26_tD2F16A9DD03EF1C9216C9B584E6D8011C0EFF5E3_1_0_2;
-Il2CppType TextGenerationErrorU26_tD2F16A9DD03EF1C9216C9B584E6D8011C0EFF5E3_1_0_2 = { (void*)12483, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType TextGenerationErrorU26_tD2F16A9DD03EF1C9216C9B584E6D8011C0EFF5E3_1_0_2 = { (void*)12485, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_0;
-Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_0 = { (void*)12483, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_0 = { (void*)12485, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_1;
-Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_1 = { (void*)12483, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_1 = { (void*)12485, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_32854;
-Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_32854 = { (void*)12483, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGenerationError_t7F7ADE7701202BDB4025B7ADEED6DA0F20064128_0_0_32854 = { (void*)12485, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TextGenerationSettingsU26_tB0D1CEDBD5F4DF9D71CB26B01B8968F5FC066122_1_0_0;
 Il2CppType TextGenerationSettingsU26_tB0D1CEDBD5F4DF9D71CB26B01B8968F5FC066122_1_0_0 = { (void*)9852, 0, IL2CPP_TYPE_CLASS, 0, 1, 0, 0 };
@@ -30350,13 +30350,13 @@ extern Il2CppType TextGenerationSettings_t3E75DB1D14DF53934AF76C9ACB1CD94A344A92
 Il2CppType TextGenerationSettings_t3E75DB1D14DF53934AF76C9ACB1CD94A344A92A2_0_0_1 = { (void*)9852, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TextGeneratorTypeU26_t3A41B38AC474F5703CA8F1FA74943D44641D30B2_1_0_0;
-Il2CppType TextGeneratorTypeU26_t3A41B38AC474F5703CA8F1FA74943D44641D30B2_1_0_0 = { (void*)12488, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType TextGeneratorTypeU26_t3A41B38AC474F5703CA8F1FA74943D44641D30B2_1_0_0 = { (void*)12490, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_0;
-Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_0 = { (void*)12488, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_0 = { (void*)12490, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_6;
-Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_6 = { (void*)12488, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_6 = { (void*)12490, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_32854;
-Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_32854 = { (void*)12488, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGeneratorType_tECF6375E835B62343CEDA8229619FCE1B887C52B_0_0_32854 = { (void*)12490, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TextOverflowU26_t9FAACB72389D0EDBFB072DC1ACA1C378AFE7E1BE_1_0_0;
 Il2CppType TextOverflowU26_t9FAACB72389D0EDBFB072DC1ACA1C378AFE7E1BE_1_0_0 = { (void*)2787, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -30474,9 +30474,9 @@ extern Il2CppType TokenType_tFEF2C0C88ED336E8E442A81590A0C9FB5C362AF1_0_0_32854;
 Il2CppType TokenType_tFEF2C0C88ED336E8E442A81590A0C9FB5C362AF1_0_0_32854 = { (void*)194, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TouchU26_t47216EF2A53048D3ABA488BC1444800734486B26_1_0_10;
-Il2CppType TouchU26_t47216EF2A53048D3ABA488BC1444800734486B26_1_0_10 = { (void*)12318, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType TouchU26_t47216EF2A53048D3ABA488BC1444800734486B26_1_0_10 = { (void*)12320, 10, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType Touch_t03E51455ED508492B3F278903A0114FA0E87B417_0_0_0;
-Il2CppType Touch_t03E51455ED508492B3F278903A0114FA0E87B417_0_0_0 = { (void*)12318, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Touch_t03E51455ED508492B3F278903A0114FA0E87B417_0_0_0 = { (void*)12320, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TouchScreenKeyboard_InternalConstructorHelperArgumentsU26_t9752D6D19029D313B1063D9C125DEA6B396F97DC_1_0_0;
 Il2CppType TouchScreenKeyboard_InternalConstructorHelperArgumentsU26_t9752D6D19029D313B1063D9C125DEA6B396F97DC_1_0_0 = { (void*)8106, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -30582,11 +30582,11 @@ extern Il2CppType UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77_0_0_38;
 Il2CppType UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77_0_0_38 = { (void*)2342, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UIVertexU26_t295CA31D9AD1D17F9EA636182BC13987498A64F0_1_0_0;
-Il2CppType UIVertexU26_t295CA31D9AD1D17F9EA636182BC13987498A64F0_1_0_0 = { (void*)12494, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType UIVertexU26_t295CA31D9AD1D17F9EA636182BC13987498A64F0_1_0_0 = { (void*)12496, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType UIVertex_tF5C663F4BBC786C9D56C28016FF66E6C6BF85207_0_0_0;
-Il2CppType UIVertex_tF5C663F4BBC786C9D56C28016FF66E6C6BF85207_0_0_0 = { (void*)12494, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UIVertex_tF5C663F4BBC786C9D56C28016FF66E6C6BF85207_0_0_0 = { (void*)12496, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UIVertex_tF5C663F4BBC786C9D56C28016FF66E6C6BF85207_0_0_22;
-Il2CppType UIVertex_tF5C663F4BBC786C9D56C28016FF66E6C6BF85207_0_0_22 = { (void*)12494, 22, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UIVertex_tF5C663F4BBC786C9D56C28016FF66E6C6BF85207_0_0_22 = { (void*)12496, 22, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UInt16U26_t64031BE9EE590155558E411DC5CA18F5596FD8EE_1_0_0;
 Il2CppType UInt16U26_t64031BE9EE590155558E411DC5CA18F5596FD8EE_1_0_0 = { (void*)292, 0, IL2CPP_TYPE_U2, 0, 1, 0, 0 };
@@ -30814,9 +30814,9 @@ extern Il2CppType UriParser_t920B0868286118827C08B08A15A9456AF6C19D81_0_0_19;
 Il2CppType UriParser_t920B0868286118827C08B08A15A9456AF6C19D81_0_0_19 = { (void*)4862, 19, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ValueStringBuilderU26_tF6BFF5456AF78189F730478CC48EBDEEDC38D1AA_1_0_0;
-Il2CppType ValueStringBuilderU26_tF6BFF5456AF78189F730478CC48EBDEEDC38D1AA_1_0_0 = { (void*)12001, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType ValueStringBuilderU26_tF6BFF5456AF78189F730478CC48EBDEEDC38D1AA_1_0_0 = { (void*)12003, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType ValueStringBuilder_tEBD54C46E3AF8527BD0D234124F5C1AC14E9E251_0_0_0;
-Il2CppType ValueStringBuilder_tEBD54C46E3AF8527BD0D234124F5C1AC14E9E251_0_0_0 = { (void*)12001, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ValueStringBuilder_tEBD54C46E3AF8527BD0D234124F5C1AC14E9E251_0_0_0 = { (void*)12003, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ValueStringBuilderU26_t07865A22AC495A2CBD5E9807F6BBB0992619CD52_1_0_0;
 Il2CppType ValueStringBuilderU26_t07865A22AC495A2CBD5E9807F6BBB0992619CD52_1_0_0 = { (void*)663, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -31413,9 +31413,9 @@ extern Il2CppType U3CU3Ec__DisplayClass216_0_tC26B0882411E00DA393BC0415A36140040
 Il2CppType U3CU3Ec__DisplayClass216_0_tC26B0882411E00DA393BC0415A36140040BB6556_0_0_0 = { (void*)1839, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BigNumberBufferU26_t715CD68C854904F7E8F3330613AF8D0F7C222A53_1_0_0;
-Il2CppType BigNumberBufferU26_t715CD68C854904F7E8F3330613AF8D0F7C222A53_1_0_0 = { (void*)11994, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType BigNumberBufferU26_t715CD68C854904F7E8F3330613AF8D0F7C222A53_1_0_0 = { (void*)11996, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType BigNumberBuffer_tDFB089D05A25ECBB9B5251EFB55C93D16C37C339_0_0_0;
-Il2CppType BigNumberBuffer_tDFB089D05A25ECBB9B5251EFB55C93D16C37C339_0_0_0 = { (void*)11994, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BigNumberBuffer_tDFB089D05A25ECBB9B5251EFB55C93D16C37C339_0_0_0 = { (void*)11996, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Baselib_ErrorStateU26_t260D2378861E03EAC741F28A64E87609630231FB_1_0_2;
 Il2CppType Baselib_ErrorStateU26_t260D2378861E03EAC741F28A64E87609630231FB_1_0_2 = { (void*)7705, 2, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -31521,11 +31521,11 @@ extern Il2CppType IncomingDisconnection_tD1F2DDEC6E7112BF5659DFF4FFD8DE263CF7F29
 Il2CppType IncomingDisconnection_tD1F2DDEC6E7112BF5659DFF4FFD8DE263CF7F294_0_0_0 = { (void*)10113, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec__DisplayClass54_0U26_t5B47D0DBF85A3585A8E83A8C7135A0A56FCD2E2E_1_0_0;
-Il2CppType U3CU3Ec__DisplayClass54_0U26_t5B47D0DBF85A3585A8E83A8C7135A0A56FCD2E2E_1_0_0 = { (void*)12442, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass54_0U26_t5B47D0DBF85A3585A8E83A8C7135A0A56FCD2E2E_1_0_0 = { (void*)12444, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType U3CU3Ec__DisplayClass54_0_tE56BAE80C937E907CB0B19AD3E086AAA484C3EAB_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass54_0_tE56BAE80C937E907CB0B19AD3E086AAA484C3EAB_0_0_0 = { (void*)12442, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CU3Ec__DisplayClass54_0_tE56BAE80C937E907CB0B19AD3E086AAA484C3EAB_0_0_0 = { (void*)12444, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType U3CU3Ec__DisplayClass54_0_tE56BAE80C937E907CB0B19AD3E086AAA484C3EAB_0_0_1;
-Il2CppType U3CU3Ec__DisplayClass54_0_tE56BAE80C937E907CB0B19AD3E086AAA484C3EAB_0_0_1 = { (void*)12442, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CU3Ec__DisplayClass54_0_tE56BAE80C937E907CB0B19AD3E086AAA484C3EAB_0_0_1 = { (void*)12444, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NumberFormatEntryManagedU26_t860B9424E3AFA94EC9707B3EF5375BC09CF6EABF_1_0_0;
 Il2CppType NumberFormatEntryManagedU26_t860B9424E3AFA94EC9707B3EF5375BC09CF6EABF_1_0_0 = { (void*)1358, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -31591,10 +31591,15 @@ Il2CppType U3CU3Ec__DisplayClass56_0U26_t922BE201302EA57589D59F6BDBD1134E85AB043
 extern Il2CppType U3CU3Ec__DisplayClass56_0_t143CB0E3F45995D75CF746739D0DF0CCE4CFB7AB_0_0_0;
 Il2CppType U3CU3Ec__DisplayClass56_0_t143CB0E3F45995D75CF746739D0DF0CCE4CFB7AB_0_0_0 = { (void*)1908, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
-extern Il2CppType U3CU3Ec__DisplayClass77_0U26_t2F06BDBE019BBCBA044E69C79506BE97A2E0F393_1_0_0;
-Il2CppType U3CU3Ec__DisplayClass77_0U26_t2F06BDBE019BBCBA044E69C79506BE97A2E0F393_1_0_0 = { (void*)11935, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
-extern Il2CppType U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA_0_0_0 = { (void*)11935, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+extern Il2CppType U3CU3Ec__DisplayClass54_0U26_t55A2B517F13CD9B9817B2E7CBF23112E351E8004_1_0_0;
+Il2CppType U3CU3Ec__DisplayClass54_0U26_t55A2B517F13CD9B9817B2E7CBF23112E351E8004_1_0_0 = { (void*)11936, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+extern Il2CppType U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232_0_0_0;
+Il2CppType U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232_0_0_0 = { (void*)11936, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+
+extern Il2CppType U3CU3Ec__DisplayClass80_0U26_t3FC773E03090FAD4B37F4A603CCFE7F3FF8BBC3B_1_0_0;
+Il2CppType U3CU3Ec__DisplayClass80_0U26_t3FC773E03090FAD4B37F4A603CCFE7F3FF8BBC3B_1_0_0 = { (void*)11937, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+extern Il2CppType U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D_0_0_0;
+Il2CppType U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D_0_0_0 = { (void*)11937, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GuidResultU26_t520418D2E34174087BFA6446A4AB05DA34D7B169_1_0_0;
 Il2CppType GuidResultU26_t520418D2E34174087BFA6446A4AB05DA34D7B169_1_0_0 = { (void*)198, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -32173,9 +32178,9 @@ extern Il2CppType Buf16_t20BBC48CB8EFDBF8187D428D64B4AE42E1744EA6_0_0_0;
 Il2CppType Buf16_t20BBC48CB8EFDBF8187D428D64B4AE42E1744EA6_0_0_0 = { (void*)450, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NumberBufferU26_tD0B3EA952BFDBB72C909E210265A991E07CE6EFB_1_0_0;
-Il2CppType NumberBufferU26_tD0B3EA952BFDBB72C909E210265A991E07CE6EFB_1_0_0 = { (void*)11998, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
+Il2CppType NumberBufferU26_tD0B3EA952BFDBB72C909E210265A991E07CE6EFB_1_0_0 = { (void*)12000, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
 extern Il2CppType NumberBuffer_t0F9FC9D15F03CFDEBA3B3F4210A2AB3B53305CDA_0_0_0;
-Il2CppType NumberBuffer_t0F9FC9D15F03CFDEBA3B3F4210A2AB3B53305CDA_0_0_0 = { (void*)11998, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NumberBuffer_t0F9FC9D15F03CFDEBA3B3F4210A2AB3B53305CDA_0_0_0 = { (void*)12000, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DirectoryEntryU26_tD48EDB47372082188D0230F78D4E349C3B138B66_1_0_0;
 Il2CppType DirectoryEntryU26_tD48EDB47372082188D0230F78D4E349C3B138B66_1_0_0 = { (void*)4, 0, IL2CPP_TYPE_VALUETYPE, 0, 1, 0, 0 };
@@ -36086,16 +36091,16 @@ extern Il2CppType U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B_0_0_0;
 Il2CppType U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B_0_0_0 = { (void*)11426, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tDC1DFE76F41ED37CABCBD0534B05D5BC6F23231E_0_0_0;
-Il2CppType U3CModuleU3E_tDC1DFE76F41ED37CABCBD0534B05D5BC6F23231E_0_0_0 = { (void*)12380, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tDC1DFE76F41ED37CABCBD0534B05D5BC6F23231E_0_0_0 = { (void*)12382, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t940EE3EAFA59DC0A5D8CF2AF939E31873145B3C8_0_0_0;
-Il2CppType U3CModuleU3E_t940EE3EAFA59DC0A5D8CF2AF939E31873145B3C8_0_0_0 = { (void*)11822, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t940EE3EAFA59DC0A5D8CF2AF939E31873145B3C8_0_0_0 = { (void*)11743, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t0DEA10E24069715801147D248F1F14EDB58403CA_0_0_0;
-Il2CppType U3CModuleU3E_t0DEA10E24069715801147D248F1F14EDB58403CA_0_0_0 = { (void*)11914, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t0DEA10E24069715801147D248F1F14EDB58403CA_0_0_0 = { (void*)11915, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t71A347C78FF2321E1D2294F423180EC237FF253B_0_0_0;
-Il2CppType U3CModuleU3E_t71A347C78FF2321E1D2294F423180EC237FF253B_0_0_0 = { (void*)12631, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t71A347C78FF2321E1D2294F423180EC237FF253B_0_0_0 = { (void*)12633, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t90149EF90407715CC46EB5A9704669888393F1DE_0_0_0;
 Il2CppType U3CModuleU3E_t90149EF90407715CC46EB5A9704669888393F1DE_0_0_0 = { (void*)10902, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36107,7 +36112,7 @@ extern Il2CppType U3CModuleU3E_t226F1C21B52AFD0B2C0028F62D5218D07C231C4A_0_0_0;
 Il2CppType U3CModuleU3E_t226F1C21B52AFD0B2C0028F62D5218D07C231C4A_0_0_0 = { (void*)4660, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tDA285F13E9413BF3B79A99D6E310BE9AF3444EEB_0_0_0;
-Il2CppType U3CModuleU3E_tDA285F13E9413BF3B79A99D6E310BE9AF3444EEB_0_0_0 = { (void*)12687, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tDA285F13E9413BF3B79A99D6E310BE9AF3444EEB_0_0_0 = { (void*)12689, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tA3942657997767549ED3B944EB77AFA183BBF4B9_0_0_0;
 Il2CppType U3CModuleU3E_tA3942657997767549ED3B944EB77AFA183BBF4B9_0_0_0 = { (void*)9031, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36116,19 +36121,19 @@ extern Il2CppType U3CModuleU3E_t66E744E2558AA35C4499FDDF45FBC6369682A695_0_0_0;
 Il2CppType U3CModuleU3E_t66E744E2558AA35C4499FDDF45FBC6369682A695_0_0_0 = { (void*)7021, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t1A31CCF034A606D5F05DD70B687FD5261E546C42_0_0_0;
-Il2CppType U3CModuleU3E_t1A31CCF034A606D5F05DD70B687FD5261E546C42_0_0_0 = { (void*)11743, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t1A31CCF034A606D5F05DD70B687FD5261E546C42_0_0_0 = { (void*)11774, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t8BB3B0410A6FE73E075A5E8CD2F563089B45BBFC_0_0_0;
-Il2CppType U3CModuleU3E_t8BB3B0410A6FE73E075A5E8CD2F563089B45BBFC_0_0_0 = { (void*)11989, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t8BB3B0410A6FE73E075A5E8CD2F563089B45BBFC_0_0_0 = { (void*)11991, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t5CFA55679A8E9D2525AFBC9C50BEC051BEA21310_0_0_0;
-Il2CppType U3CModuleU3E_t5CFA55679A8E9D2525AFBC9C50BEC051BEA21310_0_0_0 = { (void*)12657, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t5CFA55679A8E9D2525AFBC9C50BEC051BEA21310_0_0_0 = { (void*)12659, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t4791F64F4B6411D4D033A002CAD365D597AA2451_0_0_0;
 Il2CppType U3CModuleU3E_t4791F64F4B6411D4D033A002CAD365D597AA2451_0_0_0 = { (void*)3991, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tEA701373CE2A60CA8D706B2EBB35B9C95A044E60_0_0_0;
-Il2CppType U3CModuleU3E_tEA701373CE2A60CA8D706B2EBB35B9C95A044E60_0_0_0 = { (void*)12070, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tEA701373CE2A60CA8D706B2EBB35B9C95A044E60_0_0_0 = { (void*)12072, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t73E05F7D52319F33FEB834B145EC4F516968A792_0_0_0;
 Il2CppType U3CModuleU3E_t73E05F7D52319F33FEB834B145EC4F516968A792_0_0_0 = { (void*)11334, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36140,64 +36145,64 @@ extern Il2CppType U3CModuleU3E_t7A78175E99B61C7B4022EA3D1E12E92F7F669089_0_0_0;
 Il2CppType U3CModuleU3E_t7A78175E99B61C7B4022EA3D1E12E92F7F669089_0_0_0 = { (void*)9682, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tF47F9AD17E4C851F27F94EF9A1FB29A52BA6B8A8_0_0_0;
-Il2CppType U3CModuleU3E_tF47F9AD17E4C851F27F94EF9A1FB29A52BA6B8A8_0_0_0 = { (void*)12673, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tF47F9AD17E4C851F27F94EF9A1FB29A52BA6B8A8_0_0_0 = { (void*)12675, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tA52E71F6F7203C8166EF9F4D0375AB04277990CA_0_0_0;
 Il2CppType U3CModuleU3E_tA52E71F6F7203C8166EF9F4D0375AB04277990CA_0_0_0 = { (void*)8693, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t11A8726101ABEED6641F7199DB118123CF5BB4C1_0_0_0;
-Il2CppType U3CModuleU3E_t11A8726101ABEED6641F7199DB118123CF5BB4C1_0_0_0 = { (void*)12697, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t11A8726101ABEED6641F7199DB118123CF5BB4C1_0_0_0 = { (void*)12699, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tFE3BA549A997AF7310E408F00A13161521C540C7_0_0_0;
 Il2CppType U3CModuleU3E_tFE3BA549A997AF7310E408F00A13161521C540C7_0_0_0 = { (void*)3351, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tE7F7FE95786B41C459CCA8DA2C8A5EE626FCF794_0_0_0;
-Il2CppType U3CModuleU3E_tE7F7FE95786B41C459CCA8DA2C8A5EE626FCF794_0_0_0 = { (void*)12537, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tE7F7FE95786B41C459CCA8DA2C8A5EE626FCF794_0_0_0 = { (void*)12539, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t11C083BA19510F3E3F33740766F77C3361825631_0_0_0;
-Il2CppType U3CModuleU3E_t11C083BA19510F3E3F33740766F77C3361825631_0_0_0 = { (void*)12677, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t11C083BA19510F3E3F33740766F77C3361825631_0_0_0 = { (void*)12679, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t8FBF90EF299936CD24EFFD91B22205B01B3BC9CE_0_0_0;
-Il2CppType U3CModuleU3E_t8FBF90EF299936CD24EFFD91B22205B01B3BC9CE_0_0_0 = { (void*)12719, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t8FBF90EF299936CD24EFFD91B22205B01B3BC9CE_0_0_0 = { (void*)12721, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t9A99FA938A0D410D25805C4E4D63978454163723_0_0_0;
 Il2CppType U3CModuleU3E_t9A99FA938A0D410D25805C4E4D63978454163723_0_0_0 = { (void*)5573, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tA719D436427EC80C8F2E032D072B78DEB8796CD1_0_0_0;
-Il2CppType U3CModuleU3E_tA719D436427EC80C8F2E032D072B78DEB8796CD1_0_0_0 = { (void*)12556, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tA719D436427EC80C8F2E032D072B78DEB8796CD1_0_0_0 = { (void*)12558, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t494FA64FC9B7B8F84F7514BCC77501E35535C99B_0_0_0;
-Il2CppType U3CModuleU3E_t494FA64FC9B7B8F84F7514BCC77501E35535C99B_0_0_0 = { (void*)12432, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t494FA64FC9B7B8F84F7514BCC77501E35535C99B_0_0_0 = { (void*)12434, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tA13C67B298E964EEB1E62C23522FD3F28EC0775A_0_0_0;
-Il2CppType U3CModuleU3E_tA13C67B298E964EEB1E62C23522FD3F28EC0775A_0_0_0 = { (void*)12684, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tA13C67B298E964EEB1E62C23522FD3F28EC0775A_0_0_0 = { (void*)12686, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tC925E7AE77A51732DEE8164081BCE4C36D5C67BD_0_0_0;
-Il2CppType U3CModuleU3E_tC925E7AE77A51732DEE8164081BCE4C36D5C67BD_0_0_0 = { (void*)12662, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tC925E7AE77A51732DEE8164081BCE4C36D5C67BD_0_0_0 = { (void*)12664, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t9F8AAB13714EEC0F6A985369B336A38640E1587E_0_0_0;
-Il2CppType U3CModuleU3E_t9F8AAB13714EEC0F6A985369B336A38640E1587E_0_0_0 = { (void*)11852, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t9F8AAB13714EEC0F6A985369B336A38640E1587E_0_0_0 = { (void*)11853, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tEC7D25DDAF832BD244649F287ADF5A79248E7949_0_0_0;
-Il2CppType U3CModuleU3E_tEC7D25DDAF832BD244649F287ADF5A79248E7949_0_0_0 = { (void*)12704, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tEC7D25DDAF832BD244649F287ADF5A79248E7949_0_0_0 = { (void*)12706, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tB3F3C08E56AA3ACF739E1A4E522FECE15EDE914C_0_0_0;
-Il2CppType U3CModuleU3E_tB3F3C08E56AA3ACF739E1A4E522FECE15EDE914C_0_0_0 = { (void*)12707, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tB3F3C08E56AA3ACF739E1A4E522FECE15EDE914C_0_0_0 = { (void*)12709, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t24D2D2F06796D2B10C3723EF293C3D933F544958_0_0_0;
-Il2CppType U3CModuleU3E_t24D2D2F06796D2B10C3723EF293C3D933F544958_0_0_0 = { (void*)12450, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t24D2D2F06796D2B10C3723EF293C3D933F544958_0_0_0 = { (void*)12452, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tD5A91132D8D3BB09974A8ABDBDBB7A21DD5B26E1_0_0_0;
-Il2CppType U3CModuleU3E_tD5A91132D8D3BB09974A8ABDBDBB7A21DD5B26E1_0_0_0 = { (void*)11754, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tD5A91132D8D3BB09974A8ABDBDBB7A21DD5B26E1_0_0_0 = { (void*)11785, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t3EBE2582CCEEDAB032728DD564F7DBD8B8E859C0_0_0_0;
-Il2CppType U3CModuleU3E_t3EBE2582CCEEDAB032728DD564F7DBD8B8E859C0_0_0_0 = { (void*)12729, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t3EBE2582CCEEDAB032728DD564F7DBD8B8E859C0_0_0_0 = { (void*)12731, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tC31A2036100965F301C42B388772D5A31720F65E_0_0_0;
-Il2CppType U3CModuleU3E_tC31A2036100965F301C42B388772D5A31720F65E_0_0_0 = { (void*)12612, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tC31A2036100965F301C42B388772D5A31720F65E_0_0_0 = { (void*)12614, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tDFE0DB95E7A4D6D649069BF85CC3B68000BA1493_0_0_0;
-Il2CppType U3CModuleU3E_tDFE0DB95E7A4D6D649069BF85CC3B68000BA1493_0_0_0 = { (void*)12722, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tDFE0DB95E7A4D6D649069BF85CC3B68000BA1493_0_0_0 = { (void*)12724, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tCFE13FCAC52F1D2AD1919EB7AA05A6544497A726_0_0_0;
 Il2CppType U3CModuleU3E_tCFE13FCAC52F1D2AD1919EB7AA05A6544497A726_0_0_0 = { (void*)7261, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36206,49 +36211,49 @@ extern Il2CppType U3CModuleU3E_tAAA6B2585C21810630532ACDFB05068993D04FFB_0_0_0;
 Il2CppType U3CModuleU3E_tAAA6B2585C21810630532ACDFB05068993D04FFB_0_0_0 = { (void*)10100, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t330834622B5597C8E535C346527504175C2C7685_0_0_0;
-Il2CppType U3CModuleU3E_t330834622B5597C8E535C346527504175C2C7685_0_0_0 = { (void*)12636, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t330834622B5597C8E535C346527504175C2C7685_0_0_0 = { (void*)12638, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t2AF2223AD514DA27E9C59F48F3CCB2A9083DB62A_0_0_0;
 Il2CppType U3CModuleU3E_t2AF2223AD514DA27E9C59F48F3CCB2A9083DB62A_0_0_0 = { (void*)10516, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tD14D412C2221FFAE865164A14241C40E01DF1530_0_0_0;
-Il2CppType U3CModuleU3E_tD14D412C2221FFAE865164A14241C40E01DF1530_0_0_0 = { (void*)12108, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tD14D412C2221FFAE865164A14241C40E01DF1530_0_0_0 = { (void*)12110, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t4052AFC804778757171A467E5C89680322791B94_0_0_0;
-Il2CppType U3CModuleU3E_t4052AFC804778757171A467E5C89680322791B94_0_0_0 = { (void*)12508, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t4052AFC804778757171A467E5C89680322791B94_0_0_0 = { (void*)12510, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tB907E97BBD096DB35BDE32D632B1F9773F18EE63_0_0_0;
-Il2CppType U3CModuleU3E_tB907E97BBD096DB35BDE32D632B1F9773F18EE63_0_0_0 = { (void*)12624, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tB907E97BBD096DB35BDE32D632B1F9773F18EE63_0_0_0 = { (void*)12626, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t0267161C6C027BA3CDC8B3933902448EE205B45B_0_0_0;
-Il2CppType U3CModuleU3E_t0267161C6C027BA3CDC8B3933902448EE205B45B_0_0_0 = { (void*)12588, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t0267161C6C027BA3CDC8B3933902448EE205B45B_0_0_0 = { (void*)12590, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tC6F3BE26E8DBB3B8108F8360B026950D37DAF754_0_0_0;
-Il2CppType U3CModuleU3E_tC6F3BE26E8DBB3B8108F8360B026950D37DAF754_0_0_0 = { (void*)12649, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tC6F3BE26E8DBB3B8108F8360B026950D37DAF754_0_0_0 = { (void*)12651, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tDC0871A6C45DE13191838B48D4829DA8EE70BEF5_0_0_0;
-Il2CppType U3CModuleU3E_tDC0871A6C45DE13191838B48D4829DA8EE70BEF5_0_0_0 = { (void*)12710, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tDC0871A6C45DE13191838B48D4829DA8EE70BEF5_0_0_0 = { (void*)12712, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tD7D5A4C49FDBA2AFB002462DF64609318A53BF85_0_0_0;
-Il2CppType U3CModuleU3E_tD7D5A4C49FDBA2AFB002462DF64609318A53BF85_0_0_0 = { (void*)12731, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tD7D5A4C49FDBA2AFB002462DF64609318A53BF85_0_0_0 = { (void*)12733, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t69B2CF866FE66B798597285246666CFA7B9798CA_0_0_0;
 Il2CppType U3CModuleU3E_t69B2CF866FE66B798597285246666CFA7B9798CA_0_0_0 = { (void*)11491, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t04F5463B88FCB2429491F706F2F1C4E518D007AC_0_0_0;
-Il2CppType U3CModuleU3E_t04F5463B88FCB2429491F706F2F1C4E518D007AC_0_0_0 = { (void*)12441, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t04F5463B88FCB2429491F706F2F1C4E518D007AC_0_0_0 = { (void*)12443, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t4993F85DD77FCA04DE95398277DB192DB440681C_0_0_0;
-Il2CppType U3CModuleU3E_t4993F85DD77FCA04DE95398277DB192DB440681C_0_0_0 = { (void*)12727, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t4993F85DD77FCA04DE95398277DB192DB440681C_0_0_0 = { (void*)12729, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t1A06A280C3A3120637CE5C7405E81F324A763874_0_0_0;
-Il2CppType U3CModuleU3E_t1A06A280C3A3120637CE5C7405E81F324A763874_0_0_0 = { (void*)12603, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t1A06A280C3A3120637CE5C7405E81F324A763874_0_0_0 = { (void*)12605, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tA8E35B180310D6046FB6F4D10E1B4A172B9C0215_0_0_0;
-Il2CppType U3CModuleU3E_tA8E35B180310D6046FB6F4D10E1B4A172B9C0215_0_0_0 = { (void*)12664, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tA8E35B180310D6046FB6F4D10E1B4A172B9C0215_0_0_0 = { (void*)12666, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tC445F3DAD73003CEBF9FF7BF1C109B3025166895_0_0_0;
-Il2CppType U3CModuleU3E_tC445F3DAD73003CEBF9FF7BF1C109B3025166895_0_0_0 = { (void*)12680, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tC445F3DAD73003CEBF9FF7BF1C109B3025166895_0_0_0 = { (void*)12682, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tC1193DF9D32B5A799CAF1440A90B19B49F557C25_0_0_0;
 Il2CppType U3CModuleU3E_tC1193DF9D32B5A799CAF1440A90B19B49F557C25_0_0_0 = { (void*)6168, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36266,82 +36271,82 @@ extern Il2CppType U3CModuleU3E_t853A105E2E1595E463CC860AFEE0FB13A177A12C_0_0_0;
 Il2CppType U3CModuleU3E_t853A105E2E1595E463CC860AFEE0FB13A177A12C_0_0_0 = { (void*)11227, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tC64F337A786EF1DE807D08323D848149E353A750_0_0_0;
-Il2CppType U3CModuleU3E_tC64F337A786EF1DE807D08323D848149E353A750_0_0_0 = { (void*)12541, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tC64F337A786EF1DE807D08323D848149E353A750_0_0_0 = { (void*)12543, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t72288DCFA45FEA57618C4D622E6CC0D7F3747E3F_0_0_0;
-Il2CppType U3CModuleU3E_t72288DCFA45FEA57618C4D622E6CC0D7F3747E3F_0_0_0 = { (void*)12362, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t72288DCFA45FEA57618C4D622E6CC0D7F3747E3F_0_0_0 = { (void*)12364, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t8B36B9B16FF72CF5A0EBA03D2FA162E77C86534C_0_0_0;
-Il2CppType U3CModuleU3E_t8B36B9B16FF72CF5A0EBA03D2FA162E77C86534C_0_0_0 = { (void*)12202, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t8B36B9B16FF72CF5A0EBA03D2FA162E77C86534C_0_0_0 = { (void*)12204, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t462BCCFB9B78348533823E0754F65F52A5348F89_0_0_0;
-Il2CppType U3CModuleU3E_t462BCCFB9B78348533823E0754F65F52A5348F89_0_0_0 = { (void*)12276, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t462BCCFB9B78348533823E0754F65F52A5348F89_0_0_0 = { (void*)12278, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t7C5D71B9800D53F6CCBEDD89DAAAA2BA48835865_0_0_0;
 Il2CppType U3CModuleU3E_t7C5D71B9800D53F6CCBEDD89DAAAA2BA48835865_0_0_0 = { (void*)7692, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t48670A4A557D138A8C338D0B799AEE0AB575434C_0_0_0;
-Il2CppType U3CModuleU3E_t48670A4A557D138A8C338D0B799AEE0AB575434C_0_0_0 = { (void*)12239, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t48670A4A557D138A8C338D0B799AEE0AB575434C_0_0_0 = { (void*)12241, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t2C7BF608494A5C8FB8C8C4D318FB27BCF6CE322A_0_0_0;
-Il2CppType U3CModuleU3E_t2C7BF608494A5C8FB8C8C4D318FB27BCF6CE322A_0_0_0 = { (void*)12552, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t2C7BF608494A5C8FB8C8C4D318FB27BCF6CE322A_0_0_0 = { (void*)12554, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t1776CA9A887474A48B0C9B2CD80A59537910C40E_0_0_0;
-Il2CppType U3CModuleU3E_t1776CA9A887474A48B0C9B2CD80A59537910C40E_0_0_0 = { (void*)12002, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t1776CA9A887474A48B0C9B2CD80A59537910C40E_0_0_0 = { (void*)12004, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tB500DDB8D220627F9BFAF448763790F027856F11_0_0_0;
 Il2CppType U3CModuleU3E_tB500DDB8D220627F9BFAF448763790F027856F11_0_0_0 = { (void*)11010, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tD52CF2B8C4BFE8E85EB31077ED0468E46BD9D682_0_0_0;
-Il2CppType U3CModuleU3E_tD52CF2B8C4BFE8E85EB31077ED0468E46BD9D682_0_0_0 = { (void*)12682, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tD52CF2B8C4BFE8E85EB31077ED0468E46BD9D682_0_0_0 = { (void*)12684, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t33B45E84B8820001E6F644E31DCC9BAEE6DCE23F_0_0_0;
-Il2CppType U3CModuleU3E_t33B45E84B8820001E6F644E31DCC9BAEE6DCE23F_0_0_0 = { (void*)12544, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t33B45E84B8820001E6F644E31DCC9BAEE6DCE23F_0_0_0 = { (void*)12546, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tD5D1510F8B05A1A92FD93587DEDD3565011CE0C6_0_0_0;
-Il2CppType U3CModuleU3E_tD5D1510F8B05A1A92FD93587DEDD3565011CE0C6_0_0_0 = { (void*)11941, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tD5D1510F8B05A1A92FD93587DEDD3565011CE0C6_0_0_0 = { (void*)11943, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t941B0EB06FD57B79F043CCA70C8AA4C0B3FB68E7_0_0_0;
-Il2CppType U3CModuleU3E_t941B0EB06FD57B79F043CCA70C8AA4C0B3FB68E7_0_0_0 = { (void*)12314, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t941B0EB06FD57B79F043CCA70C8AA4C0B3FB68E7_0_0_0 = { (void*)12316, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tE7BE147157D59625477C35248C6A6C59EA2900FB_0_0_0;
-Il2CppType U3CModuleU3E_tE7BE147157D59625477C35248C6A6C59EA2900FB_0_0_0 = { (void*)12474, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tE7BE147157D59625477C35248C6A6C59EA2900FB_0_0_0 = { (void*)12476, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t2F9091E403B25A5364AE8A6B2C249E31D405E3F4_0_0_0;
-Il2CppType U3CModuleU3E_t2F9091E403B25A5364AE8A6B2C249E31D405E3F4_0_0_0 = { (void*)12527, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t2F9091E403B25A5364AE8A6B2C249E31D405E3F4_0_0_0 = { (void*)12529, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t0DD09A74B47965F07723CAE3FA997593C7A3CFE9_0_0_0;
-Il2CppType U3CModuleU3E_t0DD09A74B47965F07723CAE3FA997593C7A3CFE9_0_0_0 = { (void*)12712, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t0DD09A74B47965F07723CAE3FA997593C7A3CFE9_0_0_0 = { (void*)12714, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t0643977EA9107777E6F2E30DC5F5326A467F5F6B_0_0_0;
 Il2CppType U3CModuleU3E_t0643977EA9107777E6F2E30DC5F5326A467F5F6B_0_0_0 = { (void*)11228, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tCFCF033B61CFCC76C69180CF9A7B07EED67725EA_0_0_0;
-Il2CppType U3CModuleU3E_tCFCF033B61CFCC76C69180CF9A7B07EED67725EA_0_0_0 = { (void*)12153, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tCFCF033B61CFCC76C69180CF9A7B07EED67725EA_0_0_0 = { (void*)12155, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t6ABB08D657305240CCB5811B938C3AA98914E43C_0_0_0;
 Il2CppType U3CModuleU3E_t6ABB08D657305240CCB5811B938C3AA98914E43C_0_0_0 = { (void*)11060, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t416C1B54F702B9F0B5C7C848BFDFA85A9E90F443_0_0_0;
-Il2CppType U3CModuleU3E_t416C1B54F702B9F0B5C7C848BFDFA85A9E90F443_0_0_0 = { (void*)12404, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t416C1B54F702B9F0B5C7C848BFDFA85A9E90F443_0_0_0 = { (void*)12406, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t4BC86AB59C63F2CC6EB51BE560C15CFCAE821BC7_0_0_0;
-Il2CppType U3CModuleU3E_t4BC86AB59C63F2CC6EB51BE560C15CFCAE821BC7_0_0_0 = { (void*)12554, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t4BC86AB59C63F2CC6EB51BE560C15CFCAE821BC7_0_0_0 = { (void*)12556, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tCC519CABEDAEB613734AF73009C6330BE9E186E4_0_0_0;
-Il2CppType U3CModuleU3E_tCC519CABEDAEB613734AF73009C6330BE9E186E4_0_0_0 = { (void*)12529, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tCC519CABEDAEB613734AF73009C6330BE9E186E4_0_0_0 = { (void*)12531, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t3B74AF9E7E84B3C57D4687184E31363228069DF2_0_0_0;
-Il2CppType U3CModuleU3E_t3B74AF9E7E84B3C57D4687184E31363228069DF2_0_0_0 = { (void*)12176, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t3B74AF9E7E84B3C57D4687184E31363228069DF2_0_0_0 = { (void*)12178, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tCCE5947EACBB46966D34E517FB03602C848AA9A0_0_0_0;
 Il2CppType U3CModuleU3E_tCCE5947EACBB46966D34E517FB03602C848AA9A0_0_0_0 = { (void*)9778, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t806C4A82D63BA5BEE007D75772441609D967BADA_0_0_0;
-Il2CppType U3CModuleU3E_t806C4A82D63BA5BEE007D75772441609D967BADA_0_0_0 = { (void*)12481, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t806C4A82D63BA5BEE007D75772441609D967BADA_0_0_0 = { (void*)12483, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t5E8190EE43F4DF5D80E8A6651A0469A8FD445F94_0_0_0;
-Il2CppType U3CModuleU3E_t5E8190EE43F4DF5D80E8A6651A0469A8FD445F94_0_0_0 = { (void*)12546, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t5E8190EE43F4DF5D80E8A6651A0469A8FD445F94_0_0_0 = { (void*)12548, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t1D7AA38A86FFEADF498A4B3B18BC68749CE5B339_0_0_0;
 Il2CppType U3CModuleU3E_t1D7AA38A86FFEADF498A4B3B18BC68749CE5B339_0_0_0 = { (void*)9895, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36350,22 +36355,22 @@ extern Il2CppType U3CModuleU3E_t2915620281D112A443FB14861757F697852D8729_0_0_0;
 Il2CppType U3CModuleU3E_t2915620281D112A443FB14861757F697852D8729_0_0_0 = { (void*)1697, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t7A1E3DF1BFD27FA828B031F2A96909F13C3F170B_0_0_0;
-Il2CppType U3CModuleU3E_t7A1E3DF1BFD27FA828B031F2A96909F13C3F170B_0_0_0 = { (void*)12264, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t7A1E3DF1BFD27FA828B031F2A96909F13C3F170B_0_0_0 = { (void*)12266, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tD1F0B9705D5594A42609E77459719A6C0DB9DD53_0_0_0;
-Il2CppType U3CModuleU3E_tD1F0B9705D5594A42609E77459719A6C0DB9DD53_0_0_0 = { (void*)12327, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_tD1F0B9705D5594A42609E77459719A6C0DB9DD53_0_0_0 = { (void*)12329, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t6B4A7D64487421A1C7A9ACB5578F8A35510E2A0C_0_0_0;
-Il2CppType U3CModuleU3E_t6B4A7D64487421A1C7A9ACB5578F8A35510E2A0C_0_0_0 = { (void*)12497, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t6B4A7D64487421A1C7A9ACB5578F8A35510E2A0C_0_0_0 = { (void*)12499, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t5C8583BDE487229C04A94501A4A3214AB5376A67_0_0_0;
-Il2CppType U3CModuleU3E_t5C8583BDE487229C04A94501A4A3214AB5376A67_0_0_0 = { (void*)12715, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t5C8583BDE487229C04A94501A4A3214AB5376A67_0_0_0 = { (void*)12717, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t42F165DEA2597BD5AB2C914FCF80349ECF878162_0_0_0;
-Il2CppType U3CModuleU3E_t42F165DEA2597BD5AB2C914FCF80349ECF878162_0_0_0 = { (void*)12049, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t42F165DEA2597BD5AB2C914FCF80349ECF878162_0_0_0 = { (void*)12051, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_t98AB86DBD4B6990BFAA7E2230BDA19430302AC99_0_0_0;
-Il2CppType U3CModuleU3E_t98AB86DBD4B6990BFAA7E2230BDA19430302AC99_0_0_0 = { (void*)12549, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CModuleU3E_t98AB86DBD4B6990BFAA7E2230BDA19430302AC99_0_0_0 = { (void*)12551, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CModuleU3E_tE279FCC7BCE13192883FB7E7A6FC8AF8783D8CFB_0_0_0;
 Il2CppType U3CModuleU3E_tE279FCC7BCE13192883FB7E7A6FC8AF8783D8CFB_0_0_0 = { (void*)0, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36374,16 +36379,16 @@ extern Il2CppType U3CModuleU3E_t606C699335B450A364767736C0FEB8D41B55A307_0_0_0;
 Il2CppType U3CModuleU3E_t606C699335B450A364767736C0FEB8D41B55A307_0_0_0 = { (void*)10394, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CNetStats_TypeRegistrationU3E_t20DD70730E5DA3D8408E3184F85A58AC6D596778_0_0_0;
-Il2CppType U3CNetStats_TypeRegistrationU3E_t20DD70730E5DA3D8408E3184F85A58AC6D596778_0_0_0 = { (void*)12473, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CNetStats_TypeRegistrationU3E_t20DD70730E5DA3D8408E3184F85A58AC6D596778_0_0_0 = { (void*)12475, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CNetStats_TypeRegistrationU3E_t1F3590BCBEC2728915450AFB1D83F696572C796E_0_0_0;
 Il2CppType U3CNetStats_TypeRegistrationU3E_t1F3590BCBEC2728915450AFB1D83F696572C796E_0_0_0 = { (void*)7689, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_tF712FB0E537B47F5EC18F602F84FD74A29B8A853_0_0_0;
-Il2CppType U3CPrivateImplementationDetailsU3E_tF712FB0E537B47F5EC18F602F84FD74A29B8A853_0_0_0 = { (void*)12403, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CPrivateImplementationDetailsU3E_tF712FB0E537B47F5EC18F602F84FD74A29B8A853_0_0_0 = { (void*)12405, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_t056FDFC77CD0486F386513AA2AA2F32BC245D695_0_0_0;
-Il2CppType U3CPrivateImplementationDetailsU3E_t056FDFC77CD0486F386513AA2AA2F32BC245D695_0_0_0 = { (void*)11940, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CPrivateImplementationDetailsU3E_t056FDFC77CD0486F386513AA2AA2F32BC245D695_0_0_0 = { (void*)11942, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_t55FC1D237A87005A39D205736AE27F4711007813_0_0_0;
 Il2CppType U3CPrivateImplementationDetailsU3E_t55FC1D237A87005A39D205736AE27F4711007813_0_0_0 = { (void*)11009, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36410,13 +36415,13 @@ extern Il2CppType U3CPrivateImplementationDetailsU3E_tE93B1CA58CF92C31DB72CC3EA9
 Il2CppType U3CPrivateImplementationDetailsU3E_tE93B1CA58CF92C31DB72CC3EA9C7E6CFAEFD63E2_0_0_0 = { (void*)9028, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_t56B11D653DDDDCE1FB62511C9112308EE5C13DF6_0_0_0;
-Il2CppType U3CPrivateImplementationDetailsU3E_t56B11D653DDDDCE1FB62511C9112308EE5C13DF6_0_0_0 = { (void*)12703, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CPrivateImplementationDetailsU3E_t56B11D653DDDDCE1FB62511C9112308EE5C13DF6_0_0_0 = { (void*)12705, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_tF62B85DD2C59D87BA6C8DA02965E1F3203A64E53_0_0_0;
 Il2CppType U3CPrivateImplementationDetailsU3E_tF62B85DD2C59D87BA6C8DA02965E1F3203A64E53_0_0_0 = { (void*)3990, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_tB35EFB19030E964912B4AFF3DA656579F99C965E_0_0_0;
-Il2CppType U3CPrivateImplementationDetailsU3E_tB35EFB19030E964912B4AFF3DA656579F99C965E_0_0_0 = { (void*)11821, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CPrivateImplementationDetailsU3E_tB35EFB19030E964912B4AFF3DA656579F99C965E_0_0_0 = { (void*)11852, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_tD21904779CC32A6177B4E0D9832E2914FD13FFDA_0_0_0;
 Il2CppType U3CPrivateImplementationDetailsU3E_tD21904779CC32A6177B4E0D9832E2914FD13FFDA_0_0_0 = { (void*)7687, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36428,7 +36433,7 @@ extern Il2CppType U3CPrivateImplementationDetailsU3E_t11694B2A9AC82A595ECC5184A2
 Il2CppType U3CPrivateImplementationDetailsU3E_t11694B2A9AC82A595ECC5184A26FDEEAB04F40B8_0_0_0 = { (void*)10708, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529_0_0_0;
-Il2CppType U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529_0_0_0 = { (void*)12152, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529_0_0_0 = { (void*)12154, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_tFB1B0D1840C702A85E241E895EF83EF6338DBAF0_0_0_0;
 Il2CppType U3CPrivateImplementationDetailsU3E_tFB1B0D1840C702A85E241E895EF83EF6338DBAF0_0_0_0 = { (void*)7019, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36440,10 +36445,10 @@ extern Il2CppType U3CPrivateImplementationDetailsU3E_t9909632E27B9F1D1A060845D24
 Il2CppType U3CPrivateImplementationDetailsU3E_t9909632E27B9F1D1A060845D24FDCBED135D4A61_0_0_0 = { (void*)8499, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_t6241FC279C08882424D89EFBAC324C6901E534F1_0_0_0;
-Il2CppType U3CPrivateImplementationDetailsU3E_t6241FC279C08882424D89EFBAC324C6901E534F1_0_0_0 = { (void*)12048, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CPrivateImplementationDetailsU3E_t6241FC279C08882424D89EFBAC324C6901E534F1_0_0_0 = { (void*)12050, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_t6B29E28CA76F0BA495BF5BCF159255818D90CA55_0_0_0;
-Il2CppType U3CPrivateImplementationDetailsU3E_t6B29E28CA76F0BA495BF5BCF159255818D90CA55_0_0_0 = { (void*)11988, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CPrivateImplementationDetailsU3E_t6B29E28CA76F0BA495BF5BCF159255818D90CA55_0_0_0 = { (void*)11990, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CPrivateImplementationDetailsU3E_tF4C33508E55B3CC5FD508C859DAD3092934E777A_0_0_0;
 Il2CppType U3CPrivateImplementationDetailsU3E_tF4C33508E55B3CC5FD508C859DAD3092934E777A_0_0_0 = { (void*)11333, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36565,10 +36570,10 @@ extern Il2CppType AccessViolationException_t2359EDFDD20FE77D56A496DB4F6854A3D2DC
 Il2CppType AccessViolationException_t2359EDFDD20FE77D56A496DB4F6854A3D2DC4190_0_0_0 = { (void*)113, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_0_0_0;
-Il2CppType Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_0_0_0 = { (void*)12253, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_0_0_0 = { (void*)12255, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_0_0_0;
-Il2CppType AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_0_0_0 = { (void*)12254, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_0_0_0 = { (void*)12256, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_0_0_0;
 Il2CppType Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_0_0_0 = { (void*)114, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36597,9 +36602,9 @@ extern Il2CppType ActionEvent_tFC934B0EAC602EBEF4E6F4A34EC21B329DE11444_0_0_0;
 Il2CppType ActionEvent_tFC934B0EAC602EBEF4E6F4A34EC21B329DE11444_0_0_0 = { (void*)3771, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ActionScheduler_t25AE26866357EBC70F6698FCD3E0B6DBE7473154_0_0_0;
-Il2CppType ActionScheduler_t25AE26866357EBC70F6698FCD3E0B6DBE7473154_0_0_0 = { (void*)12604, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ActionScheduler_t25AE26866357EBC70F6698FCD3E0B6DBE7473154_0_0_0 = { (void*)12606, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ActionScheduler_t25AE26866357EBC70F6698FCD3E0B6DBE7473154_0_0_1;
-Il2CppType ActionScheduler_t25AE26866357EBC70F6698FCD3E0B6DBE7473154_0_0_1 = { (void*)12604, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ActionScheduler_t25AE26866357EBC70F6698FCD3E0B6DBE7473154_0_0_1 = { (void*)12606, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Action_1_tFA646AF302098720700AA3CD3CB9AC4BFA28E1B0_0_0_0;
 Il2CppType Action_1_tFA646AF302098720700AA3CD3CB9AC4BFA28E1B0_0_0_0 = { (void*)115, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36667,9 +36672,9 @@ extern Il2CppType ActiveAxis_t55A4E654FF14ACE29F21C1B5F9B8A3BBC80C81BB_0_0_1;
 Il2CppType ActiveAxis_t55A4E654FF14ACE29F21C1B5F9B8A3BBC80C81BB_0_0_1 = { (void*)4321, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C_0_0_0;
-Il2CppType AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C_0_0_0 = { (void*)12582, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C_0_0_0 = { (void*)12584, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C_0_0_33;
-Il2CppType AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C_0_0_33 = { (void*)12582, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C_0_0_33 = { (void*)12584, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AddComponentMenu_t2CAC9731E6207441D8707972D8A021AC5DF78DF3_0_0_0;
 Il2CppType AddComponentMenu_t2CAC9731E6207441D8707972D8A021AC5DF78DF3_0_0_0 = { (void*)8015, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -36694,9 +36699,9 @@ extern Il2CppType AddingSessionOptions_tA3000F530F498364E38908BD251B4B4442D6844E
 Il2CppType AddingSessionOptions_tA3000F530F498364E38908BD251B4B4442D6844E_0_0_1 = { (void*)6471, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AdditionalCanvasShaderChannels_t9215D795AF2A97957A41D38C61E2013E8A759F15_0_0_0;
-Il2CppType AdditionalCanvasShaderChannels_t9215D795AF2A97957A41D38C61E2013E8A759F15_0_0_0 = { (void*)12271, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AdditionalCanvasShaderChannels_t9215D795AF2A97957A41D38C61E2013E8A759F15_0_0_0 = { (void*)12273, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AdditionalCanvasShaderChannels_t9215D795AF2A97957A41D38C61E2013E8A759F15_0_0_32854;
-Il2CppType AdditionalCanvasShaderChannels_t9215D795AF2A97957A41D38C61E2013E8A759F15_0_0_32854 = { (void*)12271, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AdditionalCanvasShaderChannels_t9215D795AF2A97957A41D38C61E2013E8A759F15_0_0_32854 = { (void*)12273, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AddressFamily_t01AA8C9FD15E4727B241F1F453D88444337C7524_0_0_0;
 Il2CppType AddressFamily_t01AA8C9FD15E4727B241F1F453D88444337C7524_0_0_0 = { (void*)5509, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -36901,12 +36906,12 @@ extern Il2CppType AnalyticsLayer_tCCAE7200F4B269A91810B64530013B05CE556CED_0_0_0
 Il2CppType AnalyticsLayer_tCCAE7200F4B269A91810B64530013B05CE556CED_0_0_0 = { (void*)10134, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_0_0_0;
-Il2CppType AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_0_0_0 = { (void*)12507, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_0_0_0 = { (void*)12509, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnalyticsSessionState_t45365B3C4890CEFCFDBD5438073BE8626CFA120E_0_0_0;
-Il2CppType AnalyticsSessionState_t45365B3C4890CEFCFDBD5438073BE8626CFA120E_0_0_0 = { (void*)12504, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnalyticsSessionState_t45365B3C4890CEFCFDBD5438073BE8626CFA120E_0_0_0 = { (void*)12506, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnalyticsSessionState_t45365B3C4890CEFCFDBD5438073BE8626CFA120E_0_0_32854;
-Il2CppType AnalyticsSessionState_t45365B3C4890CEFCFDBD5438073BE8626CFA120E_0_0_32854 = { (void*)12504, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnalyticsSessionState_t45365B3C4890CEFCFDBD5438073BE8626CFA120E_0_0_32854 = { (void*)12506, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnalyzeTypeIsResult_t337B837CB7207EBCAD5E11418FFB9C9F97BC6E34_0_0_0;
 Il2CppType AnalyzeTypeIsResult_t337B837CB7207EBCAD5E11418FFB9C9F97BC6E34_0_0_0 = { (void*)9139, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -36925,99 +36930,99 @@ extern Il2CppType AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_0_0_0
 Il2CppType AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_0_0_0 = { (void*)9246, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AndroidColorModeHdr_tE0E9D808818217EAEDBF9DE6BB88C437B5FE0040_0_0_0;
-Il2CppType AndroidColorModeHdr_tE0E9D808818217EAEDBF9DE6BB88C437B5FE0040_0_0_0 = { (void*)12363, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidColorModeHdr_tE0E9D808818217EAEDBF9DE6BB88C437B5FE0040_0_0_0 = { (void*)12365, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidColorModeHdr_tE0E9D808818217EAEDBF9DE6BB88C437B5FE0040_0_0_32854;
-Il2CppType AndroidColorModeHdr_tE0E9D808818217EAEDBF9DE6BB88C437B5FE0040_0_0_32854 = { (void*)12363, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidColorModeHdr_tE0E9D808818217EAEDBF9DE6BB88C437B5FE0040_0_0_32854 = { (void*)12365, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidColorModeWideColorGamut_t9E9605086E49D99845E6A23906896ADD8812B56C_0_0_0;
-Il2CppType AndroidColorModeWideColorGamut_t9E9605086E49D99845E6A23906896ADD8812B56C_0_0_0 = { (void*)12364, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidColorModeWideColorGamut_t9E9605086E49D99845E6A23906896ADD8812B56C_0_0_0 = { (void*)12366, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidColorModeWideColorGamut_t9E9605086E49D99845E6A23906896ADD8812B56C_0_0_32854;
-Il2CppType AndroidColorModeWideColorGamut_t9E9605086E49D99845E6A23906896ADD8812B56C_0_0_32854 = { (void*)12364, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidColorModeWideColorGamut_t9E9605086E49D99845E6A23906896ADD8812B56C_0_0_32854 = { (void*)12366, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821_0_0_0;
-Il2CppType AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821_0_0_0 = { (void*)12366, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821_0_0_0 = { (void*)12368, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_0;
-Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_0 = { (void*)12367, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_0 = { (void*)12369, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_1;
-Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_1 = { (void*)12367, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_1 = { (void*)12369, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_32854;
-Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_32854 = { (void*)12367, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidHardwareKeyboardHidden_t2CC99DE76308CA902E994D5A793002E232A6DB2F_0_0_32854 = { (void*)12369, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_0;
-Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_0 = { (void*)12368, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_0 = { (void*)12370, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_1;
-Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_1 = { (void*)12368, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_1 = { (void*)12370, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_32854;
-Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_32854 = { (void*)12368, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidKeyboard_tE09A75A934D79872F1C32D41AE55C821DC984705_0_0_32854 = { (void*)12370, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_0;
-Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_0 = { (void*)12369, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_0 = { (void*)12371, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_1;
-Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_1 = { (void*)12369, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_1 = { (void*)12371, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_32854;
-Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_32854 = { (void*)12369, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidKeyboardHidden_tFA2D3BAC613257B05627D90C6FB1ECE26DCE1929_0_0_32854 = { (void*)12371, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075_0_0_0;
-Il2CppType AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075_0_0_0 = { (void*)12365, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075_0_0_0 = { (void*)12367, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_0;
-Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_0 = { (void*)12370, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_0 = { (void*)12372, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_1;
-Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_1 = { (void*)12370, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_1 = { (void*)12372, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_32854;
-Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_32854 = { (void*)12370, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidNavigation_t0AD1C417E0628F858C9DE8181F7B9F347DDCE8BC_0_0_32854 = { (void*)12372, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_0;
-Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_0 = { (void*)12371, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_0 = { (void*)12373, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_1;
-Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_1 = { (void*)12371, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_1 = { (void*)12373, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_32854;
-Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_32854 = { (void*)12371, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidNavigationHidden_t3FAFADA8E00EE4250F9D6727AB366C2236902626_0_0_32854 = { (void*)12373, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_0;
-Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_0 = { (void*)12372, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_0 = { (void*)12374, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_1;
-Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_1 = { (void*)12372, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_1 = { (void*)12374, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_32854;
-Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_32854 = { (void*)12372, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidOrientation_t9DB546BA6E552F1BF3F7E148E5306C16A051C949_0_0_32854 = { (void*)12374, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidScreenLayoutDirection_tD8A0AECCD98997F281372B785E3EC65B8557E01B_0_0_0;
-Il2CppType AndroidScreenLayoutDirection_tD8A0AECCD98997F281372B785E3EC65B8557E01B_0_0_0 = { (void*)12373, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutDirection_tD8A0AECCD98997F281372B785E3EC65B8557E01B_0_0_0 = { (void*)12375, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidScreenLayoutDirection_tD8A0AECCD98997F281372B785E3EC65B8557E01B_0_0_32854;
-Il2CppType AndroidScreenLayoutDirection_tD8A0AECCD98997F281372B785E3EC65B8557E01B_0_0_32854 = { (void*)12373, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutDirection_tD8A0AECCD98997F281372B785E3EC65B8557E01B_0_0_32854 = { (void*)12375, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidScreenLayoutLong_t088CC399EAFB6B0C25DE08922948BC5288711260_0_0_0;
-Il2CppType AndroidScreenLayoutLong_t088CC399EAFB6B0C25DE08922948BC5288711260_0_0_0 = { (void*)12374, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutLong_t088CC399EAFB6B0C25DE08922948BC5288711260_0_0_0 = { (void*)12376, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidScreenLayoutLong_t088CC399EAFB6B0C25DE08922948BC5288711260_0_0_32854;
-Il2CppType AndroidScreenLayoutLong_t088CC399EAFB6B0C25DE08922948BC5288711260_0_0_32854 = { (void*)12374, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutLong_t088CC399EAFB6B0C25DE08922948BC5288711260_0_0_32854 = { (void*)12376, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidScreenLayoutRound_t2B8F508818FD9AB6CD2E57356F3E3201895770F4_0_0_0;
-Il2CppType AndroidScreenLayoutRound_t2B8F508818FD9AB6CD2E57356F3E3201895770F4_0_0_0 = { (void*)12375, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutRound_t2B8F508818FD9AB6CD2E57356F3E3201895770F4_0_0_0 = { (void*)12377, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidScreenLayoutRound_t2B8F508818FD9AB6CD2E57356F3E3201895770F4_0_0_32854;
-Il2CppType AndroidScreenLayoutRound_t2B8F508818FD9AB6CD2E57356F3E3201895770F4_0_0_32854 = { (void*)12375, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutRound_t2B8F508818FD9AB6CD2E57356F3E3201895770F4_0_0_32854 = { (void*)12377, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidScreenLayoutSize_t49D55FCDAC84D0DC194D40D3F15EBC8C2DA6C251_0_0_0;
-Il2CppType AndroidScreenLayoutSize_t49D55FCDAC84D0DC194D40D3F15EBC8C2DA6C251_0_0_0 = { (void*)12376, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutSize_t49D55FCDAC84D0DC194D40D3F15EBC8C2DA6C251_0_0_0 = { (void*)12378, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidScreenLayoutSize_t49D55FCDAC84D0DC194D40D3F15EBC8C2DA6C251_0_0_32854;
-Il2CppType AndroidScreenLayoutSize_t49D55FCDAC84D0DC194D40D3F15EBC8C2DA6C251_0_0_32854 = { (void*)12376, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidScreenLayoutSize_t49D55FCDAC84D0DC194D40D3F15EBC8C2DA6C251_0_0_32854 = { (void*)12378, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_0;
-Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_0 = { (void*)12377, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_0 = { (void*)12379, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_1;
-Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_1 = { (void*)12377, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_1 = { (void*)12379, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_32854;
-Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_32854 = { (void*)12377, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidTouchScreen_tD17E6F752ACDF758AD0CFC5758068F3C607C0AF7_0_0_32854 = { (void*)12379, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidUIModeNight_t913D48AD5C226C85AB9A0D844677705F946A731D_0_0_0;
-Il2CppType AndroidUIModeNight_t913D48AD5C226C85AB9A0D844677705F946A731D_0_0_0 = { (void*)12378, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidUIModeNight_t913D48AD5C226C85AB9A0D844677705F946A731D_0_0_0 = { (void*)12380, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidUIModeNight_t913D48AD5C226C85AB9A0D844677705F946A731D_0_0_32854;
-Il2CppType AndroidUIModeNight_t913D48AD5C226C85AB9A0D844677705F946A731D_0_0_32854 = { (void*)12378, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidUIModeNight_t913D48AD5C226C85AB9A0D844677705F946A731D_0_0_32854 = { (void*)12380, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AndroidUIModeType_t11665FD6F15C1B5060FF3085E50CAAB23CF90889_0_0_0;
-Il2CppType AndroidUIModeType_t11665FD6F15C1B5060FF3085E50CAAB23CF90889_0_0_0 = { (void*)12379, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidUIModeType_t11665FD6F15C1B5060FF3085E50CAAB23CF90889_0_0_0 = { (void*)12381, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AndroidUIModeType_t11665FD6F15C1B5060FF3085E50CAAB23CF90889_0_0_32854;
-Il2CppType AndroidUIModeType_t11665FD6F15C1B5060FF3085E50CAAB23CF90889_0_0_32854 = { (void*)12379, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AndroidUIModeType_t11665FD6F15C1B5060FF3085E50CAAB23CF90889_0_0_32854 = { (void*)12381, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AngleUnit_tBF6F2F35C63DB0F3F4AD8C279B515D1FED86B59F_0_0_0;
 Il2CppType AngleUnit_tBF6F2F35C63DB0F3F4AD8C279B515D1FED86B59F_0_0_0 = { (void*)2441, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -37032,7 +37037,7 @@ extern Il2CppType AngularFalloffType_t242C7945D5B5A78AC995A2525282F6410310435F_0
 Il2CppType AngularFalloffType_t242C7945D5B5A78AC995A2525282F6410310435F_0_0_32854 = { (void*)8462, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationClipPlayable_t54CEA0DD315B1674C2BD49E681005C4271D73969_0_0_0;
-Il2CppType AnimationClipPlayable_t54CEA0DD315B1674C2BD49E681005C4271D73969_0_0_0 = { (void*)12227, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationClipPlayable_t54CEA0DD315B1674C2BD49E681005C4271D73969_0_0_0 = { (void*)12229, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_0_0_0;
 Il2CppType AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_0_0_0 = { (void*)7845, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -37042,66 +37047,66 @@ extern Il2CppType AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_0_0_6
 Il2CppType AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_0_0_6 = { (void*)7845, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnimationEvent_t77294DB2372A5C387B53EEA3EFDC550C75EC3174_0_0_0;
-Il2CppType AnimationEvent_t77294DB2372A5C387B53EEA3EFDC550C75EC3174_0_0_0 = { (void*)12208, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AnimationEvent_t77294DB2372A5C387B53EEA3EFDC550C75EC3174_0_0_0 = { (void*)12210, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnimationEventBlittable_t59D8029C582F4A7E4EFB0C374DB23CC17BE323EF_0_0_0;
-Il2CppType AnimationEventBlittable_t59D8029C582F4A7E4EFB0C374DB23CC17BE323EF_0_0_0 = { (void*)12207, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationEventBlittable_t59D8029C582F4A7E4EFB0C374DB23CC17BE323EF_0_0_0 = { (void*)12209, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_0;
-Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_0 = { (void*)12205, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_0 = { (void*)12207, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_3;
-Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_3 = { (void*)12205, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_3 = { (void*)12207, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_32854;
-Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_32854 = { (void*)12205, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationEventSource_t48460212F6BC00064115B85C42B656262118685E_0_0_32854 = { (void*)12207, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationHumanStream_t31E8EAD3F7C2C29CAE7B4EFB87AA84ECC6DCC6EC_0_0_0;
-Il2CppType AnimationHumanStream_t31E8EAD3F7C2C29CAE7B4EFB87AA84ECC6DCC6EC_0_0_0 = { (void*)12228, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationHumanStream_t31E8EAD3F7C2C29CAE7B4EFB87AA84ECC6DCC6EC_0_0_0 = { (void*)12230, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationLayerMixerPlayable_tAD8D28A1E2FB76567E9748CDD11699AEF0B4317D_0_0_0;
-Il2CppType AnimationLayerMixerPlayable_tAD8D28A1E2FB76567E9748CDD11699AEF0B4317D_0_0_0 = { (void*)12229, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationLayerMixerPlayable_tAD8D28A1E2FB76567E9748CDD11699AEF0B4317D_0_0_0 = { (void*)12231, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationLayerMixerPlayable_tAD8D28A1E2FB76567E9748CDD11699AEF0B4317D_0_0_49;
-Il2CppType AnimationLayerMixerPlayable_tAD8D28A1E2FB76567E9748CDD11699AEF0B4317D_0_0_49 = { (void*)12229, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationLayerMixerPlayable_tAD8D28A1E2FB76567E9748CDD11699AEF0B4317D_0_0_49 = { (void*)12231, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationMixerPlayable_t2984697B87B8719A34519FCF2130545D6D7AB6C0_0_0_0;
-Il2CppType AnimationMixerPlayable_t2984697B87B8719A34519FCF2130545D6D7AB6C0_0_0_0 = { (void*)12230, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationMixerPlayable_t2984697B87B8719A34519FCF2130545D6D7AB6C0_0_0_0 = { (void*)12232, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationMixerPlayable_t2984697B87B8719A34519FCF2130545D6D7AB6C0_0_0_49;
-Il2CppType AnimationMixerPlayable_t2984697B87B8719A34519FCF2130545D6D7AB6C0_0_0_49 = { (void*)12230, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationMixerPlayable_t2984697B87B8719A34519FCF2130545D6D7AB6C0_0_0_49 = { (void*)12232, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationMotionXToDeltaPlayable_t3946605ADB0B4C054A27B3D65A59F8EB75B6BE18_0_0_0;
-Il2CppType AnimationMotionXToDeltaPlayable_t3946605ADB0B4C054A27B3D65A59F8EB75B6BE18_0_0_0 = { (void*)12231, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationMotionXToDeltaPlayable_t3946605ADB0B4C054A27B3D65A59F8EB75B6BE18_0_0_0 = { (void*)12233, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationMotionXToDeltaPlayable_t3946605ADB0B4C054A27B3D65A59F8EB75B6BE18_0_0_49;
-Il2CppType AnimationMotionXToDeltaPlayable_t3946605ADB0B4C054A27B3D65A59F8EB75B6BE18_0_0_49 = { (void*)12231, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationMotionXToDeltaPlayable_t3946605ADB0B4C054A27B3D65A59F8EB75B6BE18_0_0_49 = { (void*)12233, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationOffsetPlayable_t39A1B1103995D63650F606BA2EA4ABDF9484AFB4_0_0_0;
-Il2CppType AnimationOffsetPlayable_t39A1B1103995D63650F606BA2EA4ABDF9484AFB4_0_0_0 = { (void*)12232, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationOffsetPlayable_t39A1B1103995D63650F606BA2EA4ABDF9484AFB4_0_0_0 = { (void*)12234, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationOffsetPlayable_t39A1B1103995D63650F606BA2EA4ABDF9484AFB4_0_0_49;
-Il2CppType AnimationOffsetPlayable_t39A1B1103995D63650F606BA2EA4ABDF9484AFB4_0_0_49 = { (void*)12232, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationOffsetPlayable_t39A1B1103995D63650F606BA2EA4ABDF9484AFB4_0_0_49 = { (void*)12234, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationPlayableOutput_t753AC95DC826789BC537D18449E93114777DDF4E_0_0_0;
-Il2CppType AnimationPlayableOutput_t753AC95DC826789BC537D18449E93114777DDF4E_0_0_0 = { (void*)12233, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationPlayableOutput_t753AC95DC826789BC537D18449E93114777DDF4E_0_0_0 = { (void*)12235, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationPosePlayable_tBB5B82AC675A509F3808C8F825EA24943714CD5C_0_0_0;
-Il2CppType AnimationPosePlayable_tBB5B82AC675A509F3808C8F825EA24943714CD5C_0_0_0 = { (void*)12234, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationPosePlayable_tBB5B82AC675A509F3808C8F825EA24943714CD5C_0_0_0 = { (void*)12236, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationPosePlayable_tBB5B82AC675A509F3808C8F825EA24943714CD5C_0_0_49;
-Il2CppType AnimationPosePlayable_tBB5B82AC675A509F3808C8F825EA24943714CD5C_0_0_49 = { (void*)12234, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationPosePlayable_tBB5B82AC675A509F3808C8F825EA24943714CD5C_0_0_49 = { (void*)12236, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationRemoveScalePlayable_t915611F6D3CC150DDCAF56412AC3E5ACB518A9DD_0_0_0;
-Il2CppType AnimationRemoveScalePlayable_t915611F6D3CC150DDCAF56412AC3E5ACB518A9DD_0_0_0 = { (void*)12235, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationRemoveScalePlayable_t915611F6D3CC150DDCAF56412AC3E5ACB518A9DD_0_0_0 = { (void*)12237, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationRemoveScalePlayable_t915611F6D3CC150DDCAF56412AC3E5ACB518A9DD_0_0_49;
-Il2CppType AnimationRemoveScalePlayable_t915611F6D3CC150DDCAF56412AC3E5ACB518A9DD_0_0_49 = { (void*)12235, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationRemoveScalePlayable_t915611F6D3CC150DDCAF56412AC3E5ACB518A9DD_0_0_49 = { (void*)12237, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationScriptPlayable_t1326433F6848D93D7D90BC54B4AB6649A5D59127_0_0_0;
-Il2CppType AnimationScriptPlayable_t1326433F6848D93D7D90BC54B4AB6649A5D59127_0_0_0 = { (void*)12236, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationScriptPlayable_t1326433F6848D93D7D90BC54B4AB6649A5D59127_0_0_0 = { (void*)12238, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimationScriptPlayable_t1326433F6848D93D7D90BC54B4AB6649A5D59127_0_0_49;
-Il2CppType AnimationScriptPlayable_t1326433F6848D93D7D90BC54B4AB6649A5D59127_0_0_49 = { (void*)12236, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationScriptPlayable_t1326433F6848D93D7D90BC54B4AB6649A5D59127_0_0_49 = { (void*)12238, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE_0_0_0;
-Il2CppType AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE_0_0_0 = { (void*)12206, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE_0_0_0 = { (void*)12208, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE_0_0_3;
-Il2CppType AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE_0_0_3 = { (void*)12206, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE_0_0_3 = { (void*)12208, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnimationStream_tA73510DCEE63720142DF4F8E15C337A48E47B94A_0_0_0;
-Il2CppType AnimationStream_tA73510DCEE63720142DF4F8E15C337A48E47B94A_0_0_0 = { (void*)12237, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimationStream_tA73510DCEE63720142DF4F8E15C337A48E47B94A_0_0_0 = { (void*)12239, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074_0_0_0;
 Il2CppType AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074_0_0_0 = { (void*)9896, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -37109,34 +37114,34 @@ extern Il2CppType AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074_0_
 Il2CppType AnimationTriggers_tA0DC06F89C5280C6DD972F6F4C8A56D7F4F79074_0_0_1 = { (void*)9896, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Animator_t8A52E42AE54F76681838FE9E632683EF3952E883_0_0_0;
-Il2CppType Animator_t8A52E42AE54F76681838FE9E632683EF3952E883_0_0_0 = { (void*)12215, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Animator_t8A52E42AE54F76681838FE9E632683EF3952E883_0_0_0 = { (void*)12217, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Animator_t8A52E42AE54F76681838FE9E632683EF3952E883_0_0_1;
-Il2CppType Animator_t8A52E42AE54F76681838FE9E632683EF3952E883_0_0_1 = { (void*)12215, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Animator_t8A52E42AE54F76681838FE9E632683EF3952E883_0_0_1 = { (void*)12217, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03_0_0_0;
-Il2CppType AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03_0_0_0 = { (void*)12212, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03_0_0_0 = { (void*)12214, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03_0_0_3;
-Il2CppType AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03_0_0_3 = { (void*)12212, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03_0_0_3 = { (void*)12214, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimatorControllerParameter_t1FA67485445446540D4F2857762C960AE6980E02_0_0_0;
-Il2CppType AnimatorControllerParameter_t1FA67485445446540D4F2857762C960AE6980E02_0_0_0 = { (void*)12216, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AnimatorControllerParameter_t1FA67485445446540D4F2857762C960AE6980E02_0_0_0 = { (void*)12218, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_0;
-Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_0 = { (void*)12210, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_0 = { (void*)12212, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_3;
-Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_3 = { (void*)12210, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_3 = { (void*)12212, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_6;
-Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_6 = { (void*)12210, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_6 = { (void*)12212, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_32854;
-Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_32854 = { (void*)12210, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorControllerParameterType_t2AD68F1C718AFCCBF9CF62AEBEAD0439276E4E6E_0_0_32854 = { (void*)12212, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimatorControllerPlayable_tADDCB301674D6243EFE1BD032E7D118FD091210A_0_0_0;
-Il2CppType AnimatorControllerPlayable_tADDCB301674D6243EFE1BD032E7D118FD091210A_0_0_0 = { (void*)12238, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorControllerPlayable_tADDCB301674D6243EFE1BD032E7D118FD091210A_0_0_0 = { (void*)12240, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AnimatorControllerPlayable_tADDCB301674D6243EFE1BD032E7D118FD091210A_0_0_49;
-Il2CppType AnimatorControllerPlayable_tADDCB301674D6243EFE1BD032E7D118FD091210A_0_0_49 = { (void*)12238, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AnimatorControllerPlayable_tADDCB301674D6243EFE1BD032E7D118FD091210A_0_0_49 = { (void*)12240, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AnimatorOverrideController_tF78BD58B30BB0D767E7A96F8428EA66F2DFD5493_0_0_0;
-Il2CppType AnimatorOverrideController_tF78BD58B30BB0D767E7A96F8428EA66F2DFD5493_0_0_0 = { (void*)12218, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AnimatorOverrideController_tF78BD58B30BB0D767E7A96F8428EA66F2DFD5493_0_0_0 = { (void*)12220, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnticipatedNetworkTransform_t6967D936ECE1712ED2E1376E50893162F1DF3A13_0_0_0;
 Il2CppType AnticipatedNetworkTransform_t6967D936ECE1712ED2E1376E50893162F1DF3A13_0_0_0 = { (void*)7634, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -37505,7 +37510,7 @@ extern Il2CppType AssemblyProductAttribute_t7612F95ED37D3566B8B89A062375A09ABC00
 Il2CppType AssemblyProductAttribute_t7612F95ED37D3566B8B89A062375A09ABC00CD6A_0_0_0 = { (void*)1199, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssemblyRequiresTypeRegistrationAttribute_t29CB0C6444438CA91ECFF60E3CDB0E90A52E37E4_0_0_0;
-Il2CppType AssemblyRequiresTypeRegistrationAttribute_t29CB0C6444438CA91ECFF60E3CDB0E90A52E37E4_0_0_0 = { (void*)11782, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AssemblyRequiresTypeRegistrationAttribute_t29CB0C6444438CA91ECFF60E3CDB0E90A52E37E4_0_0_0 = { (void*)11813, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssemblyTitleAttribute_tD662898804D6F2837455D81BA60B9F75C67636F1_0_0_0;
 Il2CppType AssemblyTitleAttribute_tD662898804D6F2837455D81BA60B9F75C67636F1_0_0_0 = { (void*)1200, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -37535,19 +37540,19 @@ extern Il2CppType AssertionMessageUtil_t6B8BAAD78CE5B0EE8ADB7F650827295343FB842D
 Il2CppType AssertionMessageUtil_t6B8BAAD78CE5B0EE8ADB7F650827295343FB842D_0_0_0 = { (void*)8374, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssetDatabaseRefreshAnalytic_tE76E2BC8AC6BDAE6CC572691E17CCDEB62E5B477_0_0_0;
-Il2CppType AssetDatabaseRefreshAnalytic_tE76E2BC8AC6BDAE6CC572691E17CCDEB62E5B477_0_0_0 = { (void*)12337, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AssetDatabaseRefreshAnalytic_tE76E2BC8AC6BDAE6CC572691E17CCDEB62E5B477_0_0_0 = { (void*)12339, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssetExportAnalytic_tC347E7D73D731A0E9B96F2A76998B7A920D75F2A_0_0_0;
-Il2CppType AssetExportAnalytic_tC347E7D73D731A0E9B96F2A76998B7A920D75F2A_0_0_0 = { (void*)12357, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AssetExportAnalytic_tC347E7D73D731A0E9B96F2A76998B7A920D75F2A_0_0_0 = { (void*)12359, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssetFileNameExtensionAttribute_tEA86B663DC42BB5C4F9A2A081CD7D28845D9D056_0_0_0;
-Il2CppType AssetFileNameExtensionAttribute_tEA86B663DC42BB5C4F9A2A081CD7D28845D9D056_0_0_0 = { (void*)12405, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AssetFileNameExtensionAttribute_tEA86B663DC42BB5C4F9A2A081CD7D28845D9D056_0_0_0 = { (void*)12407, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssetImportAnalytic_tBCEFC2583311E752D01764ECBA46C496EDBF6180_0_0_0;
-Il2CppType AssetImportAnalytic_tBCEFC2583311E752D01764ECBA46C496EDBF6180_0_0_0 = { (void*)12356, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AssetImportAnalytic_tBCEFC2583311E752D01764ECBA46C496EDBF6180_0_0_0 = { (void*)12358, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssetImportStatusAnalytic_t73E7C082D60A70B2EB33853030F1F5A665F56378_0_0_0;
-Il2CppType AssetImportStatusAnalytic_t73E7C082D60A70B2EB33853030F1F5A665F56378_0_0_0 = { (void*)12355, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AssetImportStatusAnalytic_t73E7C082D60A70B2EB33853030F1F5A665F56378_0_0_0 = { (void*)12357, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AssetLoadingSubsystem_t16CE02097A0BE1FAB24960335EB524629CD31473_0_0_0;
 Il2CppType AssetLoadingSubsystem_t16CE02097A0BE1FAB24960335EB524629CD31473_0_0_0 = { (void*)7773, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -37895,48 +37900,48 @@ extern Il2CppType AttributesScope_t5A89FFE050A95DD67BD15C00A4D072EABAA376AE_0_0_
 Il2CppType AttributesScope_t5A89FFE050A95DD67BD15C00A4D072EABAA376AE_0_0_0 = { (void*)11074, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941_0_0_0;
-Il2CppType AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941_0_0_0 = { (void*)12285, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941_0_0_0 = { (void*)12287, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20_0_0_0;
-Il2CppType AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20_0_0_0 = { (void*)12284, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20_0_0_0 = { (void*)12286, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AudioClipPlayable_tD4B758E68CAE03CB0CD31F90C8A3E603B97143A0_0_0_0;
-Il2CppType AudioClipPlayable_tD4B758E68CAE03CB0CD31F90C8A3E603B97143A0_0_0_0 = { (void*)12309, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioClipPlayable_tD4B758E68CAE03CB0CD31F90C8A3E603B97143A0_0_0_0 = { (void*)12311, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AudioConfiguration_t4C8585EA98B6559B306B6FAD6A68088555394A5D_0_0_0;
-Il2CppType AudioConfiguration_t4C8585EA98B6559B306B6FAD6A68088555394A5D_0_0_0 = { (void*)12278, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioConfiguration_t4C8585EA98B6559B306B6FAD6A68088555394A5D_0_0_0 = { (void*)12280, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AudioConfiguration_t4C8585EA98B6559B306B6FAD6A68088555394A5D_0_0_1;
-Il2CppType AudioConfiguration_t4C8585EA98B6559B306B6FAD6A68088555394A5D_0_0_1 = { (void*)12278, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioConfiguration_t4C8585EA98B6559B306B6FAD6A68088555394A5D_0_0_1 = { (void*)12280, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AudioFormat_tC9651BFD36B41D1FC782C702B6C980D9768F699D_0_0_0;
-Il2CppType AudioFormat_tC9651BFD36B41D1FC782C702B6C980D9768F699D_0_0_0 = { (void*)12289, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioFormat_tC9651BFD36B41D1FC782C702B6C980D9768F699D_0_0_0 = { (void*)12291, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_0_0_0;
-Il2CppType AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_0_0_0 = { (void*)12286, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_0_0_0 = { (void*)12288, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AudioMixerPlayable_t6AADDF0C53DF1B4C17969EC24B3B4E4975F3A56C_0_0_0;
-Il2CppType AudioMixerPlayable_t6AADDF0C53DF1B4C17969EC24B3B4E4975F3A56C_0_0_0 = { (void*)12310, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioMixerPlayable_t6AADDF0C53DF1B4C17969EC24B3B4E4975F3A56C_0_0_0 = { (void*)12312, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AudioPlayableOutput_tC3DFF8095F429D90129A367EAB98A24F6D6ADF20_0_0_0;
-Il2CppType AudioPlayableOutput_tC3DFF8095F429D90129A367EAB98A24F6D6ADF20_0_0_0 = { (void*)12311, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioPlayableOutput_tC3DFF8095F429D90129A367EAB98A24F6D6ADF20_0_0_0 = { (void*)12313, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A_0_0_0;
-Il2CppType AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A_0_0_0 = { (void*)12308, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A_0_0_0 = { (void*)12310, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AudioSampleProvider_t602353124A2F6F2AEC38E56C3C21932344F712E2_0_0_0;
-Il2CppType AudioSampleProvider_t602353124A2F6F2AEC38E56C3C21932344F712E2_0_0_0 = { (void*)12288, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioSampleProvider_t602353124A2F6F2AEC38E56C3C21932344F712E2_0_0_0 = { (void*)12290, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AudioSettings_t66C4BCA1E463B061E2EC9063FB882ACED20D47BD_0_0_0;
-Il2CppType AudioSettings_t66C4BCA1E463B061E2EC9063FB882ACED20D47BD_0_0_0 = { (void*)12281, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioSettings_t66C4BCA1E463B061E2EC9063FB882ACED20D47BD_0_0_0 = { (void*)12283, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_0;
-Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_0 = { (void*)12277, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_0 = { (void*)12279, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_6;
-Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_6 = { (void*)12277, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_6 = { (void*)12279, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_38;
-Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_38 = { (void*)12277, 38, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_38 = { (void*)12279, 38, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_32854;
-Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_32854 = { (void*)12277, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AudioSpeakerMode_tD681BDF379A4FB499C5562BF3F97AB93B4E540ED_0_0_32854 = { (void*)12279, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AuthenticatedStream_t8DCF41E151F705E2494FC7836F5E2EF7C539FA39_0_0_0;
 Il2CppType AuthenticatedStream_t8DCF41E151F705E2494FC7836F5E2EF7C539FA39_0_0_0 = { (void*)5532, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -38197,34 +38202,34 @@ extern Il2CppType BadImageFormatException_t7EBAEDCD74D3274D00106EC0051755C18D20E
 Il2CppType BadImageFormatException_t7EBAEDCD74D3274D00106EC0051755C18D20E552_0_0_0 = { (void*)149, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573_0_0_0;
-Il2CppType BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573_0_0_0 = { (void*)11915, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573_0_0_0 = { (void*)11916, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5_0_0_0;
-Il2CppType BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5_0_0_0 = { (void*)11917, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5_0_0_0 = { (void*)11918, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5_0_0_6;
-Il2CppType BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5_0_0_6 = { (void*)11917, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5_0_0_6 = { (void*)11918, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BagItemCategory_t784F84C674099558C04E10CF361300E5F6A9342C_0_0_0;
-Il2CppType BagItemCategory_t784F84C674099558C04E10CF361300E5F6A9342C_0_0_0 = { (void*)11924, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BagItemCategory_t784F84C674099558C04E10CF361300E5F6A9342C_0_0_0 = { (void*)11925, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType BagItemCategory_t784F84C674099558C04E10CF361300E5F6A9342C_0_0_32854;
-Il2CppType BagItemCategory_t784F84C674099558C04E10CF361300E5F6A9342C_0_0_32854 = { (void*)11924, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BagItemCategory_t784F84C674099558C04E10CF361300E5F6A9342C_0_0_32854 = { (void*)11925, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_0;
-Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_0 = { (void*)11923, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_0 = { (void*)11924, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_1;
-Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_1 = { (void*)11923, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_1 = { (void*)11924, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_33;
-Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_33 = { (void*)11923, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68_0_0_33 = { (void*)11924, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_0;
-Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_0 = { (void*)11919, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_0 = { (void*)11920, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_1;
-Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_1 = { (void*)11919, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_1 = { (void*)11920, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_6;
-Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_6 = { (void*)11919, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_0_0_6 = { (void*)11920, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BagSummonButton_t286D9F210E6891D7449D8F6ACF5884F127AF9CBA_0_0_0;
-Il2CppType BagSummonButton_t286D9F210E6891D7449D8F6ACF5884F127AF9CBA_0_0_0 = { (void*)11920, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BagSummonButton_t286D9F210E6891D7449D8F6ACF5884F127AF9CBA_0_0_0 = { (void*)11921, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BandwidthMonitor_t7B3F634C78BA63D69D5D7F3CDC40CB59F395476F_0_0_0;
 Il2CppType BandwidthMonitor_t7B3F634C78BA63D69D5D7F3CDC40CB59F395476F_0_0_0 = { (void*)10382, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -38239,14 +38244,14 @@ extern Il2CppType BandwidthStatistics_tC99802D959F417BC13E66EB26BE5380014B1279F_
 Il2CppType BandwidthStatistics_tC99802D959F417BC13E66EB26BE5380014B1279F_0_0_6 = { (void*)10379, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_0;
-Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_0 = { (void*)11904, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_0 = { (void*)11905, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_4112;
-Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_4112 = { (void*)11904, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_4112 = { (void*)11905, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_32854;
-Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_32854 = { (void*)11904, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BandwidthTypes_t3BBF920C257985C1A7942ACF7428D3426F366BAC_0_0_32854 = { (void*)11905, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BandwidthTypesExtensions_t03BEB4DB64C0D74C8CF9A927563A3409BF1D6C85_0_0_0;
-Il2CppType BandwidthTypesExtensions_t03BEB4DB64C0D74C8CF9A927563A3409BF1D6C85_0_0_0 = { (void*)11905, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BandwidthTypesExtensions_t03BEB4DB64C0D74C8CF9A927563A3409BF1D6C85_0_0_0 = { (void*)11906, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Base64Encoder_t70348F0C1F3E24616D01828E151D7E559CE8AC57_0_0_0;
 Il2CppType Base64Encoder_t70348F0C1F3E24616D01828E151D7E559CE8AC57_0_0_0 = { (void*)5822, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -38339,7 +38344,7 @@ extern Il2CppType BaseJwt_tE235418FE84895C61012E458A93D98F334B1F8EF_0_0_0;
 Il2CppType BaseJwt_tE235418FE84895C61012E458A93D98F334B1F8EF_0_0_0 = { (void*)10623, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5_0_0_0;
-Il2CppType BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5_0_0_0 = { (void*)12116, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5_0_0_0 = { (void*)12118, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BaseJwt_t8FF18FFFA50C4EAB94E6FF54F9F949FF30DA71B6_0_0_0;
 Il2CppType BaseJwt_t8FF18FFFA50C4EAB94E6FF54F9F949FF30DA71B6_0_0_0 = { (void*)6541, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -38419,21 +38424,21 @@ extern Il2CppType BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5
 Il2CppType BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0_0_0_6 = { (void*)1784, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BaseUnit_tB80AB948A1FCDEC2953765318D3959C58D103242_0_0_0;
-Il2CppType BaseUnit_tB80AB948A1FCDEC2953765318D3959C58D103242_0_0_0 = { (void*)11812, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BaseUnit_tB80AB948A1FCDEC2953765318D3959C58D103242_0_0_0 = { (void*)11843, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType BaseUnit_tB80AB948A1FCDEC2953765318D3959C58D103242_0_0_32854;
-Il2CppType BaseUnit_tB80AB948A1FCDEC2953765318D3959C58D103242_0_0_32854 = { (void*)11812, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BaseUnit_tB80AB948A1FCDEC2953765318D3959C58D103242_0_0_32854 = { (void*)11843, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BaseUnitConstants_t217DD6BF96058A90BE69DB54AF0FA99DB2E7C489_0_0_0;
-Il2CppType BaseUnitConstants_t217DD6BF96058A90BE69DB54AF0FA99DB2E7C489_0_0_0 = { (void*)11813, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BaseUnitConstants_t217DD6BF96058A90BE69DB54AF0FA99DB2E7C489_0_0_0 = { (void*)11844, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BaseUnitExtensions_tC6074A6797E72BC00D0EBB34F25888A3737110B6_0_0_0;
-Il2CppType BaseUnitExtensions_tC6074A6797E72BC00D0EBB34F25888A3737110B6_0_0_0 = { (void*)11814, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BaseUnitExtensions_tC6074A6797E72BC00D0EBB34F25888A3737110B6_0_0_0 = { (void*)11845, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BaseUnits_tEF94864B54EB65192F2B574EEF21FCA8CBC98DDA_0_0_0;
-Il2CppType BaseUnits_tEF94864B54EB65192F2B574EEF21FCA8CBC98DDA_0_0_0 = { (void*)11815, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BaseUnits_tEF94864B54EB65192F2B574EEF21FCA8CBC98DDA_0_0_0 = { (void*)11846, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BaseUriAnnotation_t3E8EF7050D4B9D097C974B45CF5AB93DDC04A350_0_0_0;
-Il2CppType BaseUriAnnotation_t3E8EF7050D4B9D097C974B45CF5AB93DDC04A350_0_0_0 = { (void*)12072, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BaseUriAnnotation_t3E8EF7050D4B9D097C974B45CF5AB93DDC04A350_0_0_0 = { (void*)12074, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BaseUxmlFactory_2_tA6149D400DED4B92B92C2D82EB70A3059B85E910_0_0_0;
 Il2CppType BaseUxmlFactory_2_tA6149D400DED4B92B92C2D82EB70A3059B85E910_0_0_0 = { (void*)2986, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -38660,13 +38665,13 @@ extern Il2CppType BigInteger_t558902B37952162AF8408D05F8341E49AACAC1ED_0_0_1;
 Il2CppType BigInteger_t558902B37952162AF8408D05F8341E49AACAC1ED_0_0_1 = { (void*)81, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BigIntegerCalculator_tD707501FE6F3A13129CE42C8E75BF22C5301BE1F_0_0_0;
-Il2CppType BigIntegerCalculator_tD707501FE6F3A13129CE42C8E75BF22C5301BE1F_0_0_0 = { (void*)11993, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BigIntegerCalculator_tD707501FE6F3A13129CE42C8E75BF22C5301BE1F_0_0_0 = { (void*)11995, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BigIntegerStorage_t94814F0D7616BD78EFFC472C9B6608DB05B5D64B_0_0_0;
 Il2CppType BigIntegerStorage_t94814F0D7616BD78EFFC472C9B6608DB05B5D64B_0_0_0 = { (void*)7216, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BigNumber_t12C93976F4F3CB79D8D5C069283A73A731644E87_0_0_0;
-Il2CppType BigNumber_t12C93976F4F3CB79D8D5C069283A73A731644E87_0_0_0 = { (void*)11995, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BigNumber_t12C93976F4F3CB79D8D5C069283A73A731644E87_0_0_0 = { (void*)11997, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BinHexDecoder_tB77546D79B7899F37DF674F845BC5FB69A8EF02E_0_0_0;
 Il2CppType BinHexDecoder_tB77546D79B7899F37DF674F845BC5FB69A8EF02E_0_0_0 = { (void*)4001, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -38842,7 +38847,7 @@ extern Il2CppType Binding_t9FFB66AA6F41683009CB6662F11182C9E77B139F_0_0_0;
 Il2CppType Binding_t9FFB66AA6F41683009CB6662F11182C9E77B139F_0_0_0 = { (void*)7731, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Binding_t4175ACCDA50512713728ADA73FFBB161A0B2C496_0_0_0;
-Il2CppType Binding_t4175ACCDA50512713728ADA73FFBB161A0B2C496_0_0_0 = { (void*)12536, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Binding_t4175ACCDA50512713728ADA73FFBB161A0B2C496_0_0_0 = { (void*)12538, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingFlags_t5DC2835E4AE9C1862B3AD172EF35B6A5F4F1812C_0_0_0;
 Il2CppType BindingFlags_t5DC2835E4AE9C1862B3AD172EF35B6A5F4F1812C_0_0_0 = { (void*)1203, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -38953,7 +38958,7 @@ extern Il2CppType BitField64DebugView_tEB8F78E01C53A7BE1AE6D03EC100E02066C82939_
 Il2CppType BitField64DebugView_tEB8F78E01C53A7BE1AE6D03EC100E02066C82939_0_0_0 = { (void*)8749, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BitReader_tC2C5972F82B2C666BA22750BC9D094A2A4196528_0_0_0;
-Il2CppType BitReader_tC2C5972F82B2C666BA22750BC9D094A2A4196528_0_0_0 = { (void*)11797, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BitReader_tC2C5972F82B2C666BA22750BC9D094A2A4196528_0_0_0 = { (void*)11828, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BitReader_t098400AE29B50451A5DEE030AA94691982C120DA_0_0_0;
 Il2CppType BitReader_t098400AE29B50451A5DEE030AA94691982C120DA_0_0_0 = { (void*)7552, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -38969,7 +38974,7 @@ extern Il2CppType BitVector32_tC6B6129CEBD8DF65CED77CE48509E6C27F8BB119_0_0_1;
 Il2CppType BitVector32_tC6B6129CEBD8DF65CED77CE48509E6C27F8BB119_0_0_1 = { (void*)5140, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BitWriter_tDD5F64ADBAEF0587AA8AE53E946AF0A2436A605C_0_0_0;
-Il2CppType BitWriter_tDD5F64ADBAEF0587AA8AE53E946AF0A2436A605C_0_0_0 = { (void*)11798, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BitWriter_tDD5F64ADBAEF0587AA8AE53E946AF0A2436A605C_0_0_0 = { (void*)11829, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BitWriter_t1FE6FF6B97C2520AC2F146B050FCF8FA039936B8_0_0_0;
 Il2CppType BitWriter_t1FE6FF6B97C2520AC2F146B050FCF8FA039936B8_0_0_0 = { (void*)7553, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39009,17 +39014,17 @@ extern Il2CppType BlurEvent_t449F3BC3C3E84C840C055BB57D809145B5701302_0_0_0;
 Il2CppType BlurEvent_t449F3BC3C3E84C840C055BB57D809145B5701302_0_0_0 = { (void*)2169, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BoardConnection_tB8CD1E5B6D7CAFCB83EE0BE8802DDD484DDDB95C_0_0_0;
-Il2CppType BoardConnection_tB8CD1E5B6D7CAFCB83EE0BE8802DDD484DDDB95C_0_0_0 = { (void*)12395, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BoardConnection_tB8CD1E5B6D7CAFCB83EE0BE8802DDD484DDDB95C_0_0_0 = { (void*)12397, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_0;
-Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_0 = { (void*)12396, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_0 = { (void*)12398, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_1;
-Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_1 = { (void*)12396, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_1 = { (void*)12398, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_4112;
-Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_4112 = { (void*)12396, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB_0_0_4112 = { (void*)12398, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BoardState_t0CBB25C1C7300A021958DDAF3D901C3DBB356762_0_0_0;
-Il2CppType BoardState_t0CBB25C1C7300A021958DDAF3D901C3DBB356762_0_0_0 = { (void*)12381, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BoardState_t0CBB25C1C7300A021958DDAF3D901C3DBB356762_0_0_0 = { (void*)12383, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Bone_t85144A44EB1A1A887FF94DA59A79BD7065BE9B01_0_0_0;
 Il2CppType Bone_t85144A44EB1A1A887FF94DA59A79BD7065BE9B01_0_0_0 = { (void*)3617, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39063,12 +39068,12 @@ extern Il2CppType BottomLayer_tA1F6446B4F1BEB0D85D5968F4FE47778F2F9C7A9_0_0_0;
 Il2CppType BottomLayer_tA1F6446B4F1BEB0D85D5968F4FE47778F2F9C7A9_0_0_0 = { (void*)10136, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C_0_0_0;
-Il2CppType BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C_0_0_0 = { (void*)12634, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C_0_0_0 = { (void*)12636, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C_0_0_6;
-Il2CppType BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C_0_0_6 = { (void*)12634, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C_0_0_6 = { (void*)12636, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6_0_0_0;
-Il2CppType BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6_0_0_0 = { (void*)12632, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6_0_0_0 = { (void*)12634, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BoundsField_tD1536F25AAB25BE9630E3063C9482CFB031D7F9A_0_0_0;
 Il2CppType BoundsField_tD1536F25AAB25BE9630E3063C9482CFB031D7F9A_0_0_0 = { (void*)1846, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39086,9 +39091,9 @@ extern Il2CppType Box_t0A7D38E2A6C57348A5B65E2CDFBC2FEE0C12426B_0_0_0;
 Il2CppType Box_t0A7D38E2A6C57348A5B65E2CDFBC2FEE0C12426B_0_0_0 = { (void*)1851, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_0_0_0;
-Il2CppType BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_0_0_0 = { (void*)12156, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_0_0_0 = { (void*)12158, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_0_0_1;
-Il2CppType BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_0_0_1 = { (void*)12156, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_0_0_1 = { (void*)12158, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BoxCollider2D_tF860C7737FFB062CEC06577E0CD8364EEC1D4EDA_0_0_0;
 Il2CppType BoxCollider2D_tF860C7737FFB062CEC06577E0CD8364EEC1D4EDA_0_0_0 = { (void*)11239, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39116,7 +39121,7 @@ extern Il2CppType BrowsableAttribute_t23D64CB326CFFC294A95C80A8A3BE13C878F8F76_0
 Il2CppType BrowsableAttribute_t23D64CB326CFFC294A95C80A8A3BE13C878F8F76_0_0_54 = { (void*)4998, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BrowserUtils_tA4BE77525A8E8BF3484A3125B2DAA4D34FC69C25_0_0_0;
-Il2CppType BrowserUtils_tA4BE77525A8E8BF3484A3125B2DAA4D34FC69C25_0_0_0 = { (void*)12130, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BrowserUtils_tA4BE77525A8E8BF3484A3125B2DAA4D34FC69C25_0_0_0 = { (void*)12132, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BsonArray_tFD661949ABAD006A5C5719C118657CEF89A94FA1_0_0_0;
 Il2CppType BsonArray_tFD661949ABAD006A5C5719C118657CEF89A94FA1_0_0_0 = { (void*)6147, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39210,19 +39215,19 @@ extern Il2CppType BufferOffsetSize2_t2C3F7F42F64D84F357DC24AFCD44AC4679B20629_0_
 Il2CppType BufferOffsetSize2_t2C3F7F42F64D84F357DC24AFCD44AC4679B20629_0_0_1 = { (void*)4730, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3_0_0_0;
-Il2CppType BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3_0_0_0 = { (void*)11800, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BufferSerializerReader_t2DFEA0B561760DA58E0E7B99045EE8643459B8C3_0_0_0 = { (void*)11831, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_0_0_0;
 Il2CppType BufferSerializerReader_t821F6D93FEA6652401EA14C2C96FB7328355A091_0_0_0 = { (void*)7555, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231_0_0_0;
-Il2CppType BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231_0_0_0 = { (void*)11801, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BufferSerializerWriter_t882E97688DEB19905E53A05828A1247608920231_0_0_0 = { (void*)11832, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_0_0_0;
 Il2CppType BufferSerializerWriter_t3F287564BDCF264BABBB18BF4D541A95238FBFD4_0_0_0 = { (void*)7556, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_0_0_0;
-Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_0_0_0 = { (void*)11799, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BufferSerializer_1_t7BD51B6ABE3748511AD1FCFFE51B6663D0102792_0_0_0 = { (void*)11830, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BufferSerializer_1_t0330E1118647C0703C2DD5AC82E3C60884B7DB28_0_0_0;
 Il2CppType BufferSerializer_1_t0330E1118647C0703C2DD5AC82E3C60884B7DB28_0_0_0 = { (void*)7554, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39258,7 +39263,7 @@ extern Il2CppType BufferedRumble_t9CEFFD2617629F279D1B3DAE7E39F8BB7C89CA19_0_0_0
 Il2CppType BufferedRumble_t9CEFFD2617629F279D1B3DAE7E39F8BB7C89CA19_0_0_0 = { (void*)3622, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BuildAssetBundleAnalytic_tD89C7AC30D63005A4698BE765CA8011832ACA947_0_0_0;
-Il2CppType BuildAssetBundleAnalytic_tD89C7AC30D63005A4698BE765CA8011832ACA947_0_0_0 = { (void*)12338, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BuildAssetBundleAnalytic_tD89C7AC30D63005A4698BE765CA8011832ACA947_0_0_0 = { (void*)12340, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BuiltinRuntimeReflectionSystem_tB099BEB081659A8BC623562DA25A5F863846EEAE_0_0_0;
 Il2CppType BuiltinRuntimeReflectionSystem_tB099BEB081659A8BC623562DA25A5F863846EEAE_0_0_0 = { (void*)8479, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39373,7 +39378,7 @@ extern Il2CppType BypassElementCollection_t15465BC07F8DC8BABA6953182904AF762D638
 Il2CppType BypassElementCollection_t15465BC07F8DC8BABA6953182904AF762D638DBE_0_0_0 = { (void*)5554, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ByteBool_tC8FCA6E5D122C27B6ED84F137ECABA1084677FB6_0_0_0;
-Il2CppType ByteBool_tC8FCA6E5D122C27B6ED84F137ECABA1084677FB6_0_0_0 = { (void*)11802, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ByteBool_tC8FCA6E5D122C27B6ED84F137ECABA1084677FB6_0_0_0 = { (void*)11833, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ByteBool_tBE31EDB83AD495992C027485E676A218F12FD2F8_0_0_0;
 Il2CppType ByteBool_tBE31EDB83AD495992C027485E676A218F12FD2F8_0_0_0 = { (void*)7574, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39382,7 +39387,7 @@ extern Il2CppType ByteConverter_t389CFF7D7C105369A45019A0F1482EC3553A930E_0_0_0;
 Il2CppType ByteConverter_t389CFF7D7C105369A45019A0F1482EC3553A930E_0_0_0 = { (void*)5023, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ByteCounterFactory_t77A05E9859E185C56FFAA6829EC3D5C45272DF03_0_0_0;
-Il2CppType ByteCounterFactory_t77A05E9859E185C56FFAA6829EC3D5C45272DF03_0_0_0 = { (void*)12613, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ByteCounterFactory_t77A05E9859E185C56FFAA6829EC3D5C45272DF03_0_0_0 = { (void*)12615, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ByteEnum_t2A464EF5EC59CBA8ED5E194537D5832168B1A692_0_0_0;
 Il2CppType ByteEnum_t2A464EF5EC59CBA8ED5E194537D5832168B1A692_0_0_0 = { (void*)394, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39418,10 +39423,10 @@ extern Il2CppType ByteUtility_tFCFF8BC171402774C19094A1A7CD99717BD9989F_0_0_0;
 Il2CppType ByteUtility_tFCFF8BC171402774C19094A1A7CD99717BD9989F_0_0_0 = { (void*)7559, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BytesSentAndReceived_tA4A081F527BCFA0B5B6D5EBD55EEDEED4D5AFACC_0_0_0;
-Il2CppType BytesSentAndReceived_tA4A081F527BCFA0B5B6D5EBD55EEDEED4D5AFACC_0_0_0 = { (void*)11906, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType BytesSentAndReceived_tA4A081F527BCFA0B5B6D5EBD55EEDEED4D5AFACC_0_0_0 = { (void*)11907, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BytesSentAndReceivedExtensions_tC6FEAD456CFFF8FCCEB76948C098702444196C1F_0_0_0;
-Il2CppType BytesSentAndReceivedExtensions_tC6FEAD456CFFF8FCCEB76948C098702444196C1F_0_0_0 = { (void*)11907, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BytesSentAndReceivedExtensions_tC6FEAD456CFFF8FCCEB76948C098702444196C1F_0_0_0 = { (void*)11908, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CADArgHolder_t6C14488F48528F013E9E8509FA30BD7A052530A8_0_0_0;
 Il2CppType CADArgHolder_t6C14488F48528F013E9E8509FA30BD7A052530A8_0_0_0 = { (void*)899, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39597,7 +39602,7 @@ extern Il2CppType CameraPlayable_t7C0B6B53C2B634321B1A077CEE8F68CE17C8BEF1_0_0_0
 Il2CppType CameraPlayable_t7C0B6B53C2B634321B1A077CEE8F68CE17C8BEF1_0_0_0 = { (void*)8475, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CameraRaycastHelper_tEF8B5EE50B6F5141652EAAF44A77E8B3621FE455_0_0_0;
-Il2CppType CameraRaycastHelper_tEF8B5EE50B6F5141652EAAF44A77E8B3621FE455_0_0_0 = { (void*)12322, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CameraRaycastHelper_tEF8B5EE50B6F5141652EAAF44A77E8B3621FE455_0_0_0 = { (void*)12324, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CameraScreenRaycaster_t03DCBA85346ED251F1D7E1CB0B9CB968323CEC61_0_0_0;
 Il2CppType CameraScreenRaycaster_t03DCBA85346ED251F1D7E1CB0B9CB968323CEC61_0_0_0 = { (void*)2335, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39672,23 +39677,23 @@ extern Il2CppType CannotUnloadAppDomainException_t5B4D7E5A5AB32B1087F0164435F731
 Il2CppType CannotUnloadAppDomainException_t5B4D7E5A5AB32B1087F0164435F73197E4FC5351_0_0_0 = { (void*)319, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_0;
-Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_0 = { (void*)12273, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_0 = { (void*)12275, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_1;
-Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_1 = { (void*)12273, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_1 = { (void*)12275, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_6;
-Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_6 = { (void*)12273, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_6 = { (void*)12275, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_129;
-Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_129 = { (void*)12273, 129, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_0_0_129 = { (void*)12275, 129, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_0_0_0;
-Il2CppType CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_0_0_0 = { (void*)12267, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_0_0_0 = { (void*)12269, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_0;
-Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_0 = { (void*)12268, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_0 = { (void*)12270, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_1;
-Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_1 = { (void*)12268, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_1 = { (void*)12270, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_129;
-Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_129 = { (void*)12268, 129, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860_0_0_129 = { (void*)12270, 129, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B_0_0_0;
 Il2CppType CanvasScaler_t3BC095205EAD308CF3EAC27136A73387AC32FC3B_0_0_0 = { (void*)9955, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39744,15 +39749,15 @@ extern Il2CppType CastToEnumInstruction_t72DA336A7A9C76576540DAEB206720605A5D7AC
 Il2CppType CastToEnumInstruction_t72DA336A7A9C76576540DAEB206720605A5D7ACA_0_0_0 = { (void*)9599, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CasualBandsHudController_t61AEC149BF89D6534C7EA0C420A2697D60B4C043_0_0_0;
-Il2CppType CasualBandsHudController_t61AEC149BF89D6534C7EA0C420A2697D60B4C043_0_0_0 = { (void*)11823, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CasualBandsHudController_t61AEC149BF89D6534C7EA0C420A2697D60B4C043_0_0_0 = { (void*)11744, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CasualBandsHudController_t61AEC149BF89D6534C7EA0C420A2697D60B4C043_0_0_1;
-Il2CppType CasualBandsHudController_t61AEC149BF89D6534C7EA0C420A2697D60B4C043_0_0_1 = { (void*)11823, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CasualBandsHudController_t61AEC149BF89D6534C7EA0C420A2697D60B4C043_0_0_1 = { (void*)11744, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CatchBlock_tB072D0379075A2B9794C47DD9125E0141A84D7BA_0_0_0;
 Il2CppType CatchBlock_tB072D0379075A2B9794C47DD9125E0141A84D7BA_0_0_0 = { (void*)9137, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CategoricalColorPalette_t4E82410272FAC4FDA1248DCF8CED9DB575109B91_0_0_0;
-Il2CppType CategoricalColorPalette_t4E82410272FAC4FDA1248DCF8CED9DB575109B91_0_0_0 = { (void*)11911, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CategoricalColorPalette_t4E82410272FAC4FDA1248DCF8CED9DB575109B91_0_0_0 = { (void*)11912, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CategoryAttribute_tBA4309ADAF92290C5F879988D4311BF0C923B7DB_0_0_0;
 Il2CppType CategoryAttribute_tBA4309ADAF92290C5F879988D4311BF0C923B7DB_0_0_0 = { (void*)5094, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -39775,9 +39780,9 @@ extern Il2CppType CausalityTraceLevel_t672BEB68BD9D2ED72A9EE022D37D68A28FA9939A_
 Il2CppType CausalityTraceLevel_t672BEB68BD9D2ED72A9EE022D37D68A28FA9939A_0_0_32854 = { (void*)611, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CellState_t4C97F01A1503FE3CF38DCAC79D2711B43A4AD9AD_0_0_0;
-Il2CppType CellState_t4C97F01A1503FE3CF38DCAC79D2711B43A4AD9AD_0_0_0 = { (void*)12389, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CellState_t4C97F01A1503FE3CF38DCAC79D2711B43A4AD9AD_0_0_0 = { (void*)12391, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CellState_t4C97F01A1503FE3CF38DCAC79D2711B43A4AD9AD_0_0_32854;
-Il2CppType CellState_t4C97F01A1503FE3CF38DCAC79D2711B43A4AD9AD_0_0_32854 = { (void*)12389, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CellState_t4C97F01A1503FE3CF38DCAC79D2711B43A4AD9AD_0_0_32854 = { (void*)12391, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CentrifugeCloseCode_t7864D2FF9C8FB38A245FA5C191FBC977E38E6F9B_0_0_0;
 Il2CppType CentrifugeCloseCode_t7864D2FF9C8FB38A245FA5C191FBC977E38E6F9B_0_0_0 = { (void*)11629, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39809,9 +39814,9 @@ extern Il2CppType CertificateData_t40A99242A632202B3115D05913ED12CAA78F65B1_0_0_
 Il2CppType CertificateData_t40A99242A632202B3115D05913ED12CAA78F65B1_0_0_1 = { (void*)4835, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804_0_0_0;
-Il2CppType CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804_0_0_0 = { (void*)12054, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804_0_0_0 = { (void*)12056, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804_0_0_131;
-Il2CppType CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804_0_0_131 = { (void*)12054, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804_0_0_131 = { (void*)12056, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CertificateImportFlags_t01A3DAD447241A787D12C441EA621435BB10B9DB_0_0_0;
 Il2CppType CertificateImportFlags_t01A3DAD447241A787D12C441EA621435BB10B9DB_0_0_0 = { (void*)13, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39893,9 +39898,9 @@ extern Il2CppType CharUnicodeInfo_t4299735F783EC737711E36E5F12B335F595B37C4_0_0_
 Il2CppType CharUnicodeInfo_t4299735F783EC737711E36E5F12B335F595B37C4_0_0_0 = { (void*)1303, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_0_0_0;
-Il2CppType CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_0_0_0 = { (void*)12158, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_0_0_0 = { (void*)12160, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_0_0_3;
-Il2CppType CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_0_0_3 = { (void*)12158, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_0_0_3 = { (void*)12160, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CharacterElement_t555F920B2FA2AF6C0E48B2B54C747697D8329C49_0_0_0;
 Il2CppType CharacterElement_t555F920B2FA2AF6C0E48B2B54C747697D8329C49_0_0_0 = { (void*)8650, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -39903,19 +39908,19 @@ extern Il2CppType CharacterElement_t555F920B2FA2AF6C0E48B2B54C747697D8329C49_0_0
 Il2CppType CharacterElement_t555F920B2FA2AF6C0E48B2B54C747697D8329C49_0_0_1 = { (void*)8650, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CharacterLevelStats_tB3E297B26491191967A5138E5990D7DEFD58A6F4_0_0_0;
-Il2CppType CharacterLevelStats_tB3E297B26491191967A5138E5990D7DEFD58A6F4_0_0_0 = { (void*)11926, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CharacterLevelStats_tB3E297B26491191967A5138E5990D7DEFD58A6F4_0_0_0 = { (void*)11927, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CharacterSubstitution_t9F6215FBA3E8AD8DDF6F35A51CEC7CB7E9A44F83_0_0_0;
 Il2CppType CharacterSubstitution_t9F6215FBA3E8AD8DDF6F35A51CEC7CB7E9A44F83_0_0_0 = { (void*)9862, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CharacterUnitDataSO_t741006C9D48A3DBA128580BD3FC81453807AC544_0_0_0;
-Il2CppType CharacterUnitDataSO_t741006C9D48A3DBA128580BD3FC81453807AC544_0_0_0 = { (void*)11927, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CharacterUnitDataSO_t741006C9D48A3DBA128580BD3FC81453807AC544_0_0_0 = { (void*)11928, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15_0_0_0;
 Il2CppType ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15_0_0_0 = { (void*)11427, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CheckedEnumUtils_2_t6DEF0E16D93008CD793A98EE195EDC7701E2D88D_0_0_0;
-Il2CppType CheckedEnumUtils_2_t6DEF0E16D93008CD793A98EE195EDC7701E2D88D_0_0_0 = { (void*)11883, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CheckedEnumUtils_2_t6DEF0E16D93008CD793A98EE195EDC7701E2D88D_0_0_0 = { (void*)11884, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CheckoutException_t774D33279730A17392AEB757BDDD65E2409E92BB_0_0_0;
 Il2CppType CheckoutException_t774D33279730A17392AEB757BDDD65E2409E92BB_0_0_0 = { (void*)5124, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40045,9 +40050,9 @@ extern Il2CppType ClientDisconnectedMessage_t0C8722005B5EC57AF31E4400B5D754172EC
 Il2CppType ClientDisconnectedMessage_t0C8722005B5EC57AF31E4400B5D754172EC06AF5_0_0_0 = { (void*)7387, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ClientId_tC3FFE38127EE94B9862D56BFBD42D5F24C6903AD_0_0_0;
-Il2CppType ClientId_tC3FFE38127EE94B9862D56BFBD42D5F24C6903AD_0_0_0 = { (void*)12577, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ClientId_tC3FFE38127EE94B9862D56BFBD42D5F24C6903AD_0_0_0 = { (void*)12579, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ClientId_tC3FFE38127EE94B9862D56BFBD42D5F24C6903AD_0_0_6;
-Il2CppType ClientId_tC3FFE38127EE94B9862D56BFBD42D5F24C6903AD_0_0_6 = { (void*)12577, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ClientId_tC3FFE38127EE94B9862D56BFBD42D5F24C6903AD_0_0_6 = { (void*)12579, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ClientIdentity_t104904C79F58C99171A327A95A530DD92E178049_0_0_0;
 Il2CppType ClientIdentity_t104904C79F58C99171A327A95A530DD92E178049_0_0_0 = { (void*)808, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40117,7 +40122,7 @@ extern Il2CppType CloseStatusCode_t99945510A4AD0C388439054E5EAB42469E877471_0_0_
 Il2CppType CloseStatusCode_t99945510A4AD0C388439054E5EAB42469E877471_0_0_32854 = { (void*)10397, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CloudProjectId_t14C34E1DB1EB955BA21ECB1126EACEC9818A68F0_0_0_0;
-Il2CppType CloudProjectId_t14C34E1DB1EB955BA21ECB1126EACEC9818A68F0_0_0_0 = { (void*)12589, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CloudProjectId_t14C34E1DB1EB955BA21ECB1126EACEC9818A68F0_0_0_0 = { (void*)12591, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CoalesceConversionBinaryExpression_tBCFDE6D1826E672B946F8562CBBDC4BFED5CA206_0_0_0;
 Il2CppType CoalesceConversionBinaryExpression_tBCFDE6D1826E672B946F8562CBBDC4BFED5CA206_0_0_0 = { (void*)9093, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40132,7 +40137,7 @@ extern Il2CppType CodeChallengeGenerator_t7CFB8D021F4CE443579D118A2C0069FA54611A
 Il2CppType CodeChallengeGenerator_t7CFB8D021F4CE443579D118A2C0069FA54611A17_0_0_0 = { (void*)10666, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0_0_0_0;
-Il2CppType CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0_0_0_0 = { (void*)12134, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0_0_0_0 = { (void*)12136, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CodeDomProvider_tBBAF8D4AB71411B7D0A5FD6FD266902627D036B8_0_0_0;
 Il2CppType CodeDomProvider_tBBAF8D4AB71411B7D0A5FD6FD266902627D036B8_0_0_0 = { (void*)3993, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40162,14 +40167,14 @@ extern Il2CppType CodePoint_tDD5EE754A3E0A66C253290193B8E145A8BCCF4E9_0_0_0;
 Il2CppType CodePoint_tDD5EE754A3E0A66C253290193B8E145A8BCCF4E9_0_0_0 = { (void*)8606, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_0;
-Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_0 = { (void*)12417, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_0 = { (void*)12419, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_1;
-Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_1 = { (void*)12417, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_1 = { (void*)12419, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_32854;
-Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_32854 = { (void*)12417, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CodegenOptions_tF4C41950C41617CA5C29E30EADAF0918E321F87B_0_0_32854 = { (void*)12419, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CollabOperationAnalytic_t4704367CE9DC7632AB7A7D1F1162B750BE9A5367_0_0_0;
-Il2CppType CollabOperationAnalytic_t4704367CE9DC7632AB7A7D1F1162B750BE9A5367_0_0_0 = { (void*)12339, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CollabOperationAnalytic_t4704367CE9DC7632AB7A7D1F1162B750BE9A5367_0_0_0 = { (void*)12341, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CollectionBase_t44F966CC555C87F2815D668FB4586526E1C2383F_0_0_0;
 Il2CppType CollectionBase_t44F966CC555C87F2815D668FB4586526E1C2383F_0_0_0 = { (void*)1424, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40260,36 +40265,36 @@ extern Il2CppType ColliderUpdateMode_t0B0A94D2E19AA9D07487BBBEC9DD5A006D65237A_0
 Il2CppType ColliderUpdateMode_t0B0A94D2E19AA9D07487BBBEC9DD5A006D65237A_0_0_32854 = { (void*)2324, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0_0_0_0;
-Il2CppType Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0_0_0_0 = { (void*)12155, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0_0_0_0 = { (void*)12157, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0_0_0_49;
-Il2CppType Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0_0_0_49 = { (void*)12155, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0_0_0_49 = { (void*)12157, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Collision2D_t81E83212C969FDDE2AB84EBCA31502818EEAB85B_0_0_0;
 Il2CppType Collision2D_t81E83212C969FDDE2AB84EBCA31502818EEAB85B_0_0_0 = { (void*)11234, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_0;
-Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_0 = { (void*)12171, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_0 = { (void*)12173, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_35;
-Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_35 = { (void*)12171, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_35 = { (void*)12173, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_32854;
-Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_32854 = { (void*)12171, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairEventFlags_t9DAB7B8F199928220E6ACA8E669F3B644650FBE6_0_0_32854 = { (void*)12173, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_0;
-Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_0 = { (void*)12170, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_0 = { (void*)12172, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_35;
-Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_35 = { (void*)12170, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_35 = { (void*)12172, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_32854;
-Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_32854 = { (void*)12170, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairFlags_tD05FDF8CD2FA43B2AAC0078E19DB27DF01B2BA98_0_0_32854 = { (void*)12172, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_0;
-Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_0 = { (void*)12169, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_0 = { (void*)12171, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_35;
-Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_35 = { (void*)12169, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_35 = { (void*)12171, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_32854;
-Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_32854 = { (void*)12169, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CollisionPairHeaderFlags_tBA40F470BC1564B84C3093CEA5761804FA0650C3_0_0_32854 = { (void*)12171, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Color_t677510AC0B9290AFBF973DC2AD88ABBD71691661_0_0_0;
-Il2CppType Color_t677510AC0B9290AFBF973DC2AD88ABBD71691661_0_0_0 = { (void*)11747, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Color_t677510AC0B9290AFBF973DC2AD88ABBD71691661_0_0_0 = { (void*)11778, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11_0_0_0;
 Il2CppType ColorBlock_tDD7C62E7AFE442652FC98F8D058CE8AE6BFD7C11_0_0_0 = { (void*)9903, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -40423,19 +40428,21 @@ extern Il2CppType ComVisibleAttribute_t039A2E3C8496DA11AE47C2AE362DE1EF75F18A94_
 Il2CppType ComVisibleAttribute_t039A2E3C8496DA11AE47C2AE362DE1EF75F18A94_0_0_0 = { (void*)1061, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CombatConfig_t31AA41B37369B19452D02699E3B2A9BBF0C54DA0_0_0_0;
-Il2CppType CombatConfig_t31AA41B37369B19452D02699E3B2A9BBF0C54DA0_0_0_0 = { (void*)12382, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CombatConfig_t31AA41B37369B19452D02699E3B2A9BBF0C54DA0_0_0_0 = { (void*)12384, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CombatEvent_tD2AABDD9A6F18630B18145365B46B8D9E00C0CFB_0_0_0;
-Il2CppType CombatEvent_tD2AABDD9A6F18630B18145365B46B8D9E00C0CFB_0_0_0 = { (void*)12383, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CombatEvent_tD2AABDD9A6F18630B18145365B46B8D9E00C0CFB_0_0_0 = { (void*)12385, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CombatResult_t1E099F82136246B9117F4BB0F904CACD2E8D3E25_0_0_0;
-Il2CppType CombatResult_t1E099F82136246B9117F4BB0F904CACD2E8D3E25_0_0_0 = { (void*)12384, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CombatResult_t1E099F82136246B9117F4BB0F904CACD2E8D3E25_0_0_0 = { (void*)12386, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+extern Il2CppType CombatResult_t1E099F82136246B9117F4BB0F904CACD2E8D3E25_0_0_6;
+Il2CppType CombatResult_t1E099F82136246B9117F4BB0F904CACD2E8D3E25_0_0_6 = { (void*)12386, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CombatSimulator_t9A8C17B4A5D5E27BDA24C733864EB5BA1421DFB0_0_0_0;
-Il2CppType CombatSimulator_t9A8C17B4A5D5E27BDA24C733864EB5BA1421DFB0_0_0_0 = { (void*)12387, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CombatSimulator_t9A8C17B4A5D5E27BDA24C733864EB5BA1421DFB0_0_0_0 = { (void*)12389, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A_0_0_0;
-Il2CppType CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A_0_0_0 = { (void*)11848, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A_0_0_0 = { (void*)11770, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC_0_0_0;
 Il2CppType Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC_0_0_0 = { (void*)11613, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40451,9 +40458,9 @@ extern Il2CppType CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7_0_0_17
 Il2CppType CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7_0_0_17 = { (void*)8400, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F_0_0_0;
-Il2CppType CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F_0_0_0 = { (void*)11944, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F_0_0_0 = { (void*)11946, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F_0_0_1;
-Il2CppType CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F_0_0_1 = { (void*)11944, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F_0_0_1 = { (void*)11946, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CommandEventBase_1_tDF4ED6AB66FFCAD708E3285FF8FBC022967F5716_0_0_0;
 Il2CppType CommandEventBase_1_tDF4ED6AB66FFCAD708E3285FF8FBC022967F5716_0_0_0 = { (void*)2139, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40528,7 +40535,7 @@ extern Il2CppType Common_tDDECDFAF526C9D6370A18984BB308C8B8EDD8EF6_0_0_0;
 Il2CppType Common_tDDECDFAF526C9D6370A18984BB308C8B8EDD8EF6_0_0_0 = { (void*)9731, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CommonErrorCodes_t9AC42A2F061C6322E48134A4A3A4DD8CA2F8E73C_0_0_0;
-Il2CppType CommonErrorCodes_t9AC42A2F061C6322E48134A4A3A4DD8CA2F8E73C_0_0_0 = { (void*)12510, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CommonErrorCodes_t9AC42A2F061C6322E48134A4A3A4DD8CA2F8E73C_0_0_0 = { (void*)12512, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CommonErrors_tD957FD614627CB0C386BCAACA0CC7C36F39FCF58_0_0_0;
 Il2CppType CommonErrors_tD957FD614627CB0C386BCAACA0CC7C36F39FCF58_0_0_0 = { (void*)6846, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40835,39 +40842,39 @@ extern Il2CppType Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83_0_0_33
 Il2CppType Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83_0_0_33 = { (void*)11662, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationCollectionAttribute_t1D7DBAAB4908B6B8F26EA1C66106A67BDE949558_0_0_0;
-Il2CppType ConfigurationCollectionAttribute_t1D7DBAAB4908B6B8F26EA1C66106A67BDE949558_0_0_0 = { (void*)12693, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationCollectionAttribute_t1D7DBAAB4908B6B8F26EA1C66106A67BDE949558_0_0_0 = { (void*)12695, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationCollectionHelper_t117485823F5BCB9D4E56EDFEF1652CF5C9968BFC_0_0_0;
-Il2CppType ConfigurationCollectionHelper_t117485823F5BCB9D4E56EDFEF1652CF5C9968BFC_0_0_0 = { (void*)12590, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationCollectionHelper_t117485823F5BCB9D4E56EDFEF1652CF5C9968BFC_0_0_0 = { (void*)12592, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationElement_tAE3EE71C256825472831FFBB7F491275DFAF089E_0_0_0;
-Il2CppType ConfigurationElement_tAE3EE71C256825472831FFBB7F491275DFAF089E_0_0_0 = { (void*)12688, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationElement_tAE3EE71C256825472831FFBB7F491275DFAF089E_0_0_0 = { (void*)12690, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationElementCollection_t56E8398661A85A59616301BADF13026FB1492606_0_0_0;
-Il2CppType ConfigurationElementCollection_t56E8398661A85A59616301BADF13026FB1492606_0_0_0 = { (void*)12692, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationElementCollection_t56E8398661A85A59616301BADF13026FB1492606_0_0_0 = { (void*)12694, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationEntry_t9DC70834AC631CC28DFF4C96C859E4106EF5E75E_0_0_0;
-Il2CppType ConfigurationEntry_t9DC70834AC631CC28DFF4C96C859E4106EF5E75E_0_0_0 = { (void*)12591, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationEntry_t9DC70834AC631CC28DFF4C96C859E4106EF5E75E_0_0_0 = { (void*)12593, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationPropertyCollection_t1DEB95D3283BB11A46B862E9D13710ED698B6C93_0_0_0;
-Il2CppType ConfigurationPropertyCollection_t1DEB95D3283BB11A46B862E9D13710ED698B6C93_0_0_0 = { (void*)12691, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationPropertyCollection_t1DEB95D3283BB11A46B862E9D13710ED698B6C93_0_0_0 = { (void*)12693, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationResetter_t9995A0E8D9B67F5EBDCF97C8869B56B0AFDDD1D4_0_0_0;
-Il2CppType ConfigurationResetter_t9995A0E8D9B67F5EBDCF97C8869B56B0AFDDD1D4_0_0_0 = { (void*)12592, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationResetter_t9995A0E8D9B67F5EBDCF97C8869B56B0AFDDD1D4_0_0_0 = { (void*)12594, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationSaveMode_t7D0C554DA73F5D44E7DE4950E3F9004C20C71766_0_0_0;
-Il2CppType ConfigurationSaveMode_t7D0C554DA73F5D44E7DE4950E3F9004C20C71766_0_0_0 = { (void*)12690, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConfigurationSaveMode_t7D0C554DA73F5D44E7DE4950E3F9004C20C71766_0_0_0 = { (void*)12692, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ConfigurationSaveMode_t7D0C554DA73F5D44E7DE4950E3F9004C20C71766_0_0_32854;
-Il2CppType ConfigurationSaveMode_t7D0C554DA73F5D44E7DE4950E3F9004C20C71766_0_0_32854 = { (void*)12690, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConfigurationSaveMode_t7D0C554DA73F5D44E7DE4950E3F9004C20C71766_0_0_32854 = { (void*)12692, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ConfigurationSection_t0BC609F0151B160A4FAB8226679B62AF22539C3E_0_0_0;
-Il2CppType ConfigurationSection_t0BC609F0151B160A4FAB8226679B62AF22539C3E_0_0_0 = { (void*)12689, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationSection_t0BC609F0151B160A4FAB8226679B62AF22539C3E_0_0_0 = { (void*)12691, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationSectionGroup_tE7948C2D31B193F4BA8828947ED3094B952C7863_0_0_0;
-Il2CppType ConfigurationSectionGroup_tE7948C2D31B193F4BA8828947ED3094B952C7863_0_0_0 = { (void*)12694, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationSectionGroup_tE7948C2D31B193F4BA8828947ED3094B952C7863_0_0_0 = { (void*)12696, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfigurationUtils_tF385B43626BC064FCBAA5093770ABE0C3D291DAC_0_0_0;
-Il2CppType ConfigurationUtils_tF385B43626BC064FCBAA5093770ABE0C3D291DAC_0_0_0 = { (void*)12593, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ConfigurationUtils_tF385B43626BC064FCBAA5093770ABE0C3D291DAC_0_0_0 = { (void*)12595, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConfiguredTaskAwaitable_tABE012B321A51A20F0D34F8122B9EAE3A054875C_0_0_0;
 Il2CppType ConfiguredTaskAwaitable_tABE012B321A51A20F0D34F8122B9EAE3A054875C_0_0_0 = { (void*)1138, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -40950,9 +40957,9 @@ extern Il2CppType ConnectionFailedException_t05C9336F51AB622C4F8A77831FB5FF93A34
 Il2CppType ConnectionFailedException_t05C9336F51AB622C4F8A77831FB5FF93A34DD228_0_0_0 = { (void*)11673, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConnectionInfo_tD9AB508BCCD592888F5A190D257AFE29BC27D285_0_0_0;
-Il2CppType ConnectionInfo_tD9AB508BCCD592888F5A190D257AFE29BC27D285_0_0_0 = { (void*)12452, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConnectionInfo_tD9AB508BCCD592888F5A190D257AFE29BC27D285_0_0_0 = { (void*)12454, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ConnectionInfo_tD9AB508BCCD592888F5A190D257AFE29BC27D285_0_0_33;
-Il2CppType ConnectionInfo_tD9AB508BCCD592888F5A190D257AFE29BC27D285_0_0_33 = { (void*)12452, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConnectionInfo_tD9AB508BCCD592888F5A190D257AFE29BC27D285_0_0_33 = { (void*)12454, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ConnectionManagementElement_t44321336DB0AC70D7B85FAB146D7F66036D51353_0_0_0;
 Il2CppType ConnectionManagementElement_t44321336DB0AC70D7B85FAB146D7F66036D51353_0_0_0 = { (void*)5555, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -40978,11 +40985,11 @@ extern Il2CppType ConnectionStatistics_tE2C55516B2ABB001F04A3A34D0AC37A22A00295E
 Il2CppType ConnectionStatistics_tE2C55516B2ABB001F04A3A34D0AC37A22A00295E_0_0_0 = { (void*)10386, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_0;
-Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_0 = { (void*)12717, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_0 = { (void*)12719, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_6;
-Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_6 = { (void*)12717, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_6 = { (void*)12719, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_32854;
-Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_32854 = { (void*)12717, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConsentStatus_tFD23FF9FF61DE15204FE5674C7330A3D27CFB9EC_0_0_32854 = { (void*)12719, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Consistency_t31DDAFED7B444E76EBFB444D6489CCF06DC5CB59_0_0_0;
 Il2CppType Consistency_t31DDAFED7B444E76EBFB444D6489CCF06DC5CB59_0_0_0 = { (void*)1092, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -41125,7 +41132,7 @@ extern Il2CppType ContactEventHandlerInfo_t9659AB7EBBAD009F5F68653DAF339E6155F5F
 Il2CppType ContactEventHandlerInfo_t9659AB7EBBAD009F5F68653DAF339E6155F5F5A0_0_0_0 = { (void*)7679, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContactPoint_t241857959C0D517C21F541BB04B63FA6C1EAB3F9_0_0_0;
-Il2CppType ContactPoint_t241857959C0D517C21F541BB04B63FA6C1EAB3F9_0_0_0 = { (void*)12154, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContactPoint_t241857959C0D517C21F541BB04B63FA6C1EAB3F9_0_0_0 = { (void*)12156, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContactPoint2D_t16A7EE2DDFB4FA3A09C6554E11F30CEDAEBFA801_0_0_0;
 Il2CppType ContactPoint2D_t16A7EE2DDFB4FA3A09C6554E11F30CEDAEBFA801_0_0_0 = { (void*)11235, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -41202,10 +41209,10 @@ extern Il2CppType ContextType_t50FAC10DB1D4E29B37E532DED9CAA804FC4E59A0_0_0_3285
 Il2CppType ContextType_t50FAC10DB1D4E29B37E532DED9CAA804FC4E59A0_0_0_32854 = { (void*)2381, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_0_0_0;
-Il2CppType ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_0_0_0 = { (void*)12705, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_0_0_0 = { (void*)12707, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_0_0_0;
-Il2CppType ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_0_0_0 = { (void*)12706, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_0_0_0 = { (void*)12708, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ContextualLogger_t4E8FF2E8D68B74CC8C0BCEBCCB4BE3426B9FA85B_0_0_0;
 Il2CppType ContextualLogger_t4E8FF2E8D68B74CC8C0BCEBCCB4BE3426B9FA85B_0_0_0 = { (void*)7620, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41239,10 +41246,10 @@ extern Il2CppType ContinuationTaskFromTask_tAC326B0A0FC028C0DE2B55AB1D050D15F0C3
 Il2CppType ContinuationTaskFromTask_tAC326B0A0FC028C0DE2B55AB1D050D15F0C3384B_0_0_0 = { (void*)591, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ContinuousEvent_t71122F6F65BF7EA8490EA664A55D5C03790CB6CF_0_0_0;
-Il2CppType ContinuousEvent_t71122F6F65BF7EA8490EA664A55D5C03790CB6CF_0_0_0 = { (void*)12503, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContinuousEvent_t71122F6F65BF7EA8490EA664A55D5C03790CB6CF_0_0_0 = { (void*)12505, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ContinuousExponentialMovingAverage_t3A9E1D27C2B42B2F10F02FD66C799343757A4F16_0_0_0;
-Il2CppType ContinuousExponentialMovingAverage_t3A9E1D27C2B42B2F10F02FD66C799343757A4F16_0_0_0 = { (void*)11864, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContinuousExponentialMovingAverage_t3A9E1D27C2B42B2F10F02FD66C799343757A4F16_0_0_0 = { (void*)11865, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Contract_tD9FCC48E522DA4471B12BD7298721B5814BF91A6_0_0_0;
 Il2CppType Contract_tD9FCC48E522DA4471B12BD7298721B5814BF91A6_0_0_0 = { (void*)1388, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41256,15 +41263,15 @@ extern Il2CppType ContractionComparer_t1CE1C4539C6840E11BB0D3F7E5C5BE815A40144B_
 Il2CppType ContractionComparer_t1CE1C4539C6840E11BB0D3F7E5C5BE815A40144B_0_0_54 = { (void*)51, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ControlContext_t67F00D3C59C26C77BED313684AB258AEC5C5A243_0_0_0;
-Il2CppType ControlContext_t67F00D3C59C26C77BED313684AB258AEC5C5A243_0_0_0 = { (void*)12291, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ControlContext_t67F00D3C59C26C77BED313684AB258AEC5C5A243_0_0_0 = { (void*)12293, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ControlFunction_tF56532B76DBED412D41D1DC56F7002D533A56F87_0_0_0;
-Il2CppType ControlFunction_tF56532B76DBED412D41D1DC56F7002D533A56F87_0_0_0 = { (void*)12305, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ControlFunction_tF56532B76DBED412D41D1DC56F7002D533A56F87_0_0_0 = { (void*)12307, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ControlFunction_tF56532B76DBED412D41D1DC56F7002D533A56F87_0_0_32854;
-Il2CppType ControlFunction_tF56532B76DBED412D41D1DC56F7002D533A56F87_0_0_32854 = { (void*)12305, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ControlFunction_tF56532B76DBED412D41D1DC56F7002D533A56F87_0_0_32854 = { (void*)12307, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ControllerColliderHit_tD0B734CBE0E2B089339B14600EB5A80295F6DE92_0_0_0;
-Il2CppType ControllerColliderHit_tD0B734CBE0E2B089339B14600EB5A80295F6DE92_0_0_0 = { (void*)12157, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ControllerColliderHit_tD0B734CBE0E2B089339B14600EB5A80295F6DE92_0_0_0 = { (void*)12159, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConversionError_tA911789C09E2326E83B161606EE817DDF5ED8FA9_0_0_0;
 Il2CppType ConversionError_tA911789C09E2326E83B161606EE817DDF5ED8FA9_0_0_0 = { (void*)8923, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -41383,7 +41390,7 @@ extern Il2CppType CorElementType_t14492C4C31539F3E93586682E0F93EDFA4E41C7B_0_0_3
 Il2CppType CorElementType_t14492C4C31539F3E93586682E0F93EDFA4E41C7B_0_0_32854 = { (void*)1254, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CoreCatalogAdapter_t2D85E82928CB4943719FF0D7D58BF8B27D6F0990_0_0_0;
-Il2CppType CoreCatalogAdapter_t2D85E82928CB4943719FF0D7D58BF8B27D6F0990_0_0_0 = { (void*)11921, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CoreCatalogAdapter_t2D85E82928CB4943719FF0D7D58BF8B27D6F0990_0_0_0 = { (void*)11922, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CoreDiagnostics_t49EFB1D1FF2AEF4D8F63E4EA96D7E221B86B2571_0_0_0;
 Il2CppType CoreDiagnostics_t49EFB1D1FF2AEF4D8F63E4EA96D7E221B86B2571_0_0_0 = { (void*)11595, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41408,9 +41415,9 @@ extern Il2CppType CoreMetrics_t07426F0F7AC73A178340BE171F36C1D079CB6564_0_0_33;
 Il2CppType CoreMetrics_t07426F0F7AC73A178340BE171F36C1D079CB6564_0_0_33 = { (void*)11596, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CorePackageInitializer_tB06E53DC37B7383143EC96623CD1EB50AE1F2CF6_0_0_0;
-Il2CppType CorePackageInitializer_tB06E53DC37B7383143EC96623CD1EB50AE1F2CF6_0_0_0 = { (void*)12449, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CorePackageInitializer_tB06E53DC37B7383143EC96623CD1EB50AE1F2CF6_0_0_0 = { (void*)12451, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CorePackageInitializer_tB06E53DC37B7383143EC96623CD1EB50AE1F2CF6_0_0_6;
-Il2CppType CorePackageInitializer_tB06E53DC37B7383143EC96623CD1EB50AE1F2CF6_0_0_6 = { (void*)12449, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CorePackageInitializer_tB06E53DC37B7383143EC96623CD1EB50AE1F2CF6_0_0_6 = { (void*)12451, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275_0_0_0;
 Il2CppType CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275_0_0_0 = { (void*)11565, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41433,7 +41440,7 @@ extern Il2CppType CoreRegistryAdapter_tCF4C2090ED2EACCD6D1746B347115B035509D16C_
 Il2CppType CoreRegistryAdapter_tCF4C2090ED2EACCD6D1746B347115B035509D16C_0_0_0 = { (void*)10551, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430_0_0_0;
-Il2CppType CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430_0_0_0 = { (void*)12114, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CoreRegistryAdapter_tD25D0FC1A150F539E14259A905CBC90FD97D1430_0_0_0 = { (void*)12116, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CoreRegistryInitializer_tEFBAE72E8C7FB7BF2C72CD596BA44DCC0A102E03_0_0_0;
 Il2CppType CoreRegistryInitializer_tEFBAE72E8C7FB7BF2C72CD596BA44DCC0A102E03_0_0_0 = { (void*)11572, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41441,7 +41448,7 @@ extern Il2CppType CoreRegistryInitializer_tEFBAE72E8C7FB7BF2C72CD596BA44DCC0A102
 Il2CppType CoreRegistryInitializer_tEFBAE72E8C7FB7BF2C72CD596BA44DCC0A102E03_0_0_6 = { (void*)11572, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CoreResetter_t84599FF1F2E57E6DB072C4302D662A34FCF2EC20_0_0_0;
-Il2CppType CoreResetter_t84599FF1F2E57E6DB072C4302D662A34FCF2EC20_0_0_0 = { (void*)12511, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CoreResetter_t84599FF1F2E57E6DB072C4302D662A34FCF2EC20_0_0_0 = { (void*)12513, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_0_0_0;
 Il2CppType Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B_0_0_0 = { (void*)8041, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41458,15 +41465,15 @@ extern Il2CppType CorrelationManager_t1B646760D4FE143A7CD48BE5D3148752A7DFC7BB_0
 Il2CppType CorrelationManager_t1B646760D4FE143A7CD48BE5D3148752A7DFC7BB_0_0_17 = { (void*)4915, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Counter_tF2E40B21682FAB61313DEFE7A0055ACA0F9990EB_0_0_0;
-Il2CppType Counter_tF2E40B21682FAB61313DEFE7A0055ACA0F9990EB_0_0_0 = { (void*)11764, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Counter_tF2E40B21682FAB61313DEFE7A0055ACA0F9990EB_0_0_0 = { (void*)11795, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Counter_tF2E40B21682FAB61313DEFE7A0055ACA0F9990EB_0_0_33;
-Il2CppType Counter_tF2E40B21682FAB61313DEFE7A0055ACA0F9990EB_0_0_33 = { (void*)11764, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Counter_tF2E40B21682FAB61313DEFE7A0055ACA0F9990EB_0_0_33 = { (void*)11795, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CounterFactory_tF380D28FAAF400F3ED43C0673E8A8C6E48EF5ECE_0_0_0;
-Il2CppType CounterFactory_tF380D28FAAF400F3ED43C0673E8A8C6E48EF5ECE_0_0_0 = { (void*)11765, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CounterFactory_tF380D28FAAF400F3ED43C0673E8A8C6E48EF5ECE_0_0_0 = { (void*)11796, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CounterWrapper_t66372376907DC445BA05E96ABAC10E760B83319E_0_0_0;
-Il2CppType CounterWrapper_t66372376907DC445BA05E96ABAC10E760B83319E_0_0_0 = { (void*)12614, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CounterWrapper_t66372376907DC445BA05E96ABAC10E760B83319E_0_0_0 = { (void*)12616, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CountingBloomFilter_tF542A2093E0F6F2C6D702DB05A6FDB71ED47084B_0_0_0;
 Il2CppType CountingBloomFilter_tF542A2093E0F6F2C6D702DB05A6FDB71ED47084B_0_0_0 = { (void*)2078, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -41703,12 +41710,12 @@ extern Il2CppType CultureTypes_t9C53D5D76961875C9CE5A4B095716DAABFBB1382_0_0_328
 Il2CppType CultureTypes_t9C53D5D76961875C9CE5A4B095716DAABFBB1382_0_0_32854 = { (void*)1307, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_0_0_0;
-Il2CppType CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_0_0_0 = { (void*)12714, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_0_0_0 = { (void*)12716, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A_0_0_0;
-Il2CppType CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A_0_0_0 = { (void*)12713, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A_0_0_0 = { (void*)12715, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A_0_0_17;
-Il2CppType CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A_0_0_17 = { (void*)12713, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A_0_0_17 = { (void*)12715, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CurrentSystemTimeZone_t34EFC9F79D6F3B36341A1978573C91426B7717C9_0_0_0;
 Il2CppType CurrentSystemTimeZone_t34EFC9F79D6F3B36341A1978573C91426B7717C9_0_0_0 = { (void*)159, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41913,7 +41920,7 @@ extern Il2CppType DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBF
 Il2CppType DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBFE_0_0_51 = { (void*)7059, 51, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DataContractAttribute_tD065D7D14CC8AA548815166AB8B8210D1B3C699F_0_0_0;
-Il2CppType DataContractAttribute_tD065D7D14CC8AA548815166AB8B8210D1B3C699F_0_0_0 = { (void*)12658, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DataContractAttribute_tD065D7D14CC8AA548815166AB8B8210D1B3C699F_0_0_0 = { (void*)12660, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DataError_tEE3A28C2A673D369980814389991CD62F45E56A1_0_0_0;
 Il2CppType DataError_tEE3A28C2A673D369980814389991CD62F45E56A1_0_0_0 = { (void*)7072, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -41938,7 +41945,7 @@ extern Il2CppType DataKey_tC6DF14FCD651ACE82D9C872CFC449847B000F73A_0_0_33;
 Il2CppType DataKey_tC6DF14FCD651ACE82D9C872CFC449847B000F73A_0_0_33 = { (void*)7073, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DataMemberAttribute_t8AE446BE9032B9BC8E7B2EDC785F5C6FA0E5BB73_0_0_0;
-Il2CppType DataMemberAttribute_t8AE446BE9032B9BC8E7B2EDC785F5C6FA0E5BB73_0_0_0 = { (void*)12659, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DataMemberAttribute_t8AE446BE9032B9BC8E7B2EDC785F5C6FA0E5BB73_0_0_0 = { (void*)12661, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DataObject_t226FC6685421411AABA986315148A17EE49E4B08_0_0_0;
 Il2CppType DataObject_t226FC6685421411AABA986315148A17EE49E4B08_0_0_0 = { (void*)6814, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -42390,7 +42397,7 @@ extern Il2CppType DateTimeUtils_t08EF5030CF29329A3646A81F48D1F440A6234121_0_0_0;
 Il2CppType DateTimeUtils_t08EF5030CF29329A3646A81F48D1F440A6234121_0_0_0 = { (void*)5837, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED_0_0_0;
-Il2CppType DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED_0_0_0 = { (void*)12136, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED_0_0_0 = { (void*)12138, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DateTimeWrapper_t250E1965494991C1A3222E11413802B23B99E555_0_0_0;
 Il2CppType DateTimeWrapper_t250E1965494991C1A3222E11413802B23B99E555_0_0_0 = { (void*)6543, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -42437,7 +42444,7 @@ extern Il2CppType DebugScreenCapture_t66F30F7F0A78BD584ABBDDF3BD927F4B4239D992_0
 Il2CppType DebugScreenCapture_t66F30F7F0A78BD584ABBDDF3BD927F4B4239D992_0_0_0 = { (void*)7765, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DebugUtil_tA203A9FA4E51E3A15D3E630FBADF7FAD7D8AEFDF_0_0_0;
-Il2CppType DebugUtil_tA203A9FA4E51E3A15D3E630FBADF7FAD7D8AEFDF_0_0_0 = { (void*)11879, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DebugUtil_tA203A9FA4E51E3A15D3E630FBADF7FAD7D8AEFDF_0_0_0 = { (void*)11880, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DebuggableAttribute_tE5FA22579082706F95769C94BB410B4F6F84F029_0_0_0;
 Il2CppType DebuggableAttribute_tE5FA22579082706F95769C94BB410B4F6F84F029_0_0_0 = { (void*)1379, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -42591,7 +42598,7 @@ extern Il2CppType DefaultGroupManager_t74642D7322ED5B8113DA5C8C35F66E302D701157_
 Il2CppType DefaultGroupManager_t74642D7322ED5B8113DA5C8C35F66E302D701157_0_0_0 = { (void*)2351, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06_0_0_0;
-Il2CppType DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06_0_0_0 = { (void*)12017, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06_0_0_0 = { (void*)12019, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DefaultInputActions_t8041965208E4C6952C7969FD33249007DE96F0A6_0_0_0;
 Il2CppType DefaultInputActions_t8041965208E4C6952C7969FD33249007DE96F0A6_0_0_0 = { (void*)3567, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -42920,7 +42927,7 @@ extern Il2CppType Detail_t92491E02773485AD94F9FD0529A8BF6961E8ADA1_0_0_0;
 Il2CppType Detail_t92491E02773485AD94F9FD0529A8BF6961E8ADA1_0_0_0 = { (void*)6815, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DeterministicRng_tB1077B18C30961355C270CD584AEDACA1EBD2D67_0_0_0;
-Il2CppType DeterministicRng_tB1077B18C30961355C270CD584AEDACA1EBD2D67_0_0_0 = { (void*)12388, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType DeterministicRng_tB1077B18C30961355C270CD584AEDACA1EBD2D67_0_0_0 = { (void*)12390, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DeviceAttributes_tCE675891945E339CB603D8A4746FC0113DB0BB46_0_0_0;
 Il2CppType DeviceAttributes_tCE675891945E339CB603D8A4746FC0113DB0BB46_0_0_0 = { (void*)10562, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -42965,13 +42972,13 @@ extern Il2CppType DiagnosticId_tC20F2A8A1B472ADD48BD133548D15BAFA289567D_0_0_328
 Il2CppType DiagnosticId_tC20F2A8A1B472ADD48BD133548D15BAFA289567D_0_0_32854 = { (void*)9721, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Diagnostics_t24C9DED6F621BBF7D712D62FD3776D29B3CE5012_0_0_0;
-Il2CppType Diagnostics_t24C9DED6F621BBF7D712D62FD3776D29B3CE5012_0_0_0 = { (void*)12665, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Diagnostics_t24C9DED6F621BBF7D712D62FD3776D29B3CE5012_0_0_0 = { (void*)12667, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DiagnosticsConfigurationHandler_t0C4B611E2C6EA17B288C43070FAF65F96DCA96E7_0_0_0;
 Il2CppType DiagnosticsConfigurationHandler_t0C4B611E2C6EA17B288C43070FAF65F96DCA96E7_0_0_0 = { (void*)5571, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DiagnosticsFactory_tD2C64CDF0CC356965DB1993359515DC82D715CF2_0_0_0;
-Il2CppType DiagnosticsFactory_tD2C64CDF0CC356965DB1993359515DC82D715CF2_0_0_0 = { (void*)12666, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DiagnosticsFactory_tD2C64CDF0CC356965DB1993359515DC82D715CF2_0_0_0 = { (void*)12668, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DiagnosticsTraceWriter_t04CB52907DC52D3E41E55D6784C4782C5C2A6958_0_0_0;
 Il2CppType DiagnosticsTraceWriter_t04CB52907DC52D3E41E55D6784C4782C5C2A6958_0_0_0 = { (void*)5936, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -42983,7 +42990,7 @@ extern Il2CppType DictionaryEntry_t171080F37B311C25AA9E75888F9C9D703FA721BB_0_0_
 Il2CppType DictionaryEntry_t171080F37B311C25AA9E75888F9C9D703FA721BB_0_0_0 = { (void*)1404, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DictionaryExtensions_t6E255E0EB7DC7D127DB0A0A29D678B2DD7D165C1_0_0_0;
-Il2CppType DictionaryExtensions_t6E255E0EB7DC7D127DB0A0A29D678B2DD7D165C1_0_0_0 = { (void*)11880, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DictionaryExtensions_t6E255E0EB7DC7D127DB0A0A29D678B2DD7D165C1_0_0_0 = { (void*)11881, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DictionaryExtensions_tBEF7D6841F11EDDE1A184051217978F1A4E0B731_0_0_0;
 Il2CppType DictionaryExtensions_tBEF7D6841F11EDDE1A184051217978F1A4E0B731_0_0_0 = { (void*)11605, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43039,19 +43046,19 @@ extern Il2CppType DirectSendRpcTarget_t6E8CF0C5CF21650D81C87380223102E2E47620CF_
 Il2CppType DirectSendRpcTarget_t6E8CF0C5CF21650D81C87380223102E2E47620CF_0_0_1 = { (void*)7447, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_0;
-Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_0 = { (void*)12458, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_0 = { (void*)12460, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_33;
-Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_33 = { (void*)12458, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_33 = { (void*)12460, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_32854;
-Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_32854 = { (void*)12458, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType DirectedMetricType_t8380185F845DC7DF921E894038775B9FED5F61B3_0_0_32854 = { (void*)12460, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DirectedMetricTypeExtensions_t368DEC67A1D713C796EFBD53D90D272061943079_0_0_0;
-Il2CppType DirectedMetricTypeExtensions_t368DEC67A1D713C796EFBD53D90D272061943079_0_0_0 = { (void*)12453, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DirectedMetricTypeExtensions_t368DEC67A1D713C796EFBD53D90D272061943079_0_0_0 = { (void*)12455, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DirectionalMetricInfo_tD82862CF760F405C05583DF1C52C09AEB45D3900_0_0_0;
-Il2CppType DirectionalMetricInfo_tD82862CF760F405C05583DF1C52C09AEB45D3900_0_0_0 = { (void*)12454, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType DirectionalMetricInfo_tD82862CF760F405C05583DF1C52C09AEB45D3900_0_0_0 = { (void*)12456, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType DirectionalMetricInfo_tD82862CF760F405C05583DF1C52C09AEB45D3900_0_0_54;
-Il2CppType DirectionalMetricInfo_tD82862CF760F405C05583DF1C52C09AEB45D3900_0_0_54 = { (void*)12454, 54, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType DirectionalMetricInfo_tD82862CF760F405C05583DF1C52C09AEB45D3900_0_0_54 = { (void*)12456, 54, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Directory_t7AEE1B9404C4BF18E656C2866AC0C499FDE298DA_0_0_0;
 Il2CppType Directory_t7AEE1B9404C4BF18E656C2866AC0C499FDE298DA_0_0_0 = { (void*)1587, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43066,16 +43073,16 @@ extern Il2CppType DisableDeviceCommand_t974D69BE0CA6623C190CC3FA2EB8371165042BAD
 Il2CppType DisableDeviceCommand_t974D69BE0CA6623C190CC3FA2EB8371165042BAD_0_0_0 = { (void*)3716, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DisabledDiagnostics_tB00D3653F5D8D095EBC2BC9C5E2B4E6A4378E716_0_0_0;
-Il2CppType DisabledDiagnostics_tB00D3653F5D8D095EBC2BC9C5E2B4E6A4378E716_0_0_0 = { (void*)12667, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DisabledDiagnostics_tB00D3653F5D8D095EBC2BC9C5E2B4E6A4378E716_0_0_0 = { (void*)12669, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DisabledDiagnosticsFactory_tC83C6D31A42BFAD606C61B6ACB2D1A140786A6DD_0_0_0;
-Il2CppType DisabledDiagnosticsFactory_tC83C6D31A42BFAD606C61B6ACB2D1A140786A6DD_0_0_0 = { (void*)12668, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DisabledDiagnosticsFactory_tC83C6D31A42BFAD606C61B6ACB2D1A140786A6DD_0_0_0 = { (void*)12670, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DisabledMetrics_tDD1FEF93B7BF27F4AF3ED32521415AEE0769C338_0_0_0;
-Il2CppType DisabledMetrics_tDD1FEF93B7BF27F4AF3ED32521415AEE0769C338_0_0_0 = { (void*)12669, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DisabledMetrics_tDD1FEF93B7BF27F4AF3ED32521415AEE0769C338_0_0_0 = { (void*)12671, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DisabledMetricsFactory_t60F6C496E8CC6F5C6636793C571038D864BD48D6_0_0_0;
-Il2CppType DisabledMetricsFactory_t60F6C496E8CC6F5C6636793C571038D864BD48D6_0_0_0 = { (void*)12670, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DisabledMetricsFactory_t60F6C496E8CC6F5C6636793C571038D864BD48D6_0_0_0 = { (void*)12672, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DisallowMultipleComponent_tA8309F5F04E78AA65512EA6E8A25F5878FC98333_0_0_0;
 Il2CppType DisallowMultipleComponent_tA8309F5F04E78AA65512EA6E8A25F5878FC98333_0_0_0 = { (void*)8013, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43086,16 +43093,16 @@ extern Il2CppType DisconnectReasonMessage_t9E24670899D700D426010C5987CA051C92E07
 Il2CppType DisconnectReasonMessage_t9E24670899D700D426010C5987CA051C92E07BC4_0_0_6 = { (void*)7395, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DiscontinuousEnumException_2_t413C483B51B97D7902752D3B798527B75F1956F9_0_0_0;
-Il2CppType DiscontinuousEnumException_2_t413C483B51B97D7902752D3B798527B75F1956F9_0_0_0 = { (void*)11871, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DiscontinuousEnumException_2_t413C483B51B97D7902752D3B798527B75F1956F9_0_0_0 = { (void*)11872, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DiscreteButtonControl_t3F3349EABF0E553E7E451EF43441B8EAF105813C_0_0_0;
 Il2CppType DiscreteButtonControl_t3F3349EABF0E553E7E451EF43441B8EAF105813C_0_0_0 = { (void*)3885, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DiscreteEvaluationAttribute_tF23FCB5AB01B394BF5BD84623364A965C90F8BB9_0_0_0;
-Il2CppType DiscreteEvaluationAttribute_tF23FCB5AB01B394BF5BD84623364A965C90F8BB9_0_0_0 = { (void*)12223, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DiscreteEvaluationAttribute_tF23FCB5AB01B394BF5BD84623364A965C90F8BB9_0_0_0 = { (void*)12225, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DiscreteEvaluationAttributeUtilities_t68E395E51959C3C2041D4681D643EE383C09E5E5_0_0_0;
-Il2CppType DiscreteEvaluationAttributeUtilities_t68E395E51959C3C2041D4681D643EE383C09E5E5_0_0_0 = { (void*)12224, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DiscreteEvaluationAttributeUtilities_t68E395E51959C3C2041D4681D643EE383C09E5E5_0_0_0 = { (void*)12226, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_0_0_0;
 Il2CppType DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_0_0_0 = { (void*)7753, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -43201,7 +43208,7 @@ extern Il2CppType DoNotNormalizeAttribute_t2BE961B2DC12177FBC50B01A05A18DACD7361
 Il2CppType DoNotNormalizeAttribute_t2BE961B2DC12177FBC50B01A05A18DACD7361B11_0_0_0 = { (void*)5577, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Doc_t81302EAABBAC2A62A01D81275F4F6716FF8715E4_0_0_0;
-Il2CppType Doc_t81302EAABBAC2A62A01D81275F4F6716FF8715E4_0_0_0 = { (void*)11912, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Doc_t81302EAABBAC2A62A01D81275F4F6716FF8715E4_0_0_0 = { (void*)11913, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DocsUrl_tDB9E4010F1E7E1DEAEE04CA0F9493A93DA6C3396_0_0_0;
 Il2CppType DocsUrl_tDB9E4010F1E7E1DEAEE04CA0F9493A93DA6C3396_0_0_0 = { (void*)6565, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43248,15 +43255,15 @@ extern Il2CppType DoubleStorage_tD6DF760F78FE2A592AF0C23C692F415A4E4DA771_0_0_0;
 Il2CppType DoubleStorage_tD6DF760F78FE2A592AF0C23C692F415A4E4DA771_0_0_0 = { (void*)7225, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DoubleUlong_t1EB19509E807890F2CC8EA564B0F27C18EBF2D77_0_0_0;
-Il2CppType DoubleUlong_t1EB19509E807890F2CC8EA564B0F27C18EBF2D77_0_0_0 = { (void*)11996, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType DoubleUlong_t1EB19509E807890F2CC8EA564B0F27C18EBF2D77_0_0_0 = { (void*)11998, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB_0_0_0;
-Il2CppType DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB_0_0_0 = { (void*)12056, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB_0_0_0 = { (void*)12058, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB_0_0_131;
-Il2CppType DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB_0_0_131 = { (void*)12056, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB_0_0_131 = { (void*)12058, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974_0_0_0;
-Il2CppType DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974_0_0_0 = { (void*)12057, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974_0_0_0 = { (void*)12059, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DpadControl_t517E87BF3EB22369B71EA1941648079B468A45AB_0_0_0;
 Il2CppType DpadControl_t517E87BF3EB22369B71EA1941648079B468A45AB_0_0_0 = { (void*)3889, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43503,7 +43510,7 @@ extern Il2CppType EditorBrowsableState_t076276F7705ED8E63EE1B2C626DF65B579868A94
 Il2CppType EditorBrowsableState_t076276F7705ED8E63EE1B2C626DF65B579868A94_0_0_32854 = { (void*)4997, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EditorOnlyContext_tB44F5C7DF1D9BCD92FBA03F4C6073787CD6324DF_0_0_0;
-Il2CppType EditorOnlyContext_tB44F5C7DF1D9BCD92FBA03F4C6073787CD6324DF_0_0_0 = { (void*)11862, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EditorOnlyContext_tB44F5C7DF1D9BCD92FBA03F4C6073787CD6324DF_0_0_0 = { (void*)11863, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EditorPanelRootElement_tA9F9A675908CA5442FE63E1EACEB435354A8A6EB_0_0_0;
 Il2CppType EditorPanelRootElement_tA9F9A675908CA5442FE63E1EACEB435354A8A6EB_0_0_0 = { (void*)2402, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43532,7 +43539,7 @@ extern Il2CppType ElementUnderPointer_tB43AD64F79C6F06829D8B90318AF1A6BBE9C1904_
 Il2CppType ElementUnderPointer_tB43AD64F79C6F06829D8B90318AF1A6BBE9C1904_0_0_3 = { (void*)2144, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ElementWriter_t8A2F575C32A5E65A6A4AA13994BCB24D1CB4CC3E_0_0_0;
-Il2CppType ElementWriter_t8A2F575C32A5E65A6A4AA13994BCB24D1CB4CC3E_0_0_0 = { (void*)12091, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ElementWriter_t8A2F575C32A5E65A6A4AA13994BCB24D1CB4CC3E_0_0_0 = { (void*)12093, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EmbeddedAttribute_tC2B2B55FE541386738AE5A2B7350AB966C710989_0_0_0;
 Il2CppType EmbeddedAttribute_tC2B2B55FE541386738AE5A2B7350AB966C710989_0_0_0 = { (void*)5673, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43547,10 +43554,10 @@ extern Il2CppType EmbeddedAttribute_t02DB10C6AF87332FEE7D19025B26687C7B784141_0_
 Il2CppType EmbeddedAttribute_t02DB10C6AF87332FEE7D19025B26687C7B784141_0_0_0 = { (void*)8694, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmbeddedAttribute_tA0931477B375F024E64E91FF3BF9A956E9E6CAC6_0_0_0;
-Il2CppType EmbeddedAttribute_tA0931477B375F024E64E91FF3BF9A956E9E6CAC6_0_0_0 = { (void*)11853, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EmbeddedAttribute_tA0931477B375F024E64E91FF3BF9A956E9E6CAC6_0_0_0 = { (void*)11854, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmbeddedAttribute_tB689CA751E0E3EDC08A87C2A28D22C7BE9046FD4_0_0_0;
-Il2CppType EmbeddedAttribute_tB689CA751E0E3EDC08A87C2A28D22C7BE9046FD4_0_0_0 = { (void*)11755, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EmbeddedAttribute_tB689CA751E0E3EDC08A87C2A28D22C7BE9046FD4_0_0_0 = { (void*)11786, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmbeddedAttribute_t6FD1966C4FBB1BC9773141542C9B21308243178E_0_0_0;
 Il2CppType EmbeddedAttribute_t6FD1966C4FBB1BC9773141542C9B21308243178E_0_0_0 = { (void*)7262, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43559,7 +43566,7 @@ extern Il2CppType EmbeddedAttribute_tB29D4C2F1E46362BFF41863C65C134DA0AA26479_0_
 Il2CppType EmbeddedAttribute_tB29D4C2F1E46362BFF41863C65C134DA0AA26479_0_0_0 = { (void*)10101, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmbeddedAttribute_t2162DE2BA28C5C71F9EE2BAE3466A44381F0A0BB_0_0_0;
-Il2CppType EmbeddedAttribute_t2162DE2BA28C5C71F9EE2BAE3466A44381F0A0BB_0_0_0 = { (void*)12637, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EmbeddedAttribute_t2162DE2BA28C5C71F9EE2BAE3466A44381F0A0BB_0_0_0 = { (void*)12639, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmbeddedAttribute_t81D674C75C4DF05D4D38B9F9A048A79DBBA83C33_0_0_0;
 Il2CppType EmbeddedAttribute_t81D674C75C4DF05D4D38B9F9A048A79DBBA83C33_0_0_0 = { (void*)6170, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43571,7 +43578,7 @@ extern Il2CppType EmbeddedAttribute_tB8B03F1BFFE9F2813249834CD71231A30EE443E3_0_
 Il2CppType EmbeddedAttribute_tB8B03F1BFFE9F2813249834CD71231A30EE443E3_0_0_0 = { (void*)7693, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmbeddedAttribute_t8F3DB42A8EBDE32BC5B3F7D3277651B0B4B6647C_0_0_0;
-Il2CppType EmbeddedAttribute_t8F3DB42A8EBDE32BC5B3F7D3277651B0B4B6647C_0_0_0 = { (void*)12003, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EmbeddedAttribute_t8F3DB42A8EBDE32BC5B3F7D3277651B0B4B6647C_0_0_0 = { (void*)12005, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmbeddedAttribute_tA73E2D8186539EC8ED586C6462C35A399580E62C_0_0_0;
 Il2CppType EmbeddedAttribute_tA73E2D8186539EC8ED586C6462C35A399580E62C_0_0_0 = { (void*)9779, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43591,7 +43598,7 @@ extern Il2CppType EmptyChannelException_t5C7763C83A7D378E7E040DE6673AB30EC8C5DFB
 Il2CppType EmptyChannelException_t5C7763C83A7D378E7E040DE6673AB30EC8C5DFB8_0_0_0 = { (void*)11670, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmptyEnumException_2_t83D88865D090F814C27328F4453562EEE9213B52_0_0_0;
-Il2CppType EmptyEnumException_2_t83D88865D090F814C27328F4453562EEE9213B52_0_0_0 = { (void*)11869, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EmptyEnumException_2_t83D88865D090F814C27328F4453562EEE9213B52_0_0_0 = { (void*)11870, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EmptyEnumerable_1_tD914C13FAB0F29B1658752AF55448B78EB5EF4BD_0_0_0;
 Il2CppType EmptyEnumerable_1_tD914C13FAB0F29B1658752AF55448B78EB5EF4BD_0_0_0 = { (void*)9071, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43698,12 +43705,12 @@ extern Il2CppType EndPointManager_tE7CB97F7F949C59C809FB8F6448B59C25F5808A9_0_0_
 Il2CppType EndPointManager_tE7CB97F7F949C59C809FB8F6448B59C25F5808A9_0_0_0 = { (void*)10477, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EndUserConsent_t4111002DFEC56F1F8A2447A2F3C28978BD51D636_0_0_0;
-Il2CppType EndUserConsent_t4111002DFEC56F1F8A2447A2F3C28978BD51D636_0_0_0 = { (void*)12718, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EndUserConsent_t4111002DFEC56F1F8A2447A2F3C28978BD51D636_0_0_0 = { (void*)12720, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EngineInstallationId_tD34B294F39E285757308AF1A03474ACFD513A9CA_0_0_0;
-Il2CppType EngineInstallationId_tD34B294F39E285757308AF1A03474ACFD513A9CA_0_0_0 = { (void*)12650, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EngineInstallationId_tD34B294F39E285757308AF1A03474ACFD513A9CA_0_0_0 = { (void*)12652, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType EngineInstallationId_tD34B294F39E285757308AF1A03474ACFD513A9CA_0_0_1;
-Il2CppType EngineInstallationId_tD34B294F39E285757308AF1A03474ACFD513A9CA_0_0_1 = { (void*)12650, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EngineInstallationId_tD34B294F39E285757308AF1A03474ACFD513A9CA_0_0_1 = { (void*)12652, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EngineStateHelper_t6331D8B5FA4CB28EF009BB79CA05A524B8BB092E_0_0_0;
 Il2CppType EngineStateHelper_t6331D8B5FA4CB28EF009BB79CA05A524B8BB092E_0_0_0 = { (void*)6957, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43808,7 +43815,7 @@ extern Il2CppType EnumBuilder_t9308CCBE06BD8F9F6E6621B90FF1313AD1830DF2_0_0_0;
 Il2CppType EnumBuilder_t9308CCBE06BD8F9F6E6621B90FF1313AD1830DF2_0_0_0 = { (void*)1284, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnumContinuity_tB9EE53789E50EF2A57FD81AB86F9FDC023FD4D49_0_0_0;
-Il2CppType EnumContinuity_tB9EE53789E50EF2A57FD81AB86F9FDC023FD4D49_0_0_0 = { (void*)11867, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EnumContinuity_tB9EE53789E50EF2A57FD81AB86F9FDC023FD4D49_0_0_0 = { (void*)11868, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnumConverter_t2E799BC1F322DBF25DEFEC2C57C006223320182D_0_0_0;
 Il2CppType EnumConverter_t2E799BC1F322DBF25DEFEC2C57C006223320182D_0_0_0 = { (void*)5099, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43832,19 +43839,19 @@ extern Il2CppType EnumMap_tB4A35B61F48010A5BBDBAB1CA145F3345576E30C_0_0_0;
 Il2CppType EnumMap_tB4A35B61F48010A5BBDBAB1CA145F3345576E30C_0_0_0 = { (void*)4316, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnumMap_2_tAEEDD963B66F28AECE477ECC0B55DF3AA6653916_0_0_0;
-Il2CppType EnumMap_2_tAEEDD963B66F28AECE477ECC0B55DF3AA6653916_0_0_0 = { (void*)11866, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EnumMap_2_tAEEDD963B66F28AECE477ECC0B55DF3AA6653916_0_0_0 = { (void*)11867, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnumMemberAttribute_t65B5E85E642C96791DD6AE5EAD0276350954126F_0_0_0;
-Il2CppType EnumMemberAttribute_t65B5E85E642C96791DD6AE5EAD0276350954126F_0_0_0 = { (void*)12660, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EnumMemberAttribute_t65B5E85E642C96791DD6AE5EAD0276350954126F_0_0_0 = { (void*)12662, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnumUtil_tCA68FCD7C3D5E8D4321DF9877AD2EF42B525CFB9_0_0_0;
-Il2CppType EnumUtil_tCA68FCD7C3D5E8D4321DF9877AD2EF42B525CFB9_0_0_0 = { (void*)11882, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EnumUtil_tCA68FCD7C3D5E8D4321DF9877AD2EF42B525CFB9_0_0_0 = { (void*)11883, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnumUtils_t82B7A52C1A6C3C71912D9194157A653B9E227BE2_0_0_0;
 Il2CppType EnumUtils_t82B7A52C1A6C3C71912D9194157A653B9E227BE2_0_0_0 = { (void*)5867, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnumWithoutFlagsAttributeException_1_t09CF532428D434E1B5F0F55DECE637EE893F7477_0_0_0;
-Il2CppType EnumWithoutFlagsAttributeException_1_t09CF532428D434E1B5F0F55DECE637EE893F7477_0_0_0 = { (void*)11885, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EnumWithoutFlagsAttributeException_1_t09CF532428D434E1B5F0F55DECE637EE893F7477_0_0_0 = { (void*)11886, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Enumerable_t372195206D92B3F390693F9449282C31FD564C09_0_0_0;
 Il2CppType Enumerable_t372195206D92B3F390693F9449282C31FD564C09_0_0_0 = { (void*)9070, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -43883,12 +43890,12 @@ extern Il2CppType EnvironmentIdComponent_t1123D74DA56FF56017A1E9F52B11F6FBE47CF9
 Il2CppType EnvironmentIdComponent_t1123D74DA56FF56017A1E9F52B11F6FBE47CF9C8_0_0_33 = { (void*)10569, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00_0_0_0;
-Il2CppType Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00_0_0_0 = { (void*)12732, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00_0_0_0 = { (void*)12734, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00_0_0_1;
-Il2CppType Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00_0_0_1 = { (void*)12732, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Environments_tC4B2F50A927F4B9798E0EA1415765D81DC7C0A00_0_0_1 = { (void*)12734, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnvironmentsOptionsExtensions_tCEC4FD30C0A75417E9A960E08C0719E574A1EBCE_0_0_0;
-Il2CppType EnvironmentsOptionsExtensions_tCEC4FD30C0A75417E9A960E08C0719E574A1EBCE_0_0_0 = { (void*)12711, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EnvironmentsOptionsExtensions_tCEC4FD30C0A75417E9A960E08C0719E574A1EBCE_0_0_0 = { (void*)12713, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EnvoyInfo_tE0728A19C99A4CE9A16E4C9BA0AF1680B212596D_0_0_0;
 Il2CppType EnvoyInfo_tE0728A19C99A4CE9A16E4C9BA0AF1680B212596D_0_0_0 = { (void*)803, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -44049,12 +44056,12 @@ extern Il2CppType EventCategoryFlags_t877590D51CC558FE01AF69A8EC5B2303F38DD012_0
 Il2CppType EventCategoryFlags_t877590D51CC558FE01AF69A8EC5B2303F38DD012_0_0_32854 = { (void*)3042, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3_0_0_0;
-Il2CppType EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3_0_0_0 = { (void*)11973, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3_0_0_0 = { (void*)11975, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3_0_0_6;
-Il2CppType EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3_0_0_6 = { (void*)11973, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3_0_0_6 = { (void*)11975, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventCounterFactory_tB381B04E06434F06171FC4594BFF08F8332A0CAD_0_0_0;
-Il2CppType EventCounterFactory_tB381B04E06434F06171FC4594BFF08F8332A0CAD_0_0_0 = { (void*)12615, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EventCounterFactory_tB381B04E06434F06171FC4594BFF08F8332A0CAD_0_0_0 = { (void*)12617, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventDebuggerLogCall_tBA636DD7C29D47AF48C3350E7ABF7A6AB4DE353A_0_0_0;
 Il2CppType EventDebuggerLogCall_tBA636DD7C29D47AF48C3350E7ABF7A6AB4DE353A_0_0_0 = { (void*)3307, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -44155,10 +44162,10 @@ extern Il2CppType EventLevel_t499F0D303B280260CB7E2A62E8BB88D1569B680E_0_0_32854
 Il2CppType EventLevel_t499F0D303B280260CB7E2A62E8BB88D1569B680E_0_0_32854 = { (void*)1389, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventMetricFactory_t22E542A2FAB9637CE23746868A7FA6F09653CB18_0_0_0;
-Il2CppType EventMetricFactory_t22E542A2FAB9637CE23746868A7FA6F09653CB18_0_0_0 = { (void*)11769, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EventMetricFactory_t22E542A2FAB9637CE23746868A7FA6F09653CB18_0_0_0 = { (void*)11800, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_0_0_0;
-Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_0_0_0 = { (void*)11766, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EventMetric_1_t0836BF0DBB71EF4D646CB8A9FA2B27B51ED16CAD_0_0_0 = { (void*)11797, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventModifiers_t48244B043FBB42CDD555C6AC43279EC7158777AC_0_0_0;
 Il2CppType EventModifiers_t48244B043FBB42CDD555C6AC43279EC7158777AC_0_0_0 = { (void*)11014, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -44176,14 +44183,14 @@ extern Il2CppType EventModifiers_t48244B043FBB42CDD555C6AC43279EC7158777AC_0_0_3
 Il2CppType EventModifiers_t48244B043FBB42CDD555C6AC43279EC7158777AC_0_0_32854 = { (void*)11014, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_0;
-Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_0 = { (void*)11952, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_0 = { (void*)11954, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_1;
-Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_1 = { (void*)11952, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_1 = { (void*)11954, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_3;
-Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_3 = { (void*)11952, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_0_0_3 = { (void*)11954, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_0_0_0;
-Il2CppType EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_0_0_0 = { (void*)11972, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_0_0_0 = { (void*)11974, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventResetMode_tA7BCBCCCD696C339B3E326FB30461D3995248EF3_0_0_0;
 Il2CppType EventResetMode_tA7BCBCCCD696C339B3E326FB30461D3995248EF3_0_0_0 = { (void*)458, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -44191,19 +44198,19 @@ extern Il2CppType EventResetMode_tA7BCBCCCD696C339B3E326FB30461D3995248EF3_0_0_3
 Il2CppType EventResetMode_tA7BCBCCCD696C339B3E326FB30461D3995248EF3_0_0_32854 = { (void*)458, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_0_0_0;
-Il2CppType EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_0_0_0 = { (void*)11986, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_0_0_0 = { (void*)11988, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_0_0_17;
-Il2CppType EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_0_0_17 = { (void*)11986, 17, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_0_0_17 = { (void*)11988, 17, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventSource_tA86759A1E6F272632C299AAC181C0A67E5C52F25_0_0_0;
 Il2CppType EventSource_tA86759A1E6F272632C299AAC181C0A67E5C52F25_0_0_0 = { (void*)1393, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_0;
-Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_0 = { (void*)11953, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_0 = { (void*)11955, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_1;
-Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_1 = { (void*)11953, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_1 = { (void*)11955, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_32854;
-Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_32854 = { (void*)11953, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType EventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_0_0_32854 = { (void*)11955, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventSourceAttribute_t26715FCD425D9AA129790DCE4B1F310FD879958F_0_0_0;
 Il2CppType EventSourceAttribute_t26715FCD425D9AA129790DCE4B1F310FD879958F_0_0_0 = { (void*)1394, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -44370,31 +44377,31 @@ extern Il2CppType ExpandoObjectConverter_t1A2C166C5110D4F314A7FDC6A1B6DE04BCA297
 Il2CppType ExpandoObjectConverter_t1A2C166C5110D4F314A7FDC6A1B6DE04BCA297F7_0_0_0 = { (void*)6110, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExpansionCheckStatus_t2747B35B37AB0755245206D347E388071FE65A88_0_0_0;
-Il2CppType ExpansionCheckStatus_t2747B35B37AB0755245206D347E388071FE65A88_0_0_0 = { (void*)12391, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ExpansionCheckStatus_t2747B35B37AB0755245206D347E388071FE65A88_0_0_0 = { (void*)12393, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ExpansionCheckStatus_t2747B35B37AB0755245206D347E388071FE65A88_0_0_32854;
-Il2CppType ExpansionCheckStatus_t2747B35B37AB0755245206D347E388071FE65A88_0_0_32854 = { (void*)12391, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ExpansionCheckStatus_t2747B35B37AB0755245206D347E388071FE65A88_0_0_32854 = { (void*)12393, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B_0_0_0;
-Il2CppType ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B_0_0_0 = { (void*)11932, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B_0_0_0 = { (void*)11933, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B_0_0_1;
-Il2CppType ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B_0_0_1 = { (void*)11932, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B_0_0_1 = { (void*)11933, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExpansionItemDataSO_t572C47176D887C65E2A53E0FF130610A54946B05_0_0_0;
-Il2CppType ExpansionItemDataSO_t572C47176D887C65E2A53E0FF130610A54946B05_0_0_0 = { (void*)11928, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExpansionItemDataSO_t572C47176D887C65E2A53E0FF130610A54946B05_0_0_0 = { (void*)11929, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExpansionOverlapRequest_t29D7563E48F17625AF98B3A0C6A3CFA7DB605B67_0_0_0;
-Il2CppType ExpansionOverlapRequest_t29D7563E48F17625AF98B3A0C6A3CFA7DB605B67_0_0_0 = { (void*)11934, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ExpansionOverlapRequest_t29D7563E48F17625AF98B3A0C6A3CFA7DB605B67_0_0_0 = { (void*)11935, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ExpansionPlacementStatus_tD7975FE5A796D7DE02BB0B40ACC2877B0FDFD5F0_0_0_0;
-Il2CppType ExpansionPlacementStatus_tD7975FE5A796D7DE02BB0B40ACC2877B0FDFD5F0_0_0_0 = { (void*)11937, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ExpansionPlacementStatus_tD7975FE5A796D7DE02BB0B40ACC2877B0FDFD5F0_0_0_0 = { (void*)11939, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ExpansionPlacementStatus_tD7975FE5A796D7DE02BB0B40ACC2877B0FDFD5F0_0_0_32854;
-Il2CppType ExpansionPlacementStatus_tD7975FE5A796D7DE02BB0B40ACC2877B0FDFD5F0_0_0_32854 = { (void*)11937, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ExpansionPlacementStatus_tD7975FE5A796D7DE02BB0B40ACC2877B0FDFD5F0_0_0_32854 = { (void*)11939, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264_0_0_0;
 Il2CppType ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264_0_0_0 = { (void*)11676, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExponentialMovingAverage_t3F63778370706B2D14C0965B9BCDE36578BDE444_0_0_0;
-Il2CppType ExponentialMovingAverage_t3F63778370706B2D14C0965B9BCDE36578BDE444_0_0_0 = { (void*)11872, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExponentialMovingAverage_t3F63778370706B2D14C0965B9BCDE36578BDE444_0_0_0 = { (void*)11873, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExprException_t103DC39019F327567E3E35A7713671DFCF521A40_0_0_0;
 Il2CppType ExprException_t103DC39019F327567E3E35A7713671DFCF521A40_0_0_0 = { (void*)7126, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -44559,14 +44566,14 @@ extern Il2CppType ExternalIdentity_tEAF967C4E9B85553862FF7C36E122EEE0F857F25_0_0
 Il2CppType ExternalIdentity_tEAF967C4E9B85553862FF7C36E122EEE0F857F25_0_0_0 = { (void*)10609, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExternalUserId_t9C3CCC17970C998BDD5330AE110097669EBA0018_0_0_0;
-Il2CppType ExternalUserId_t9C3CCC17970C998BDD5330AE110097669EBA0018_0_0_0 = { (void*)12594, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExternalUserId_t9C3CCC17970C998BDD5330AE110097669EBA0018_0_0_0 = { (void*)12596, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ExternalUserId_t9C3CCC17970C998BDD5330AE110097669EBA0018_0_0_1;
-Il2CppType ExternalUserId_t9C3CCC17970C998BDD5330AE110097669EBA0018_0_0_1 = { (void*)12594, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExternalUserId_t9C3CCC17970C998BDD5330AE110097669EBA0018_0_0_1 = { (void*)12596, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExternalUserIdProperty_t8B820D8AF448EA2F129B1FFD7D4FD1FD840606E9_0_0_0;
-Il2CppType ExternalUserIdProperty_t8B820D8AF448EA2F129B1FFD7D4FD1FD840606E9_0_0_0 = { (void*)12512, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExternalUserIdProperty_t8B820D8AF448EA2F129B1FFD7D4FD1FD840606E9_0_0_0 = { (void*)12514, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ExternalUserIdProperty_t8B820D8AF448EA2F129B1FFD7D4FD1FD840606E9_0_0_19;
-Il2CppType ExternalUserIdProperty_t8B820D8AF448EA2F129B1FFD7D4FD1FD840606E9_0_0_19 = { (void*)12512, 19, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExternalUserIdProperty_t8B820D8AF448EA2F129B1FFD7D4FD1FD840606E9_0_0_19 = { (void*)12514, 19, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExtraRenderData_tC723833F3E6CF4ABB61951D5AECC135B113A56DD_0_0_0;
 Il2CppType ExtraRenderData_tC723833F3E6CF4ABB61951D5AECC135B113A56DD_0_0_0 = { (void*)3161, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -44653,14 +44660,14 @@ extern Il2CppType FastAction_3_tE02B32F874D07793105327CA60B2D3F9EFA8C7C6_0_0_0;
 Il2CppType FastAction_3_tE02B32F874D07793105327CA60B2D3F9EFA8C7C6_0_0_0 = { (void*)9808, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferReader_t6A21E108478D9135887B4FA4CCEE013493B22141_0_0_0;
-Il2CppType FastBufferReader_t6A21E108478D9135887B4FA4CCEE013493B22141_0_0_0 = { (void*)11804, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FastBufferReader_t6A21E108478D9135887B4FA4CCEE013493B22141_0_0_0 = { (void*)11835, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FastBufferReader_t6A21E108478D9135887B4FA4CCEE013493B22141_0_0_1;
-Il2CppType FastBufferReader_t6A21E108478D9135887B4FA4CCEE013493B22141_0_0_1 = { (void*)11804, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FastBufferReader_t6A21E108478D9135887B4FA4CCEE013493B22141_0_0_1 = { (void*)11835, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FastBufferWriter_tF193B61974B2583495CB76604E0FF864145385D2_0_0_0;
-Il2CppType FastBufferWriter_tF193B61974B2583495CB76604E0FF864145385D2_0_0_0 = { (void*)11806, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FastBufferWriter_tF193B61974B2583495CB76604E0FF864145385D2_0_0_0 = { (void*)11837, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FastBufferWriter_tF193B61974B2583495CB76604E0FF864145385D2_0_0_1;
-Il2CppType FastBufferWriter_tF193B61974B2583495CB76604E0FF864145385D2_0_0_1 = { (void*)11806, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FastBufferWriter_tF193B61974B2583495CB76604E0FF864145385D2_0_0_1 = { (void*)11837, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FastKeyboard_t2AD2BAAE315832F97141A23E6A032BCD372824A6_0_0_0;
 Il2CppType FastKeyboard_t2AD2BAAE315832F97141A23E6A032BCD372824A6_0_0_0 = { (void*)3498, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45018,9 +45025,9 @@ extern Il2CppType FixedHeightVirtualizationController_1_tC2975378E2A3420B1A0605A
 Il2CppType FixedHeightVirtualizationController_1_tC2975378E2A3420B1A0605A18B5EFF5170F85871_0_0_0 = { (void*)1799, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FixedJoint_tA10A077292A86BA2A2AB3542E3441610055F806E_0_0_0;
-Il2CppType FixedJoint_tA10A077292A86BA2A2AB3542E3441610055F806E_0_0_0 = { (void*)12163, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FixedJoint_tA10A077292A86BA2A2AB3542E3441610055F806E_0_0_0 = { (void*)12165, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType FixedJoint_tA10A077292A86BA2A2AB3542E3441610055F806E_0_0_1;
-Il2CppType FixedJoint_tA10A077292A86BA2A2AB3542E3441610055F806E_0_0_1 = { (void*)12163, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FixedJoint_tA10A077292A86BA2A2AB3542E3441610055F806E_0_0_1 = { (void*)12165, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FixedJoint2D_tD9CDB803EDAECDDC897CBDF962E76F90DF5689DC_0_0_0;
 Il2CppType FixedJoint2D_tD9CDB803EDAECDDC897CBDF962E76F90DF5689DC_0_0_0 = { (void*)11242, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45224,15 +45231,15 @@ extern Il2CppType FontData_tB8E562846C6CB59C43260F69AE346B9BF3157224_0_0_1;
 Il2CppType FontData_tB8E562846C6CB59C43260F69AE346B9BF3157224_0_0_1 = { (void*)9920, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FontEngine_t4B8F87CAA77860B55B0C7FDF85FBBE178E2D5B7A_0_0_0;
-Il2CppType FontEngine_t4B8F87CAA77860B55B0C7FDF85FBBE178E2D5B7A_0_0_0 = { (void*)12188, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FontEngine_t4B8F87CAA77860B55B0C7FDF85FBBE178E2D5B7A_0_0_0 = { (void*)12190, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FontEngineError_t10530F16DD874A1E0682E44AACD4A3BD05AA05CE_0_0_0;
-Il2CppType FontEngineError_t10530F16DD874A1E0682E44AACD4A3BD05AA05CE_0_0_0 = { (void*)12184, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontEngineError_t10530F16DD874A1E0682E44AACD4A3BD05AA05CE_0_0_0 = { (void*)12186, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FontEngineError_t10530F16DD874A1E0682E44AACD4A3BD05AA05CE_0_0_32854;
-Il2CppType FontEngineError_t10530F16DD874A1E0682E44AACD4A3BD05AA05CE_0_0_32854 = { (void*)12184, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontEngineError_t10530F16DD874A1E0682E44AACD4A3BD05AA05CE_0_0_32854 = { (void*)12186, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FontEngineUtilities_t08D8707F6F929B42407961E303FD339A793E5BBB_0_0_0;
-Il2CppType FontEngineUtilities_t08D8707F6F929B42407961E303FD339A793E5BBB_0_0_0 = { (void*)12189, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontEngineUtilities_t08D8707F6F929B42407961E303FD339A793E5BBB_0_0_0 = { (void*)12191, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FontFeatureLookupFlags_t5217FAF5D60FD608FAD31DC7C93BF6427F016886_0_0_0;
 Il2CppType FontFeatureLookupFlags_t5217FAF5D60FD608FAD31DC7C93BF6427F016886_0_0_0 = { (void*)8567, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -45242,11 +45249,11 @@ extern Il2CppType FontFeatureLookupFlags_t5217FAF5D60FD608FAD31DC7C93BF6427F0168
 Il2CppType FontFeatureLookupFlags_t5217FAF5D60FD608FAD31DC7C93BF6427F016886_0_0_32854 = { (void*)8567, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_0;
-Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_0 = { (void*)12192, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_0 = { (void*)12194, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_1;
-Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_1 = { (void*)12192, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_1 = { (void*)12194, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_32854;
-Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_32854 = { (void*)12192, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType FontFeatureLookupFlags_t2000121BA341A3CAE5E0D4FAC6AA4378FE14AE1B_0_0_32854 = { (void*)12194, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FontFeatureTable_t992E0493CD7E9D7834DF204E0198237F0D25B3B7_0_0_0;
 Il2CppType FontFeatureTable_t992E0493CD7E9D7834DF204E0198237F0D25B3B7_0_0_0 = { (void*)9811, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45325,7 +45332,7 @@ extern Il2CppType FormatException_tCD210E92627903FFEDAAA706C08FB6222B4D012B_0_0_
 Il2CppType FormatException_tCD210E92627903FFEDAAA706C08FB6222B4D012B_0_0_0 = { (void*)175, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FormatProvider_t4FDB209C68BA0CE6E8AEF85A95F20CBA5F5688F4_0_0_0;
-Il2CppType FormatProvider_t4FDB209C68BA0CE6E8AEF85A95F20CBA5F5688F4_0_0_0 = { (void*)12000, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FormatProvider_t4FDB209C68BA0CE6E8AEF85A95F20CBA5F5688F4_0_0_0 = { (void*)12002, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FormattableString_t4D7D221057108596F60CCCC83532037E2399BE0D_0_0_0;
 Il2CppType FormattableString_t4D7D221057108596F60CCCC83532037E2399BE0D_0_0_0 = { (void*)176, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45419,13 +45426,13 @@ extern Il2CppType FrameData_t02E705D0271F73A24ADF9BA4B6F8760B6696F314_0_0_0;
 Il2CppType FrameData_t02E705D0271F73A24ADF9BA4B6F8760B6696F314_0_0_0 = { (void*)8358, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FrameInfo_t143CD9AEDBA9EE19B1D8979BA3A7CF8F524B2F9D_0_0_0;
-Il2CppType FrameInfo_t143CD9AEDBA9EE19B1D8979BA3A7CF8F524B2F9D_0_0_0 = { (void*)12622, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FrameInfo_t143CD9AEDBA9EE19B1D8979BA3A7CF8F524B2F9D_0_0_0 = { (void*)12624, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FreeBSDNetworkInterfaceAPI_tEB6B242A8E25713C0D8FBB6DF6CBCCD69DA23B8B_0_0_0;
 Il2CppType FreeBSDNetworkInterfaceAPI_tEB6B242A8E25713C0D8FBB6DF6CBCCD69DA23B8B_0_0_0 = { (void*)5439, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FreeFunctionAttribute_t1200571BEDF64167E58F976FB7374AEA5D9BCBB6_0_0_0;
-Il2CppType FreeFunctionAttribute_t1200571BEDF64167E58F976FB7374AEA5D9BCBB6_0_0_0 = { (void*)12421, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FreeFunctionAttribute_t1200571BEDF64167E58F976FB7374AEA5D9BCBB6_0_0_0 = { (void*)12423, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FriendAccessAllowedAttribute_tF422B8895F3F6911E5A760DC049776127E7ED886_0_0_0;
 Il2CppType FriendAccessAllowedAttribute_tF422B8895F3F6911E5A760DC049776127E7ED886_0_0_0 = { (void*)1159, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45573,9 +45580,9 @@ extern Il2CppType GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_0_0_0;
 Il2CppType GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_0_0_0 = { (void*)358, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GCHandlePool_tD3D33D37D8C147B41AAB365A95FF06822785A768_0_0_0;
-Il2CppType GCHandlePool_tD3D33D37D8C147B41AAB365A95FF06822785A768_0_0_0 = { (void*)12209, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GCHandlePool_tD3D33D37D8C147B41AAB365A95FF06822785A768_0_0_0 = { (void*)12211, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType GCHandlePool_tD3D33D37D8C147B41AAB365A95FF06822785A768_0_0_17;
-Il2CppType GCHandlePool_tD3D33D37D8C147B41AAB365A95FF06822785A768_0_0_17 = { (void*)12209, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GCHandlePool_tD3D33D37D8C147B41AAB365A95FF06822785A768_0_0_17 = { (void*)12211, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GCHandlePool_t88A5284E139FDB4127234399D14AA91F62CAF0A0_0_0_0;
 Il2CppType GCHandlePool_t88A5284E139FDB4127234399D14AA91F62CAF0A0_0_0_0 = { (void*)3085, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45715,7 +45722,7 @@ extern Il2CppType GZipStream_t392ABAB2590E1C9CF625043CE14FD2BF7CA5FAE0_0_0_0;
 Il2CppType GZipStream_t392ABAB2590E1C9CF625043CE14FD2BF7CA5FAE0_0_0_0 = { (void*)5195, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_0_0_0;
-Il2CppType GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_0_0_0 = { (void*)12262, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_0_0_0 = { (void*)12264, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_0_0_0;
 Il2CppType GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_0_0_0 = { (void*)8053, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45747,27 +45754,27 @@ extern Il2CppType GamepadState_t67129410D0628817FD6E93A77307E84CA41BA5B1_0_0_0;
 Il2CppType GamepadState_t67129410D0628817FD6E93A77307E84CA41BA5B1_0_0_0 = { (void*)3744, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Gauge_tA7DBD38EFD0F7D792D98A04FF2FEBEFAD2B755A9_0_0_0;
-Il2CppType Gauge_tA7DBD38EFD0F7D792D98A04FF2FEBEFAD2B755A9_0_0_0 = { (void*)11770, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Gauge_tA7DBD38EFD0F7D792D98A04FF2FEBEFAD2B755A9_0_0_0 = { (void*)11801, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Gauge_tA7DBD38EFD0F7D792D98A04FF2FEBEFAD2B755A9_0_0_33;
-Il2CppType Gauge_tA7DBD38EFD0F7D792D98A04FF2FEBEFAD2B755A9_0_0_33 = { (void*)11770, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Gauge_tA7DBD38EFD0F7D792D98A04FF2FEBEFAD2B755A9_0_0_33 = { (void*)11801, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GaugeFactory_tC836C71F346B7105844C0342F452A0D506515CE4_0_0_0;
-Il2CppType GaugeFactory_tC836C71F346B7105844C0342F452A0D506515CE4_0_0_0 = { (void*)11771, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GaugeFactory_tC836C71F346B7105844C0342F452A0D506515CE4_0_0_0 = { (void*)11802, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4_0_0_0;
-Il2CppType GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4_0_0_0 = { (void*)12259, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4_0_0_0 = { (void*)12261, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GcAchievementDescriptionData_t9C5BBAB764F0088FE40698EB33FE79D5173B2086_0_0_0;
-Il2CppType GcAchievementDescriptionData_t9C5BBAB764F0088FE40698EB33FE79D5173B2086_0_0_0 = { (void*)12258, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GcAchievementDescriptionData_t9C5BBAB764F0088FE40698EB33FE79D5173B2086_0_0_0 = { (void*)12260, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D_0_0_0;
-Il2CppType GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D_0_0_0 = { (void*)12263, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D_0_0_0 = { (void*)12265, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F_0_0_0;
-Il2CppType GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F_0_0_0 = { (void*)12260, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F_0_0_0 = { (void*)12262, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535_0_0_0;
-Il2CppType GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535_0_0_0 = { (void*)12257, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535_0_0_0 = { (void*)12259, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GearVRTrackedController_t3731B41FC1546864B2524CDBD3F0C1AAFC60274A_0_0_0;
 Il2CppType GearVRTrackedController_t3731B41FC1546864B2524CDBD3F0C1AAFC60274A_0_0_0 = { (void*)3364, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45926,7 +45933,7 @@ extern Il2CppType GfxUpdateBufferRange_t2991435FD0E056C19D7E3D4E524C13493F244B4C
 Il2CppType GfxUpdateBufferRange_t2991435FD0E056C19D7E3D4E524C13493F244B4C_0_0_0 = { (void*)3080, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GhostOpponentProvider_t3BFFD81FA2DB1297BAF856E140DE288AF8250C56_0_0_0;
-Il2CppType GhostOpponentProvider_t3BFFD81FA2DB1297BAF856E140DE288AF8250C56_0_0_0 = { (void*)11836, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GhostOpponentProvider_t3BFFD81FA2DB1297BAF856E140DE288AF8250C56_0_0_0 = { (void*)11757, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Gizmos_t3E21117D6D9BE8EA75AF2B527176F9865E592171_0_0_0;
 Il2CppType Gizmos_t3E21117D6D9BE8EA75AF2B527176F9865E592171_0_0_0 = { (void*)7890, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -45940,9 +45947,9 @@ extern Il2CppType GlobalizationMode_t8C0DD244B8C6347DE7AB7AE83B10911D2EB7582A_0_
 Il2CppType GlobalizationMode_t8C0DD244B8C6347DE7AB7AE83B10911D2EB7582A_0_0_0 = { (void*)1340, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7_0_0_0;
-Il2CppType GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7_0_0_0 = { (void*)12194, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7_0_0_0 = { (void*)12196, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7_0_0_1;
-Il2CppType GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7_0_0_1 = { (void*)12194, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7_0_0_1 = { (void*)12196, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929_0_0_0;
 Il2CppType GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929_0_0_0 = { (void*)8506, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -45950,67 +45957,67 @@ extern Il2CppType GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929_0_0
 Il2CppType GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929_0_0_1 = { (void*)8506, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphAnchorPoint_t581FDCAD5A1D0F3B129968FAEF20C113AAB0BC08_0_0_0;
-Il2CppType GlyphAnchorPoint_t581FDCAD5A1D0F3B129968FAEF20C113AAB0BC08_0_0_0 = { (void*)12196, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphAnchorPoint_t581FDCAD5A1D0F3B129968FAEF20C113AAB0BC08_0_0_0 = { (void*)12198, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphAnchorPoint_t581FDCAD5A1D0F3B129968FAEF20C113AAB0BC08_0_0_1;
-Il2CppType GlyphAnchorPoint_t581FDCAD5A1D0F3B129968FAEF20C113AAB0BC08_0_0_1 = { (void*)12196, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphAnchorPoint_t581FDCAD5A1D0F3B129968FAEF20C113AAB0BC08_0_0_1 = { (void*)12198, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_0;
-Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_0 = { (void*)12178, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_0 = { (void*)12180, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_1;
-Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_1 = { (void*)12178, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_1 = { (void*)12180, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_6;
-Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_6 = { (void*)12178, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_6 = { (void*)12180, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_32854;
-Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_32854 = { (void*)12178, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphClassDefinitionType_t9C21A3848A07B17C2690F285B5FA60A2E246FBA2_0_0_32854 = { (void*)12180, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphLoadFlags_t0007C50C115E02DDE1F7490DA7BC17DE67CE780C_0_0_0;
-Il2CppType GlyphLoadFlags_t0007C50C115E02DDE1F7490DA7BC17DE67CE780C_0_0_0 = { (void*)12182, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphLoadFlags_t0007C50C115E02DDE1F7490DA7BC17DE67CE780C_0_0_0 = { (void*)12184, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphLoadFlags_t0007C50C115E02DDE1F7490DA7BC17DE67CE780C_0_0_32854;
-Il2CppType GlyphLoadFlags_t0007C50C115E02DDE1F7490DA7BC17DE67CE780C_0_0_32854 = { (void*)12182, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphLoadFlags_t0007C50C115E02DDE1F7490DA7BC17DE67CE780C_0_0_32854 = { (void*)12184, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_0;
-Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_0 = { (void*)12180, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_0 = { (void*)12182, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_1;
-Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_1 = { (void*)12180, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_1 = { (void*)12182, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_6;
-Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_6 = { (void*)12180, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A_0_0_6 = { (void*)12182, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphPackingMode_t0DD4406D5D2B01F8045DD6B99C78E7FFDCCE225E_0_0_0;
-Il2CppType GlyphPackingMode_t0DD4406D5D2B01F8045DD6B99C78E7FFDCCE225E_0_0_0 = { (void*)12186, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphPackingMode_t0DD4406D5D2B01F8045DD6B99C78E7FFDCCE225E_0_0_0 = { (void*)12188, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphPackingMode_t0DD4406D5D2B01F8045DD6B99C78E7FFDCCE225E_0_0_32854;
-Il2CppType GlyphPackingMode_t0DD4406D5D2B01F8045DD6B99C78E7FFDCCE225E_0_0_32854 = { (void*)12186, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphPackingMode_t0DD4406D5D2B01F8045DD6B99C78E7FFDCCE225E_0_0_32854 = { (void*)12188, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphPairAdjustmentRecord_t6E4295094D349DBF22BC59116FBC8F22EA55420E_0_0_0;
-Il2CppType GlyphPairAdjustmentRecord_t6E4295094D349DBF22BC59116FBC8F22EA55420E_0_0_0 = { (void*)12195, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphPairAdjustmentRecord_t6E4295094D349DBF22BC59116FBC8F22EA55420E_0_0_0 = { (void*)12197, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphPairKey_tE6F11B99C09229CB51285337E5FFA06125AAABBA_0_0_0;
 Il2CppType GlyphPairKey_tE6F11B99C09229CB51285337E5FFA06125AAABBA_0_0_0 = { (void*)8571, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphRasterModes_tD9998B3D209416455235911AE129385AA6BED153_0_0_0;
-Il2CppType GlyphRasterModes_tD9998B3D209416455235911AE129385AA6BED153_0_0_0 = { (void*)12183, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRasterModes_tD9998B3D209416455235911AE129385AA6BED153_0_0_0 = { (void*)12185, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphRasterModes_tD9998B3D209416455235911AE129385AA6BED153_0_0_32854;
-Il2CppType GlyphRasterModes_tD9998B3D209416455235911AE129385AA6BED153_0_0_32854 = { (void*)12183, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRasterModes_tD9998B3D209416455235911AE129385AA6BED153_0_0_32854 = { (void*)12185, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_0;
-Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_0 = { (void*)12179, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_0 = { (void*)12181, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_1;
-Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_1 = { (void*)12179, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_1 = { (void*)12181, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_6;
-Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_6 = { (void*)12179, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_6 = { (void*)12181, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_49;
-Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_49 = { (void*)12179, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRect_tB6D225B9318A527A1CBC1B4078EB923398EB808D_0_0_49 = { (void*)12181, 49, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_0;
-Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_0 = { (void*)12185, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_0 = { (void*)12187, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_3;
-Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_3 = { (void*)12185, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_3 = { (void*)12187, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_32854;
-Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_32854 = { (void*)12185, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphRenderMode_tE7FB60827750662A45E89D168932FE2D8AEB5281_0_0_32854 = { (void*)12187, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E_0_0_0;
-Il2CppType GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E_0_0_0 = { (void*)12193, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E_0_0_0 = { (void*)12195, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E_0_0_1;
-Il2CppType GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E_0_0_1 = { (void*)12193, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E_0_0_1 = { (void*)12195, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GlyphValueRecord_Legacy_t59F1987C0F88D1652DF56DB8519C0D3CEF911FB7_0_0_0;
 Il2CppType GlyphValueRecord_Legacy_t59F1987C0F88D1652DF56DB8519C0D3CEF911FB7_0_0_0 = { (void*)8556, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -46150,44 +46157,46 @@ extern Il2CppType GregorianCalendarTypes_t9A62C461D39468C1355F53D0B4D4848773C62C
 Il2CppType GregorianCalendarTypes_t9A62C461D39468C1355F53D0B4D4848773C62C2E_0_0_32854 = { (void*)1346, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8_0_0_0;
-Il2CppType GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8_0_0_0 = { (void*)11930, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8_0_0_0 = { (void*)11931, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8_0_0_1;
-Il2CppType GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8_0_0_1 = { (void*)11930, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8_0_0_1 = { (void*)11931, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GridCellOverride_t89F06F89DF84D1E0FB25FD33CDD5F8CF74B47B2A_0_0_0;
-Il2CppType GridCellOverride_t89F06F89DF84D1E0FB25FD33CDD5F8CF74B47B2A_0_0_0 = { (void*)11929, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GridCellOverride_t89F06F89DF84D1E0FB25FD33CDD5F8CF74B47B2A_0_0_0 = { (void*)11930, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649_0_0_0;
-Il2CppType GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649_0_0_0 = { (void*)11933, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649_0_0_0 = { (void*)11934, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649_0_0_1;
-Il2CppType GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649_0_0_1 = { (void*)11933, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649_0_0_1 = { (void*)11934, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_0;
-Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_0 = { (void*)11925, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_0 = { (void*)11926, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_1;
-Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_1 = { (void*)11925, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_1 = { (void*)11926, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_6;
-Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_6 = { (void*)11925, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_6 = { (void*)11926, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_32854;
-Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_32854 = { (void*)11925, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GridCellState_t4C13057550C4AA091AA3CD970A771BAC4539F0DC_0_0_32854 = { (void*)11926, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GridCoord_t68F529F60F61F285A4E8C2C01498A32F8D08DA54_0_0_0;
-Il2CppType GridCoord_t68F529F60F61F285A4E8C2C01498A32F8D08DA54_0_0_0 = { (void*)12392, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GridCoord_t68F529F60F61F285A4E8C2C01498A32F8D08DA54_0_0_0 = { (void*)12394, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_0;
-Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_0 = { (void*)11936, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_0 = { (void*)11938, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_1;
-Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_1 = { (void*)11936, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_1 = { (void*)11938, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+extern Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_6;
+Il2CppType GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_6 = { (void*)11938, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_0;
-Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_0 = { (void*)11938, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_0 = { (void*)11940, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_1;
-Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_1 = { (void*)11938, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_1 = { (void*)11940, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_6;
-Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_6 = { (void*)11938, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_6 = { (void*)11940, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GridLayout_tAD661B1E1E57C16BE21C8C13432EA04FE1F0418B_0_0_0;
-Il2CppType GridLayout_tAD661B1E1E57C16BE21C8C13432EA04FE1F0418B_0_0_0 = { (void*)12553, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType GridLayout_tAD661B1E1E57C16BE21C8C13432EA04FE1F0418B_0_0_0 = { (void*)12555, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType GridLayoutGroup_tEE9C68F88C13E6BD716BBD356D008ACFB63F1940_0_0_0;
 Il2CppType GridLayoutGroup_tEE9C68F88C13E6BD716BBD356D008ACFB63F1940_0_0_0 = { (void*)9961, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -46330,7 +46339,7 @@ extern Il2CppType HashHelpers_t75606750E152DB8C7289EB4163D3A728ED1A601A_0_0_0;
 Il2CppType HashHelpers_t75606750E152DB8C7289EB4163D3A728ED1A601A_0_0_0 = { (void*)1405, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HashHelpers_t0F28B03B873280BF35E747F5B954C752F924A770_0_0_0;
-Il2CppType HashHelpers_t0F28B03B873280BF35E747F5B954C752F924A770_0_0_0 = { (void*)11744, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HashHelpers_t0F28B03B873280BF35E747F5B954C752F924A770_0_0_0 = { (void*)11775, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HashHelpers_t285C6E63B4A4E8D837BDBC63DE4E2D23C85467D4_0_0_0;
 Il2CppType HashHelpers_t285C6E63B4A4E8D837BDBC63DE4E2D23C85467D4_0_0_0 = { (void*)1302, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -46466,15 +46475,15 @@ extern Il2CppType HideInInspector_tF545ADDBAAD77E84B01FE074FDB634AB69A5CE76_0_0_
 Il2CppType HideInInspector_tF545ADDBAAD77E84B01FE074FDB634AB69A5CE76_0_0_0 = { (void*)8020, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_0;
-Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_0 = { (void*)12025, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_0 = { (void*)12027, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_2;
-Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_2 = { (void*)12025, 2, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_2 = { (void*)12027, 2, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_17;
-Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_17 = { (void*)12025, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_17 = { (void*)12027, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_33;
-Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_33 = { (void*)12025, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_33 = { (void*)12027, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_35;
-Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_35 = { (void*)12025, 35, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_0_0_35 = { (void*)12027, 35, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyChangeType_t4AB1A5DF8963637F09533BEB1BE11C663EAB78AF_0_0_0;
 Il2CppType HierarchyChangeType_t4AB1A5DF8963637F09533BEB1BE11C663EAB78AF_0_0_0 = { (void*)3063, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -46482,11 +46491,11 @@ extern Il2CppType HierarchyChangeType_t4AB1A5DF8963637F09533BEB1BE11C663EAB78AF_
 Il2CppType HierarchyChangeType_t4AB1A5DF8963637F09533BEB1BE11C663EAB78AF_0_0_32854 = { (void*)3063, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_0;
-Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_0 = { (void*)12027, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_0 = { (void*)12029, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_17;
-Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_17 = { (void*)12027, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_17 = { (void*)12029, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_33;
-Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_33 = { (void*)12027, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_0_0_33 = { (void*)12029, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyEvent_tB23E4347BC47656A014CA104A5B1DDC172A2A705_0_0_0;
 Il2CppType HierarchyEvent_tB23E4347BC47656A014CA104A5B1DDC172A2A705_0_0_0 = { (void*)2387, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -46494,80 +46503,80 @@ extern Il2CppType HierarchyEvent_tB23E4347BC47656A014CA104A5B1DDC172A2A705_0_0_1
 Il2CppType HierarchyEvent_tB23E4347BC47656A014CA104A5B1DDC172A2A705_0_0_1 = { (void*)2387, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_0;
-Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_0 = { (void*)12030, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_0 = { (void*)12032, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_2;
-Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_2 = { (void*)12030, 2, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_2 = { (void*)12032, 2, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_33;
-Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_33 = { (void*)12030, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_33 = { (void*)12032, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_35;
-Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_35 = { (void*)12030, 35, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_0_0_35 = { (void*)12032, 35, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_0;
-Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_0 = { (void*)12006, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_0 = { (void*)12008, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_1;
-Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_1 = { (void*)12006, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_1 = { (void*)12008, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_33;
-Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_33 = { (void*)12006, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyFlattenedChildrenEnumerable_tF44A88EC6CB4F3581F88044D47048A0AF5134436_0_0_33 = { (void*)12008, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyNodeChildrenAlloc_t142E22729631D9801D92179DD54705B830F8C8F9_0_0_0;
-Il2CppType HierarchyNodeChildrenAlloc_t142E22729631D9801D92179DD54705B830F8C8F9_0_0_0 = { (void*)12009, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeChildrenAlloc_t142E22729631D9801D92179DD54705B830F8C8F9_0_0_0 = { (void*)12011, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_0;
-Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_0 = { (void*)12033, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_0 = { (void*)12035, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_33;
-Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_33 = { (void*)12033, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_33 = { (void*)12035, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_4112;
-Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_4112 = { (void*)12033, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_4112 = { (void*)12035, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_32854;
-Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_32854 = { (void*)12033, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeFlags_t58CA16569BE33484BCA4F7BEA5022DE99DB8671D_0_0_32854 = { (void*)12035, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_0_0_0;
-Il2CppType HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_0_0_0 = { (void*)12012, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_0_0_0 = { (void*)12014, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83_0_0_0;
-Il2CppType HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83_0_0_0 = { (void*)12014, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83_0_0_0 = { (void*)12016, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_0;
-Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_0 = { (void*)12037, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_0 = { (void*)12039, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_1;
-Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_1 = { (void*)12037, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_1 = { (void*)12039, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_4112;
-Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_4112 = { (void*)12037, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_4112 = { (void*)12039, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_32854;
-Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_32854 = { (void*)12037, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyStorageType_tFF8FF3D4EA97912001E2F605E537B61D073E0188_0_0_32854 = { (void*)12039, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyPropertyUnmanaged_1_t34D9717841B29B44D2EEC3274EF2E3D9293B52AC_0_0_0;
-Il2CppType HierarchyPropertyUnmanaged_1_t34D9717841B29B44D2EEC3274EF2E3D9293B52AC_0_0_0 = { (void*)12015, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyPropertyUnmanaged_1_t34D9717841B29B44D2EEC3274EF2E3D9293B52AC_0_0_0 = { (void*)12017, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_0;
-Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_0 = { (void*)12038, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_0 = { (void*)12040, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_1;
-Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_1 = { (void*)12038, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_1 = { (void*)12040, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_32854;
-Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_32854 = { (void*)12038, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_0_0_32854 = { (void*)12040, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_0_0_0;
-Il2CppType HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_0_0_0 = { (void*)12041, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_0_0_0 = { (void*)12043, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_0_0_49;
-Il2CppType HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_0_0_49 = { (void*)12041, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_0_0_49 = { (void*)12043, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyTraversal_t89B1D4664C1C066FEED9B372488A3F751CB6FE7D_0_0_0;
 Il2CppType HierarchyTraversal_t89B1D4664C1C066FEED9B372488A3F751CB6FE7D_0_0_0 = { (void*)3268, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyTraversalDirection_t39E91CE68002FFF1DEF26983DF799DBEB11A1195_0_0_0;
-Il2CppType HierarchyTraversalDirection_t39E91CE68002FFF1DEF26983DF799DBEB11A1195_0_0_0 = { (void*)12042, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyTraversalDirection_t39E91CE68002FFF1DEF26983DF799DBEB11A1195_0_0_0 = { (void*)12044, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HierarchyTraversalDirection_t39E91CE68002FFF1DEF26983DF799DBEB11A1195_0_0_32854;
-Il2CppType HierarchyTraversalDirection_t39E91CE68002FFF1DEF26983DF799DBEB11A1195_0_0_32854 = { (void*)12042, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyTraversalDirection_t39E91CE68002FFF1DEF26983DF799DBEB11A1195_0_0_32854 = { (void*)12044, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_0;
-Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_0 = { (void*)12046, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_0 = { (void*)12048, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_2;
-Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_2 = { (void*)12046, 2, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_2 = { (void*)12048, 2, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_33;
-Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_33 = { (void*)12046, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_0_0_33 = { (void*)12048, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HierarchyViewModelNodesEnumerable_tA7D5CDB08B9F5279F1D3292147109449A762CE80_0_0_0;
-Il2CppType HierarchyViewModelNodesEnumerable_tA7D5CDB08B9F5279F1D3292147109449A762CE80_0_0_0 = { (void*)12020, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HierarchyViewModelNodesEnumerable_tA7D5CDB08B9F5279F1D3292147109449A762CE80_0_0_0 = { (void*)12022, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B_0_0_0;
 Il2CppType HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B_0_0_0 = { (void*)8522, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -46625,13 +46634,13 @@ extern Il2CppType HorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549
 Il2CppType HorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E_0_0_0 = { (void*)9963, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_0;
-Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_0 = { (void*)12489, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_0 = { (void*)12491, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_1;
-Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_1 = { (void*)12489, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_1 = { (void*)12491, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_6;
-Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_6 = { (void*)12489, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_6 = { (void*)12491, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_32854;
-Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_32854 = { (void*)12489, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HorizontalWrapMode_tFBCA6173D94996068BC1CFFCB88108F1BAD39688_0_0_32854 = { (void*)12491, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HostMigrationHandler_t1A3E7E67427B8FE9D131DEC0C96AF7C808E937D2_0_0_0;
 Il2CppType HostMigrationHandler_t1A3E7E67427B8FE9D131DEC0C96AF7C808E937D2_0_0_0 = { (void*)6457, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -46933,7 +46942,7 @@ extern Il2CppType HttpUtilities_t90C860DD4E66406616C61C748595044E8898499D_0_0_0;
 Il2CppType HttpUtilities_t90C860DD4E66406616C61C748595044E8898499D_0_0_0 = { (void*)10653, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HttpUtilities_t92690E9EE8E31E410BCD66C7134AD71C5CC36B8A_0_0_0;
-Il2CppType HttpUtilities_t92690E9EE8E31E410BCD66C7134AD71C5CC36B8A_0_0_0 = { (void*)12140, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HttpUtilities_t92690E9EE8E31E410BCD66C7134AD71C5CC36B8A_0_0_0 = { (void*)12142, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HttpUtility_t51837A3866846637B4027A52BBC130E07772CC21_0_0_0;
 Il2CppType HttpUtility_t51837A3866846637B4027A52BBC130E07772CC21_0_0_0 = { (void*)10497, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -46965,12 +46974,12 @@ extern Il2CppType HttpWebResponse_tF287E6CE296D3B6912CDEFEDE8FBF5A27D70AE0A_0_0_
 Il2CppType HttpWebResponse_tF287E6CE296D3B6912CDEFEDE8FBF5A27D70AE0A_0_0_1 = { (void*)5367, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HumanBone_t9A978BB2457E935D0B6FA64ADDE60562ADAE5FD8_0_0_0;
-Il2CppType HumanBone_t9A978BB2457E935D0B6FA64ADDE60562ADAE5FD8_0_0_0 = { (void*)12221, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HumanBone_t9A978BB2457E935D0B6FA64ADDE60562ADAE5FD8_0_0_0 = { (void*)12223, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HumanLimit_tE825F951DEE60E2641DD91F3C92C6B56A139A36E_0_0_0;
-Il2CppType HumanLimit_tE825F951DEE60E2641DD91F3C92C6B56A139A36E_0_0_0 = { (void*)12220, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HumanLimit_tE825F951DEE60E2641DD91F3C92C6B56A139A36E_0_0_0 = { (void*)12222, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType HumanLimit_tE825F951DEE60E2641DD91F3C92C6B56A139A36E_0_0_6;
-Il2CppType HumanLimit_tE825F951DEE60E2641DD91F3C92C6B56A139A36E_0_0_6 = { (void*)12220, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HumanLimit_tE825F951DEE60E2641DD91F3C92C6B56A139A36E_0_0_6 = { (void*)12222, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HumiditySensor_t72BCA304940BF73377CB2B6CE2ACF7DCA6A97D03_0_0_0;
 Il2CppType HumiditySensor_t72BCA304940BF73377CB2B6CE2ACF7DCA6A97D03_0_0_0 = { (void*)3534, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47013,10 +47022,10 @@ extern Il2CppType IAccessTokenObserver_t831BF4032755701AEE2F1465A1350D3521315D04
 Il2CppType IAccessTokenObserver_t831BF4032755701AEE2F1465A1350D3521315D04_0_0_35 = { (void*)11504, 35, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAchievement_tB5F481CB68CBDE785E796E6FE0457D9EA7A5C986_0_0_0;
-Il2CppType IAchievement_tB5F481CB68CBDE785E796E6FE0457D9EA7A5C986_0_0_0 = { (void*)12244, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IAchievement_tB5F481CB68CBDE785E796E6FE0457D9EA7A5C986_0_0_0 = { (void*)12246, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAchievementDescription_t3B0831EC194F0E304AA0073BDAA7B3E90BE13B3F_0_0_0;
-Il2CppType IAchievementDescription_t3B0831EC194F0E304AA0073BDAA7B3E90BE13B3F_0_0_0 = { (void*)12245, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IAchievementDescription_t3B0831EC194F0E304AA0073BDAA7B3E90BE13B3F_0_0_0 = { (void*)12247, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_0_0_0;
 Il2CppType IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_0_0_0 = { (void*)11517, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47028,7 +47037,7 @@ extern Il2CppType IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_0_0
 Il2CppType IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_0_0_35 = { (void*)11517, 35, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Il2CppIActivationFactory_0_0_0;
-Il2CppType Il2CppIActivationFactory_0_0_0 = { (void*)12733, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Il2CppIActivationFactory_0_0_0 = { (void*)12735, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IActivator_tA81F4E2A086AA51FA0223DC17209644342D8F091_0_0_0;
 Il2CppType IActivator_tA81F4E2A086AA51FA0223DC17209644342D8F091_0_0_0 = { (void*)880, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47038,7 +47047,7 @@ extern Il2CppType IActivator_tA81F4E2A086AA51FA0223DC17209644342D8F091_0_0_17;
 Il2CppType IActivator_tA81F4E2A086AA51FA0223DC17209644342D8F091_0_0_17 = { (void*)880, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAdapterComponent_t747360D39490B355B4A1288538DC628C6E342268_0_0_0;
-Il2CppType IAdapterComponent_t747360D39490B355B4A1288538DC628C6E342268_0_0_0 = { (void*)12580, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IAdapterComponent_t747360D39490B355B4A1288538DC628C6E342268_0_0_0 = { (void*)12582, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAnalyticsStandardEventComponent_tF6FA10DAAE59FC2DD9C6441D6B2E8BDA6EDDA807_0_0_0;
 Il2CppType IAnalyticsStandardEventComponent_tF6FA10DAAE59FC2DD9C6441D6B2E8BDA6EDDA807_0_0_0 = { (void*)11532, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47049,7 +47058,7 @@ extern Il2CppType IAnalyticsUserId_t8C2078BBFD0D5C5EB8C45126592632FAAA1F2455_0_0
 Il2CppType IAnalyticsUserId_t8C2078BBFD0D5C5EB8C45126592632FAAA1F2455_0_0_0 = { (void*)11533, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAnimationPreviewable_tF525CD9EB02AA1724C9CD11B6A7FD184D8208CFA_0_0_0;
-Il2CppType IAnimationPreviewable_tF525CD9EB02AA1724C9CD11B6A7FD184D8208CFA_0_0_0 = { (void*)12225, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IAnimationPreviewable_tF525CD9EB02AA1724C9CD11B6A7FD184D8208CFA_0_0_0 = { (void*)12227, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAnticipatedObject_tC4698B9CBB15CE091D890220FE8716AC8A1EB93B_0_0_0;
 Il2CppType IAnticipatedObject_tC4698B9CBB15CE091D890220FE8716AC8A1EB93B_0_0_0 = { (void*)7587, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47127,7 +47136,7 @@ extern Il2CppType IAttributes_t699EF2D1D5A022C91D27888CE70518262A25928D_0_0_33;
 Il2CppType IAttributes_t699EF2D1D5A022C91D27888CE70518262A25928D_0_0_33 = { (void*)11170, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAudioGenerator_tD9DD08E5891ADC8BBD55CA6E1F00C0EED5C816DA_0_0_0;
-Il2CppType IAudioGenerator_tD9DD08E5891ADC8BBD55CA6E1F00C0EED5C816DA_0_0_0 = { (void*)12302, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IAudioGenerator_tD9DD08E5891ADC8BBD55CA6E1F00C0EED5C816DA_0_0_0 = { (void*)12304, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IAuthenticationCache_t9AB026335B4412D5E4CC8BEF043B65C1AE27059A_0_0_0;
 Il2CppType IAuthenticationCache_t9AB026335B4412D5E4CC8BEF043B65C1AE27059A_0_0_0 = { (void*)10664, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47203,9 +47212,9 @@ extern Il2CppType IBoxableInstruction_t582EB519D1ABE0FC847190BB3D8678814F8058BC_
 Il2CppType IBoxableInstruction_t582EB519D1ABE0FC847190BB3D8678814F8058BC_0_0_0 = { (void*)9439, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IBrowserUtils_t48BC6E18FCC106EFAE621B612F442E801B7B19F8_0_0_0;
-Il2CppType IBrowserUtils_t48BC6E18FCC106EFAE621B612F442E801B7B19F8_0_0_0 = { (void*)12131, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IBrowserUtils_t48BC6E18FCC106EFAE621B612F442E801B7B19F8_0_0_0 = { (void*)12133, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IBrowserUtils_t48BC6E18FCC106EFAE621B612F442E801B7B19F8_0_0_33;
-Il2CppType IBrowserUtils_t48BC6E18FCC106EFAE621B612F442E801B7B19F8_0_0_33 = { (void*)12131, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IBrowserUtils_t48BC6E18FCC106EFAE621B612F442E801B7B19F8_0_0_33 = { (void*)12133, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ICache_tE4520796153FB515243B44CE8872EB2F24C030A2_0_0_0;
 Il2CppType ICache_tE4520796153FB515243B44CE8872EB2F24C030A2_0_0_0 = { (void*)10665, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47217,7 +47226,7 @@ extern Il2CppType ICanvasElement_t7F0ABB1280486B82E3267F9C26130FD4AAACAE91_0_0_0
 Il2CppType ICanvasElement_t7F0ABB1280486B82E3267F9C26130FD4AAACAE91_0_0_0 = { (void*)9901, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ICanvasRaycastFilter_t98A7BB946B1C8B3D76F398D8AC3826BD5FAED697_0_0_0;
-Il2CppType ICanvasRaycastFilter_t98A7BB946B1C8B3D76F398D8AC3826BD5FAED697_0_0_0 = { (void*)12266, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICanvasRaycastFilter_t98A7BB946B1C8B3D76F398D8AC3826BD5FAED697_0_0_0 = { (void*)12268, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ICertificatePolicy_t520F2D7BB74545D086C9D6A71E98B5DE3AD9052B_0_0_0;
 Il2CppType ICertificatePolicy_t520F2D7BB74545D086C9D6A71E98B5DE3AD9052B_0_0_0 = { (void*)5253, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47263,9 +47272,9 @@ extern Il2CppType IClientChannelSinkProvider_tA7413330165B4EF7CAF32AE39F79CC91C5
 Il2CppType IClientChannelSinkProvider_tA7413330165B4EF7CAF32AE39F79CC91C536C865_0_0_0 = { (void*)872, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IClientMatchView_t213CC42F5429976081A8D1A3F5B383B1FCC71DC0_0_0_0;
-Il2CppType IClientMatchView_t213CC42F5429976081A8D1A3F5B383B1FCC71DC0_0_0_0 = { (void*)11849, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IClientMatchView_t213CC42F5429976081A8D1A3F5B383B1FCC71DC0_0_0_0 = { (void*)11771, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IClientMatchView_t213CC42F5429976081A8D1A3F5B383B1FCC71DC0_0_0_33;
-Il2CppType IClientMatchView_t213CC42F5429976081A8D1A3F5B383B1FCC71DC0_0_0_33 = { (void*)11849, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IClientMatchView_t213CC42F5429976081A8D1A3F5B383B1FCC71DC0_0_0_33 = { (void*)11771, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IClientSessionNetwork_tEBE6CE6E965D789A148FEBD5978FD25E628B0820_0_0_0;
 Il2CppType IClientSessionNetwork_tEBE6CE6E965D789A148FEBD5978FD25E628B0820_0_0_0 = { (void*)6407, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47368,9 +47377,9 @@ extern Il2CppType ICondition2_2_t815D0707B4201E1BCC433254165452BD71A2A8A4_0_0_0;
 Il2CppType ICondition2_2_t815D0707B4201E1BCC433254165452BD71A2A8A4_0_0_0 = { (void*)11725, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IConfigurationLoader_tC5D49E531BA88F2FA7772F0EF305AF524FF0AEE4_0_0_0;
-Il2CppType IConfigurationLoader_tC5D49E531BA88F2FA7772F0EF305AF524FF0AEE4_0_0_0 = { (void*)12595, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IConfigurationLoader_tC5D49E531BA88F2FA7772F0EF305AF524FF0AEE4_0_0_0 = { (void*)12597, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IConfigurationLoader_tC5D49E531BA88F2FA7772F0EF305AF524FF0AEE4_0_0_17;
-Il2CppType IConfigurationLoader_tC5D49E531BA88F2FA7772F0EF305AF524FF0AEE4_0_0_17 = { (void*)12595, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IConfigurationLoader_tC5D49E531BA88F2FA7772F0EF305AF524FF0AEE4_0_0_17 = { (void*)12597, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IConfigurationSectionHandler_t2E9724DF98CEF00464D660D2334A4716C2304C78_0_0_0;
 Il2CppType IConfigurationSectionHandler_t2E9724DF98CEF00464D660D2334A4716C2304C78_0_0_0 = { (void*)5552, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47405,7 +47414,7 @@ extern Il2CppType IContainer_t717EF6801E89E9463045041A0C482723AC06DA86_0_0_0;
 Il2CppType IContainer_t717EF6801E89E9463045041A0C482723AC06DA86_0_0_0 = { (void*)5008, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IContext_t20E0E10A55E1F1C214B258084FAE0B0D95BC44EC_0_0_0;
-Il2CppType IContext_t20E0E10A55E1F1C214B258084FAE0B0D95BC44EC_0_0_0 = { (void*)11857, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IContext_t20E0E10A55E1F1C214B258084FAE0B0D95BC44EC_0_0_0 = { (void*)11858, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IContextAttribute_t2FAFDDAC31D619D3FAE28C9C8FF73151B7379B71_0_0_0;
 Il2CppType IContextAttribute_t2FAFDDAC31D619D3FAE28C9C8FF73151B7379B71_0_0_0 = { (void*)852, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47444,19 +47453,19 @@ extern Il2CppType ICoreRegistry_tDD3D6551D01ED943A2A3D335EAF95AB1E0FEAE1A_0_0_0;
 Il2CppType ICoreRegistry_tDD3D6551D01ED943A2A3D335EAF95AB1E0FEAE1A_0_0_0 = { (void*)10550, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ICoreRegistry_t695D264B139D680E29F1B265388090A63F128E11_0_0_0;
-Il2CppType ICoreRegistry_t695D264B139D680E29F1B265388090A63F128E11_0_0_0 = { (void*)12113, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICoreRegistry_t695D264B139D680E29F1B265388090A63F128E11_0_0_0 = { (void*)12115, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_0_0_0;
-Il2CppType ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_0_0_0 = { (void*)12616, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_0_0_0 = { (void*)12618, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_0_0_33;
-Il2CppType ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_0_0_33 = { (void*)12616, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_0_0_33 = { (void*)12618, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_0;
-Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_0 = { (void*)12617, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_0 = { (void*)12619, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_1;
-Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_1 = { (void*)12617, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_1 = { (void*)12619, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_4112;
-Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_4112 = { (void*)12617, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_0_0_4112 = { (void*)12619, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ICredentialPolicy_t7A7DA028AEF48EEF33882D80B2B34879778285A1_0_0_0;
 Il2CppType ICredentialPolicy_t7A7DA028AEF48EEF33882D80B2B34879778285A1_0_0_0 = { (void*)5368, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47524,9 +47533,9 @@ extern Il2CppType IDataSourceViewHashProvider_tDAE2898224485EF56AD3CCD1282041692
 Il2CppType IDataSourceViewHashProvider_tDAE2898224485EF56AD3CCD12820416928F167DA_0_0_0 = { (void*)1764, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IDateTimeWrapper_t88DD7CFB412D84B6D2B783563C8392BA064CB84C_0_0_0;
-Il2CppType IDateTimeWrapper_t88DD7CFB412D84B6D2B783563C8392BA064CB84C_0_0_0 = { (void*)12135, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IDateTimeWrapper_t88DD7CFB412D84B6D2B783563C8392BA064CB84C_0_0_0 = { (void*)12137, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IDateTimeWrapper_t88DD7CFB412D84B6D2B783563C8392BA064CB84C_0_0_33;
-Il2CppType IDateTimeWrapper_t88DD7CFB412D84B6D2B783563C8392BA064CB84C_0_0_33 = { (void*)12135, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IDateTimeWrapper_t88DD7CFB412D84B6D2B783563C8392BA064CB84C_0_0_33 = { (void*)12137, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IDateTimeWrapper_tD36F14FEC1E7E2D621F0167B17CEE0FEA2BCC7C7_0_0_0;
 Il2CppType IDateTimeWrapper_tD36F14FEC1E7E2D621F0167B17CEE0FEA2BCC7C7_0_0_0 = { (void*)6542, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47728,7 +47737,7 @@ extern Il2CppType IEditorPlayerConnection_t3E7CB1732EEC885E52DB1A45ADCB4809EFB60
 Il2CppType IEditorPlayerConnection_t3E7CB1732EEC885E52DB1A45ADCB4809EFB60509_0_0_1 = { (void*)8346, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEditorSetupHandler_tD984B7D2F35111D49E1C6827202B27BDFA54EBED_0_0_0;
-Il2CppType IEditorSetupHandler_tD984B7D2F35111D49E1C6827202B27BDFA54EBED_0_0_0 = { (void*)11858, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEditorSetupHandler_tD984B7D2F35111D49E1C6827202B27BDFA54EBED_0_0_0 = { (void*)11859, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEndDragHandler_t9A93E4A27E7CEED446E5FE3DACF39B1A552C23A9_0_0_0;
 Il2CppType IEndDragHandler_t9A93E4A27E7CEED446E5FE3DACF39B1A552C23A9_0_0_0 = { (void*)10063, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47798,24 +47807,24 @@ extern Il2CppType IEventMerger_t1BC5F88E3FA039F39705A752BDE7B9EAAEA38F3F_0_0_0;
 Il2CppType IEventMerger_t1BC5F88E3FA039F39705A752BDE7B9EAAEA38F3F_0_0_0 = { (void*)3748, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventMetric_t23D613B889DB2E6BC5EA20E6516DCB86F4F4B104_0_0_0;
-Il2CppType IEventMetric_t23D613B889DB2E6BC5EA20E6516DCB86F4F4B104_0_0_0 = { (void*)11772, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventMetric_t23D613B889DB2E6BC5EA20E6516DCB86F4F4B104_0_0_0 = { (void*)11803, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventMetricExtensions_tAA1660C93295A381D2F89307A1E2E649D6CCE585_0_0_0;
-Il2CppType IEventMetricExtensions_tAA1660C93295A381D2F89307A1E2E649D6CCE585_0_0_0 = { (void*)11773, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventMetricExtensions_tAA1660C93295A381D2F89307A1E2E649D6CCE585_0_0_0 = { (void*)11804, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventMetric_1_tD4A5350398F67D5A41F0CA5947040778AF71691C_0_0_0;
-Il2CppType IEventMetric_1_tD4A5350398F67D5A41F0CA5947040778AF71691C_0_0_0 = { (void*)11774, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventMetric_1_tD4A5350398F67D5A41F0CA5947040778AF71691C_0_0_0 = { (void*)11805, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventPreProcessor_t4A1950C2472D092B79869DF89F877EF9454D951A_0_0_0;
 Il2CppType IEventPreProcessor_t4A1950C2472D092B79869DF89F877EF9454D951A_0_0_0 = { (void*)3749, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventProperties_t6C5B8997F8C79157B7C03C1A566F17CE2BBE8D53_0_0_0;
-Il2CppType IEventProperties_t6C5B8997F8C79157B7C03C1A566F17CE2BBE8D53_0_0_0 = { (void*)11954, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventProperties_t6C5B8997F8C79157B7C03C1A566F17CE2BBE8D53_0_0_0 = { (void*)11956, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventProviderImpl_tBA27EF182DB32137576CBFD7024D419A637F5129_0_0_0;
-Il2CppType IEventProviderImpl_tBA27EF182DB32137576CBFD7024D419A637F5129_0_0_0 = { (void*)11974, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventProviderImpl_tBA27EF182DB32137576CBFD7024D419A637F5129_0_0_0 = { (void*)11976, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IEventProviderImpl_tBA27EF182DB32137576CBFD7024D419A637F5129_0_0_17;
-Il2CppType IEventProviderImpl_tBA27EF182DB32137576CBFD7024D419A637F5129_0_0_17 = { (void*)11974, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventProviderImpl_tBA27EF182DB32137576CBFD7024D419A637F5129_0_0_17 = { (void*)11976, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventSystemHandler_t050874E4CAEDCBA7E792A19EE3405EA443AE36B5_0_0_0;
 Il2CppType IEventSystemHandler_t050874E4CAEDCBA7E792A19EE3405EA443AE36B5_0_0_0 = { (void*)10053, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47867,43 +47876,43 @@ extern Il2CppType IFunctionPointer_t5FDCFDA1B4B052C44AC91AC0C765FE6C5856CE8F_0_0
 Il2CppType IFunctionPointer_t5FDCFDA1B4B052C44AC91AC0C765FE6C5856CE8F_0_0_0 = { (void*)9722, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetBandwidth_t1B1EA47DC0A1C650CAA295AF5D6B4C8DD62C3E54_0_0_0;
-Il2CppType IGetBandwidth_t1B1EA47DC0A1C650CAA295AF5D6B4C8DD62C3E54_0_0_0 = { (void*)12565, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetBandwidth_t1B1EA47DC0A1C650CAA295AF5D6B4C8DD62C3E54_0_0_0 = { (void*)12567, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetClientId_t5FE081BC9988C8CEF616C8806A1620FAD6325BB3_0_0_0;
-Il2CppType IGetClientId_t5FE081BC9988C8CEF616C8806A1620FAD6325BB3_0_0_0 = { (void*)12566, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetClientId_t5FE081BC9988C8CEF616C8806A1620FAD6325BB3_0_0_0 = { (void*)12568, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetConnectedClients_t7F3CCF90FAFE45AAD733B8949293CEB4141A9C22_0_0_0;
-Il2CppType IGetConnectedClients_t7F3CCF90FAFE45AAD733B8949293CEB4141A9C22_0_0_0 = { (void*)12562, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetConnectedClients_t7F3CCF90FAFE45AAD733B8949293CEB4141A9C22_0_0_0 = { (void*)12564, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetConnectionStatus_tD3C5AD6331700CFFA0BB59131074DACF0FFD2380_0_0_0;
-Il2CppType IGetConnectionStatus_tD3C5AD6331700CFFA0BB59131074DACF0FFD2380_0_0_0 = { (void*)12563, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetConnectionStatus_tD3C5AD6331700CFFA0BB59131074DACF0FFD2380_0_0_0 = { (void*)12565, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetGameObject_t1E3071DD14EBA592C349C4570DF74EBC0BE54749_0_0_0;
-Il2CppType IGetGameObject_t1E3071DD14EBA592C349C4570DF74EBC0BE54749_0_0_0 = { (void*)12567, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetGameObject_t1E3071DD14EBA592C349C4570DF74EBC0BE54749_0_0_0 = { (void*)12569, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetInterest_tC80AA370E961BE76A2F602693B8001EE5406874D_0_0_0;
-Il2CppType IGetInterest_tC80AA370E961BE76A2F602693B8001EE5406874D_0_0_0 = { (void*)12568, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetInterest_tC80AA370E961BE76A2F602693B8001EE5406874D_0_0_0 = { (void*)12570, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetLastKnownObjectTransform_tA56860292BCEC4C0F59367CF80C642DB140ABF02_0_0_0;
-Il2CppType IGetLastKnownObjectTransform_tA56860292BCEC4C0F59367CF80C642DB140ABF02_0_0_0 = { (void*)12573, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetLastKnownObjectTransform_tA56860292BCEC4C0F59367CF80C642DB140ABF02_0_0_0 = { (void*)12575, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetObjectIds_tFC7E7302A4274684365E7F7B6B1C3A7330E24F87_0_0_0;
-Il2CppType IGetObjectIds_tFC7E7302A4274684365E7F7B6B1C3A7330E24F87_0_0_0 = { (void*)12569, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetObjectIds_tFC7E7302A4274684365E7F7B6B1C3A7330E24F87_0_0_0 = { (void*)12571, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetObjectTransformPredicted_tF4B3A25EBF453114240ABBE88AF3DDB07D201785_0_0_0;
-Il2CppType IGetObjectTransformPredicted_tF4B3A25EBF453114240ABBE88AF3DDB07D201785_0_0_0 = { (void*)12574, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetObjectTransformPredicted_tF4B3A25EBF453114240ABBE88AF3DDB07D201785_0_0_0 = { (void*)12576, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetOwnership_t7705AB3F2CC0D426F6D1F5134959F62AECC19532_0_0_0;
-Il2CppType IGetOwnership_t7705AB3F2CC0D426F6D1F5134959F62AECC19532_0_0_0 = { (void*)12570, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetOwnership_t7705AB3F2CC0D426F6D1F5134959F62AECC19532_0_0_0 = { (void*)12572, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetPriority_t6F1A314E3E7BC828D346ABA0617D1DD73299E549_0_0_0;
-Il2CppType IGetPriority_t6F1A314E3E7BC828D346ABA0617D1DD73299E549_0_0_0 = { (void*)12571, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetPriority_t6F1A314E3E7BC828D346ABA0617D1DD73299E549_0_0_0 = { (void*)12573, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetRpcCount_t3D72F35A5140D2A9213DCD0C78DDC9142E14A7AD_0_0_0;
-Il2CppType IGetRpcCount_t3D72F35A5140D2A9213DCD0C78DDC9142E14A7AD_0_0_0 = { (void*)12572, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetRpcCount_t3D72F35A5140D2A9213DCD0C78DDC9142E14A7AD_0_0_0 = { (void*)12574, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGetTransformWithoutArtificialLatency_tE6322160C5C5FCEFFFABCF867E6F74F700F0E15B_0_0_0;
-Il2CppType IGetTransformWithoutArtificialLatency_tE6322160C5C5FCEFFFABCF867E6F74F700F0E15B_0_0_0 = { (void*)12575, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IGetTransformWithoutArtificialLatency_tE6322160C5C5FCEFFFABCF867E6F74F700F0E15B_0_0_0 = { (void*)12577, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IGraphicEnabledDisabled_t8AC16E5B883F554243392823B2C6C8775E2B041D_0_0_0;
 Il2CppType IGraphicEnabledDisabled_t8AC16E5B883F554243392823B2C6C8775E2B041D_0_0_0 = { (void*)9927, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47935,7 +47944,7 @@ extern Il2CppType IGrouping_2_tCCB7BDF08D3882A857E27C539155433BD09D8DC5_0_0_0;
 Il2CppType IGrouping_2_tCCB7BDF08D3882A857E27C539155433BD09D8DC5_0_0_0 = { (void*)9075, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IHandleNetworkParameters_tF42912A3D5EEA7825031BD2E008327171E1FB611_0_0_0;
-Il2CppType IHandleNetworkParameters_tF42912A3D5EEA7825031BD2E008327171E1FB611_0_0_0 = { (void*)12557, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IHandleNetworkParameters_tF42912A3D5EEA7825031BD2E008327171E1FB611_0_0_0 = { (void*)12559, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IHaptics_tE60AD9818894FE08B4482B238582944E204E43B4_0_0_0;
 Il2CppType IHaptics_tE60AD9818894FE08B4482B238582944E204E43B4_0_0_0 = { (void*)3715, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -47950,12 +47959,12 @@ extern Il2CppType IHashCodeProvider_t666BBC3F1EA6821F808B7D2D7B98808A5863D139_0_
 Il2CppType IHashCodeProvider_t666BBC3F1EA6821F808B7D2D7B98808A5863D139_0_0_33 = { (void*)1452, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IHierarchyProperty_1_t4868262A31B35232BBB20ECC312B34A14333A1A4_0_0_0;
-Il2CppType IHierarchyProperty_1_t4868262A31B35232BBB20ECC312B34A14333A1A4_0_0_0 = { (void*)12021, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IHierarchyProperty_1_t4868262A31B35232BBB20ECC312B34A14333A1A4_0_0_0 = { (void*)12023, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IHierarchySearchQueryParser_t5A1DD1A66541D6D563C263F54CEF962FC6FDB6B6_0_0_0;
-Il2CppType IHierarchySearchQueryParser_t5A1DD1A66541D6D563C263F54CEF962FC6FDB6B6_0_0_0 = { (void*)12016, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IHierarchySearchQueryParser_t5A1DD1A66541D6D563C263F54CEF962FC6FDB6B6_0_0_0 = { (void*)12018, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IHierarchySearchQueryParser_t5A1DD1A66541D6D563C263F54CEF962FC6FDB6B6_0_0_1;
-Il2CppType IHierarchySearchQueryParser_t5A1DD1A66541D6D563C263F54CEF962FC6FDB6B6_0_0_1 = { (void*)12016, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IHierarchySearchQueryParser_t5A1DD1A66541D6D563C263F54CEF962FC6FDB6B6_0_0_1 = { (void*)12018, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IHostMigrationHandler_t58B7FF474A6167CD859CD869EC45D241D410B288_0_0_0;
 Il2CppType IHostMigrationHandler_t58B7FF474A6167CD859CD869EC45D241D410B288_0_0_0 = { (void*)6454, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48158,9 +48167,9 @@ extern Il2CppType IJwtDecoder_tF19E685470959229CAE1602E09CC93F130442E47_0_0_33;
 Il2CppType IJwtDecoder_tF19E685470959229CAE1602E09CC93F130442E47_0_0_33 = { (void*)10669, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IJwtDecoder_t557A719EE6C267960EEE40164D0D700D238E2B17_0_0_0;
-Il2CppType IJwtDecoder_t557A719EE6C267960EEE40164D0D700D238E2B17_0_0_0 = { (void*)12137, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IJwtDecoder_t557A719EE6C267960EEE40164D0D700D238E2B17_0_0_0 = { (void*)12139, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IJwtDecoder_t557A719EE6C267960EEE40164D0D700D238E2B17_0_0_33;
-Il2CppType IJwtDecoder_t557A719EE6C267960EEE40164D0D700D238E2B17_0_0_33 = { (void*)12137, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IJwtDecoder_t557A719EE6C267960EEE40164D0D700D238E2B17_0_0_33 = { (void*)12139, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IJwtDecoder_tF9842C6F9CE26CEE18CFFBF883E744128119EB67_0_0_0;
 Il2CppType IJwtDecoder_tF9842C6F9CE26CEE18CFFBF883E744128119EB67_0_0_0 = { (void*)6544, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48180,7 +48189,7 @@ extern Il2CppType ILPPMessageProvider_t474FC02FE6FE759C766181AFD526C74688EC2976_
 Il2CppType ILPPMessageProvider_t474FC02FE6FE759C766181AFD526C74688EC2976_0_0_0 = { (void*)7376, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ILSupport_t33478D386BF947ED190B876DBD10AF8615F760B4_0_0_0;
-Il2CppType ILSupport_t33478D386BF947ED190B876DBD10AF8615F760B4_0_0_0 = { (void*)12700, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ILSupport_t33478D386BF947ED190B876DBD10AF8615F760B4_0_0_0 = { (void*)12702, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ILayoutController_tD6B9DA814D1859D5391E51BDD5CDD3192AD5DFA8_0_0_0;
 Il2CppType ILayoutController_tD6B9DA814D1859D5391E51BDD5CDD3192AD5DFA8_0_0_0 = { (void*)9965, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48200,7 +48209,7 @@ extern Il2CppType ILayoutSelfController_t0E526AE7F9329BA48E86991F8BBC2C0F6C406CA
 Il2CppType ILayoutSelfController_t0E526AE7F9329BA48E86991F8BBC2C0F6C406CA3_0_0_0 = { (void*)9967, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ILeaderboard_t62C479C3D29C80B4143F9EBA159EF2ECCA8D3C93_0_0_0;
-Il2CppType ILeaderboard_t62C479C3D29C80B4143F9EBA159EF2ECCA8D3C93_0_0_0 = { (void*)12250, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ILeaderboard_t62C479C3D29C80B4143F9EBA159EF2ECCA8D3C93_0_0_0 = { (void*)12252, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ILease_tF22F0B035D454E367F8827E694A79984BCB99E87_0_0_0;
 Il2CppType ILease_tF22F0B035D454E367F8827E694A79984BCB99E87_0_0_0 = { (void*)837, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48300,7 +48309,7 @@ extern Il2CppType ILobbySettings_t9DB277D20F97ECE3C13F80558E3C2028ED02B593_0_0_0
 Il2CppType ILobbySettings_t9DB277D20F97ECE3C13F80558E3C2028ED02B593_0_0_0 = { (void*)6318, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ILocalUser_t8D7F34634AF940D34302E4F415AD50C7132EB7F6_0_0_0;
-Il2CppType ILocalUser_t8D7F34634AF940D34302E4F415AD50C7132EB7F6_0_0_0 = { (void*)12241, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ILocalUser_t8D7F34634AF940D34302E4F415AD50C7132EB7F6_0_0_0 = { (void*)12243, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ILogContext_tF0EBE5082368CDD918204DD2635B3D12681192C3_0_0_0;
 Il2CppType ILogContext_tF0EBE5082368CDD918204DD2635B3D12681192C3_0_0_0 = { (void*)7625, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48318,17 +48327,17 @@ extern Il2CppType ILogger_tD1F573C6DC829FBA987FA1EBA0A5FA64E0C2BC42_0_0_51;
 Il2CppType ILogger_tD1F573C6DC829FBA987FA1EBA0A5FA64E0C2BC42_0_0_51 = { (void*)7966, 51, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4_0_0_0;
-Il2CppType IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4_0_0_0 = { (void*)11955, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4_0_0_0 = { (void*)11957, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4_0_0_6;
-Il2CppType IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4_0_0_6 = { (void*)11955, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4_0_0_6 = { (void*)11957, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IMECompositionEvent_tE5CF1FDFA13561963D200901D911D20E8EDB9C55_0_0_0;
 Il2CppType IMECompositionEvent_tE5CF1FDFA13561963D200901D911D20E8EDB9C55_0_0_0 = { (void*)3778, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IMECompositionMode_t91425E64935387F2A2686BDE3FA67E047794FCD0_0_0_0;
-Il2CppType IMECompositionMode_t91425E64935387F2A2686BDE3FA67E047794FCD0_0_0_0 = { (void*)12316, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType IMECompositionMode_t91425E64935387F2A2686BDE3FA67E047794FCD0_0_0_0 = { (void*)12318, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType IMECompositionMode_t91425E64935387F2A2686BDE3FA67E047794FCD0_0_0_32854;
-Il2CppType IMECompositionMode_t91425E64935387F2A2686BDE3FA67E047794FCD0_0_0_32854 = { (void*)12316, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType IMECompositionMode_t91425E64935387F2A2686BDE3FA67E047794FCD0_0_0_32854 = { (void*)12318, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IMECompositionString_tE204556D15A112A43E86FBF18FE4A5B8AD96161E_0_0_0;
 Il2CppType IMECompositionString_tE204556D15A112A43E86FBF18FE4A5B8AD96161E_0_0_0 = { (void*)3781, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -48442,23 +48451,23 @@ extern Il2CppType IMethodReturnMessage_tB3CCA2DC13B4FD78DB6BEF253DDF54CBD52AB116
 Il2CppType IMethodReturnMessage_tB3CCA2DC13B4FD78DB6BEF253DDF54CBD52AB116_0_0_0 = { (void*)920, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMetricCollectionEvent_tA72E299C92E8C93B12BA2474EB44722BE3EFF258_0_0_0;
-Il2CppType IMetricCollectionEvent_tA72E299C92E8C93B12BA2474EB44722BE3EFF258_0_0_0 = { (void*)12564, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetricCollectionEvent_tA72E299C92E8C93B12BA2474EB44722BE3EFF258_0_0_0 = { (void*)12566, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMetricDispatcher_t38D0C9FE3CBF91C06B20F7E4512692F6E68AD456_0_0_0;
-Il2CppType IMetricDispatcher_t38D0C9FE3CBF91C06B20F7E4512692F6E68AD456_0_0_0 = { (void*)11757, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetricDispatcher_t38D0C9FE3CBF91C06B20F7E4512692F6E68AD456_0_0_0 = { (void*)11788, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IMetricDispatcher_t38D0C9FE3CBF91C06B20F7E4512692F6E68AD456_0_0_33;
-Il2CppType IMetricDispatcher_t38D0C9FE3CBF91C06B20F7E4512692F6E68AD456_0_0_33 = { (void*)11757, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetricDispatcher_t38D0C9FE3CBF91C06B20F7E4512692F6E68AD456_0_0_33 = { (void*)11788, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMetricFactory_t44AA82109044DD9CE5F9F32F49150F3F3C6867B9_0_0_0;
-Il2CppType IMetricFactory_t44AA82109044DD9CE5F9F32F49150F3F3C6867B9_0_0_0 = { (void*)11777, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetricFactory_t44AA82109044DD9CE5F9F32F49150F3F3C6867B9_0_0_0 = { (void*)11808, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMetricObserver_t5D65C0C42ABF58C4C91CA67FA7635EEF8F355E67_0_0_0;
-Il2CppType IMetricObserver_t5D65C0C42ABF58C4C91CA67FA7635EEF8F355E67_0_0_0 = { (void*)11758, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetricObserver_t5D65C0C42ABF58C4C91CA67FA7635EEF8F355E67_0_0_0 = { (void*)11789, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IMetricObserver_t5D65C0C42ABF58C4C91CA67FA7635EEF8F355E67_0_0_49;
-Il2CppType IMetricObserver_t5D65C0C42ABF58C4C91CA67FA7635EEF8F355E67_0_0_49 = { (void*)11758, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetricObserver_t5D65C0C42ABF58C4C91CA67FA7635EEF8F355E67_0_0_49 = { (void*)11789, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMetric_1_t25CBD03909B29C95C515C9DF16F5820B509F6266_0_0_0;
-Il2CppType IMetric_1_t25CBD03909B29C95C515C9DF16F5820B509F6266_0_0_0 = { (void*)11776, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMetric_1_t25CBD03909B29C95C515C9DF16F5820B509F6266_0_0_0 = { (void*)11807, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_0_0_0;
 Il2CppType IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_0_0_0 = { (void*)11515, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48512,7 +48521,7 @@ extern Il2CppType IMoveHandler_t6C9BB42118BAEEDF258B967391CCCD6A5C7976AB_0_0_0;
 Il2CppType IMoveHandler_t6C9BB42118BAEEDF258B967391CCCD6A5C7976AB_0_0_0 = { (void*)10069, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMultipartFormSection_tE1168E22BCEDEA1E27862494E225B2E7B4C56BDF_0_0_0;
-Il2CppType IMultipartFormSection_tE1168E22BCEDEA1E27862494E225B2E7B4C56BDF_0_0_0 = { (void*)12058, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMultipartFormSection_tE1168E22BCEDEA1E27862494E225B2E7B4C56BDF_0_0_0 = { (void*)12060, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMultiplayerService_t611A0ACB51AF19E113D3B1108112A25BE436E8D2_0_0_0;
 Il2CppType IMultiplayerService_t611A0ACB51AF19E113D3B1108112A25BE436E8D2_0_0_0 = { (void*)6450, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48545,13 +48554,13 @@ extern Il2CppType INestedSite_t2C9BB46577D656D15E570A3574629D2918FFBFC7_0_0_0;
 Il2CppType INestedSite_t2C9BB46577D656D15E570A3574629D2918FFBFC7_0_0_0 = { (void*)5051, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetStatSerializer_t7FEF6F737369EE918021C4D9587B3F3B8F2948D9_0_0_0;
-Il2CppType INetStatSerializer_t7FEF6F737369EE918021C4D9587B3F3B8F2948D9_0_0_0 = { (void*)11809, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetStatSerializer_t7FEF6F737369EE918021C4D9587B3F3B8F2948D9_0_0_0 = { (void*)11840, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkAdapter_t1B8B28814CB6D39490CB0434F38E297A75B46AF0_0_0_0;
-Il2CppType INetworkAdapter_t1B8B28814CB6D39490CB0434F38E297A75B46AF0_0_0_0 = { (void*)12581, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkAdapter_t1B8B28814CB6D39490CB0434F38E297A75B46AF0_0_0_0 = { (void*)12583, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkAvailability_t8D2145BB667665EDDBCBB7C4531A4ABE2733B0AB_0_0_0;
-Il2CppType INetworkAvailability_t8D2145BB667665EDDBCBB7C4531A4ABE2733B0AB_0_0_0 = { (void*)12576, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkAvailability_t8D2145BB667665EDDBCBB7C4531A4ABE2733B0AB_0_0_0 = { (void*)12578, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkBuilder_t06EEAB1A7BCB25EE983374D85BAAED65C1AC4FAE_0_0_0;
 Il2CppType INetworkBuilder_t06EEAB1A7BCB25EE983374D85BAAED65C1AC4FAE_0_0_0 = { (void*)6391, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48564,9 +48573,9 @@ extern Il2CppType INetworkConfiguration_t696DBB208D0022D357D3014820A8201E6809C5E
 Il2CppType INetworkConfiguration_t696DBB208D0022D357D3014820A8201E6809C5E6_0_0_33 = { (void*)10626, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkConfiguration_tA713CFA14C699541DE4844F406BCA2F072B365B3_0_0_0;
-Il2CppType INetworkConfiguration_tA713CFA14C699541DE4844F406BCA2F072B365B3_0_0_0 = { (void*)12141, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkConfiguration_tA713CFA14C699541DE4844F406BCA2F072B365B3_0_0_0 = { (void*)12143, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType INetworkConfiguration_tA713CFA14C699541DE4844F406BCA2F072B365B3_0_0_33;
-Il2CppType INetworkConfiguration_tA713CFA14C699541DE4844F406BCA2F072B365B3_0_0_33 = { (void*)12141, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkConfiguration_tA713CFA14C699541DE4844F406BCA2F072B365B3_0_0_33 = { (void*)12143, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkHandler_t4EBC714C09E2887EE735E96833BD11B3AAA02389_0_0_0;
 Il2CppType INetworkHandler_t4EBC714C09E2887EE735E96833BD11B3AAA02389_0_0_0 = { (void*)10655, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48574,9 +48583,9 @@ extern Il2CppType INetworkHandler_t4EBC714C09E2887EE735E96833BD11B3AAA02389_0_0_
 Il2CppType INetworkHandler_t4EBC714C09E2887EE735E96833BD11B3AAA02389_0_0_33 = { (void*)10655, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkHandler_tBED85E5C233A036E103AEC4EAC9DCD5B89D874E8_0_0_0;
-Il2CppType INetworkHandler_tBED85E5C233A036E103AEC4EAC9DCD5B89D874E8_0_0_0 = { (void*)12142, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkHandler_tBED85E5C233A036E103AEC4EAC9DCD5B89D874E8_0_0_0 = { (void*)12144, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType INetworkHandler_tBED85E5C233A036E103AEC4EAC9DCD5B89D874E8_0_0_33;
-Il2CppType INetworkHandler_tBED85E5C233A036E103AEC4EAC9DCD5B89D874E8_0_0_33 = { (void*)12142, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkHandler_tBED85E5C233A036E103AEC4EAC9DCD5B89D874E8_0_0_33 = { (void*)12144, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkHandler_t7147DF235895902D83DEE43A1BBC7B0496763698_0_0_0;
 Il2CppType INetworkHandler_t7147DF235895902D83DEE43A1BBC7B0496763698_0_0_0 = { (void*)6388, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48611,7 +48620,7 @@ extern Il2CppType INetworkMessageSender_t0E6CABACEA7C05580183A510AEC178C2C640D48
 Il2CppType INetworkMessageSender_t0E6CABACEA7C05580183A510AEC178C2C640D48A_0_0_1 = { (void*)7381, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkMetricEvent_t0DDE418225F380B2812A73290E901EEC4887AE68_0_0_0;
-Il2CppType INetworkMetricEvent_t0DDE418225F380B2812A73290E901EEC4887AE68_0_0_0 = { (void*)12455, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkMetricEvent_t0DDE418225F380B2812A73290E901EEC4887AE68_0_0_0 = { (void*)12457, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkMetrics_tE2C13758A950A5C77D2682C15F47914B13AC1C41_0_0_0;
 Il2CppType INetworkMetrics_tE2C13758A950A5C77D2682C15F47914B13AC1C41_0_0_0 = { (void*)7464, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48621,12 +48630,12 @@ extern Il2CppType INetworkMetrics_tE2C13758A950A5C77D2682C15F47914B13AC1C41_0_0_
 Il2CppType INetworkMetrics_tE2C13758A950A5C77D2682C15F47914B13AC1C41_0_0_3 = { (void*)7464, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkObjectEvent_tE4875FE8CAC43D6664FC39D96B57D17A095182F5_0_0_0;
-Il2CppType INetworkObjectEvent_tE4875FE8CAC43D6664FC39D96B57D17A095182F5_0_0_0 = { (void*)12456, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkObjectEvent_tE4875FE8CAC43D6664FC39D96B57D17A095182F5_0_0_0 = { (void*)12458, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkObjectProvider_tBEC482F202AD412612AA0CA18794F19DA8B7DD39_0_0_0;
-Il2CppType INetworkObjectProvider_tBEC482F202AD412612AA0CA18794F19DA8B7DD39_0_0_0 = { (void*)12723, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkObjectProvider_tBEC482F202AD412612AA0CA18794F19DA8B7DD39_0_0_0 = { (void*)12725, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType INetworkObjectProvider_tBEC482F202AD412612AA0CA18794F19DA8B7DD39_0_0_6;
-Il2CppType INetworkObjectProvider_tBEC482F202AD412612AA0CA18794F19DA8B7DD39_0_0_6 = { (void*)12723, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkObjectProvider_tBEC482F202AD412612AA0CA18794F19DA8B7DD39_0_0_6 = { (void*)12725, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkParameter_t7DE080C57D199B23035AFC72727D06B620B06628_0_0_0;
 Il2CppType INetworkParameter_t7DE080C57D199B23035AFC72727D06B620B06628_0_0_0 = { (void*)10222, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48638,7 +48647,7 @@ extern Il2CppType INetworkPrefabInstanceHandler_t8AC145AADB6E8F198135AAEB2884886
 Il2CppType INetworkPrefabInstanceHandler_t8AC145AADB6E8F198135AAEB2884886C7A8CE67E_0_0_0 = { (void*)7578, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkSerializable_tABAB7B23D11886B97D425BB0EAFF250740E27382_0_0_0;
-Il2CppType INetworkSerializable_tABAB7B23D11886B97D425BB0EAFF250740E27382_0_0_0 = { (void*)11807, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType INetworkSerializable_tABAB7B23D11886B97D425BB0EAFF250740E27382_0_0_0 = { (void*)11838, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType INetworkSerializable_tB13B4CE87940CB0630AFC1DAA5B82B3BEDE8973A_0_0_0;
 Il2CppType INetworkSerializable_tB13B4CE87940CB0630AFC1DAA5B82B3BEDE8973A_0_0_0 = { (void*)7571, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48725,9 +48734,9 @@ extern Il2CppType IOOperation_tD09DB9BCCD9A9FE48E5606CE703934EEB95A67B2_0_0_3285
 Il2CppType IOOperation_tD09DB9BCCD9A9FE48E5606CE703934EEB95A67B2_0_0_32854 = { (void*)4867, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IOSBrowserUtils_t37A6AD5186DEDB8A6B51B16E50291863FE1B34C3_0_0_0;
-Il2CppType IOSBrowserUtils_t37A6AD5186DEDB8A6B51B16E50291863FE1B34C3_0_0_0 = { (void*)12133, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IOSBrowserUtils_t37A6AD5186DEDB8A6B51B16E50291863FE1B34C3_0_0_0 = { (void*)12135, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IOSBrowserUtils_t37A6AD5186DEDB8A6B51B16E50291863FE1B34C3_0_0_17;
-Il2CppType IOSBrowserUtils_t37A6AD5186DEDB8A6B51B16E50291863FE1B34C3_0_0_17 = { (void*)12133, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IOSBrowserUtils_t37A6AD5186DEDB8A6B51B16E50291863FE1B34C3_0_0_17 = { (void*)12135, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IOSelector_t5159CD0631838EB4B6C75EDC596305B683BD881A_0_0_0;
 Il2CppType IOSelector_t5159CD0631838EB4B6C75EDC596305B683BD881A_0_0_0 = { (void*)4871, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48771,9 +48780,9 @@ extern Il2CppType IOneOf_t89294CC5FB4C0741CD1A76875FA4CCCE93D7284E_0_0_0;
 Il2CppType IOneOf_t89294CC5FB4C0741CD1A76875FA4CCCE93D7284E_0_0_0 = { (void*)6221, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IOpponentProvider_t247F21520A8D4F858238EBA8F5DB2A508B7E5976_0_0_0;
-Il2CppType IOpponentProvider_t247F21520A8D4F858238EBA8F5DB2A508B7E5976_0_0_0 = { (void*)11835, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IOpponentProvider_t247F21520A8D4F858238EBA8F5DB2A508B7E5976_0_0_0 = { (void*)11756, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IOpponentProvider_t247F21520A8D4F858238EBA8F5DB2A508B7E5976_0_0_1;
-Il2CppType IOpponentProvider_t247F21520A8D4F858238EBA8F5DB2A508B7E5976_0_0_1 = { (void*)11835, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IOpponentProvider_t247F21520A8D4F858238EBA8F5DB2A508B7E5976_0_0_1 = { (void*)11756, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IOrderedEnumerable_1_t2E141FF608A39DE2EC03F31BFBD0B3199A79D7BF_0_0_0;
 Il2CppType IOrderedEnumerable_1_t2E141FF608A39DE2EC03F31BFBD0B3199A79D7BF_0_0_0 = { (void*)9074, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48850,7 +48859,7 @@ extern Il2CppType IPermission_t1FC61281490693550E8BDEE554C88F4EE7F847C6_0_0_0;
 Il2CppType IPermission_t1FC61281490693550E8BDEE554C88F4EE7F847C6_0_0_0 = { (void*)673, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IPhaseTrigger_t8EEE249BC3A49FC4B75E47D27A7A479B1AEF207F_0_0_0;
-Il2CppType IPhaseTrigger_t8EEE249BC3A49FC4B75E47D27A7A479B1AEF207F_0_0_0 = { (void*)11838, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IPhaseTrigger_t8EEE249BC3A49FC4B75E47D27A7A479B1AEF207F_0_0_0 = { (void*)11759, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IPinnable_tA3989EA495C0118966BAAF8848C0009947BB49C0_0_0_0;
 Il2CppType IPinnable_tA3989EA495C0118966BAAF8848C0009947BB49C0_0_0_0 = { (void*)1541, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48866,9 +48875,9 @@ extern Il2CppType IPlayer_tBB3DB1008DB0896B0792DF8899535C5ED75E418B_0_0_0;
 Il2CppType IPlayer_tBB3DB1008DB0896B0792DF8899535C5ED75E418B_0_0_0 = { (void*)6463, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_0_0_0;
-Il2CppType IPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_0_0_0 = { (void*)12115, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_0_0_0 = { (void*)12117, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_0_0_17;
-Il2CppType IPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_0_0_17 = { (void*)12115, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_0_0_17 = { (void*)12117, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IPlayerEditorConnectionNative_tDFA5BC770DAA5BE37CBA1CF47281702FB064CCF3_0_0_0;
 Il2CppType IPlayerEditorConnectionNative_tDFA5BC770DAA5BE37CBA1CF47281702FB064CCF3_0_0_0 = { (void*)7988, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -48928,7 +48937,7 @@ extern Il2CppType IPool_t4E088811975DDD471517CAE33974362BDA9785B7_0_0_0;
 Il2CppType IPool_t4E088811975DDD471517CAE33974362BDA9785B7_0_0_0 = { (void*)8341, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IPreviewable_t0D13E107CF457FD21FBC69E72CCDD49BBD8E1A54_0_0_0;
-Il2CppType IPreviewable_t0D13E107CF457FD21FBC69E72CCDD49BBD8E1A54_0_0_0 = { (void*)12678, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IPreviewable_t0D13E107CF457FD21FBC69E72CCDD49BBD8E1A54_0_0_0 = { (void*)12680, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IPrincipal_tE7AF5096287F6C3472585E124CB38FF2A51EAB5F_0_0_0;
 Il2CppType IPrincipal_tE7AF5096287F6C3472585E124CB38FF2A51EAB5F_0_0_0 = { (void*)787, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49037,7 +49046,7 @@ extern Il2CppType IReadOnlyPlayer_t824E571C78B1FDDC2A8F795A97E0A29BA9AE053E_0_0_
 Il2CppType IReadOnlyPlayer_t824E571C78B1FDDC2A8F795A97E0A29BA9AE053E_0_0_0 = { (void*)6464, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IReaderWriter_tAF1E1AECBA68B432C8CC5FC8E0B1E66A8C795AA1_0_0_0;
-Il2CppType IReaderWriter_tAF1E1AECBA68B432C8CC5FC8E0B1E66A8C795AA1_0_0_0 = { (void*)11808, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IReaderWriter_tAF1E1AECBA68B432C8CC5FC8E0B1E66A8C795AA1_0_0_0 = { (void*)11839, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IReaderWriter_t9DB403AA75B8FD53318935B69FD56CFB16D5F09E_0_0_0;
 Il2CppType IReaderWriter_t9DB403AA75B8FD53318935B69FD56CFB16D5F09E_0_0_0 = { (void*)7573, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49114,7 +49123,7 @@ extern Il2CppType IReorderable_tC3E3CFC733150A60D1647D92D874A2D0A8DAC046_0_0_0;
 Il2CppType IReorderable_tC3E3CFC733150A60D1647D92D874A2D0A8DAC046_0_0_0 = { (void*)2105, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IResettable_tA716639B28412EAB4F0C8CB11586A9B9FCAA7E7F_0_0_0;
-Il2CppType IResettable_tA716639B28412EAB4F0C8CB11586A9B9FCAA7E7F_0_0_0 = { (void*)11778, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IResettable_tA716639B28412EAB4F0C8CB11586A9B9FCAA7E7F_0_0_0 = { (void*)11809, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_0_0_0;
 Il2CppType IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_0_0_0 = { (void*)2585, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49177,10 +49186,10 @@ extern Il2CppType IRuntimePanelComponent_tFE2F7E47B272AB7E25E1A0BC38DCF2FEB60DD6
 Il2CppType IRuntimePanelComponent_tFE2F7E47B272AB7E25E1A0BC38DCF2FEB60DD6E2_0_0_0 = { (void*)2400, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_0_0_0;
-Il2CppType IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_0_0_0 = { (void*)11859, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_0_0_0 = { (void*)11860, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IRuntimeUpdater_tCBB5631EBF90E5CA59A5FD4B4286461147B49AE9_0_0_0;
-Il2CppType IRuntimeUpdater_tCBB5631EBF90E5CA59A5FD4B4286461147B49AE9_0_0_0 = { (void*)11897, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IRuntimeUpdater_tCBB5631EBF90E5CA59A5FD4B4286461147B49AE9_0_0_0 = { (void*)11898, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IRuntimeVariables_t99A40F12C44231C3BD5F42ADE59AC8ACAE3EC12C_0_0_0;
 Il2CppType IRuntimeVariables_t99A40F12C44231C3BD5F42ADE59AC8ACAE3EC12C_0_0_0 = { (void*)9616, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49197,9 +49206,9 @@ extern Il2CppType ISceneManagerHandler_t1FC9BBF14395FBCDEC72A6494B2CD3C4BB25A35B
 Il2CppType ISceneManagerHandler_t1FC9BBF14395FBCDEC72A6494B2CD3C4BB25A35B_0_0_3 = { (void*)7522, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IScore_t95B1CFEB3094570AFF240C7CDD61A3A5D0169E86_0_0_0;
-Il2CppType IScore_t95B1CFEB3094570AFF240C7CDD61A3A5D0169E86_0_0_0 = { (void*)12246, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IScore_t95B1CFEB3094570AFF240C7CDD61A3A5D0169E86_0_0_0 = { (void*)12248, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IScore_t95B1CFEB3094570AFF240C7CDD61A3A5D0169E86_0_0_1;
-Il2CppType IScore_t95B1CFEB3094570AFF240C7CDD61A3A5D0169E86_0_0_1 = { (void*)12246, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IScore_t95B1CFEB3094570AFF240C7CDD61A3A5D0169E86_0_0_1 = { (void*)12248, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IScreenRaycaster_t1DAE2C91161287447E09A216E6CDBF0DFECAF902_0_0_0;
 Il2CppType IScreenRaycaster_t1DAE2C91161287447E09A216E6CDBF0DFECAF902_0_0_0 = { (void*)2332, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49265,7 +49274,7 @@ extern Il2CppType IServerSession_t06411807FE7BDC1C5BFA116F2559AEE1C86BDF01_0_0_0
 Il2CppType IServerSession_t06411807FE7BDC1C5BFA116F2559AEE1C86BDF01_0_0_0 = { (void*)6476, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IService_tD844561C0C8469599FAF62EB44D66D13A65B5092_0_0_0;
-Il2CppType IService_tD844561C0C8469599FAF62EB44D66D13A65B5092_0_0_0 = { (void*)12513, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IService_tD844561C0C8469599FAF62EB44D66D13A65B5092_0_0_0 = { (void*)12515, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IServiceComponent_t88C101C3AF6A1CA33BFF6842BF9AD1E6266E72E9_0_0_0;
 Il2CppType IServiceComponent_t88C101C3AF6A1CA33BFF6842BF9AD1E6266E72E9_0_0_0 = { (void*)11583, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49333,13 +49342,13 @@ extern Il2CppType ISimpleCollator_t084383013F96378AFFD4540649E086C9C13BFF5B_0_0_
 Il2CppType ISimpleCollator_t084383013F96378AFFD4540649E086C9C13BFF5B_0_0_129 = { (void*)1357, 129, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ISimulateDisconnect_t3D4CE906E248D6A0758181D25CE95CEAC129F6D7_0_0_0;
-Il2CppType ISimulateDisconnect_t3D4CE906E248D6A0758181D25CE95CEAC129F6D7_0_0_0 = { (void*)12559, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ISimulateDisconnect_t3D4CE906E248D6A0758181D25CE95CEAC129F6D7_0_0_0 = { (void*)12561, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ISimulateDisconnectAndReconnect_t48C9041DE0BB882DD6FBB96E0004247CB1B6976A_0_0_0;
-Il2CppType ISimulateDisconnectAndReconnect_t48C9041DE0BB882DD6FBB96E0004247CB1B6976A_0_0_0 = { (void*)12560, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ISimulateDisconnectAndReconnect_t48C9041DE0BB882DD6FBB96E0004247CB1B6976A_0_0_0 = { (void*)12562, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ISimulateReconnect_t858D9DC598E0E3FF4DBFD464847376196E333483_0_0_0;
-Il2CppType ISimulateReconnect_t858D9DC598E0E3FF4DBFD464847376196E333483_0_0_0 = { (void*)12561, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ISimulateReconnect_t858D9DC598E0E3FF4DBFD464847376196E333483_0_0_0 = { (void*)12563, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ISite_t4BB2A7E2B477FC6B1AF9D0554FF8B07204356E93_0_0_0;
 Il2CppType ISite_t4BB2A7E2B477FC6B1AF9D0554FF8B07204356E93_0_0_0 = { (void*)5009, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49347,7 +49356,7 @@ extern Il2CppType ISite_t4BB2A7E2B477FC6B1AF9D0554FF8B07204356E93_0_0_1;
 Il2CppType ISite_t4BB2A7E2B477FC6B1AF9D0554FF8B07204356E93_0_0_1 = { (void*)5009, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ISocialPlatform_tA236686987B4CB8A0694EEBAB4D7EB57CBABA254_0_0_0;
-Il2CppType ISocialPlatform_tA236686987B4CB8A0694EEBAB4D7EB57CBABA254_0_0_0 = { (void*)12240, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ISocialPlatform_tA236686987B4CB8A0694EEBAB4D7EB57CBABA254_0_0_0 = { (void*)12242, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ISpanFormattable_t18D9BD31367AAE2A0C52CA756275BAEE66728C5E_0_0_0;
 Il2CppType ISpanFormattable_t18D9BD31367AAE2A0C52CA756275BAEE66728C5E_0_0_0 = { (void*)213, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49444,9 +49453,9 @@ extern Il2CppType ITicketsApiClient_t425DE7EA03969AF27538252A83F872664CCEEF70_0_
 Il2CppType ITicketsApiClient_t425DE7EA03969AF27538252A83F872664CCEEF70_0_0_1 = { (void*)6722, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ITimeProvider_t6CB8C4316E58E0ABEFDEAAF4FA47B90DE03CD2E6_0_0_0;
-Il2CppType ITimeProvider_t6CB8C4316E58E0ABEFDEAAF4FA47B90DE03CD2E6_0_0_0 = { (void*)12610, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ITimeProvider_t6CB8C4316E58E0ABEFDEAAF4FA47B90DE03CD2E6_0_0_0 = { (void*)12612, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ITimeProvider_t6CB8C4316E58E0ABEFDEAAF4FA47B90DE03CD2E6_0_0_33;
-Il2CppType ITimeProvider_t6CB8C4316E58E0ABEFDEAAF4FA47B90DE03CD2E6_0_0_33 = { (void*)12610, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ITimeProvider_t6CB8C4316E58E0ABEFDEAAF4FA47B90DE03CD2E6_0_0_33 = { (void*)12612, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ITraceWriter_t44C99CB7D5AB59A077F569914E56DAD66B5A41EF_0_0_0;
 Il2CppType ITraceWriter_t44C99CB7D5AB59A077F569914E56DAD66B5A41EF_0_0_0 = { (void*)5943, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49499,15 +49508,15 @@ extern Il2CppType IUnderlyingConnectionList_tC68A465FC81EB2BF301F585094BC2D5CBA1
 Il2CppType IUnderlyingConnectionList_tC68A465FC81EB2BF301F585094BC2D5CBA162DB4_0_0_0 = { (void*)10286, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_0;
-Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_0 = { (void*)12514, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_0 = { (void*)12516, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_1;
-Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_1 = { (void*)12514, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_1 = { (void*)12516, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_17;
-Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_17 = { (void*)12514, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_17 = { (void*)12516, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_131;
-Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_131 = { (void*)12514, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_131 = { (void*)12516, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_4112;
-Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_4112 = { (void*)12514, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_0_0_4112 = { (void*)12516, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IUnityThreadUtils_t1444ED8C99392574932124D8F18FAC368710A542_0_0_0;
 Il2CppType IUnityThreadUtils_t1444ED8C99392574932124D8F18FAC368710A542_0_0_0 = { (void*)11511, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49523,12 +49532,12 @@ extern Il2CppType IUserAgentProvider_tB322811B89194BDE7736A3FABF00AF10CCF896C5_0
 Il2CppType IUserAgentProvider_tB322811B89194BDE7736A3FABF00AF10CCF896C5_0_0_4112 = { (void*)6540, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IUserIdentifierProvider_t37955FEADD673B2F4333F6D756F9F9BEC3486E41_0_0_0;
-Il2CppType IUserIdentifierProvider_t37955FEADD673B2F4333F6D756F9F9BEC3486E41_0_0_0 = { (void*)12652, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUserIdentifierProvider_t37955FEADD673B2F4333F6D756F9F9BEC3486E41_0_0_0 = { (void*)12654, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IUserIdentifierProvider_t37955FEADD673B2F4333F6D756F9F9BEC3486E41_0_0_3;
-Il2CppType IUserIdentifierProvider_t37955FEADD673B2F4333F6D756F9F9BEC3486E41_0_0_3 = { (void*)12652, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUserIdentifierProvider_t37955FEADD673B2F4333F6D756F9F9BEC3486E41_0_0_3 = { (void*)12654, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IUserProfile_tF23DFE5CF90A1020C168F5751F7C4F2B628E22E3_0_0_0;
-Il2CppType IUserProfile_tF23DFE5CF90A1020C168F5751F7C4F2B628E22E3_0_0_0 = { (void*)12243, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IUserProfile_tF23DFE5CF90A1020C168F5751F7C4F2B628E22E3_0_0_0 = { (void*)12245, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IUxmlAttributes_t9B6679F04874117C59014DE49C35B1841F9A1DDE_0_0_0;
 Il2CppType IUxmlAttributes_t9B6679F04874117C59014DE49C35B1841F9A1DDE_0_0_0 = { (void*)2936, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49573,7 +49582,7 @@ extern Il2CppType IVertexModifier_t7B35FDBDB4E12CF299A485435D1C5F9C48BAACC1_0_0_
 Il2CppType IVertexModifier_t7B35FDBDB4E12CF299A485435D1C5F9C48BAACC1_0_0_0 = { (void*)10024, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IViewModel_1_t2DA99F7818925E4938A266E6B079E22F9D91CE10_0_0_0;
-Il2CppType IViewModel_1_t2DA99F7818925E4938A266E6B079E22F9D91CE10_0_0_0 = { (void*)11902, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IViewModel_1_t2DA99F7818925E4938A266E6B079E22F9D91CE10_0_0_0 = { (void*)11903, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IVisibilityProperty_t28C3EEDF1DBABEE1F9742EDB7187F0C5BF128D56_0_0_0;
 Il2CppType IVisibilityProperty_t28C3EEDF1DBABEE1F9742EDB7187F0C5BF128D56_0_0_0 = { (void*)6460, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49705,12 +49714,12 @@ extern Il2CppType IdRefNode_t06793D939FD3F484183D046CB2711557FBD5588D_0_0_3;
 Il2CppType IdRefNode_t06793D939FD3F484183D046CB2711557FBD5588D_0_0_3 = { (void*)4581, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790_0_0_0;
-Il2CppType IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790_0_0_0 = { (void*)12117, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790_0_0_0 = { (void*)12119, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790_0_0_1;
-Il2CppType IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790_0_0_1 = { (void*)12117, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790_0_0_1 = { (void*)12119, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Identifiers_tC0FC1D5B3C7872A17DFBB0C4413845738B1A4FA1_0_0_0;
-Il2CppType Identifiers_tC0FC1D5B3C7872A17DFBB0C4413845738B1A4FA1_0_0_0 = { (void*)12683, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Identifiers_tC0FC1D5B3C7872A17DFBB0C4413845738B1A4FA1_0_0_0 = { (void*)12685, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Identity_t382AEDDF15E6ECE540A5A2F4EC722C9E91D89F02_0_0_0;
 Il2CppType Identity_t382AEDDF15E6ECE540A5A2F4EC722C9E91D89F02_0_0_0 = { (void*)807, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49729,13 +49738,13 @@ extern Il2CppType IdnMapping_t96B54B2E8909296A1E713A0FF115B1B82FB7CE81_0_0_0;
 Il2CppType IdnMapping_t96B54B2E8909296A1E713A0FF115B1B82FB7CE81_0_0_0 = { (void*)1369, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IgnoreAttribute_tAB3F6C4808BA16CD585D60A6353B3E0599DFCE4D_0_0_0;
-Il2CppType IgnoreAttribute_tAB3F6C4808BA16CD585D60A6353B3E0599DFCE4D_0_0_0 = { (void*)12426, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IgnoreAttribute_tAB3F6C4808BA16CD585D60A6353B3E0599DFCE4D_0_0_0 = { (void*)12428, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IgnoreDataMemberAttribute_tC1AC455123E5BF654B22396F3E5CB1C514D86777_0_0_0;
-Il2CppType IgnoreDataMemberAttribute_tC1AC455123E5BF654B22396F3E5CB1C514D86777_0_0_0 = { (void*)12661, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IgnoreDataMemberAttribute_tC1AC455123E5BF654B22396F3E5CB1C514D86777_0_0_0 = { (void*)12663, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IgnoreSection_t43A7C33C0083D18639AA3CC3D75DD93FCF1C5D97_0_0_0;
-Il2CppType IgnoreSection_t43A7C33C0083D18639AA3CC3D75DD93FCF1C5D97_0_0_0 = { (void*)12695, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IgnoreSection_t43A7C33C0083D18639AA3CC3D75DD93FCF1C5D97_0_0_0 = { (void*)12697, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IgnoreWarningAttribute_t76B2348F881718AA549586D6B796CBD66DF77C14_0_0_0;
 Il2CppType IgnoreWarningAttribute_t76B2348F881718AA549586D6B796CBD66DF77C14_0_0_0 = { (void*)9769, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49767,7 +49776,7 @@ extern Il2CppType Image_tAEB35FD00A2200BF406AE5EDD15B4CB24DBBB8E3_0_0_1;
 Il2CppType Image_tAEB35FD00A2200BF406AE5EDD15B4CB24DBBB8E3_0_0_1 = { (void*)1923, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ImageConversion_tD7B6C2CDCD3E1078708B1668B9695914A502C252_0_0_0;
-Il2CppType ImageConversion_tD7B6C2CDCD3E1078708B1668B9695914A502C252_0_0_0 = { (void*)12545, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ImageConversion_tD7B6C2CDCD3E1078708B1668B9695914A502C252_0_0_0 = { (void*)12547, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ImagePosition_t212A61E2D70E1854E3BAABD91C20A8B71FA28D01_0_0_0;
 Il2CppType ImagePosition_t212A61E2D70E1854E3BAABD91C20A8B71FA28D01_0_0_0 = { (void*)11036, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -49856,13 +49865,13 @@ extern Il2CppType Initialization_tDAACE77B534B3BDAC1A482FEA5917F2AB58A1016_0_0_0
 Il2CppType Initialization_tDAACE77B534B3BDAC1A482FEA5917F2AB58A1016_0_0_0 = { (void*)8199, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_0;
-Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_0 = { (void*)12515, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_0 = { (void*)12517, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_1;
-Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_1 = { (void*)12515, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_1 = { (void*)12517, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_6;
-Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_6 = { (void*)12515, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_6 = { (void*)12517, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_4112;
-Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_4112 = { (void*)12515, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_0_0_4112 = { (void*)12517, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InitializeLocalInstruction_t43FFB443CD385ADDA7FC024CDB215348752EEF64_0_0_0;
 Il2CppType InitializeLocalInstruction_t43FFB443CD385ADDA7FC024CDB215348752EEF64_0_0_0 = { (void*)9459, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49877,7 +49886,7 @@ extern Il2CppType InlinedArray_1_tAF777FBA18631DD7005506989AFF69747D31C7C3_0_0_0
 Il2CppType InlinedArray_1_tAF777FBA18631DD7005506989AFF69747D31C7C3_0_0_0 = { (void*)3920, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_0_0_0;
-Il2CppType Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_0_0_0 = { (void*)12323, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_0_0_0 = { (void*)12325, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D_0_0_0;
 Il2CppType InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D_0_0_0 = { (void*)3392, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -49994,11 +50003,11 @@ extern Il2CppType InputDeviceChange_t1AD7D7058ABBDAA185C1A2B3A9B5E8FE115D7A78_0_
 Il2CppType InputDeviceChange_t1AD7D7058ABBDAA185C1A2B3A9B5E8FE115D7A78_0_0_32854 = { (void*)3489, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_0;
-Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_0 = { (void*)12550, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_0 = { (void*)12552, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_6;
-Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_6 = { (void*)12550, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_6 = { (void*)12552, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_32854;
-Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_32854 = { (void*)12550, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType InputDeviceCharacteristics_t7BD1A06C6AE9FBD26F4FC105269861694217BD82_0_0_32854 = { (void*)12552, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType InputDeviceCommandDelegate_tC0083621670090AD9D172C546FE833562AABF809_0_0_0;
 Il2CppType InputDeviceCommandDelegate_tC0083621670090AD9D172C546FE833562AABF809_0_0_0 = { (void*)3722, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50030,9 +50039,9 @@ extern Il2CppType InputEventListener_tB0B541BC249BB696401201CF9DCAB4DFA1462B1D_0
 Il2CppType InputEventListener_tB0B541BC249BB696401201CF9DCAB4DFA1462B1D_0_0_0 = { (void*)3788, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B_0_0_0;
-Il2CppType InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B_0_0_0 = { (void*)11975, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B_0_0_0 = { (void*)11977, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B_0_0_1;
-Il2CppType InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B_0_0_1 = { (void*)11975, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B_0_0_1 = { (void*)11977, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputEventStream_t2554B37D1CA000A187A16415D63972F80010DEB9_0_0_0;
 Il2CppType InputEventStream_t2554B37D1CA000A187A16415D63972F80010DEB9_0_0_0 = { (void*)3790, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -50068,7 +50077,7 @@ extern Il2CppType InputManager_t69FCFDAC90F8EBB8EF4950CC0BE617D842A39210_0_0_19;
 Il2CppType InputManager_t69FCFDAC90F8EBB8EF4950CC0BE617D842A39210_0_0_19 = { (void*)3550, 19, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB_0_0_0;
-Il2CppType InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB_0_0_0 = { (void*)11982, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB_0_0_0 = { (void*)11984, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputManagerStateMonitors_t31BE25F42D9E1C12D34017FB46996AED8378E07A_0_0_0;
 Il2CppType InputManagerStateMonitors_t31BE25F42D9E1C12D34017FB46996AED8378E07A_0_0_0 = { (void*)3555, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50131,7 +50140,7 @@ extern Il2CppType InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_0_0_0;
 Il2CppType InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_0_0_0 = { (void*)3376, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputSystemProvider_tF7BC4099AF653583B965077B854D5169B090197C_0_0_0;
-Il2CppType InputSystemProvider_tF7BC4099AF653583B965077B854D5169B090197C_0_0_0 = { (void*)12540, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InputSystemProvider_tF7BC4099AF653583B965077B854D5169B090197C_0_0_0 = { (void*)12542, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputSystemUIInputModule_tB7D5B53F656D196BB5AF712FA16FEE22B2EE0C58_0_0_0;
 Il2CppType InputSystemUIInputModule_tB7D5B53F656D196BB5AF712FA16FEE22B2EE0C58_0_0_0 = { (void*)3658, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50139,14 +50148,14 @@ extern Il2CppType InputSystemUIInputModule_tB7D5B53F656D196BB5AF712FA16FEE22B2EE
 Il2CppType InputSystemUIInputModule_tB7D5B53F656D196BB5AF712FA16FEE22B2EE0C58_0_0_3 = { (void*)3658, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_0;
-Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_0 = { (void*)12551, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_0 = { (void*)12553, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_6;
-Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_6 = { (void*)12551, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_6 = { (void*)12553, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_32854;
-Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_32854 = { (void*)12551, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType InputTrackingState_tCBE220E8A09D62DA1C6BD96F76943FE90F15778D_0_0_32854 = { (void*)12553, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType InputUnsafeUtility_t821FE2234846FA36C5E892477C45B79F0DB7AB6F_0_0_0;
-Il2CppType InputUnsafeUtility_t821FE2234846FA36C5E892477C45B79F0DB7AB6F_0_0_0 = { (void*)12326, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InputUnsafeUtility_t821FE2234846FA36C5E892477C45B79F0DB7AB6F_0_0_0 = { (void*)12328, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InputUpdate_t3D4F0AD6CD83C86A73B8165929FF0CB151A07CCD_0_0_0;
 Il2CppType InputUpdate_t3D4F0AD6CD83C86A73B8165929FF0CB151A07CCD_0_0_0 = { (void*)3809, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50231,9 +50240,9 @@ extern Il2CppType InspectorSortDirection_tD3AB43B70D55A1D57A1155B71E91BE1DEC590F
 Il2CppType InspectorSortDirection_tD3AB43B70D55A1D57A1155B71E91BE1DEC590F63_0_0_32854 = { (void*)8056, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType InstallationId_tA5712B394172DB4DBA3B5F9A67D5522D37E2B873_0_0_0;
-Il2CppType InstallationId_tA5712B394172DB4DBA3B5F9A67D5522D37E2B873_0_0_0 = { (void*)12651, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InstallationId_tA5712B394172DB4DBA3B5F9A67D5522D37E2B873_0_0_0 = { (void*)12653, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType InstallationId_tA5712B394172DB4DBA3B5F9A67D5522D37E2B873_0_0_1;
-Il2CppType InstallationId_tA5712B394172DB4DBA3B5F9A67D5522D37E2B873_0_0_1 = { (void*)12651, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InstallationId_tA5712B394172DB4DBA3B5F9A67D5522D37E2B873_0_0_1 = { (void*)12653, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InstanceDescriptor_t19684A5B2EDEBF906D50F65DC39F9B4D5E0843A5_0_0_0;
 Il2CppType InstanceDescriptor_t19684A5B2EDEBF906D50F65DC39F9B4D5E0843A5_0_0_0 = { (void*)5137, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50317,7 +50326,7 @@ extern Il2CppType Int64Storage_t876DBABE607D9123D4C3E81012343A67DFB904F6_0_0_0;
 Il2CppType Int64Storage_t876DBABE607D9123D4C3E81012343A67DFB904F6_0_0_0 = { (void*)7228, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IntFlagEnumUtils_1_t05CCF862102578BBC600E63D5E305B5AACA46BB8_0_0_0;
-Il2CppType IntFlagEnumUtils_1_t05CCF862102578BBC600E63D5E305B5AACA46BB8_0_0_0 = { (void*)11884, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IntFlagEnumUtils_1_t05CCF862102578BBC600E63D5E305B5AACA46BB8_0_0_0 = { (void*)11885, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IntSerializer_t7BA7A811CB363A66F0032453A8B1CFC02C0883FF_0_0_0;
 Il2CppType IntSerializer_t7BA7A811CB363A66F0032453A8B1CFC02C0883FF_0_0_0 = { (void*)7499, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50385,7 +50394,7 @@ extern Il2CppType InternalEncodingDataItem_t1D6DA6BCE8389C12ECC229A644D2CA45A86C
 Il2CppType InternalEncodingDataItem_t1D6DA6BCE8389C12ECC229A644D2CA45A86C06EB_0_0_0 = { (void*)1362, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType InternalEngineBridge_t5A88A6C93AEAAFF4C96A360446EA2AF377064869_0_0_0;
-Il2CppType InternalEngineBridge_t5A88A6C93AEAAFF4C96A360446EA2AF377064869_0_0_0 = { (void*)12679, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType InternalEngineBridge_t5A88A6C93AEAAFF4C96A360446EA2AF377064869_0_0_0 = { (void*)12681, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InternalException_tBD5CDE9133BB628E33CE7F16F6396FCD739C1934_0_0_0;
 Il2CppType InternalException_tBD5CDE9133BB628E33CE7F16F6396FCD739C1934_0_0_0 = { (void*)5257, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50654,13 +50663,13 @@ extern Il2CppType IsByRefLikeAttribute_t7FCB5151A5BC5580E3E80CC5688131858D1E8884
 Il2CppType IsByRefLikeAttribute_t7FCB5151A5BC5580E3E80CC5688131858D1E8884_0_0_0 = { (void*)1119, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsExternalInit_tF2744D3BE78F112595C08E1B2692CB3B73E96CCC_0_0_0;
-Il2CppType IsExternalInit_tF2744D3BE78F112595C08E1B2692CB3B73E96CCC_0_0_0 = { (void*)11913, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IsExternalInit_tF2744D3BE78F112595C08E1B2692CB3B73E96CCC_0_0_0 = { (void*)11914, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsReadOnlyAttribute_t412393826D35E4C3C4AE5909FE3F67D639C102EE_0_0_0;
 Il2CppType IsReadOnlyAttribute_t412393826D35E4C3C4AE5909FE3F67D639C102EE_0_0_0 = { (void*)5674, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsReadOnlyAttribute_t0F24CF54B4D1245C4463E7C989E457CB05E113F8_0_0_0;
-Il2CppType IsReadOnlyAttribute_t0F24CF54B4D1245C4463E7C989E457CB05E113F8_0_0_0 = { (void*)12676, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IsReadOnlyAttribute_t0F24CF54B4D1245C4463E7C989E457CB05E113F8_0_0_0 = { (void*)12678, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsReadOnlyAttribute_t0AC14E6EAFD80CA5102858F6F8DCB15B50B678A3_0_0_0;
 Il2CppType IsReadOnlyAttribute_t0AC14E6EAFD80CA5102858F6F8DCB15B50B678A3_0_0_0 = { (void*)1120, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50672,10 +50681,10 @@ extern Il2CppType IsUnmanagedAttribute_tA4BF73E3582F0C271AD8AD4501C839CE5D557059
 Il2CppType IsUnmanagedAttribute_tA4BF73E3582F0C271AD8AD4501C839CE5D557059_0_0_0 = { (void*)8695, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsUnmanagedAttribute_t8196BBC4DDB610EDCF96D677C3BADFBCA71ABB91_0_0_0;
-Il2CppType IsUnmanagedAttribute_t8196BBC4DDB610EDCF96D677C3BADFBCA71ABB91_0_0_0 = { (void*)11854, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IsUnmanagedAttribute_t8196BBC4DDB610EDCF96D677C3BADFBCA71ABB91_0_0_0 = { (void*)11855, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsUnmanagedAttribute_t4475164ABDA610E14FA864B4087D5FF26AD93205_0_0_0;
-Il2CppType IsUnmanagedAttribute_t4475164ABDA610E14FA864B4087D5FF26AD93205_0_0_0 = { (void*)11756, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IsUnmanagedAttribute_t4475164ABDA610E14FA864B4087D5FF26AD93205_0_0_0 = { (void*)11787, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsUnmanagedAttribute_t5C8FF027729110EDCCFB02B763414D1EEBE0E3BD_0_0_0;
 Il2CppType IsUnmanagedAttribute_t5C8FF027729110EDCCFB02B763414D1EEBE0E3BD_0_0_0 = { (void*)7263, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50684,13 +50693,13 @@ extern Il2CppType IsUnmanagedAttribute_tCE81167FEF91FAD019C6C7EB3871459B053FA194
 Il2CppType IsUnmanagedAttribute_tCE81167FEF91FAD019C6C7EB3871459B053FA194_0_0_0 = { (void*)10102, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsUnmanagedAttribute_t613A5BF19DFA2D6776C1DF030C7AD37F7AF8E4EE_0_0_0;
-Il2CppType IsUnmanagedAttribute_t613A5BF19DFA2D6776C1DF030C7AD37F7AF8E4EE_0_0_0 = { (void*)12638, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IsUnmanagedAttribute_t613A5BF19DFA2D6776C1DF030C7AD37F7AF8E4EE_0_0_0 = { (void*)12640, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsUnmanagedAttribute_t5E97458F16351C49238B25F4019AA656A0CC807E_0_0_0;
 Il2CppType IsUnmanagedAttribute_t5E97458F16351C49238B25F4019AA656A0CC807E_0_0_0 = { (void*)7694, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsUnmanagedAttribute_tF7B94B7441AB687B71FCD6B6FB72B7BC2929A47F_0_0_0;
-Il2CppType IsUnmanagedAttribute_tF7B94B7441AB687B71FCD6B6FB72B7BC2929A47F_0_0_0 = { (void*)12004, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IsUnmanagedAttribute_tF7B94B7441AB687B71FCD6B6FB72B7BC2929A47F_0_0_0 = { (void*)12006, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IsUnmanagedAttribute_t3DAF84943F2DC237A9BF7C03A6CADB6C41859287_0_0_0;
 Il2CppType IsUnmanagedAttribute_t3DAF84943F2DC237A9BF7C03A6CADB6C41859287_0_0_0 = { (void*)1699, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50720,7 +50729,7 @@ extern Il2CppType IsolatedJsonConvert_tCF3DD6550B78DB3D6E1D4FA02ED22AFB952D4B1F_
 Il2CppType IsolatedJsonConvert_tCF3DD6550B78DB3D6E1D4FA02ED22AFB952D4B1F_0_0_0 = { (void*)10779, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ItemStatEntry_t50721E1081587182448C29085286E8CBBDDA2019_0_0_0;
-Il2CppType ItemStatEntry_t50721E1081587182448C29085286E8CBBDDA2019_0_0_0 = { (void*)11922, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ItemStatEntry_t50721E1081587182448C29085286E8CBBDDA2019_0_0_0 = { (void*)11923, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IteratorStateMachineAttribute_t70324530BC47D8A0DCB1EA2CC645498AC2EF0019_0_0_0;
 Il2CppType IteratorStateMachineAttribute_t70324530BC47D8A0DCB1EA2CC645498AC2EF0019_0_0_0 = { (void*)1122, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -50940,7 +50949,7 @@ extern Il2CppType JoinSessionOptions_t1D143C245A13C5A690EAEF6D5BE14332B1DDB650_0
 Il2CppType JoinSessionOptions_t1D143C245A13C5A690EAEF6D5BE14332B1DDB650_0_0_1 = { (void*)6568, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Joint_tB2C5499F976EBB1EA1C11A80E1BD9F5E2EE4D682_0_0_0;
-Il2CppType Joint_tB2C5499F976EBB1EA1C11A80E1BD9F5E2EE4D682_0_0_0 = { (void*)12164, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Joint_tB2C5499F976EBB1EA1C11A80E1BD9F5E2EE4D682_0_0_0 = { (void*)12166, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Joint2D_tFA088656425446CDA98555EC8A0E5FE25945F843_0_0_0;
 Il2CppType Joint2D_tFA088656425446CDA98555EC8A0E5FE25945F843_0_0_0 = { (void*)11240, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51324,7 +51333,7 @@ extern Il2CppType JsonTypeReflector_t367C9968A0B763401F51F0A38B6CCA19EDC92A35_0_
 Il2CppType JsonTypeReflector_t367C9968A0B763401F51F0A38B6CCA19EDC92A35_0_0_0 = { (void*)5976, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType JsonUtility_t731013D97E03B7EDAE6186D6D6826A53B85F7197_0_0_0;
-Il2CppType JsonUtility_t731013D97E03B7EDAE6186D6D6826A53B85F7197_0_0_0 = { (void*)12528, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType JsonUtility_t731013D97E03B7EDAE6186D6D6826A53B85F7197_0_0_0 = { (void*)12530, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType JsonValidatingReader_t4B5E53847321710392C21685EE942A9E0FC89581_0_0_0;
 Il2CppType JsonValidatingReader_t4B5E53847321710392C21685EE942A9E0FC89581_0_0_0 = { (void*)5789, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51343,7 +51352,7 @@ extern Il2CppType JwtDecoder_tE0820E3E73ED0F5A22EEF7BB9DFA4EEF0C724484_0_0_0;
 Il2CppType JwtDecoder_tE0820E3E73ED0F5A22EEF7BB9DFA4EEF0C724484_0_0_0 = { (void*)10670, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB_0_0_0;
-Il2CppType JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB_0_0_0 = { (void*)12138, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB_0_0_0 = { (void*)12140, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType JwtDecoder_tD0B0A1109F3E2C7096C5EFD088790D1F5DC0EC89_0_0_0;
 Il2CppType JwtDecoder_tD0B0A1109F3E2C7096C5EFD088790D1F5DC0EC89_0_0_0 = { (void*)6545, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51405,9 +51414,9 @@ extern Il2CppType KeyDownEvent_t1971978254C8EE65CDDD992AF86B44E442CDD18C_0_0_6;
 Il2CppType KeyDownEvent_t1971978254C8EE65CDDD992AF86B44E442CDD18C_0_0_6 = { (void*)2181, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931_0_0_0;
-Il2CppType KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931_0_0_0 = { (void*)11960, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931_0_0_0 = { (void*)11962, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931_0_0_1;
-Il2CppType KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931_0_0_1 = { (void*)11960, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931_0_0_1 = { (void*)11962, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType KeyEx_tA02FE433795413BCB89DF01CED47F8C3D3DC2AD8_0_0_0;
 Il2CppType KeyEx_tA02FE433795413BCB89DF01CED47F8C3D3DC2AD8_0_0_0 = { (void*)3492, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51497,12 +51506,12 @@ extern Il2CppType Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0_0_0_0;
 Il2CppType Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0_0_0_0 = { (void*)7842, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType KnownColor_t720877EEB93899C8C47B45BE456C329F7C59236E_0_0_0;
-Il2CppType KnownColor_t720877EEB93899C8C47B45BE456C329F7C59236E_0_0_0 = { (void*)11745, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType KnownColor_t720877EEB93899C8C47B45BE456C329F7C59236E_0_0_0 = { (void*)11776, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType KnownColor_t720877EEB93899C8C47B45BE456C329F7C59236E_0_0_32854;
-Il2CppType KnownColor_t720877EEB93899C8C47B45BE456C329F7C59236E_0_0_32854 = { (void*)11745, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType KnownColor_t720877EEB93899C8C47B45BE456C329F7C59236E_0_0_32854 = { (void*)11776, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType KnownColorTable_tB5906A1181942046FF6EF2C53777B6B79A7EFB08_0_0_0;
-Il2CppType KnownColorTable_tB5906A1181942046FF6EF2C53777B6B79A7EFB08_0_0_0 = { (void*)11746, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType KnownColorTable_tB5906A1181942046FF6EF2C53777B6B79A7EFB08_0_0_0 = { (void*)11777, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType KnownTerminals_tBE49AA0C8A9BC32FDE10A16296D1D15B5CC1B00D_0_0_0;
 Il2CppType KnownTerminals_tBE49AA0C8A9BC32FDE10A16296D1D15B5CC1B00D_0_0_0 = { (void*)400, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51786,9 +51795,9 @@ extern Il2CppType Lazy_1_t9CEC5AF1E17BDBEA6EFE5CE3876DEB0802DBB797_0_0_0;
 Il2CppType Lazy_1_t9CEC5AF1E17BDBEA6EFE5CE3876DEB0802DBB797_0_0_0 = { (void*)226, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_0_0_0;
-Il2CppType Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_0_0_0 = { (void*)12256, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_0_0_0 = { (void*)12258, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_0_0_1;
-Il2CppType Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_0_0_1 = { (void*)12256, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_0_0_1 = { (void*)12258, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LeafNode_t7651704FC29C21B0A248595408C14FCD5C0C8E9D_0_0_0;
 Il2CppType LeafNode_t7651704FC29C21B0A248595408C14FCD5C0C8E9D_0_0_0 = { (void*)4344, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51870,10 +51879,10 @@ extern Il2CppType LibraryVisibility_t76B0B5A9BE676509B8819292AE8AA35EAA3A53E9_0_
 Il2CppType LibraryVisibility_t76B0B5A9BE676509B8819292AE8AA35EAA3A53E9_0_0_32854 = { (void*)2975, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LicensingErrorAnalytic_t0B745A7C96A7267E910B6F72B72D14422745DCD9_0_0_0;
-Il2CppType LicensingErrorAnalytic_t0B745A7C96A7267E910B6F72B72D14422745DCD9_0_0_0 = { (void*)12340, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LicensingErrorAnalytic_t0B745A7C96A7267E910B6F72B72D14422745DCD9_0_0_0 = { (void*)12342, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LicensingInitAnalytic_t7527E5067C74B48C597F8F10EA8250DE1C7B35BC_0_0_0;
-Il2CppType LicensingInitAnalytic_t7527E5067C74B48C597F8F10EA8250DE1C7B35BC_0_0_0 = { (void*)12341, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LicensingInitAnalytic_t7527E5067C74B48C597F8F10EA8250DE1C7B35BC_0_0_0 = { (void*)12343, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LifetimeServices_t42604690B4D31B9A4414518142BCB5D8489FAAE0_0_0_0;
 Il2CppType LifetimeServices_t42604690B4D31B9A4414518142BCB5D8489FAAE0_0_0_0 = { (void*)844, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51882,7 +51891,7 @@ extern Il2CppType LigatureSubstitutionRecord_t10CDFEAC5F3C347AD07317E6FAE884F4D9
 Il2CppType LigatureSubstitutionRecord_t10CDFEAC5F3C347AD07317E6FAE884F4D9121525_0_0_0 = { (void*)8513, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LigatureSubstitutionRecord_t8660DC6B1D65C655D698216F72BFB3C85DDCAB94_0_0_0;
-Il2CppType LigatureSubstitutionRecord_t8660DC6B1D65C655D698216F72BFB3C85DDCAB94_0_0_0 = { (void*)12201, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType LigatureSubstitutionRecord_t8660DC6B1D65C655D698216F72BFB3C85DDCAB94_0_0_0 = { (void*)12203, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3_0_0_0;
 Il2CppType Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3_0_0_0 = { (void*)7921, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -51979,10 +51988,10 @@ extern Il2CppType LineInfo_t2BBD461B330C46ACA45596A8E72FEA4172F88CF5_0_0_6;
 Il2CppType LineInfo_t2BBD461B330C46ACA45596A8E72FEA4172F88CF5_0_0_6 = { (void*)9813, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LineInfoAnnotation_t57C2273EC7F4308537B2129B4AE1015883760665_0_0_0;
-Il2CppType LineInfoAnnotation_t57C2273EC7F4308537B2129B4AE1015883760665_0_0_0 = { (void*)12073, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LineInfoAnnotation_t57C2273EC7F4308537B2129B4AE1015883760665_0_0_0 = { (void*)12075, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LineInfoEndElementAnnotation_tF7C5094C32A4216499BCEC4A5932DFEBA9B78C3D_0_0_0;
-Il2CppType LineInfoEndElementAnnotation_tF7C5094C32A4216499BCEC4A5932DFEBA9B78C3D_0_0_0 = { (void*)12074, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LineInfoEndElementAnnotation_tF7C5094C32A4216499BCEC4A5932DFEBA9B78C3D_0_0_0 = { (void*)12076, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LineInfoHandling_tAFE37C4B4AC4EC3EFF72E8991349BC03CFEDD12A_0_0_0;
 Il2CppType LineInfoHandling_tAFE37C4B4AC4EC3EFF72E8991349BC03CFEDD12A_0_0_0 = { (void*)6069, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -52130,7 +52139,7 @@ extern Il2CppType ListSortDirection_t47106344C4119D73CD1460F6654BB7570AD26CF9_0_
 Il2CppType ListSortDirection_t47106344C4119D73CD1460F6654BB7570AD26CF9_0_0_32854 = { (void*)5061, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ListUtil_t3E8A03F7F8DD095EC9DCCDCA1D10B46E7FD0C28B_0_0_0;
-Il2CppType ListUtil_t3E8A03F7F8DD095EC9DCCDCA1D10B46E7FD0C28B_0_0_0 = { (void*)11887, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ListUtil_t3E8A03F7F8DD095EC9DCCDCA1D10B46E7FD0C28B_0_0_0 = { (void*)11888, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_0_0_0;
 Il2CppType ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_0_0_0 = { (void*)1950, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -52206,9 +52215,9 @@ extern Il2CppType LoadObjectInstruction_t843AE4718957B03747749D252831D6D109A0E4E
 Il2CppType LoadObjectInstruction_t843AE4718957B03747749D252831D6D109A0E4E5_0_0_0 = { (void*)9562, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LoadOptions_tFA746CF24F6A6EF77D05402D4F18AA13FE9F1A11_0_0_0;
-Il2CppType LoadOptions_tFA746CF24F6A6EF77D05402D4F18AA13FE9F1A11_0_0_0 = { (void*)12095, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType LoadOptions_tFA746CF24F6A6EF77D05402D4F18AA13FE9F1A11_0_0_0 = { (void*)12097, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType LoadOptions_tFA746CF24F6A6EF77D05402D4F18AA13FE9F1A11_0_0_32854;
-Il2CppType LoadOptions_tFA746CF24F6A6EF77D05402D4F18AA13FE9F1A11_0_0_32854 = { (void*)12095, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType LoadOptions_tFA746CF24F6A6EF77D05402D4F18AA13FE9F1A11_0_0_32854 = { (void*)12097, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LoadResourceFunction_tA999A2DDCB9CDCF68E4274A58336A39ABB7AF850_0_0_0;
 Il2CppType LoadResourceFunction_tA999A2DDCB9CDCF68E4274A58336A39ABB7AF850_0_0_0 = { (void*)2392, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -52258,9 +52267,9 @@ extern Il2CppType LobbyChannel_t49681FE709B31BFF98D39550DE76FC63812E6AEE_0_0_6;
 Il2CppType LobbyChannel_t49681FE709B31BFF98D39550DE76FC63812E6AEE_0_0_6 = { (void*)6774, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LobbyController_tEAD121DC745592881113A88E2F4D6EB58028F7D2_0_0_0;
-Il2CppType LobbyController_tEAD121DC745592881113A88E2F4D6EB58028F7D2_0_0_0 = { (void*)11825, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LobbyController_tEAD121DC745592881113A88E2F4D6EB58028F7D2_0_0_0 = { (void*)11746, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType LobbyController_tEAD121DC745592881113A88E2F4D6EB58028F7D2_0_0_6;
-Il2CppType LobbyController_tEAD121DC745592881113A88E2F4D6EB58028F7D2_0_0_6 = { (void*)11825, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LobbyController_tEAD121DC745592881113A88E2F4D6EB58028F7D2_0_0_6 = { (void*)11746, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LobbyConverter_tCE31E80248AE5327F39BC9B1CC455BFDC65610F3_0_0_0;
 Il2CppType LobbyConverter_tCE31E80248AE5327F39BC9B1CC455BFDC65610F3_0_0_0 = { (void*)6283, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -52451,9 +52460,9 @@ extern Il2CppType LocalToWorldAndChangeDetectionTransformAccessJob_t958B0C4D12BB
 Il2CppType LocalToWorldAndChangeDetectionTransformAccessJob_t958B0C4D12BB629333A3F2941507C705E4D26D56_0_0_0 = { (void*)11356, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD_0_0_0;
-Il2CppType LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD_0_0_0 = { (void*)12251, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD_0_0_0 = { (void*)12253, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD_0_0_17;
-Il2CppType LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD_0_0_17 = { (void*)12251, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD_0_0_17 = { (void*)12253, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LocalVariableInfo_tFEE59A3613A442977805D456B016C3592CE60B62_0_0_0;
 Il2CppType LocalVariableInfo_tFEE59A3613A442977805D456B016C3592CE60B62_0_0_0 = { (void*)1263, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -52535,11 +52544,11 @@ extern Il2CppType LogLayer_t101EFE7609AC9ECCB97446DB6DF8ECAE4ACA1F5C_0_0_0;
 Il2CppType LogLayer_t101EFE7609AC9ECCB97446DB6DF8ECAE4ACA1F5C_0_0_0 = { (void*)10142, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_0;
-Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_0 = { (void*)12470, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_0 = { (void*)12472, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_33;
-Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_33 = { (void*)12470, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_33 = { (void*)12472, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_32854;
-Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_32854 = { (void*)12470, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType LogLevel_t86EDE86D6D8EE86E3562D88798DB70282733FFA7_0_0_32854 = { (void*)12472, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LogLevel_t013BB6EFADA5632CBEF01C893E572DBE8FC2985B_0_0_0;
 Il2CppType LogLevel_t013BB6EFADA5632CBEF01C893E572DBE8FC2985B_0_0_0 = { (void*)7360, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -52558,7 +52567,7 @@ extern Il2CppType LogLevel_t87D83203ADA0891445D9C0C551981B675950DBCD_0_0_32854;
 Il2CppType LogLevel_t87D83203ADA0891445D9C0C551981B675950DBCD_0_0_32854 = { (void*)10416, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType LogNormalRandomWalk_tBE17533A587FC7475FE306E926FB0524C2C54BE4_0_0_0;
-Il2CppType LogNormalRandomWalk_tBE17533A587FC7475FE306E926FB0524C2C54BE4_0_0_0 = { (void*)11873, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType LogNormalRandomWalk_tBE17533A587FC7475FE306E926FB0524C2C54BE4_0_0_0 = { (void*)11874, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType LogOption_tC04900F6CDCBB3F160311F35CB275752FA3A1DE1_0_0_0;
 Il2CppType LogOption_tC04900F6CDCBB3F160311F35CB275752FA3A1DE1_0_0_0 = { (void*)7860, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -52576,7 +52585,7 @@ extern Il2CppType Logger_t7FA0C9BA18B03A8D9343D9501FAF52781F6866E0_0_0_0;
 Il2CppType Logger_t7FA0C9BA18B03A8D9343D9501FAF52781F6866E0_0_0_0 = { (void*)10671, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Logger_tF72BC1C17386FFA36F872CD5F940CC3DFE2FE30F_0_0_0;
-Il2CppType Logger_tF72BC1C17386FFA36F872CD5F940CC3DFE2FE30F_0_0_0 = { (void*)12139, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Logger_tF72BC1C17386FFA36F872CD5F940CC3DFE2FE30F_0_0_0 = { (void*)12141, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Logger_tD8D6F80C25655CA91D117E8AD05DC13EBD2E57C8_0_0_0;
 Il2CppType Logger_tD8D6F80C25655CA91D117E8AD05DC13EBD2E57C8_0_0_0 = { (void*)6547, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -52795,21 +52804,21 @@ extern Il2CppType MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62
 Il2CppType MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62ED_0_0_1 = { (void*)8507, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MarkPositionAdjustment_t2523798D56F14A93A080D9D1298498325A51F436_0_0_0;
-Il2CppType MarkPositionAdjustment_t2523798D56F14A93A080D9D1298498325A51F436_0_0_0 = { (void*)12197, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MarkPositionAdjustment_t2523798D56F14A93A080D9D1298498325A51F436_0_0_0 = { (void*)12199, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MarkPositionAdjustment_t2523798D56F14A93A080D9D1298498325A51F436_0_0_1;
-Il2CppType MarkPositionAdjustment_t2523798D56F14A93A080D9D1298498325A51F436_0_0_1 = { (void*)12197, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MarkPositionAdjustment_t2523798D56F14A93A080D9D1298498325A51F436_0_0_1 = { (void*)12199, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MarkToBaseAdjustmentRecord_t03C041CB56601B46F025C69B899BBAB750201C71_0_0_0;
 Il2CppType MarkToBaseAdjustmentRecord_t03C041CB56601B46F025C69B899BBAB750201C71_0_0_0 = { (void*)8508, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MarkToBaseAdjustmentRecord_t4BE0F5A88932146F70A2B521176BDA91A20D8607_0_0_0;
-Il2CppType MarkToBaseAdjustmentRecord_t4BE0F5A88932146F70A2B521176BDA91A20D8607_0_0_0 = { (void*)12198, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MarkToBaseAdjustmentRecord_t4BE0F5A88932146F70A2B521176BDA91A20D8607_0_0_0 = { (void*)12200, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MarkToMarkAdjustmentRecord_t5D12F757E4ECB2EA12EB404228D70FA4DDBD6654_0_0_0;
 Il2CppType MarkToMarkAdjustmentRecord_t5D12F757E4ECB2EA12EB404228D70FA4DDBD6654_0_0_0 = { (void*)8509, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MarkToMarkAdjustmentRecord_tD53618A3728435D5C904857DAC644EE27640807C_0_0_0;
-Il2CppType MarkToMarkAdjustmentRecord_tD53618A3728435D5C904857DAC644EE27640807C_0_0_0 = { (void*)12199, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MarkToMarkAdjustmentRecord_tD53618A3728435D5C904857DAC644EE27640807C_0_0_0 = { (void*)12201, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MarkerFlags_t58228A99AC6567F565911ED792189DBBDFF83E30_0_0_0;
 Il2CppType MarkerFlags_t58228A99AC6567F565911ED792189DBBDFF83E30_0_0_0 = { (void*)7766, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -52924,7 +52933,7 @@ extern Il2CppType MatchIdAssignment_t3ACBA208090D07CCF6A7AF4A06AA2B881C248F27_0_
 Il2CppType MatchIdAssignment_t3ACBA208090D07CCF6A7AF4A06AA2B881C248F27_0_0_1 = { (void*)6640, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MatchLaunchContext_tBF5AFFD32109831D123D015CC6B5F7C209693ACB_0_0_0;
-Il2CppType MatchLaunchContext_tBF5AFFD32109831D123D015CC6B5F7C209693ACB_0_0_0 = { (void*)11826, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MatchLaunchContext_tBF5AFFD32109831D123D015CC6B5F7C209693ACB_0_0_0 = { (void*)11747, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MatchProperties_t904EB7476B926FEB7A7233D0E837244AB38402E6_0_0_0;
 Il2CppType MatchProperties_t904EB7476B926FEB7A7233D0E837244AB38402E6_0_0_0 = { (void*)6641, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -53194,7 +53203,7 @@ extern Il2CppType Memory_t1CFA31375CE2BD22D3FC5859A3DD18B7B247A1F5_0_0_0;
 Il2CppType Memory_t1CFA31375CE2BD22D3FC5859A3DD18B7B247A1F5_0_0_0 = { (void*)8824, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MemoryConfigurationLoader_tD675F6FC7B9AC9A0298E8207563F872FBD424043_0_0_0;
-Il2CppType MemoryConfigurationLoader_tD675F6FC7B9AC9A0298E8207563F872FBD424043_0_0_0 = { (void*)12596, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MemoryConfigurationLoader_tD675F6FC7B9AC9A0298E8207563F872FBD424043_0_0_0 = { (void*)12598, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MemoryDebugView_1_t7ABDB9E0D0FAE30B73A79433E3732A88B8ABE541_0_0_0;
 Il2CppType MemoryDebugView_1_t7ABDB9E0D0FAE30B73A79433E3732A88B8ABE541_0_0_0 = { (void*)233, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -53415,7 +53424,7 @@ extern Il2CppType MetadataPropertyHandling_tA3EC6C7A5429A693E0370D712C7850854F60
 Il2CppType MetadataPropertyHandling_tA3EC6C7A5429A693E0370D712C7850854F60B6B2_0_0_32854 = { (void*)5803, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MetalPatchShaderComputeBufferAnalytic_tE7CF34172F45894CC1761444952102E1EA655A6D_0_0_0;
-Il2CppType MetalPatchShaderComputeBufferAnalytic_tE7CF34172F45894CC1761444952102E1EA655A6D_0_0_0 = { (void*)12342, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetalPatchShaderComputeBufferAnalytic_tE7CF34172F45894CC1761444952102E1EA655A6D_0_0_0 = { (void*)12344, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0_0_0_0;
 Il2CppType MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0_0_0_0 = { (void*)235, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -53497,114 +53506,114 @@ extern Il2CppType MethodReturnDictionary_tF3CD5C775DD6387855EE335AC9646050BE34AF
 Il2CppType MethodReturnDictionary_tF3CD5C775DD6387855EE335AC9646050BE34AF0F_0_0_1 = { (void*)926, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_0_0_0;
-Il2CppType MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_0_0_0 = { (void*)12618, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_0_0_0 = { (void*)12620, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_0_0_38;
-Il2CppType MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_0_0_38 = { (void*)12618, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_0_0_38 = { (void*)12620, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA_0_0_0;
-Il2CppType MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA_0_0_0 = { (void*)11759, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA_0_0_0 = { (void*)11790, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA_0_0_33;
-Il2CppType MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA_0_0_33 = { (void*)11759, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA_0_0_33 = { (void*)11790, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricCollectionBuilder_t2668FB74D752CEDCB82B0080D0BBD67A3CC66562_0_0_0;
-Il2CppType MetricCollectionBuilder_t2668FB74D752CEDCB82B0080D0BBD67A3CC66562_0_0_0 = { (void*)11761, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricCollectionBuilder_t2668FB74D752CEDCB82B0080D0BBD67A3CC66562_0_0_0 = { (void*)11792, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_0;
-Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_0 = { (void*)11780, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_0 = { (void*)11811, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_1;
-Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_1 = { (void*)11780, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_1 = { (void*)11811, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_32854;
-Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_32854 = { (void*)11780, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricContainerType_tC83D4045026861142C26C8D7BB51E215A1544D62_0_0_32854 = { (void*)11811, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0_0_0_0;
-Il2CppType MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0_0_0_0 = { (void*)12619, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0_0_0_0 = { (void*)12621, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0_0_0_38;
-Il2CppType MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0_0_0_38 = { (void*)12619, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0_0_0_38 = { (void*)12621, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricDispatcher_tB20C7B0521CE0B075B438E4C8EE0D8142B545524_0_0_0;
-Il2CppType MetricDispatcher_tB20C7B0521CE0B075B438E4C8EE0D8142B545524_0_0_0 = { (void*)11762, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricDispatcher_tB20C7B0521CE0B075B438E4C8EE0D8142B545524_0_0_0 = { (void*)11793, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricDispatcherBuilder_t272EB4E3B36CA03F23C579B61006877E9051C037_0_0_0;
-Il2CppType MetricDispatcherBuilder_t272EB4E3B36CA03F23C579B61006877E9051C037_0_0_0 = { (void*)11763, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricDispatcherBuilder_t272EB4E3B36CA03F23C579B61006877E9051C037_0_0_0 = { (void*)11794, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172_0_0_0;
-Il2CppType MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172_0_0_0 = { (void*)12620, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172_0_0_0 = { (void*)12622, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172_0_0_38;
-Il2CppType MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172_0_0_38 = { (void*)12620, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172_0_0_38 = { (void*)12622, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricEventPublisher_t8D8F8038DFF35E30F7C85880899E9C39B3B7F011_0_0_0;
-Il2CppType MetricEventPublisher_t8D8F8038DFF35E30F7C85880899E9C39B3B7F011_0_0_0 = { (void*)12709, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricEventPublisher_t8D8F8038DFF35E30F7C85880899E9C39B3B7F011_0_0_0 = { (void*)12711, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricFactory_tD1472F5A6AC3B2A052EBDE1E022152830B518E14_0_0_0;
-Il2CppType MetricFactory_tD1472F5A6AC3B2A052EBDE1E022152830B518E14_0_0_0 = { (void*)11781, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricFactory_tD1472F5A6AC3B2A052EBDE1E022152830B518E14_0_0_0 = { (void*)11812, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType MetricFactory_tD1472F5A6AC3B2A052EBDE1E022152830B518E14_0_0_1;
-Il2CppType MetricFactory_tD1472F5A6AC3B2A052EBDE1E022152830B518E14_0_0_1 = { (void*)11781, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricFactory_tD1472F5A6AC3B2A052EBDE1E022152830B518E14_0_0_1 = { (void*)11812, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricHeader_tA0B0767D6B8B5647E33B93EF28A5D0C85EEB343C_0_0_0;
-Il2CppType MetricHeader_tA0B0767D6B8B5647E33B93EF28A5D0C85EEB343C_0_0_0 = { (void*)11810, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricHeader_tA0B0767D6B8B5647E33B93EF28A5D0C85EEB343C_0_0_0 = { (void*)11841, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MetricHooks_t2F025F1B9F45BCE5555E5EC094215FD9BE6FFBD8_0_0_0;
 Il2CppType MetricHooks_t2F025F1B9F45BCE5555E5EC094215FD9BE6FFBD8_0_0_0 = { (void*)7465, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_0;
-Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_0 = { (void*)11783, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_0 = { (void*)11814, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_1;
-Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_1 = { (void*)11783, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_1 = { (void*)11814, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_33;
-Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_33 = { (void*)11783, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C_0_0_33 = { (void*)11814, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MetricIdTypeLibrary_tFCF0011A8FFC31AE3C72960F566A50C52980153D_0_0_0;
-Il2CppType MetricIdTypeLibrary_tFCF0011A8FFC31AE3C72960F566A50C52980153D_0_0_0 = { (void*)11791, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricIdTypeLibrary_tFCF0011A8FFC31AE3C72960F566A50C52980153D_0_0_0 = { (void*)11822, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_0;
-Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_0 = { (void*)11784, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_0 = { (void*)11815, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_1;
-Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_1 = { (void*)11784, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_1 = { (void*)11815, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_32854;
-Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_32854 = { (void*)11784, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricKind_t979B08A335DC46BFE3E81FAD0B072532C5D78B58_0_0_32854 = { (void*)11815, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MetricMetadataAttribute_t41633C812B367463DC313B6D309485FF5E836A61_0_0_0;
-Il2CppType MetricMetadataAttribute_t41633C812B367463DC313B6D309485FF5E836A61_0_0_0 = { (void*)11785, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricMetadataAttribute_t41633C812B367463DC313B6D309485FF5E836A61_0_0_0 = { (void*)11816, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricObserver_t69990AE7E36765C6F5F9108572F3D1588AD9DE3B_0_0_0;
-Il2CppType MetricObserver_t69990AE7E36765C6F5F9108572F3D1588AD9DE3B_0_0_0 = { (void*)12708, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricObserver_t69990AE7E36765C6F5F9108572F3D1588AD9DE3B_0_0_0 = { (void*)12710, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricObserverFactory_t9F9B2B7832E97276E2A09CC857A730D3DA84BB9F_0_0_0;
-Il2CppType MetricObserverFactory_t9F9B2B7832E97276E2A09CC857A730D3DA84BB9F_0_0_0 = { (void*)12730, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricObserverFactory_t9F9B2B7832E97276E2A09CC857A730D3DA84BB9F_0_0_0 = { (void*)12732, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricPrefix_t35A905BE890FFC6E1CE8C10CB9FEE833D2A063C1_0_0_0;
-Il2CppType MetricPrefix_t35A905BE890FFC6E1CE8C10CB9FEE833D2A063C1_0_0_0 = { (void*)11816, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricPrefix_t35A905BE890FFC6E1CE8C10CB9FEE833D2A063C1_0_0_0 = { (void*)11847, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricPrefix_t35A905BE890FFC6E1CE8C10CB9FEE833D2A063C1_0_0_32854;
-Il2CppType MetricPrefix_t35A905BE890FFC6E1CE8C10CB9FEE833D2A063C1_0_0_32854 = { (void*)11816, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricPrefix_t35A905BE890FFC6E1CE8C10CB9FEE833D2A063C1_0_0_32854 = { (void*)11847, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MetricType_tC5F0E091F07D78F3A079670E9EA599D3D6D690C5_0_0_0;
-Il2CppType MetricType_tC5F0E091F07D78F3A079670E9EA599D3D6D690C5_0_0_0 = { (void*)12457, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricType_tC5F0E091F07D78F3A079670E9EA599D3D6D690C5_0_0_0 = { (void*)12459, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType MetricType_tC5F0E091F07D78F3A079670E9EA599D3D6D690C5_0_0_32854;
-Il2CppType MetricType_tC5F0E091F07D78F3A079670E9EA599D3D6D690C5_0_0_32854 = { (void*)12457, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MetricType_tC5F0E091F07D78F3A079670E9EA599D3D6D690C5_0_0_32854 = { (void*)12459, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MetricTypeEnumAttribute_t77846FA4FA8131AE9F8387B55A144CA06BBC2349_0_0_0;
-Il2CppType MetricTypeEnumAttribute_t77846FA4FA8131AE9F8387B55A144CA06BBC2349_0_0_0 = { (void*)11786, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricTypeEnumAttribute_t77846FA4FA8131AE9F8387B55A144CA06BBC2349_0_0_0 = { (void*)11817, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricTypeEnumHideInInspectorAttribute_t48ED7C550F7EFB7EC7B08BDC06CEA20B5A9A6455_0_0_0;
-Il2CppType MetricTypeEnumHideInInspectorAttribute_t48ED7C550F7EFB7EC7B08BDC06CEA20B5A9A6455_0_0_0 = { (void*)11787, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricTypeEnumHideInInspectorAttribute_t48ED7C550F7EFB7EC7B08BDC06CEA20B5A9A6455_0_0_0 = { (void*)11818, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricTypeExtensions_t6BD4115E0FB1703B3122F7AE09B3E2C47417F51E_0_0_0;
-Il2CppType MetricTypeExtensions_t6BD4115E0FB1703B3122F7AE09B3E2C47417F51E_0_0_0 = { (void*)12451, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricTypeExtensions_t6BD4115E0FB1703B3122F7AE09B3E2C47417F51E_0_0_0 = { (void*)12453, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricTypeSortPriorityAttribute_t68C8B5E0304DB9542E7A6F966F053571FA2BFD2C_0_0_0;
-Il2CppType MetricTypeSortPriorityAttribute_t68C8B5E0304DB9542E7A6F966F053571FA2BFD2C_0_0_0 = { (void*)11789, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricTypeSortPriorityAttribute_t68C8B5E0304DB9542E7A6F966F053571FA2BFD2C_0_0_0 = { (void*)11820, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_0_0_0;
-Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_0_0_0 = { (void*)11779, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Metric_1_t3EED392E853735260266E8C5F6FA227E82EA6F1E_0_0_0 = { (void*)11810, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Metrics_t64BEB1BA35E4B6D2D709508D665841289875F1D1_0_0_0;
-Il2CppType Metrics_t64BEB1BA35E4B6D2D709508D665841289875F1D1_0_0_0 = { (void*)12671, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Metrics_t64BEB1BA35E4B6D2D709508D665841289875F1D1_0_0_0 = { (void*)12673, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricsCollectionExtensions_t87B8CED26F837B65DD77F59BAFC630BD42E45D5D_0_0_0;
-Il2CppType MetricsCollectionExtensions_t87B8CED26F837B65DD77F59BAFC630BD42E45D5D_0_0_0 = { (void*)11792, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricsCollectionExtensions_t87B8CED26F837B65DD77F59BAFC630BD42E45D5D_0_0_0 = { (void*)11823, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MetricsFactory_tFED08C34B8CB569B801796787E82F2818606FA05_0_0_0;
-Il2CppType MetricsFactory_tFED08C34B8CB569B801796787E82F2818606FA05_0_0_0 = { (void*)12672, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MetricsFactory_tFED08C34B8CB569B801796787E82F2818606FA05_0_0_0 = { (void*)12674, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MibIPGlobalProperties_tE5E62C40A2A3B3CF3B209C93B6D3DFDA50FC4F3E_0_0_0;
 Il2CppType MibIPGlobalProperties_tE5E62C40A2A3B3CF3B209C93B6D3DFDA50FC4F3E_0_0_0 = { (void*)5462, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -53625,7 +53634,7 @@ extern Il2CppType MigrationDataInfo_t3721D83D4DC552FCDAB6B096156299A3E432B937_0_
 Il2CppType MigrationDataInfo_t3721D83D4DC552FCDAB6B096156299A3E432B937_0_0_6 = { (void*)6821, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MinAndMax_t9B504D28D8FA872EC06A6C5423052782DD842F8E_0_0_0;
-Il2CppType MinAndMax_t9B504D28D8FA872EC06A6C5423052782DD842F8E_0_0_0 = { (void*)11874, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MinAndMax_t9B504D28D8FA872EC06A6C5423052782DD842F8E_0_0_0 = { (void*)11875, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MinAttribute_tAF42831245313E39FFE7BE7A2D24033E7A9F3DE8_0_0_0;
 Il2CppType MinAttribute_tAF42831245313E39FFE7BE7A2D24033E7A9F3DE8_0_0_0 = { (void*)7998, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -53637,10 +53646,10 @@ extern Il2CppType MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_0_0_0;
 Il2CppType MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_0_0_0 = { (void*)1958, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MinimumBinaryHeap_tA55F58E6B1D3F482C11529BAB4C1D56F5BF745FE_0_0_0;
-Il2CppType MinimumBinaryHeap_tA55F58E6B1D3F482C11529BAB4C1D56F5BF745FE_0_0_0 = { (void*)12605, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MinimumBinaryHeap_tA55F58E6B1D3F482C11529BAB4C1D56F5BF745FE_0_0_0 = { (void*)12607, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MinimumBinaryHeap_1_t37ED37312921F6F3B0804DA2BCFC700038FC615A_0_0_0;
-Il2CppType MinimumBinaryHeap_1_t37ED37312921F6F3B0804DA2BCFC700038FC615A_0_0_0 = { (void*)12607, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MinimumBinaryHeap_1_t37ED37312921F6F3B0804DA2BCFC700038FC615A_0_0_0 = { (void*)12609, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MipmapLimitDescriptor_tDF942E4F2579A62C447B32B64F6825553D632C21_0_0_0;
 Il2CppType MipmapLimitDescriptor_tDF942E4F2579A62C447B32B64F6825553D632C21_0_0_0 = { (void*)7960, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -53778,7 +53787,7 @@ extern Il2CppType MobileTlsProvider_tD60D82BEBF267F50F388A026DBB092C7188BB017_0_
 Il2CppType MobileTlsProvider_tD60D82BEBF267F50F388A026DBB092C7188BB017_0_0_33 = { (void*)4752, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ModifiableContactPair_t8D3CA3E20AF1718A5421A6098D633DDA67399960_0_0_0;
-Il2CppType ModifiableContactPair_t8D3CA3E20AF1718A5421A6098D633DDA67399960_0_0_0 = { (void*)12162, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ModifiableContactPair_t8D3CA3E20AF1718A5421A6098D633DDA67399960_0_0_0 = { (void*)12164, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ModifierSpec_t4FCFF60BECB8AD4B92C9100D597637AE9A9D316D_0_0_0;
 Il2CppType ModifierSpec_t4FCFF60BECB8AD4B92C9100D597637AE9A9D316D_0_0_0 = { (void*)429, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54277,7 +54286,7 @@ extern Il2CppType Multimap_2_tF4C5188978134B97CDFEFAEE31715933D85F9A04_0_0_0;
 Il2CppType Multimap_2_tF4C5188978134B97CDFEFAEE31715933D85F9A04_0_0_0 = { (void*)10688, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MultipartFormFileSection_t87881191832E7F9AC25612810A3BE55555D398DB_0_0_0;
-Il2CppType MultipartFormFileSection_t87881191832E7F9AC25612810A3BE55555D398DB_0_0_0 = { (void*)12059, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MultipartFormFileSection_t87881191832E7F9AC25612810A3BE55555D398DB_0_0_0 = { (void*)12061, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MultiplayAssignment_t857C1BB3F44A42363E8A3758F638296EA8FC75B2_0_0_0;
 Il2CppType MultiplayAssignment_t857C1BB3F44A42363E8A3758F638296EA8FC75B2_0_0_0 = { (void*)6645, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54302,11 +54311,11 @@ extern Il2CppType MultiplayerSession_t114DC0A8125C7D63DF38E2D63F001B2681446D35_0
 Il2CppType MultiplayerSession_t114DC0A8125C7D63DF38E2D63F001B2681446D35_0_0_1 = { (void*)6569, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_0;
-Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_0 = { (void*)11833, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_0 = { (void*)11754, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_1;
-Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_1 = { (void*)11833, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_1 = { (void*)11754, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_6;
-Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_6 = { (void*)11833, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType MultiplayerSessionService_t53D36886B6473DD399307B90672D250097DD515B_0_0_6 = { (void*)11754, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MultipleDisplayUtilities_t132B89F33B785A6A4533F2C4180A4CC1D8998265_0_0_0;
 Il2CppType MultipleDisplayUtilities_t132B89F33B785A6A4533F2C4180A4CC1D8998265_0_0_0 = { (void*)9983, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54315,7 +54324,7 @@ extern Il2CppType MultipleSubstitutionRecord_tDD3C48B2E85DBF2625372D2C0E6A6BDD14
 Il2CppType MultipleSubstitutionRecord_tDD3C48B2E85DBF2625372D2C0E6A6BDD146EC00E_0_0_0 = { (void*)8511, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MultipleSubstitutionRecord_t668A640AFADBD46E3D4EC3A8417D0A02764DF87B_0_0_0;
-Il2CppType MultipleSubstitutionRecord_t668A640AFADBD46E3D4EC3A8417D0A02764DF87B_0_0_0 = { (void*)12200, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MultipleSubstitutionRecord_t668A640AFADBD46E3D4EC3A8417D0A02764DF87B_0_0_0 = { (void*)12202, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Mutex_t20344F093646D8679E9E11939981AE14DD8B3148_0_0_0;
 Il2CppType Mutex_t20344F093646D8679E9E11939981AE14DD8B3148_0_0_0 = { (void*)539, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54323,7 +54332,7 @@ extern Il2CppType Mutex_t20344F093646D8679E9E11939981AE14DD8B3148_0_0_1;
 Il2CppType Mutex_t20344F093646D8679E9E11939981AE14DD8B3148_0_0_1 = { (void*)539, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NSUserDefaults_t518A0A24332EC9EC2361F2C04C06166E301FF25C_0_0_0;
-Il2CppType NSUserDefaults_t518A0A24332EC9EC2361F2C04C06166E301FF25C_0_0_0 = { (void*)12653, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NSUserDefaults_t518A0A24332EC9EC2361F2C04C06166E301FF25C_0_0_0 = { (void*)12655, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_0_0_0;
 Il2CppType NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_0_0_0 = { (void*)3933, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -54361,7 +54370,7 @@ extern Il2CppType NamedMessage_t9F7A03E65A493463A4DE58EC08A5572A08DBDE93_0_0_0;
 Il2CppType NamedMessage_t9F7A03E65A493463A4DE58EC08A5572A08DBDE93_0_0_0 = { (void*)7397, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_0_0_0;
-Il2CppType NamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_0_0_0 = { (void*)12459, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_0_0_0 = { (void*)12461, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NamedPermissionSet_tE1762DB096B3A45291DA354EC7DD1C5A1F74B97C_0_0_0;
 Il2CppType NamedPermissionSet_tE1762DB096B3A45291DA354EC7DD1C5A1F74B97C_0_0_0 = { (void*)678, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54370,9 +54379,9 @@ extern Il2CppType NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED_0_0_0;
 Il2CppType NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED_0_0_0 = { (void*)3934, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NamespaceCache_tA4C61EA86BE904343F818AF0B22EC00A2A272B5E_0_0_0;
-Il2CppType NamespaceCache_tA4C61EA86BE904343F818AF0B22EC00A2A272B5E_0_0_0 = { (void*)12090, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NamespaceCache_tA4C61EA86BE904343F818AF0B22EC00A2A272B5E_0_0_0 = { (void*)12092, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NamespaceCache_tA4C61EA86BE904343F818AF0B22EC00A2A272B5E_0_0_33;
-Il2CppType NamespaceCache_tA4C61EA86BE904343F818AF0B22EC00A2A272B5E_0_0_33 = { (void*)12090, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NamespaceCache_tA4C61EA86BE904343F818AF0B22EC00A2A272B5E_0_0_33 = { (void*)12092, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NamespaceHandling_t0DD5BBAE6E5AD2765848D1809C3DEF5311629CBB_0_0_0;
 Il2CppType NamespaceHandling_t0DD5BBAE6E5AD2765848D1809C3DEF5311629CBB_0_0_0 = { (void*)4041, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -54395,9 +54404,9 @@ extern Il2CppType NamespaceListV1Compat_t22094CF59376C1E5858F93F2CC4206F70A84AB3
 Il2CppType NamespaceListV1Compat_t22094CF59376C1E5858F93F2CC4206F70A84AB3F_0_0_0 = { (void*)4451, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NamespaceResolver_tD689E47F9BD1966D743E2401E5C7D387FC5A4E46_0_0_0;
-Il2CppType NamespaceResolver_tD689E47F9BD1966D743E2401E5C7D387FC5A4E46_0_0_0 = { (void*)12093, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NamespaceResolver_tD689E47F9BD1966D743E2401E5C7D387FC5A4E46_0_0_0 = { (void*)12095, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NamespaceResolver_tD689E47F9BD1966D743E2401E5C7D387FC5A4E46_0_0_1;
-Il2CppType NamespaceResolver_tD689E47F9BD1966D743E2401E5C7D387FC5A4E46_0_0_1 = { (void*)12093, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NamespaceResolver_tD689E47F9BD1966D743E2401E5C7D387FC5A4E46_0_0_1 = { (void*)12095, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NamingStrategy_tB85DD4A9F6C33F668AF7273D3B5193ABC4617D50_0_0_0;
 Il2CppType NamingStrategy_tB85DD4A9F6C33F668AF7273D3B5193ABC4617D50_0_0_0 = { (void*)5979, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54442,7 +54451,7 @@ extern Il2CppType NativeArray_1_t6E2931CC2E1AA6B9F666FF4270BD177E2114779B_0_0_0;
 Il2CppType NativeArray_1_t6E2931CC2E1AA6B9F666FF4270BD177E2114779B_0_0_0 = { (void*)7797, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeAsStructAttribute_t48549F0E2D38CC0251B7BF2780E434EA141DF2D8_0_0_0;
-Il2CppType NativeAsStructAttribute_t48549F0E2D38CC0251B7BF2780E434EA141DF2D8_0_0_0 = { (void*)12418, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeAsStructAttribute_t48549F0E2D38CC0251B7BF2780E434EA141DF2D8_0_0_0 = { (void*)12420, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeBitArrayDispose_t7474976B7BCD8B1F1F6005CFF383B778CCF5E493_0_0_0;
 Il2CppType NativeBitArrayDispose_t7474976B7BCD8B1F1F6005CFF383B778CCF5E493_0_0_0 = { (void*)8829, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -54461,10 +54470,10 @@ extern Il2CppType NativeByteArray_t00AD4D7C7C72A027130BB70342A88974A5B45E45_0_0_
 Il2CppType NativeByteArray_t00AD4D7C7C72A027130BB70342A88974A5B45E45_0_0_4 = { (void*)11416, 4, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeClassAttribute_t774C48B9F745C9B0FD2FA82F9B42D4A18E162FA7_0_0_0;
-Il2CppType NativeClassAttribute_t774C48B9F745C9B0FD2FA82F9B42D4A18E162FA7_0_0_0 = { (void*)12409, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeClassAttribute_t774C48B9F745C9B0FD2FA82F9B42D4A18E162FA7_0_0_0 = { (void*)12411, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeConditionalAttribute_tB722B3ED350E82853F8CEFF672A6CDC4B6B362CA_0_0_0;
-Il2CppType NativeConditionalAttribute_tB722B3ED350E82853F8CEFF672A6CDC4B6B362CA_0_0_0 = { (void*)12411, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeConditionalAttribute_tB722B3ED350E82853F8CEFF672A6CDC4B6B362CA_0_0_0 = { (void*)12413, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeContainerAttribute_tCB9EE7FAE6DC2A02429230C41A40D1CA97F05D21_0_0_0;
 Il2CppType NativeContainerAttribute_tCB9EE7FAE6DC2A02429230C41A40D1CA97F05D21_0_0_0 = { (void*)7811, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54534,22 +54543,22 @@ extern Il2CppType NativeHashSet_1_tF6BB72BD53982020D6C567906F940758F926A13C_0_0_
 Il2CppType NativeHashSet_1_tF6BB72BD53982020D6C567906F940758F926A13C_0_0_0 = { (void*)8840, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeHeaderAttribute_t35DDAA41C31EEE4C94D2586F33D3EB26C0EA6F51_0_0_0;
-Il2CppType NativeHeaderAttribute_t35DDAA41C31EEE4C94D2586F33D3EB26C0EA6F51_0_0_0 = { (void*)12412, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeHeaderAttribute_t35DDAA41C31EEE4C94D2586F33D3EB26C0EA6F51_0_0_0 = { (void*)12414, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeInputEvent_tDE7DE9A48ACA442A8D37E2920836D00C26408CB8_0_0_0;
-Il2CppType NativeInputEvent_tDE7DE9A48ACA442A8D37E2920836D00C26408CB8_0_0_0 = { (void*)12478, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputEvent_tDE7DE9A48ACA442A8D37E2920836D00C26408CB8_0_0_0 = { (void*)12480, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NativeInputEvent_tDE7DE9A48ACA442A8D37E2920836D00C26408CB8_0_0_1;
-Il2CppType NativeInputEvent_tDE7DE9A48ACA442A8D37E2920836D00C26408CB8_0_0_1 = { (void*)12478, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputEvent_tDE7DE9A48ACA442A8D37E2920836D00C26408CB8_0_0_1 = { (void*)12480, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeInputEventBuffer_t4EE5873AD7998E0E83C9F8585C338AB14C9101FD_0_0_0;
-Il2CppType NativeInputEventBuffer_t4EE5873AD7998E0E83C9F8585C338AB14C9101FD_0_0_0 = { (void*)12477, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputEventBuffer_t4EE5873AD7998E0E83C9F8585C338AB14C9101FD_0_0_0 = { (void*)12479, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_0;
-Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_0 = { (void*)12476, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_0 = { (void*)12478, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_6;
-Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_6 = { (void*)12476, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_6 = { (void*)12478, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_32854;
-Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_32854 = { (void*)12476, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputEventType_t622584116C97356073253408636FA50ECAA9853B_0_0_32854 = { (void*)12478, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeInputRuntime_t312F8D8360E6CB6754980EC6DBCA824F927343C7_0_0_0;
 Il2CppType NativeInputRuntime_t312F8D8360E6CB6754980EC6DBCA824F927343C7_0_0_0 = { (void*)3813, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54557,12 +54566,12 @@ extern Il2CppType NativeInputRuntime_t312F8D8360E6CB6754980EC6DBCA824F927343C7_0
 Il2CppType NativeInputRuntime_t312F8D8360E6CB6754980EC6DBCA824F927343C7_0_0_17 = { (void*)3813, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeInputSystem_tCFE5554EBC0D3EE1DAD80FC55CE0DE38A3DDC5EE_0_0_0;
-Il2CppType NativeInputSystem_tCFE5554EBC0D3EE1DAD80FC55CE0DE38A3DDC5EE_0_0_0 = { (void*)12480, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeInputSystem_tCFE5554EBC0D3EE1DAD80FC55CE0DE38A3DDC5EE_0_0_0 = { (void*)12482, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeInputUpdateType_tBF672D1AE8F85E9FFC0D44EF6BD5FB96B5C9ACE8_0_0_0;
-Il2CppType NativeInputUpdateType_tBF672D1AE8F85E9FFC0D44EF6BD5FB96B5C9ACE8_0_0_0 = { (void*)12479, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputUpdateType_tBF672D1AE8F85E9FFC0D44EF6BD5FB96B5C9ACE8_0_0_0 = { (void*)12481, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NativeInputUpdateType_tBF672D1AE8F85E9FFC0D44EF6BD5FB96B5C9ACE8_0_0_32854;
-Il2CppType NativeInputUpdateType_tBF672D1AE8F85E9FFC0D44EF6BD5FB96B5C9ACE8_0_0_32854 = { (void*)12479, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeInputUpdateType_tBF672D1AE8F85E9FFC0D44EF6BD5FB96B5C9ACE8_0_0_32854 = { (void*)12481, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeKeyValueArrays_2_tDD8A94DC42F4F0791E02352396ADCF1F26CCE5D4_0_0_0;
 Il2CppType NativeKeyValueArrays_2_tDD8A94DC42F4F0791E02352396ADCF1F26CCE5D4_0_0_0 = { (void*)8850, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -54597,7 +54606,7 @@ extern Il2CppType NativeMatchesParallelForLengthAttribute_t6F03BE10E1201A44CDDAF
 Il2CppType NativeMatchesParallelForLengthAttribute_t6F03BE10E1201A44CDDAF75153E5AD3180077691_0_0_0 = { (void*)7789, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeMethodAttribute_tDE40C2DA59999D4870D672D8EDACC3504D2FA270_0_0_0;
-Il2CppType NativeMethodAttribute_tDE40C2DA59999D4870D672D8EDACC3504D2FA270_0_0_0 = { (void*)12414, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeMethodAttribute_tDE40C2DA59999D4870D672D8EDACC3504D2FA270_0_0_0 = { (void*)12416, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeMethods_t1D523E8F95F7E92CDE3F6410B6CE18221EA498D8_0_0_0;
 Il2CppType NativeMethods_t1D523E8F95F7E92CDE3F6410B6CE18221EA498D8_0_0_0 = { (void*)4836, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54606,7 +54615,7 @@ extern Il2CppType NativeMultiQueue_1_t8DB54C790EC20F3C4BCC0F3728D3D5561A51FE76_0
 Il2CppType NativeMultiQueue_1_t8DB54C790EC20F3C4BCC0F3728D3D5561A51FE76_0_0_0 = { (void*)10367, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeNameAttribute_t222751782B5418807DFE2A88CA0B24CA691B8621_0_0_0;
-Il2CppType NativeNameAttribute_t222751782B5418807DFE2A88CA0B24CA691B8621_0_0_0 = { (void*)12413, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeNameAttribute_t222751782B5418807DFE2A88CA0B24CA691B8621_0_0_0 = { (void*)12415, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeOverlapped_tE6A77C365D0FBFCBFB28A468041B71AF0DB338C9_0_0_0;
 Il2CppType NativeOverlapped_tE6A77C365D0FBFCBFB28A468041B71AF0DB338C9_0_0_0 = { (void*)475, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -54642,7 +54651,7 @@ extern Il2CppType NativeParallelMultiHashMap_2_tBC12FBB07803E94F914F0148C78361FB
 Il2CppType NativeParallelMultiHashMap_2_tBC12FBB07803E94F914F0148C78361FB19D08058_0_0_0 = { (void*)8868, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativePropertyAttribute_tAF7FB03BF7FFE9E8AB0E75B0F842FC0AA22AE607_0_0_0;
-Il2CppType NativePropertyAttribute_tAF7FB03BF7FFE9E8AB0E75B0F842FC0AA22AE607_0_0_0 = { (void*)12416, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativePropertyAttribute_tAF7FB03BF7FFE9E8AB0E75B0F842FC0AA22AE607_0_0_0 = { (void*)12418, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeQueueDispose_t7DE9FE7F5C1391CF51B3C74571ACCD24EB1876FE_0_0_0;
 Il2CppType NativeQueueDispose_t7DE9FE7F5C1391CF51B3C74571ACCD24EB1876FE_0_0_0 = { (void*)8875, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -54724,25 +54733,25 @@ extern Il2CppType NativeTextElementInfo_t22D74EF7B1ACD2E352A7F6EBEB13B6421F0916A
 Il2CppType NativeTextElementInfo_t22D74EF7B1ACD2E352A7F6EBEB13B6421F0916A9_0_0_0 = { (void*)9820, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeThrowsAttribute_t211CE8D047A8D45676C9ED399D5AA3B4A2C3E625_0_0_0;
-Il2CppType NativeThrowsAttribute_t211CE8D047A8D45676C9ED399D5AA3B4A2C3E625_0_0_0 = { (void*)12425, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeThrowsAttribute_t211CE8D047A8D45676C9ED399D5AA3B4A2C3E625_0_0_0 = { (void*)12427, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_0;
-Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_0 = { (void*)12428, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_0 = { (void*)12430, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_33;
-Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_33 = { (void*)12428, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_33 = { (void*)12430, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_32854;
-Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_32854 = { (void*)12428, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NativeType_t8F908736CC4E5ACC469575EE3EA9184AF0FD3AD6_0_0_32854 = { (void*)12430, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NativeTypeAttribute_tB60F1675F1F20B6CB1B871FDDD067D672F75B8D1_0_0_0;
-Il2CppType NativeTypeAttribute_tB60F1675F1F20B6CB1B871FDDD067D672F75B8D1_0_0_0 = { (void*)12419, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeTypeAttribute_tB60F1675F1F20B6CB1B871FDDD067D672F75B8D1_0_0_0 = { (void*)12421, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeUpdateCallback_tC5CA5A9117B79251968A4DA3758552EFE1D37495_0_0_0;
-Il2CppType NativeUpdateCallback_tC5CA5A9117B79251968A4DA3758552EFE1D37495_0_0_0 = { (void*)12475, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeUpdateCallback_tC5CA5A9117B79251968A4DA3758552EFE1D37495_0_0_0 = { (void*)12477, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType NativeUpdateCallback_tC5CA5A9117B79251968A4DA3758552EFE1D37495_0_0_22;
-Il2CppType NativeUpdateCallback_tC5CA5A9117B79251968A4DA3758552EFE1D37495_0_0_22 = { (void*)12475, 22, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NativeUpdateCallback_tC5CA5A9117B79251968A4DA3758552EFE1D37495_0_0_22 = { (void*)12477, 22, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_0_0_0;
-Il2CppType NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_0_0_0 = { (void*)12543, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_0_0_0 = { (void*)12545, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NavigateFocusRing_tC9DA3D416867C8961F9AAA822CA624EB1D32F09F_0_0_0;
 Il2CppType NavigateFocusRing_tC9DA3D416867C8961F9AAA822CA624EB1D32F09F_0_0_0 = { (void*)2317, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54768,17 +54777,17 @@ extern Il2CppType NavigationDeviceType_t848E9C4AEC98044C60FBD9CCF9A460289562D90C
 Il2CppType NavigationDeviceType_t848E9C4AEC98044C60FBD9CCF9A460289562D90C_0_0_32854 = { (void*)2217, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_0_0_0;
-Il2CppType NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_0_0_0 = { (void*)11963, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_0_0_0 = { (void*)11965, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_0_0_1;
-Il2CppType NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_0_0_1 = { (void*)11963, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_0_0_1 = { (void*)11965, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NavigationEventBase_1_t9CC3DFFB8D858B7C058A584A8D587D11FB9561B9_0_0_0;
 Il2CppType NavigationEventBase_1_t9CC3DFFB8D858B7C058A584A8D587D11FB9561B9_0_0_0 = { (void*)2218, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF_0_0_0;
-Il2CppType NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF_0_0_0 = { (void*)11983, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF_0_0_0 = { (void*)11985, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF_0_0_1;
-Il2CppType NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF_0_0_1 = { (void*)11983, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF_0_0_1 = { (void*)11985, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF_0_0_0;
 Il2CppType NavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF_0_0_0 = { (void*)2221, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54787,7 +54796,7 @@ extern Il2CppType NavigationSubmitEvent_t193DCBDB6CBC8FF9F0A545B48962188505665BB
 Il2CppType NavigationSubmitEvent_t193DCBDB6CBC8FF9F0A545B48962188505665BB1_0_0_0 = { (void*)2225, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NavmeshBakingAnalytic_t1842795FC552B9208F629D27C880E3A52531A8E7_0_0_0;
-Il2CppType NavmeshBakingAnalytic_t1842795FC552B9208F629D27C880E3A52531A8E7_0_0_0 = { (void*)12343, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NavmeshBakingAnalytic_t1842795FC552B9208F629D27C880E3A52531A8E7_0_0_0 = { (void*)12345, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NclUtilities_t631EDB0996FE8DEB88C069D5A050B9809E23DA8D_0_0_0;
 Il2CppType NclUtilities_t631EDB0996FE8DEB88C069D5A050B9809E23DA8D_0_0_0 = { (void*)5258, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54810,9 +54819,9 @@ extern Il2CppType NetSectionGroup_tA83DCAF89773087D0E921B92F67441132B71D52F_0_0_
 Il2CppType NetSectionGroup_tA83DCAF89773087D0E921B92F67441132B71D52F_0_0_0 = { (void*)5562, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E_0_0_0;
-Il2CppType NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E_0_0_0 = { (void*)11811, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E_0_0_0 = { (void*)11842, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E_0_0_49;
-Il2CppType NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E_0_0_49 = { (void*)11811, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E_0_0_49 = { (void*)11842, 49, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetcodeObserver_tE6751643B077024105F7273CA035B78B7156DA99_0_0_0;
 Il2CppType NetcodeObserver_tE6751643B077024105F7273CA035B78B7156DA99_0_0_0 = { (void*)7467, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54826,7 +54835,7 @@ extern Il2CppType NetcodeUtils_t4387B93D564E53C3DC752451D2FB42F504D1E38D_0_0_0;
 Il2CppType NetcodeUtils_t4387B93D564E53C3DC752451D2FB42F504D1E38D_0_0_0 = { (void*)6390, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_0_0_0;
-Il2CppType NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_0_0_0 = { (void*)12587, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_0_0_0 = { (void*)12589, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkAnimator_tD8BA9A86CB82706429757E0FEDA16C813A4D1148_0_0_0;
 Il2CppType NetworkAnimator_tD8BA9A86CB82706429757E0FEDA16C813A4D1148_0_0_0 = { (void*)7662, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54868,7 +54877,7 @@ extern Il2CppType NetworkConfiguration_t27C4C16B0E7CA883C35EC2BCB7CBE2C5339EB5F4
 Il2CppType NetworkConfiguration_t27C4C16B0E7CA883C35EC2BCB7CBE2C5339EB5F4_0_0_0 = { (void*)10627, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5_0_0_0;
-Il2CppType NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5_0_0_0 = { (void*)12143, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5_0_0_0 = { (void*)12145, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkConfiguration_t6AA82E2CD59006845D6666C28737898C841800FC_0_0_0;
 Il2CppType NetworkConfiguration_t6AA82E2CD59006845D6666C28737898C841800FC_0_0_0 = { (void*)6410, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54927,17 +54936,17 @@ extern Il2CppType NetworkDeltaPosition_tD1DE84F6587BF2B08490254D05F79F260D234FE9
 Il2CppType NetworkDeltaPosition_tD1DE84F6587BF2B08490254D05F79F260D234FE9_0_0_3 = { (void*)7663, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_0;
-Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_0 = { (void*)11908, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_0 = { (void*)11909, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_4112;
-Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_4112 = { (void*)11908, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_4112 = { (void*)11909, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_32854;
-Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_32854 = { (void*)11908, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkDirection_tD2A9839AE197BDD851F9E504040E0343D4E95FDA_0_0_32854 = { (void*)11909, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkDirectionConstants_tA38C5804AF340D38064851BCAE311A9A657919D3_0_0_0;
-Il2CppType NetworkDirectionConstants_tA38C5804AF340D38064851BCAE311A9A657919D3_0_0_0 = { (void*)11909, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkDirectionConstants_tA38C5804AF340D38064851BCAE311A9A657919D3_0_0_0 = { (void*)11910, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkDirectionExtensions_t78EABBFDAEB8E1CD52E5A846940B93DDF4336E7B_0_0_0;
-Il2CppType NetworkDirectionExtensions_t78EABBFDAEB8E1CD52E5A846940B93DDF4336E7B_0_0_0 = { (void*)11910, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkDirectionExtensions_t78EABBFDAEB8E1CD52E5A846940B93DDF4336E7B_0_0_0 = { (void*)11911, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkDriverRelayExtensions_t111ADE5D4C6CAD7C3D7AABBE1987BFABD5FF0177_0_0_0;
 Il2CppType NetworkDriverRelayExtensions_t111ADE5D4C6CAD7C3D7AABBE1987BFABD5FF0177_0_0_0 = { (void*)10327, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -54975,7 +54984,7 @@ extern Il2CppType NetworkHandler_t5FCDFCEC4FDA9DAE3B2DC1B66BFC82D3689D3360_0_0_0
 Il2CppType NetworkHandler_t5FCDFCEC4FDA9DAE3B2DC1B66BFC82D3689D3360_0_0_0 = { (void*)10657, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1_0_0_0;
-Il2CppType NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1_0_0_0 = { (void*)12145, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1_0_0_0 = { (void*)12147, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkHandlerOption_tEF8B6D5475ADA820CDB0C3B78FE88C100A919143_0_0_0;
 Il2CppType NetworkHandlerOption_tEF8B6D5475ADA820CDB0C3B78FE88C100A919143_0_0_0 = { (void*)6411, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55048,7 +55057,7 @@ extern Il2CppType NetworkManagerSession_t7CD9A6FB524EE4B7F9BFB4862CEC5B7DC71FE29
 Il2CppType NetworkManagerSession_t7CD9A6FB524EE4B7F9BFB4862CEC5B7DC71FE29B_0_0_6 = { (void*)6398, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkMessageEvent_tD3FF4DD5E7E500CCD93C16B4D3877F2C21199E21_0_0_0;
-Il2CppType NetworkMessageEvent_tD3FF4DD5E7E500CCD93C16B4D3877F2C21199E21_0_0_0 = { (void*)12460, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkMessageEvent_tD3FF4DD5E7E500CCD93C16B4D3877F2C21199E21_0_0_0 = { (void*)12462, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkMessageManager_t3AC5DCD467E3287780F83E2B4A37CC5DCB40C468_0_0_0;
 Il2CppType NetworkMessageManager_t3AC5DCD467E3287780F83E2B4A37CC5DCB40C468_0_0_0 = { (void*)7426, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55068,7 +55077,7 @@ extern Il2CppType NetworkMetadata_t843D4DA087F44E4BA538AE25689CD052C6200C22_0_0_
 Il2CppType NetworkMetadata_t843D4DA087F44E4BA538AE25689CD052C6200C22_0_0_6 = { (void*)6420, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkMetricTypes_t1D66A14B935EDC37C3D12EB6879A8A1F7051F485_0_0_0;
-Il2CppType NetworkMetricTypes_t1D66A14B935EDC37C3D12EB6879A8A1F7051F485_0_0_0 = { (void*)12461, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkMetricTypes_t1D66A14B935EDC37C3D12EB6879A8A1F7051F485_0_0_0 = { (void*)12463, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkMetrics_t0F422658FC4F05E9A7F0C466BD2E35239B2D141F_0_0_0;
 Il2CppType NetworkMetrics_t0F422658FC4F05E9A7F0C466BD2E35239B2D141F_0_0_0 = { (void*)7466, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55093,9 +55102,9 @@ extern Il2CppType NetworkModuleOptions_tE438B5A677F394A40AEBECB42C737E486D630D5F
 Il2CppType NetworkModuleOptions_tE438B5A677F394A40AEBECB42C737E486D630D5F_0_0_0 = { (void*)6421, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D_0_0_0;
-Il2CppType NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D_0_0_0 = { (void*)12462, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D_0_0_0 = { (void*)12464, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D_0_0_33;
-Il2CppType NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D_0_0_33 = { (void*)12462, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkObjectIdentifier_t79018FBEC2AB8A343913F3612DF24604F92E8A6D_0_0_33 = { (void*)12464, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkObjectProvider_t618967ECE4CDEFCE10A9FE9F8B2C3B031D51DE31_0_0_0;
 Il2CppType NetworkObjectProvider_t618967ECE4CDEFCE10A9FE9F8B2C3B031D51DE31_0_0_0 = { (void*)7469, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55106,7 +55115,7 @@ extern Il2CppType NetworkObjectReference_tDC1F1C3CC1E28DCB9229C36E30BB81F847CF77
 Il2CppType NetworkObjectReference_tDC1F1C3CC1E28DCB9229C36E30BB81F847CF77FD_0_0_1 = { (void*)7577, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkOpponentProvider_t205B1201D4AB566E53BE7F4629C74863B9012CB2_0_0_0;
-Il2CppType NetworkOpponentProvider_t205B1201D4AB566E53BE7F4629C74863B9012CB2_0_0_0 = { (void*)11837, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkOpponentProvider_t205B1201D4AB566E53BE7F4629C74863B9012CB2_0_0_0 = { (void*)11758, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkOptions_tCD05FBE452D633DFCC71667632DEA94E0E934146_0_0_0;
 Il2CppType NetworkOptions_tCD05FBE452D633DFCC71667632DEA94E0E934146_0_0_0 = { (void*)6422, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55122,9 +55131,9 @@ extern Il2CppType NetworkParameterConstants_t77D82C095C745BE50AD198C763792680550
 Il2CppType NetworkParameterConstants_t77D82C095C745BE50AD198C7637926805505CE6F_0_0_0 = { (void*)10223, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_0_0_0;
-Il2CppType NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_0_0_0 = { (void*)12558, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_0_0_0 = { (void*)12560, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_0_0_1;
-Il2CppType NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_0_0_1 = { (void*)12558, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_0_0_1 = { (void*)12560, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkPipelineStage_tEF17CBE5C7F718292F2E9F3E51D727D672A0400E_0_0_0;
 Il2CppType NetworkPipelineStage_tEF17CBE5C7F718292F2E9F3E51D727D672A0400E_0_0_0 = { (void*)10234, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -55209,12 +55218,12 @@ extern Il2CppType NetworkSimulatorParameterExtensions_t8EA17492CC59EB9BDE2B5A2C4
 Il2CppType NetworkSimulatorParameterExtensions_t8EA17492CC59EB9BDE2B5A2C45ED6128C8A8D59B_0_0_0 = { (void*)10162, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_0_0_0;
-Il2CppType NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_0_0_0 = { (void*)12725, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_0_0_0 = { (void*)12727, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D_0_0_0;
-Il2CppType NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D_0_0_0 = { (void*)12724, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D_0_0_0 = { (void*)12726, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D_0_0_17;
-Il2CppType NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D_0_0_17 = { (void*)12724, 17, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D_0_0_17 = { (void*)12726, 17, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkSpawnManager_t3C69A0FCA3E0961ED401C35188393E80BF22294D_0_0_0;
 Il2CppType NetworkSpawnManager_t3C69A0FCA3E0961ED401C35188393E80BF22294D_0_0_0 = { (void*)7584, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55317,7 +55326,7 @@ extern Il2CppType NetworkVariableEquality_1_t9790AA3A4C3C2768A36F1F8F489E40931E9
 Il2CppType NetworkVariableEquality_1_t9790AA3A4C3C2768A36F1F8F489E40931E9F31C4_0_0_0 = { (void*)7492, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_0_0_0;
-Il2CppType NetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_0_0_0 = { (void*)12463, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType NetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_0_0_0 = { (void*)12465, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkVariableReadPermission_t33089A3CAE1266B258F64A00B193871F28833717_0_0_0;
 Il2CppType NetworkVariableReadPermission_t33089A3CAE1266B258F64A00B193871F28833717_0_0_0 = { (void*)7485, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -55329,13 +55338,13 @@ extern Il2CppType NetworkVariableReadPermission_t33089A3CAE1266B258F64A00B193871
 Il2CppType NetworkVariableReadPermission_t33089A3CAE1266B258F64A00B193871F28833717_0_0_32854 = { (void*)7485, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NetworkVariableSerializationHelper_t030DE8B9FD8A364964225690C86412A8988DFE0C_0_0_0;
-Il2CppType NetworkVariableSerializationHelper_t030DE8B9FD8A364964225690C86412A8988DFE0C_0_0_0 = { (void*)11851, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkVariableSerializationHelper_t030DE8B9FD8A364964225690C86412A8988DFE0C_0_0_0 = { (void*)11773, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkVariableSerializationHelper_t43CA036604BF0A712B3828D5E0FDA7761D76309C_0_0_0;
-Il2CppType NetworkVariableSerializationHelper_t43CA036604BF0A712B3828D5E0FDA7761D76309C_0_0_0 = { (void*)12440, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkVariableSerializationHelper_t43CA036604BF0A712B3828D5E0FDA7761D76309C_0_0_0 = { (void*)12442, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkVariableSerializationHelper_t8E3A315D5E5327998274251768A1EFF4A2D7F68D_0_0_0;
-Il2CppType NetworkVariableSerializationHelper_t8E3A315D5E5327998274251768A1EFF4A2D7F68D_0_0_0 = { (void*)12686, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NetworkVariableSerializationHelper_t8E3A315D5E5327998274251768A1EFF4A2D7F68D_0_0_0 = { (void*)12688, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkVariableSerializationHelper_tC096BE96A3C0966C10E012AD54BD4375CAE21B31_0_0_0;
 Il2CppType NetworkVariableSerializationHelper_tC096BE96A3C0966C10E012AD54BD4375CAE21B31_0_0_0 = { (void*)7691, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55414,15 +55423,15 @@ extern Il2CppType NfaContentValidator_t1CFEEB3C2EDBCA1DD1667EC928825FCA0171F2BC_
 Il2CppType NfaContentValidator_t1CFEEB3C2EDBCA1DD1667EC928825FCA0171F2BC_0_0_0 = { (void*)4357, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Ngo1Adapter_t17BF957315AB4FF0E0B5182B6158C0C305D47CC8_0_0_0;
-Il2CppType Ngo1Adapter_t17BF957315AB4FF0E0B5182B6158C0C305D47CC8_0_0_0 = { (void*)12434, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Ngo1Adapter_t17BF957315AB4FF0E0B5182B6158C0C305D47CC8_0_0_0 = { (void*)12436, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Ngo1Adapter_t17BF957315AB4FF0E0B5182B6158C0C305D47CC8_0_0_17;
-Il2CppType Ngo1Adapter_t17BF957315AB4FF0E0B5182B6158C0C305D47CC8_0_0_17 = { (void*)12434, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Ngo1Adapter_t17BF957315AB4FF0E0B5182B6158C0C305D47CC8_0_0_17 = { (void*)12436, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Ngo1AdapterInitializer_t0B9C8A49A3D1D0A989A2049AD26C296B695C2EBB_0_0_0;
-Il2CppType Ngo1AdapterInitializer_t0B9C8A49A3D1D0A989A2049AD26C296B695C2EBB_0_0_0 = { (void*)12437, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Ngo1AdapterInitializer_t0B9C8A49A3D1D0A989A2049AD26C296B695C2EBB_0_0_0 = { (void*)12439, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_0_0_0;
-Il2CppType Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_0_0_0 = { (void*)12685, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_0_0_0 = { (void*)12687, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NoAliasAttribute_t03908B25C3715FC738D1FAFAF5EBB030E0041BEE_0_0_0;
 Il2CppType NoAliasAttribute_t03908B25C3715FC738D1FAFAF5EBB030E0041BEE_0_0_0 = { (void*)9724, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55443,7 +55452,7 @@ extern Il2CppType NoReflectionHelper_t94303F1568498C31D0F7AD40181783F67DC4997D_0
 Il2CppType NoReflectionHelper_t94303F1568498C31D0F7AD40181783F67DC4997D_0_0_0 = { (void*)4759, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NoSubscribersException_t1705129C95B117EFCDF8B5CD78901074EFFBF2C1_0_0_0;
-Il2CppType NoSubscribersException_t1705129C95B117EFCDF8B5CD78901074EFFBF2C1_0_0_0 = { (void*)12579, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NoSubscribersException_t1705129C95B117EFCDF8B5CD78901074EFFBF2C1_0_0_0 = { (void*)12581, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NoThrowExpressionVisitor_t5A6F7708B58559D52455733FF483488A0B43356A_0_0_0;
 Il2CppType NoThrowExpressionVisitor_t5A6F7708B58559D52455733FF483488A0B43356A_0_0_0 = { (void*)5863, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55475,13 +55484,13 @@ extern Il2CppType NonSerializedAttribute_t3E57D1A7E7F31DE192694AB4C8927BAE7D1BE1
 Il2CppType NonSerializedAttribute_t3E57D1A7E7F31DE192694AB4C8927BAE7D1BE177_0_0_0 = { (void*)239, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NonVersionableAttribute_t1DB218A79D38828C49D22FA63D91E463687ABDF5_0_0_0;
-Il2CppType NonVersionableAttribute_t1DB218A79D38828C49D22FA63D91E463687ABDF5_0_0_0 = { (void*)12675, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NonVersionableAttribute_t1DB218A79D38828C49D22FA63D91E463687ABDF5_0_0_0 = { (void*)12677, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NonVersionableAttribute_tE302807381DF3876BEC489DEC1F9DD1508A9020B_0_0_0;
 Il2CppType NonVersionableAttribute_tE302807381DF3876BEC489DEC1F9DD1508A9020B_0_0_0 = { (void*)938, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NonZeroEnumMinimumValueException_2_tEC810BA6EB66401DA6FA23972C9775EE66CA4944_0_0_0;
-Il2CppType NonZeroEnumMinimumValueException_2_tEC810BA6EB66401DA6FA23972C9775EE66CA4944_0_0_0 = { (void*)11870, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NonZeroEnumMinimumValueException_2_tEC810BA6EB66401DA6FA23972C9775EE66CA4944_0_0_0 = { (void*)11871, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NoneAssignment_t3CF9BA3462920B6572131D8C915604797B2B560B_0_0_0;
 Il2CppType NoneAssignment_t3CF9BA3462920B6572131D8C915604797B2B560B_0_0_0 = { (void*)6648, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55532,7 +55541,7 @@ extern Il2CppType NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_0_0_0
 Il2CppType NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_0_0_0 = { (void*)9536, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NotKeyableAttribute_tDDB6B25B26F649E3CED893EE1E63B6DE66844483_0_0_0;
-Il2CppType NotKeyableAttribute_tDDB6B25B26F649E3CED893EE1E63B6DE66844483_0_0_0 = { (void*)12226, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NotKeyableAttribute_tDDB6B25B26F649E3CED893EE1E63B6DE66844483_0_0_0 = { (void*)12228, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NotListeningException_t65C514B82D79469D9C9DED93E13121A01F294D4F_0_0_0;
 Il2CppType NotListeningException_t65C514B82D79469D9C9DED93E13121A01F294D4F_0_0_0 = { (void*)7353, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55550,7 +55559,7 @@ extern Il2CppType NotNullAttribute_t386B91F50B01484462330C14571F010950329D13_0_0
 Il2CppType NotNullAttribute_t386B91F50B01484462330C14571F010950329D13_0_0_0 = { (void*)1397, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NotNullAttribute_t2E29B7802E8ED55CEA04EC4A6C254C6B60272DF7_0_0_0;
-Il2CppType NotNullAttribute_t2E29B7802E8ED55CEA04EC4A6C254C6B60272DF7_0_0_0 = { (void*)12420, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NotNullAttribute_t2E29B7802E8ED55CEA04EC4A6C254C6B60272DF7_0_0_0 = { (void*)12422, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NotNullWhenAttribute_t51688EDAAFB2931702499D7CF2384403E0A293C9_0_0_0;
 Il2CppType NotNullWhenAttribute_t51688EDAAFB2931702499D7CF2384403E0A293C9_0_0_0 = { (void*)5678, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55636,7 +55645,7 @@ extern Il2CppType NullNetworkMetrics_t9F27F82BC5D7FD60F7E78C0D41B6EFC7E9095572_0
 Il2CppType NullNetworkMetrics_t9F27F82BC5D7FD60F7E78C0D41B6EFC7E9095572_0_0_0 = { (void*)7470, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NullNetworkObjectProvider_tD3ADC7FA65978DAB3252EB32A12927B6743DC797_0_0_0;
-Il2CppType NullNetworkObjectProvider_tD3ADC7FA65978DAB3252EB32A12927B6743DC797_0_0_0 = { (void*)12726, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NullNetworkObjectProvider_tD3ADC7FA65978DAB3252EB32A12927B6743DC797_0_0_0 = { (void*)12728, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NullPipelineStage_t520B1355F1FA758834F21857E72DF101C040D67E_0_0_0;
 Il2CppType NullPipelineStage_t520B1355F1FA758834F21857E72DF101C040D67E_0_0_0 = { (void*)10258, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -55738,7 +55747,7 @@ extern Il2CppType NumericFieldDraggerUtility_tBD8DADE12D18158DEF3CB9FDFFC715F101
 Il2CppType NumericFieldDraggerUtility_tBD8DADE12D18158DEF3CB9FDFFC715F101F5194B_0_0_0 = { (void*)7987, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NumericsHelpers_tD53D7BC09972CEA0D205E1295EC8A69F3EA12F7B_0_0_0;
-Il2CppType NumericsHelpers_tD53D7BC09972CEA0D205E1295EC8A69F3EA12F7B_0_0_0 = { (void*)11997, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NumericsHelpers_tD53D7BC09972CEA0D205E1295EC8A69F3EA12F7B_0_0_0 = { (void*)11999, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType OSSpecificSynchronizationContext_tFD404E39B16A25CE784AE12434CE8BF49C2FB030_0_0_0;
 Il2CppType OSSpecificSynchronizationContext_tFD404E39B16A25CE784AE12434CE8BF49C2FB030_0_0_0 = { (void*)517, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55766,9 +55775,9 @@ extern Il2CppType ObjRefSurrogate_t6B3501F9988BC3D9DFFB40750540C2AF0AB4AAEF_0_0_
 Il2CppType ObjRefSurrogate_t6B3501F9988BC3D9DFFB40750540C2AF0AB4AAEF_0_0_17 = { (void*)931, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ObjectBandwidthCache_t28C11B875D107CCE50F6024CD17DEE81E7026F0B_0_0_0;
-Il2CppType ObjectBandwidthCache_t28C11B875D107CCE50F6024CD17DEE81E7026F0B_0_0_0 = { (void*)12438, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ObjectBandwidthCache_t28C11B875D107CCE50F6024CD17DEE81E7026F0B_0_0_0 = { (void*)12440, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ObjectBandwidthCache_t28C11B875D107CCE50F6024CD17DEE81E7026F0B_0_0_1;
-Il2CppType ObjectBandwidthCache_t28C11B875D107CCE50F6024CD17DEE81E7026F0B_0_0_1 = { (void*)12438, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ObjectBandwidthCache_t28C11B875D107CCE50F6024CD17DEE81E7026F0B_0_0_1 = { (void*)12440, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ObjectComparer_1_t8AF85C202622D95810AF10D66CB462866F43E4ED_0_0_0;
 Il2CppType ObjectComparer_1_t8AF85C202622D95810AF10D66CB462866F43E4ED_0_0_0 = { (void*)1526, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55786,7 +55795,7 @@ extern Il2CppType ObjectCreationHandling_tA895C8A4A1D7444BBEDD0E29D7490C625BF931
 Il2CppType ObjectCreationHandling_tA895C8A4A1D7444BBEDD0E29D7490C625BF93131_0_0_32854 = { (void*)5806, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_0_0_0;
-Il2CppType ObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_0_0_0 = { (void*)12464, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_0_0_0 = { (void*)12466, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69_0_0_0;
 Il2CppType ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69_0_0_0 = { (void*)7986, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55818,7 +55827,7 @@ extern Il2CppType ObjectIDGenerator_tB34B9C0F2DDAED17FE8AB8D54462528D37DE101B_0_
 Il2CppType ObjectIDGenerator_tB34B9C0F2DDAED17FE8AB8D54462528D37DE101B_0_0_1 = { (void*)963, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ObjectId_t272B180D89888871D55EE759B59441C7D11985A2_0_0_0;
-Il2CppType ObjectId_t272B180D89888871D55EE759B59441C7D11985A2_0_0_0 = { (void*)12578, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ObjectId_t272B180D89888871D55EE759B59441C7D11985A2_0_0_0 = { (void*)12580, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ObjectListPool_1_tA0931D80355CD78269A5CD84A13DC1626EDD5C1C_0_0_0;
 Il2CppType ObjectListPool_1_tA0931D80355CD78269A5CD84A13DC1626EDD5C1C_0_0_0 = { (void*)3033, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55859,12 +55868,12 @@ extern Il2CppType ObjectReader_tADDED08C65F8371247CDE3D1A8F1399E4CB231C0_0_0_3;
 Il2CppType ObjectReader_tADDED08C65F8371247CDE3D1A8F1399E4CB231C0_0_0_3 = { (void*)1032, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ObjectRpcCountCache_t017AF5C6442EFF3F1EF6DE6A13AEC98BC9308749_0_0_0;
-Il2CppType ObjectRpcCountCache_t017AF5C6442EFF3F1EF6DE6A13AEC98BC9308749_0_0_0 = { (void*)12439, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ObjectRpcCountCache_t017AF5C6442EFF3F1EF6DE6A13AEC98BC9308749_0_0_0 = { (void*)12441, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ObjectRpcCountCache_t017AF5C6442EFF3F1EF6DE6A13AEC98BC9308749_0_0_1;
-Il2CppType ObjectRpcCountCache_t017AF5C6442EFF3F1EF6DE6A13AEC98BC9308749_0_0_1 = { (void*)12439, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ObjectRpcCountCache_t017AF5C6442EFF3F1EF6DE6A13AEC98BC9308749_0_0_1 = { (void*)12441, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_0_0_0;
-Il2CppType ObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_0_0_0 = { (void*)12465, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_0_0_0 = { (void*)12467, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B_0_0_0;
 Il2CppType ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B_0_0_0 = { (void*)11450, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -55873,7 +55882,7 @@ extern Il2CppType ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_0_0_0;
 Il2CppType ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_0_0_0 = { (void*)7214, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ObjectUtilsBridge_t1CA31A38CE5A1D3727A27D669EC82881F2073B60_0_0_0;
-Il2CppType ObjectUtilsBridge_t1CA31A38CE5A1D3727A27D669EC82881F2073B60_0_0_0 = { (void*)12720, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ObjectUtilsBridge_t1CA31A38CE5A1D3727A27D669EC82881F2073B60_0_0_0 = { (void*)12722, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ObjectWriter_t2EDF6F44E377944E1970BA760ACA8A6A66050128_0_0_0;
 Il2CppType ObjectWriter_t2EDF6F44E377944E1970BA760ACA8A6A66050128_0_0_0 = { (void*)1033, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56068,27 +56077,27 @@ extern Il2CppType Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_0_0_0;
 Il2CppType Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_0_0_0 = { (void*)7130, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_0;
-Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_0 = { (void*)11847, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_0 = { (void*)11769, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_1;
-Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_1 = { (void*)11847, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_1 = { (void*)11769, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_6;
-Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_6 = { (void*)11847, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentBoardSnapshotNet_t1DE201EA0CBFA445301D58509D9DF634D327EE1A_0_0_6 = { (void*)11769, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType OpponentMiniatureView_t3E1227A21AF3211CE882F468AD6B9B5C419B56C1_0_0_0;
-Il2CppType OpponentMiniatureView_t3E1227A21AF3211CE882F468AD6B9B5C419B56C1_0_0_0 = { (void*)11840, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType OpponentMiniatureView_t3E1227A21AF3211CE882F468AD6B9B5C419B56C1_0_0_0 = { (void*)11761, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType OpponentMiniatureView_t3E1227A21AF3211CE882F468AD6B9B5C419B56C1_0_0_1;
-Il2CppType OpponentMiniatureView_t3E1227A21AF3211CE882F468AD6B9B5C419B56C1_0_0_1 = { (void*)11840, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType OpponentMiniatureView_t3E1227A21AF3211CE882F468AD6B9B5C419B56C1_0_0_1 = { (void*)11761, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_0;
-Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_0 = { (void*)11834, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_0 = { (void*)11755, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_1;
-Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_1 = { (void*)11834, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_1 = { (void*)11755, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_33;
-Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_33 = { (void*)11834, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_33 = { (void*)11755, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_4112;
-Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_4112 = { (void*)11834, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_4112 = { (void*)11755, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_32854;
-Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_32854 = { (void*)11834, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OpponentMode_t49D2AF593F280AF3D9779BCEAC777B4F19EE21B6_0_0_32854 = { (void*)11755, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType OptimizeFor_t339A85AACF023BDAE526D08DF6DF26BC91D819A0_0_0_0;
 Il2CppType OptimizeFor_t339A85AACF023BDAE526D08DF6DF26BC91D819A0_0_0_0 = { (void*)9685, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -56162,7 +56171,7 @@ extern Il2CppType OwnerRpcTarget_t26B7A0FC0AF53F3A95D03B8F1E41410900FED8FD_0_0_0
 Il2CppType OwnerRpcTarget_t26B7A0FC0AF53F3A95D03B8F1E41410900FED8FD_0_0_0 = { (void*)7456, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType OwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_0_0_0;
-Il2CppType OwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_0_0_0 = { (void*)12466, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType OwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_0_0_0 = { (void*)12468, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PInfo_t8E650D58C9259127E18C225459323E41106C2877_0_0_0;
 Il2CppType PInfo_t8E650D58C9259127E18C225459323E41106C2877_0_0_0 = { (void*)1275, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -56187,47 +56196,47 @@ extern Il2CppType PKCS8_tA7AAE6C385047C3A598EFB9AEFDCC0B16FD3BB30_0_0_0;
 Il2CppType PKCS8_tA7AAE6C385047C3A598EFB9AEFDCC0B16FD3BB30_0_0_0 = { (void*)10983, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16_0_0_0;
-Il2CppType PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16_0_0_0 = { (void*)12583, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16_0_0_0 = { (void*)12585, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16_0_0_1;
-Il2CppType PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16_0_0_1 = { (void*)12583, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16_0_0_1 = { (void*)12585, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PackageInitializationInfo_t3A1BAF9D785E161A9856F3C5769D513C65E49563_0_0_0;
 Il2CppType PackageInitializationInfo_t3A1BAF9D785E161A9856F3C5769D513C65E49563_0_0_0 = { (void*)11585, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerAddPackageAnalytic_tBA1B6B244CD5F56168820AB908321811EEF411F7_0_0_0;
-Il2CppType PackageManagerAddPackageAnalytic_tBA1B6B244CD5F56168820AB908321811EEF411F7_0_0_0 = { (void*)12347, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerAddPackageAnalytic_tBA1B6B244CD5F56168820AB908321811EEF411F7_0_0_0 = { (void*)12349, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerBaseAnalytic_t481548753CE1E49FE3D4A3463A78DFD1B5F77616_0_0_0;
-Il2CppType PackageManagerBaseAnalytic_t481548753CE1E49FE3D4A3463A78DFD1B5F77616_0_0_0 = { (void*)12346, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerBaseAnalytic_t481548753CE1E49FE3D4A3463A78DFD1B5F77616_0_0_0 = { (void*)12348, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerEmbedPackageAnalytic_t517F763FE7B02AA44840C8A925AB7AD825C6E57D_0_0_0;
-Il2CppType PackageManagerEmbedPackageAnalytic_t517F763FE7B02AA44840C8A925AB7AD825C6E57D_0_0_0 = { (void*)12351, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerEmbedPackageAnalytic_t517F763FE7B02AA44840C8A925AB7AD825C6E57D_0_0_0 = { (void*)12353, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerRemovePackageAnalytic_tBB10E4FBFF8101D5CFF30D58706141FE535019D7_0_0_0;
-Il2CppType PackageManagerRemovePackageAnalytic_tBB10E4FBFF8101D5CFF30D58706141FE535019D7_0_0_0 = { (void*)12349, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerRemovePackageAnalytic_tBB10E4FBFF8101D5CFF30D58706141FE535019D7_0_0_0 = { (void*)12351, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerResetPackageAnalytic_t23A286FC4BDCC0A7912E3B74B88FF56BA7D393AE_0_0_0;
-Il2CppType PackageManagerResetPackageAnalytic_t23A286FC4BDCC0A7912E3B74B88FF56BA7D393AE_0_0_0 = { (void*)12352, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerResetPackageAnalytic_t23A286FC4BDCC0A7912E3B74B88FF56BA7D393AE_0_0_0 = { (void*)12354, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerResolveErrorPackageAnalytic_t0B2E51A53D7E9841AA1EBE920D7302010EA835FE_0_0_0;
-Il2CppType PackageManagerResolveErrorPackageAnalytic_t0B2E51A53D7E9841AA1EBE920D7302010EA835FE_0_0_0 = { (void*)12353, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerResolveErrorPackageAnalytic_t0B2E51A53D7E9841AA1EBE920D7302010EA835FE_0_0_0 = { (void*)12355, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerResolvePackageAnalytic_t0EF6DAF477F5FC0FE561A4D42A4A43EA16441591_0_0_0;
-Il2CppType PackageManagerResolvePackageAnalytic_t0EF6DAF477F5FC0FE561A4D42A4A43EA16441591_0_0_0 = { (void*)12350, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerResolvePackageAnalytic_t0EF6DAF477F5FC0FE561A4D42A4A43EA16441591_0_0_0 = { (void*)12352, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerStartServerPackageAnalytic_tFAED1187624F3F7642BC2469973A6EADFAD4D605_0_0_0;
-Il2CppType PackageManagerStartServerPackageAnalytic_tFAED1187624F3F7642BC2469973A6EADFAD4D605_0_0_0 = { (void*)12354, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerStartServerPackageAnalytic_tFAED1187624F3F7642BC2469973A6EADFAD4D605_0_0_0 = { (void*)12356, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageManagerTestAnalytic_t373947C68BD8CF8BE86BF310BAC037B3DC201D0B_0_0_0;
-Il2CppType PackageManagerTestAnalytic_t373947C68BD8CF8BE86BF310BAC037B3DC201D0B_0_0_0 = { (void*)12348, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PackageManagerTestAnalytic_t373947C68BD8CF8BE86BF310BAC037B3DC201D0B_0_0_0 = { (void*)12350, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageRegistry_tEC69FE10BB71F416B3FFACF803BFAF0EED0448E9_0_0_0;
 Il2CppType PackageRegistry_tEC69FE10BB71F416B3FFACF803BFAF0EED0448E9_0_0_0 = { (void*)11588, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF_0_0_0;
-Il2CppType PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF_0_0_0 = { (void*)12584, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF_0_0_0 = { (void*)12586, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF_0_0_1;
-Il2CppType PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF_0_0_1 = { (void*)12584, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF_0_0_1 = { (void*)12586, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PacketBuffer_t3B409040E4B265E35E801C3924AC76644937FDBB_0_0_0;
 Il2CppType PacketBuffer_t3B409040E4B265E35E801C3924AC76644937FDBB_0_0_0 = { (void*)10249, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -56471,23 +56480,23 @@ extern Il2CppType PenButton_t0BA4B52240ABD38446866B65EE531F669377E554_0_0_32854;
 Il2CppType PenButton_t0BA4B52240ABD38446866B65EE531F669377E554_0_0_32854 = { (void*)3495, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_0;
-Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_0 = { (void*)12320, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_0 = { (void*)12322, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_6;
-Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_6 = { (void*)12320, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_6 = { (void*)12322, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_32854;
-Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_32854 = { (void*)12320, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenEventType_t74D209AD8F86E35F8B5B6030115FC21FE9A322F5_0_0_32854 = { (void*)12322, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PenState_t3F58DE5AE5474B877BE31169449DFB4ED6331144_0_0_0;
 Il2CppType PenState_t3F58DE5AE5474B877BE31169449DFB4ED6331144_0_0_0 = { (void*)3758, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_0;
-Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_0 = { (void*)12319, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_0 = { (void*)12321, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_1;
-Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_1 = { (void*)12319, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_1 = { (void*)12321, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_6;
-Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_6 = { (void*)12319, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_6 = { (void*)12321, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_32854;
-Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_32854 = { (void*)12319, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8_0_0_32854 = { (void*)12321, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PendingClient_t7BE0E03F548BBBF1AADDF0F2F831B8FDB7C35BEF_0_0_0;
 Il2CppType PendingClient_t7BE0E03F548BBBF1AADDF0F2F831B8FDB7C35BEF_0_0_0 = { (void*)7294, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56521,7 +56530,7 @@ extern Il2CppType PersistentListenerMode_tED3A88CB6606D75AC71FAAF3571F9B875B981B
 Il2CppType PersistentListenerMode_tED3A88CB6606D75AC71FAAF3571F9B875B981B52_0_0_32854 = { (void*)8132, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_0_0_0;
-Il2CppType Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_0_0_0 = { (void*)12161, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_0_0_0 = { (void*)12163, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_0_0_0;
 Il2CppType Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_0_0_0 = { (void*)11230, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56589,18 +56598,18 @@ extern Il2CppType PickingMode_t5699BF9E5F2587E0D297984D5BF5B63B768E66AC_0_0_3285
 Il2CppType PickingMode_t5699BF9E5F2587E0D297984D5BF5B63B768E66AC_0_0_32854 = { (void*)3027, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_0;
-Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_0 = { (void*)12393, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_0 = { (void*)12395, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_33;
-Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_33 = { (void*)12393, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_33 = { (void*)12395, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_38;
-Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_38 = { (void*)12393, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD_0_0_38 = { (void*)12395, 38, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_0;
-Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_0 = { (void*)12390, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_0 = { (void*)12392, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_33;
-Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_33 = { (void*)12390, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_33 = { (void*)12392, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_32854;
-Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_32854 = { (void*)12390, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PieceKind_t751860DE0196516C443096EFE5CEEAB8E48AA03B_0_0_32854 = { (void*)12392, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4_0_0_0;
 Il2CppType PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4_0_0_0 = { (void*)11618, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56630,10 +56639,10 @@ extern Il2CppType PivotReferenceSize_t5EE12AEFE62358CF28649383651D9D4C9A205183_0
 Il2CppType PivotReferenceSize_t5EE12AEFE62358CF28649383651D9D4C9A205183_0_0_32854 = { (void*)2339, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD_0_0_0;
-Il2CppType PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD_0_0_0 = { (void*)11846, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PlacedPiecePublicNet_tF8F579689DFA61224E266E48A3EBF0DA4A4631CD_0_0_0 = { (void*)11768, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PlacedPieceSnapshot_t3A7D131F2580A481C80D21482590F09BA52C6F73_0_0_0;
-Il2CppType PlacedPieceSnapshot_t3A7D131F2580A481C80D21482590F09BA52C6F73_0_0_0 = { (void*)12397, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PlacedPieceSnapshot_t3A7D131F2580A481C80D21482590F09BA52C6F73_0_0_0 = { (void*)12399, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PlanarGraph_t02FA29BC8B741D8D08171DFE1F302C9154F29DB4_0_0_0;
 Il2CppType PlanarGraph_t02FA29BC8B741D8D08171DFE1F302C9154F29DB4_0_0_0 = { (void*)11705, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -56658,7 +56667,7 @@ extern Il2CppType PlatformNotSupportedException_tD2BD7EB9278518AA5FE8AE75AD5D0D4
 Il2CppType PlatformNotSupportedException_tD2BD7EB9278518AA5FE8AE75AD5D0D4298A4631A_0_0_0 = { (void*)255, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayButtonPhaseTrigger_tBFF3BA1F5DA3679226353E381C0F79B95F8A829A_0_0_0;
-Il2CppType PlayButtonPhaseTrigger_tBFF3BA1F5DA3679226353E381C0F79B95F8A829A_0_0_0 = { (void*)11839, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayButtonPhaseTrigger_tBFF3BA1F5DA3679226353E381C0F79B95F8A829A_0_0_0 = { (void*)11760, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Playable_t95C6B795846BA0C7D96E4DA14897CCCF2554334F_0_0_0;
 Il2CppType Playable_t95C6B795846BA0C7D96E4DA14897CCCF2554334F_0_0_0 = { (void*)8362, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -56711,36 +56720,36 @@ extern Il2CppType Player_tC8A5EA35991C46FF8E503911840D660948A2F7FC_0_0_6;
 Il2CppType Player_tC8A5EA35991C46FF8E503911840D660948A2F7FC_0_0_6 = { (void*)6465, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_0_0_0;
-Il2CppType PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_0_0_0 = { (void*)12120, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_0_0_0 = { (void*)12122, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_0;
-Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_0 = { (void*)12125, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_0 = { (void*)12127, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_6;
-Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_6 = { (void*)12125, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_6 = { (void*)12127, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_33;
-Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_33 = { (void*)12125, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_0_0_33 = { (void*)12127, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_0;
-Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_0 = { (void*)12126, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_0 = { (void*)12128, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_1;
-Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_1 = { (void*)12126, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_1 = { (void*)12128, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_32854;
-Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_32854 = { (void*)12126, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PlayerAccountState_t8709082D4EA9A2F9EC045787F7D39FD26E2C4F19_0_0_32854 = { (void*)12128, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PlayerAccountsErrorCodes_t0EEA14B5686CB85C1D90C2CB1AE25CA77F50C6A4_0_0_0;
-Il2CppType PlayerAccountsErrorCodes_t0EEA14B5686CB85C1D90C2CB1AE25CA77F50C6A4_0_0_0 = { (void*)12110, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountsErrorCodes_t0EEA14B5686CB85C1D90C2CB1AE25CA77F50C6A4_0_0_0 = { (void*)12112, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A_0_0_0;
-Il2CppType PlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A_0_0_0 = { (void*)12118, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A_0_0_0 = { (void*)12120, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E_0_0_0;
-Il2CppType PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E_0_0_0 = { (void*)12111, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E_0_0_0 = { (void*)12113, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAccountsExceptionHandler_tED459F5FF7CAAD5DBBECA3D51A05573233E42537_0_0_0;
-Il2CppType PlayerAccountsExceptionHandler_tED459F5FF7CAAD5DBBECA3D51A05573233E42537_0_0_0 = { (void*)12112, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountsExceptionHandler_tED459F5FF7CAAD5DBBECA3D51A05573233E42537_0_0_0 = { (void*)12114, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD_0_0_0;
-Il2CppType PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD_0_0_0 = { (void*)12127, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD_0_0_0 = { (void*)12129, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerAuthentication_t5089769C2204C86495F7027074CA2002D5120965_0_0_0;
 Il2CppType PlayerAuthentication_t5089769C2204C86495F7027074CA2002D5120965_0_0_0 = { (void*)10704, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56764,7 +56773,7 @@ extern Il2CppType PlayerDataObject_t5B3B082F7691F80CD893A2464BF9ACF8CEBECB83_0_0
 Il2CppType PlayerDataObject_t5B3B082F7691F80CD893A2464BF9ACF8CEBECB83_0_0_0 = { (void*)6824, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerDeckLoadout_t8642E199EF1DAEDFEFB7E341E14AE14A482116DC_0_0_0;
-Il2CppType PlayerDeckLoadout_t8642E199EF1DAEDFEFB7E341E14AE14A482116DC_0_0_0 = { (void*)12398, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerDeckLoadout_t8642E199EF1DAEDFEFB7E341E14AE14A482116DC_0_0_0 = { (void*)12400, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerEditorConnectionEvents_tF92F4A9A0EDAB7D3D544AE9B0F3F925C4E48B7CB_0_0_0;
 Il2CppType PlayerEditorConnectionEvents_tF92F4A9A0EDAB7D3D544AE9B0F3F925C4E48B7CB_0_0_0 = { (void*)8354, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56852,7 +56861,7 @@ extern Il2CppType PlayerProperty_t58D271C21374129D1F462B5DB9E1EE2A19870C38_0_0_0
 Il2CppType PlayerProperty_t58D271C21374129D1F462B5DB9E1EE2A19870C38_0_0_0 = { (void*)6466, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93_0_0_0;
-Il2CppType PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93_0_0_0 = { (void*)12400, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93_0_0_0 = { (void*)12402, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PlayerUpdateRequest_tBC48CD86EE4FD426F5C4EC2E05B9B7ACBA354FB3_0_0_0;
 Il2CppType PlayerUpdateRequest_tBC48CD86EE4FD426F5C4EC2E05B9B7ACBA354FB3_0_0_0 = { (void*)6826, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56865,10 +56874,10 @@ extern Il2CppType PlusNode_t7090254E5146C8660BBB97898E37FED5A5B28D9D_0_0_0;
 Il2CppType PlusNode_t7090254E5146C8660BBB97898E37FED5A5B28D9D_0_0_0 = { (void*)4350, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Point_tA4047F553979C79AD01BCA99AB47714D8D920AEE_0_0_0;
-Il2CppType Point_tA4047F553979C79AD01BCA99AB47714D8D920AEE_0_0_0 = { (void*)11748, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Point_tA4047F553979C79AD01BCA99AB47714D8D920AEE_0_0_0 = { (void*)11779, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PointF_tAF6EF9EE016595F150878B97ABC17A16DBEF2138_0_0_0;
-Il2CppType PointF_tAF6EF9EE016595F150878B97ABC17A16DBEF2138_0_0_0 = { (void*)11749, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PointF_tAF6EF9EE016595F150878B97ABC17A16DBEF2138_0_0_0 = { (void*)11780, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Pointer_tF3EB94149753756A3C88C6253C42779C5AB3FA26_0_0_0;
 Il2CppType Pointer_tF3EB94149753756A3C88C6253C42779C5AB3FA26_0_0_0 = { (void*)1231, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -56911,9 +56920,9 @@ extern Il2CppType PointerEnterEvent_t1B003E301A8969E273D1F5163242BE399B9E63DB_0_
 Il2CppType PointerEnterEvent_t1B003E301A8969E273D1F5163242BE399B9E63DB_0_0_0 = { (void*)2256, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_0_0_0;
-Il2CppType PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_0_0_0 = { (void*)11967, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_0_0_0 = { (void*)11969, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_0_0_1;
-Il2CppType PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_0_0_1 = { (void*)11967, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_0_0_1 = { (void*)11969, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PointerEventBase_1_t1442EC3BAF1EE3198D1C1C312A464EF240B6C798_0_0_0;
 Il2CppType PointerEventBase_1_t1442EC3BAF1EE3198D1C1C312A464EF240B6C798_0_0_0 = { (void*)2244, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -57073,7 +57082,7 @@ extern Il2CppType PreserveAttribute_t3B4D9311A3DF0B9342570C8E43A61973258D5751_0_
 Il2CppType PreserveAttribute_t3B4D9311A3DF0B9342570C8E43A61973258D5751_0_0_0 = { (void*)8170, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PreserveDependencyAttribute_t72A2C1DD2EBD97F1CD1CE1B418B9300B66C80789_0_0_0;
-Il2CppType PreserveDependencyAttribute_t72A2C1DD2EBD97F1CD1CE1B418B9300B66C80789_0_0_0 = { (void*)12509, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PreserveDependencyAttribute_t72A2C1DD2EBD97F1CD1CE1B418B9300B66C80789_0_0_0 = { (void*)12511, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PreserveReferencesHandling_t435BCAA15E433D8D2F5DB0D05A41E7E564671737_0_0_0;
 Il2CppType PreserveReferencesHandling_t435BCAA15E433D8D2F5DB0D05A41E7E564671737_0_0_0 = { (void*)5807, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -57103,7 +57112,7 @@ extern Il2CppType PressureSensor_t0F29E50DD84E69A639F1BFDBE1B2BF70E117F603_0_0_1
 Il2CppType PressureSensor_t0F29E50DD84E69A639F1BFDBE1B2BF70E117F603_0_0_17 = { (void*)3532, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PreventReadOnlyInstanceModificationAttribute_t7FBCFCBA855C80F9E87486C8A6B4DDBA47B78415_0_0_0;
-Il2CppType PreventReadOnlyInstanceModificationAttribute_t7FBCFCBA855C80F9E87486C8A6B4DDBA47B78415_0_0_0 = { (void*)12427, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PreventReadOnlyInstanceModificationAttribute_t7FBCFCBA855C80F9E87486C8A6B4DDBA47B78415_0_0_0 = { (void*)12429, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PrimalityTest_t98F5593C48D07FB794D7D850D117AF6A4729A35B_0_0_0;
 Il2CppType PrimalityTest_t98F5593C48D07FB794D7D850D117AF6A4729A35B_0_0_0 = { (void*)10995, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -57197,19 +57206,19 @@ extern Il2CppType ProcessorArchitecture_t549C86643DDABC4E0C6DC968F0C74A707ADCAD9
 Il2CppType ProcessorArchitecture_t549C86643DDABC4E0C6DC968F0C74A707ADCAD9B_0_0_32854 = { (void*)1232, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProcessorFunction_t94187A2444D8312007E01AC295FBB4EFF25E4718_0_0_0;
-Il2CppType ProcessorFunction_t94187A2444D8312007E01AC295FBB4EFF25E4718_0_0_0 = { (void*)12304, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProcessorFunction_t94187A2444D8312007E01AC295FBB4EFF25E4718_0_0_0 = { (void*)12306, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ProcessorFunction_t94187A2444D8312007E01AC295FBB4EFF25E4718_0_0_32854;
-Il2CppType ProcessorFunction_t94187A2444D8312007E01AC295FBB4EFF25E4718_0_0_32854 = { (void*)12304, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProcessorFunction_t94187A2444D8312007E01AC295FBB4EFF25E4718_0_0_32854 = { (void*)12306, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProcessorHeader_t2A43F64ECCCC872761CDBE0DA7A36DB193CA1085_0_0_0;
-Il2CppType ProcessorHeader_t2A43F64ECCCC872761CDBE0DA7A36DB193CA1085_0_0_0 = { (void*)12306, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProcessorHeader_t2A43F64ECCCC872761CDBE0DA7A36DB193CA1085_0_0_0 = { (void*)12308, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ProcessorHeader_t2A43F64ECCCC872761CDBE0DA7A36DB193CA1085_0_0_3;
-Il2CppType ProcessorHeader_t2A43F64ECCCC872761CDBE0DA7A36DB193CA1085_0_0_3 = { (void*)12306, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProcessorHeader_t2A43F64ECCCC872761CDBE0DA7A36DB193CA1085_0_0_3 = { (void*)12308, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProcessorInstance_tC8E3131DB14380822C20BA430BC6BFB4BE0F8B35_0_0_0;
-Il2CppType ProcessorInstance_tC8E3131DB14380822C20BA430BC6BFB4BE0F8B35_0_0_0 = { (void*)12301, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProcessorInstance_tC8E3131DB14380822C20BA430BC6BFB4BE0F8B35_0_0_0 = { (void*)12303, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ProcessorInstance_tC8E3131DB14380822C20BA430BC6BFB4BE0F8B35_0_0_35;
-Il2CppType ProcessorInstance_tC8E3131DB14380822C20BA430BC6BFB4BE0F8B35_0_0_35 = { (void*)12301, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProcessorInstance_tC8E3131DB14380822C20BA430BC6BFB4BE0F8B35_0_0_35 = { (void*)12303, 35, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfileComponent_tEB8CB49409DB1946ABD5A858DC493D0248B05FE3_0_0_0;
 Il2CppType ProfileComponent_tEB8CB49409DB1946ABD5A858DC493D0248B05FE3_0_0_0 = { (void*)10573, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -57221,7 +57230,7 @@ extern Il2CppType Profiler_t6C2388C2F16243AAE039DAEA634CCE8EC884B19B_0_0_0;
 Il2CppType Profiler_t6C2388C2F16243AAE039DAEA634CCE8EC884B19B_0_0_0 = { (void*)8124, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_0_0_0;
-Il2CppType ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_0_0_0 = { (void*)12623, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_0_0_0 = { (void*)12625, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC_0_0_0;
 Il2CppType ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC_0_0_0 = { (void*)7759, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -57237,15 +57246,15 @@ extern Il2CppType ProfilerCounterOptions_tA8DF3BEB57016991677DF3D3CF3B8D61F3378A
 Il2CppType ProfilerCounterOptions_tA8DF3BEB57016991677DF3D3CF3B8D61F3378A52_0_0_32854 = { (void*)7764, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerCounterValue_1_tBB35A6A34F978A9543846AE7275745F3C588928A_0_0_0;
-Il2CppType ProfilerCounterValue_1_tBB35A6A34F978A9543846AE7275745F3C588928A_0_0_0 = { (void*)12640, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProfilerCounterValue_1_tBB35A6A34F978A9543846AE7275745F3C588928A_0_0_0 = { (void*)12642, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerCounter_1_t187E620A49241D4B648B9F9B591312DED41A2F5D_0_0_0;
-Il2CppType ProfilerCounter_1_t187E620A49241D4B648B9F9B591312DED41A2F5D_0_0_0 = { (void*)12639, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProfilerCounter_1_t187E620A49241D4B648B9F9B591312DED41A2F5D_0_0_0 = { (void*)12641, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_0_0_0;
-Il2CppType ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_0_0_0 = { (void*)12621, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_0_0_0 = { (void*)12623, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_0_0_17;
-Il2CppType ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_0_0_17 = { (void*)12621, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_0_0_17 = { (void*)12623, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD_0_0_0;
 Il2CppType ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD_0_0_0 = { (void*)7762, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -57273,25 +57282,25 @@ extern Il2CppType ProfilerMarkerDataUnit_t541C3F1456660AC98D107E8F64DA0E613A2F77
 Il2CppType ProfilerMarkerDataUnit_t541C3F1456660AC98D107E8F64DA0E613A2F7753_0_0_32854 = { (void*)7763, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerMarkerExtension_tE94544AB76588261868DED4446B12548D49E277B_0_0_0;
-Il2CppType ProfilerMarkerExtension_tE94544AB76588261868DED4446B12548D49E277B_0_0_0 = { (void*)12647, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ProfilerMarkerExtension_tE94544AB76588261868DED4446B12548D49E277B_0_0_0 = { (void*)12649, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProfilerMarker_1_tF414A56896C1119D6BAFC0F14ECFC50FB5A64947_0_0_0;
-Il2CppType ProfilerMarker_1_tF414A56896C1119D6BAFC0F14ECFC50FB5A64947_0_0_0 = { (void*)12642, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProfilerMarker_1_tF414A56896C1119D6BAFC0F14ECFC50FB5A64947_0_0_0 = { (void*)12644, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerMarker_2_t718BA82D91C8A31732199E78C3803AADD64A2BF8_0_0_0;
-Il2CppType ProfilerMarker_2_t718BA82D91C8A31732199E78C3803AADD64A2BF8_0_0_0 = { (void*)12644, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProfilerMarker_2_t718BA82D91C8A31732199E78C3803AADD64A2BF8_0_0_0 = { (void*)12646, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerMarker_3_t72891BD96FDC28A461BE53182AACDFBAF43AE525_0_0_0;
-Il2CppType ProfilerMarker_3_t72891BD96FDC28A461BE53182AACDFBAF43AE525_0_0_0 = { (void*)12646, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProfilerMarker_3_t72891BD96FDC28A461BE53182AACDFBAF43AE525_0_0_0 = { (void*)12648, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerScope_tC65506E31797BEB3CC29B9C10B1E4F1A27A45F1D_0_0_0;
-Il2CppType ProfilerScope_tC65506E31797BEB3CC29B9C10B1E4F1A27A45F1D_0_0_0 = { (void*)11888, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProfilerScope_tC65506E31797BEB3CC29B9C10B1E4F1A27A45F1D_0_0_0 = { (void*)11889, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilerUnsafeUtility_tA2A9FED06FF9F576E2A37A1D7823BD20C2A4A6C5_0_0_0;
 Il2CppType ProfilerUnsafeUtility_tA2A9FED06FF9F576E2A37A1D7823BD20C2A4A6C5_0_0_0 = { (void*)7769, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProfilerUtility_t5676CF83C31844AFB62A5195951EB25001461312_0_0_0;
-Il2CppType ProfilerUtility_t5676CF83C31844AFB62A5195951EB25001461312_0_0_0 = { (void*)12648, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ProfilerUtility_t5676CF83C31844AFB62A5195951EB25001461312_0_0_0 = { (void*)12650, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProfilingHooks_t54046B5310767C7184164E7142028220897247F3_0_0_0;
 Il2CppType ProfilingHooks_t54046B5310767C7184164E7142028220897247F3_0_0_0 = { (void*)7519, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -57300,12 +57309,12 @@ extern Il2CppType ProgressBar_tDEEB2A9728F38D09F4EDB6B9B882CFF74509F233_0_0_0;
 Il2CppType ProgressBar_tDEEB2A9728F38D09F4EDB6B9B882CFF74509F233_0_0_0 = { (void*)2001, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProjectConfiguration_t653308465893F727E0FA58993E3D000D74630CC4_0_0_0;
-Il2CppType ProjectConfiguration_t653308465893F727E0FA58993E3D000D74630CC4_0_0_0 = { (void*)12598, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ProjectConfiguration_t653308465893F727E0FA58993E3D000D74630CC4_0_0_0 = { (void*)12600, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ProjectConfiguration_t653308465893F727E0FA58993E3D000D74630CC4_0_0_1;
-Il2CppType ProjectConfiguration_t653308465893F727E0FA58993E3D000D74630CC4_0_0_1 = { (void*)12598, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ProjectConfiguration_t653308465893F727E0FA58993E3D000D74630CC4_0_0_1 = { (void*)12600, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProjectSettingsInformationAnalytic_t332EBD4F444E2A898DE9658DE1332A114E9516F7_0_0_0;
-Il2CppType ProjectSettingsInformationAnalytic_t332EBD4F444E2A898DE9658DE1332A114E9516F7_0_0_0 = { (void*)12344, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ProjectSettingsInformationAnalytic_t332EBD4F444E2A898DE9658DE1332A114E9516F7_0_0_0 = { (void*)12346, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ProjectionUtils_t96C82C227042FBF48FD14AB1B9FD41EFD311EDED_0_0_0;
 Il2CppType ProjectionUtils_t96C82C227042FBF48FD14AB1B9FD41EFD311EDED_0_0_0 = { (void*)2406, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -57533,21 +57542,21 @@ extern Il2CppType Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69_0_0_6;
 Il2CppType Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69_0_0_6 = { (void*)11621, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PvpGameController_t52958B20EBF1843162C83023C415BF70A481CEAB_0_0_0;
-Il2CppType PvpGameController_t52958B20EBF1843162C83023C415BF70A481CEAB_0_0_0 = { (void*)11843, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PvpGameController_t52958B20EBF1843162C83023C415BF70A481CEAB_0_0_0 = { (void*)11765, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PvpGameController_t52958B20EBF1843162C83023C415BF70A481CEAB_0_0_6;
-Il2CppType PvpGameController_t52958B20EBF1843162C83023C415BF70A481CEAB_0_0_6 = { (void*)11843, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PvpGameController_t52958B20EBF1843162C83023C415BF70A481CEAB_0_0_6 = { (void*)11765, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PvpMatchNetworkManager_t6A7DCF038DAE2C2B57FC6C2BD5120CC72445351E_0_0_0;
-Il2CppType PvpMatchNetworkManager_t6A7DCF038DAE2C2B57FC6C2BD5120CC72445351E_0_0_0 = { (void*)11844, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PvpMatchNetworkManager_t6A7DCF038DAE2C2B57FC6C2BD5120CC72445351E_0_0_0 = { (void*)11766, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PvpMatchNetworkManager_t6A7DCF038DAE2C2B57FC6C2BD5120CC72445351E_0_0_1;
-Il2CppType PvpMatchNetworkManager_t6A7DCF038DAE2C2B57FC6C2BD5120CC72445351E_0_0_1 = { (void*)11844, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PvpMatchNetworkManager_t6A7DCF038DAE2C2B57FC6C2BD5120CC72445351E_0_0_1 = { (void*)11766, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_0;
-Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_0 = { (void*)11845, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_0 = { (void*)11767, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_1;
-Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_1 = { (void*)11845, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_1 = { (void*)11767, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_32854;
-Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_32854 = { (void*)11845, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType PvpMatchPhase_tF38360354D4852AEBB94626FABF0715B98EC2A06_0_0_32854 = { (void*)11767, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType QNameFacetsChecker_t1FFC2A53C601C1D15B9840DBE02E837CB61057A0_0_0_0;
 Il2CppType QNameFacetsChecker_t1FFC2A53C601C1D15B9840DBE02E837CB61057A0_0_0_0 = { (void*)4440, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -57762,11 +57771,11 @@ extern Il2CppType QueryStringCollection_t0240713E0C3E17611671CD908E456EE09513700
 Il2CppType QueryStringCollection_t0240713E0C3E17611671CD908E456EE09513700F_0_0_0 = { (void*)10503, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_0;
-Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_0 = { (void*)12165, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_0 = { (void*)12167, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_4112;
-Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_4112 = { (void*)12165, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_4112 = { (void*)12167, 4112, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_32854;
-Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_32854 = { (void*)12165, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23_0_0_32854 = { (void*)12167, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType QueryUserIdCommand_t163DCC35DCA11E44183A1A0234919417C005B5CD_0_0_0;
 Il2CppType QueryUserIdCommand_t163DCC35DCA11E44183A1A0234919417C005B5CD_0_0_0 = { (void*)3738, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -57926,9 +57935,9 @@ extern Il2CppType Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB_0_0_0;
 Il2CppType Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB_0_0_0 = { (void*)7141, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6_0_0_0;
-Il2CppType Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6_0_0_0 = { (void*)12249, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6_0_0_0 = { (void*)12251, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6_0_0_1;
-Il2CppType Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6_0_0_1 = { (void*)12249, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6_0_0_1 = { (void*)12251, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RangeAttribute_t8765B7FFCE8F675585C966D7E9FC8FE555D84557_0_0_0;
 Il2CppType RangeAttribute_t8765B7FFCE8F675585C966D7E9FC8FE555D84557_0_0_0 = { (void*)7997, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -58028,13 +58037,13 @@ extern Il2CppType ReadOnlyList_t80196709F8B06337A4F30A6D703DA44901C6BD26_0_0_0;
 Il2CppType ReadOnlyList_t80196709F8B06337A4F30A6D703DA44901C6BD26_0_0_0 = { (void*)5150, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ReadOnlyListExtensions_t8DF6E25D1BDEF5949C071A1F6BC7795F3C271C5A_0_0_0;
-Il2CppType ReadOnlyListExtensions_t8DF6E25D1BDEF5949C071A1F6BC7795F3C271C5A_0_0_0 = { (void*)11889, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ReadOnlyListExtensions_t8DF6E25D1BDEF5949C071A1F6BC7795F3C271C5A_0_0_0 = { (void*)11890, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ReadOnlyMemory_1_t766DD3EE24B08138FB23CBC5B315D83C6E1272F5_0_0_0;
 Il2CppType ReadOnlyMemory_1_t766DD3EE24B08138FB23CBC5B315D83C6E1272F5_0_0_0 = { (void*)258, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ReadOnlyNativeVector_1_t8037B6C17F9007D6B2E73CDAFA4F8FA3A3DFE3CE_0_0_0;
-Il2CppType ReadOnlyNativeVector_1_t8037B6C17F9007D6B2E73CDAFA4F8FA3A3DFE3CE_0_0_0 = { (void*)12022, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ReadOnlyNativeVector_1_t8037B6C17F9007D6B2E73CDAFA4F8FA3A3DFE3CE_0_0_0 = { (void*)12024, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ReadOnlySpan_1_t72C983BDD754D040EB99D6895F1BDB27E5D053E5_0_0_0;
 Il2CppType ReadOnlySpan_1_t72C983BDD754D040EB99D6895F1BDB27E5D053E5_0_0_0 = { (void*)259, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -58145,13 +58154,13 @@ extern Il2CppType RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_12
 Il2CppType RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_129 = { (void*)8120, 129, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_0_0_0;
-Il2CppType RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_0_0_0 = { (void*)12269, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_0_0_0 = { (void*)12271, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Rectangle_tF1DE9C7C07CBB4836E5B266F6CE357E063934218_0_0_0;
-Il2CppType Rectangle_tF1DE9C7C07CBB4836E5B266F6CE357E063934218_0_0_0 = { (void*)11750, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Rectangle_tF1DE9C7C07CBB4836E5B266F6CE357E063934218_0_0_0 = { (void*)11781, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RectangleF_t553237253FE9D1856528CAE15AF367839B925285_0_0_0;
-Il2CppType RectangleF_t553237253FE9D1856528CAE15AF367839B925285_0_0_0 = { (void*)11751, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType RectangleF_t553237253FE9D1856528CAE15AF367839B925285_0_0_0 = { (void*)11782, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RectangularVertexClipper_t55234A392C423FCC9A016503B2D1763D52E6605A_0_0_0;
 Il2CppType RectangularVertexClipper_t55234A392C423FCC9A016503B2D1763D52E6605A_0_0_0 = { (void*)9908, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -58537,9 +58546,9 @@ extern Il2CppType ReleasedNetworkId_t7D3158E07773C6B85BCBAA69507DC8BEB8547414_0_
 Il2CppType ReleasedNetworkId_t7D3158E07773C6B85BCBAA69507DC8BEB8547414_0_0_0 = { (void*)7585, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Releases_t92E23136205E4FC9CDC45F1D229FB792ED398ADC_0_0_0;
-Il2CppType Releases_t92E23136205E4FC9CDC45F1D229FB792ED398ADC_0_0_0 = { (void*)12728, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Releases_t92E23136205E4FC9CDC45F1D229FB792ED398ADC_0_0_0 = { (void*)12730, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Releases_t92E23136205E4FC9CDC45F1D229FB792ED398ADC_0_0_1;
-Il2CppType Releases_t92E23136205E4FC9CDC45F1D229FB792ED398ADC_0_0_1 = { (void*)12728, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Releases_t92E23136205E4FC9CDC45F1D229FB792ED398ADC_0_0_1 = { (void*)12730, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ReliabilityContractAttribute_t38FECA06E172AC6C962F288944AAA5620F6EC8FC_0_0_0;
 Il2CppType ReliabilityContractAttribute_t38FECA06E172AC6C962F288944AAA5620F6EC8FC_0_0_0 = { (void*)1093, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -58569,10 +58578,10 @@ extern Il2CppType RemoteCertificateValidationCallback_t2F4C5801F96B2C2BF93451179
 Il2CppType RemoteCertificateValidationCallback_t2F4C5801F96B2C2BF934511796C5BFEAEBF01955_0_0_33 = { (void*)5536, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25FE52_0_0_0;
-Il2CppType RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25FE52_0_0_0 = { (void*)12500, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25FE52_0_0_0 = { (void*)12502, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RemoteConfigSettingsHelper_t29B2673892F8181388B45FFEEE354B3773629588_0_0_0;
-Il2CppType RemoteConfigSettingsHelper_t29B2673892F8181388B45FFEEE354B3773629588_0_0_0 = { (void*)12502, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RemoteConfigSettingsHelper_t29B2673892F8181388B45FFEEE354B3773629588_0_0_0 = { (void*)12504, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RemoteInputPlayerConnection_t30D11D576C269098E4EBC0E07291C767130FC3DF_0_0_0;
 Il2CppType RemoteInputPlayerConnection_t30D11D576C269098E4EBC0E07291C767130FC3DF_0_0_0 = { (void*)3523, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -58580,7 +58589,7 @@ extern Il2CppType RemoteInputPlayerConnection_t30D11D576C269098E4EBC0E07291C7671
 Il2CppType RemoteInputPlayerConnection_t30D11D576C269098E4EBC0E07291C767130FC3DF_0_0_6 = { (void*)3523, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_0_0_0;
-Il2CppType RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_0_0_0 = { (void*)12499, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_0_0_0 = { (void*)12501, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RemotingConfiguration_t94DF73F569F8A3EEDFB5CC430EEDF59A42C6D52B_0_0_0;
 Il2CppType RemotingConfiguration_t94DF73F569F8A3EEDFB5CC430EEDF59A42C6D52B_0_0_0 = { (void*)811, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -58651,9 +58660,9 @@ extern Il2CppType RenderInstancedDataLayout_t06AF33510AC89DBD09A3A161FF809EDFAB3
 Il2CppType RenderInstancedDataLayout_t06AF33510AC89DBD09A3A161FF809EDFAB30EC7A_0_0_0 = { (void*)7906, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633_0_0_0;
-Il2CppType RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633_0_0_0 = { (void*)12270, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633_0_0_0 = { (void*)12272, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633_0_0_32854;
-Il2CppType RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633_0_0_32854 = { (void*)12270, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633_0_0_32854 = { (void*)12272, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RenderPipeline_t3AF1E2046D27ABCEBA2279770AADA9F531073E69_0_0_0;
 Il2CppType RenderPipeline_t3AF1E2046D27ABCEBA2279770AADA9F531073E69_0_0_0 = { (void*)8443, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -58790,7 +58799,7 @@ extern Il2CppType RequestCacheValidator_t21CD031336DECDDBA28550AE4353AA82CC37E30
 Il2CppType RequestCacheValidator_t21CD031336DECDDBA28550AE4353AA82CC37E301_0_0_1 = { (void*)5491, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00_0_0_0;
-Il2CppType RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00_0_0_0 = { (void*)12520, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00_0_0_0 = { (void*)12522, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RequestResetCommand_tE0530BE3081FF0C347BA0BCAFF3D88F34DED4968_0_0_0;
 Il2CppType RequestResetCommand_tE0530BE3081FF0C347BA0BCAFF3D88F34DED4968_0_0_0 = { (void*)3739, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -58828,7 +58837,7 @@ extern Il2CppType Required_tE2BADA700C1076BDCC25AAF912F3C76B8BD842A7_0_0_32854;
 Il2CppType Required_tE2BADA700C1076BDCC25AAF912F3C76B8BD842A7_0_0_32854 = { (void*)5809, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RequiredByNativeCodeAttribute_t86B11F2BA12BB463CE3258E64E16B43484014FCA_0_0_0;
-Il2CppType RequiredByNativeCodeAttribute_t86B11F2BA12BB463CE3258E64E16B43484014FCA_0_0_0 = { (void*)12431, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RequiredByNativeCodeAttribute_t86B11F2BA12BB463CE3258E64E16B43484014FCA_0_0_0 = { (void*)12433, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RequiredMemberAttribute_t5D91404A4561650930CF988B0E572CF2179C5634_0_0_0;
 Il2CppType RequiredMemberAttribute_t5D91404A4561650930CF988B0E572CF2179C5634_0_0_0 = { (void*)8172, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -58986,7 +58995,7 @@ extern Il2CppType Response_1_t9C3B8DFD8100B04D7B0AA659EB8C1D257F4269D5_0_0_0;
 Il2CppType Response_1_t9C3B8DFD8100B04D7B0AA659EB8C1D257F4269D5_0_0_0 = { (void*)6183, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ResponsiveCameraScaler_t8691BA74A2D79278924743ECFFBA0D53FD57F14E_0_0_0;
-Il2CppType ResponsiveCameraScaler_t8691BA74A2D79278924743ECFFBA0D53FD57F14E_0_0_0 = { (void*)11850, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ResponsiveCameraScaler_t8691BA74A2D79278924743ECFFBA0D53FD57F14E_0_0_0 = { (void*)11772, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RestrictedTokenOptions_tE1438B5F74F2A468A9F153A8DB736FDD2E50AEAF_0_0_0;
 Il2CppType RestrictedTokenOptions_tE1438B5F74F2A468A9F153A8DB736FDD2E50AEAF_0_0_0 = { (void*)10619, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59148,11 +59157,11 @@ extern Il2CppType RigidTransform_tDC22CD9569EC04E16791C2AB53DA5ABD34E88FDD_0_0_5
 Il2CppType RigidTransform_tDC22CD9569EC04E16791C2AB53DA5ABD34E88FDD_0_0_54 = { (void*)5652, 54, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_0;
-Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_0 = { (void*)12175, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_0 = { (void*)12177, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_1;
-Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_1 = { (void*)12175, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_1 = { (void*)12177, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_4112;
-Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_4112 = { (void*)12175, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Rigidbody_t268697F5A994213ED97393309870968BC1C7393C_0_0_4112 = { (void*)12177, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_0_0_0;
 Il2CppType Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_0_0_0 = { (void*)11237, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59167,9 +59176,9 @@ extern Il2CppType RigidbodyContactEventManager_tD8CECEE833EC5488D80850808C3D7736
 Il2CppType RigidbodyContactEventManager_tD8CECEE833EC5488D80850808C3D7736E7015B3A_0_0_17 = { (void*)7684, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RigidbodyInterpolation_tE2BE80352B0D72DB26B81EFD5A0845DEFEE994F8_0_0_0;
-Il2CppType RigidbodyInterpolation_tE2BE80352B0D72DB26B81EFD5A0845DEFEE994F8_0_0_0 = { (void*)12174, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType RigidbodyInterpolation_tE2BE80352B0D72DB26B81EFD5A0845DEFEE994F8_0_0_0 = { (void*)12176, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType RigidbodyInterpolation_tE2BE80352B0D72DB26B81EFD5A0845DEFEE994F8_0_0_32854;
-Il2CppType RigidbodyInterpolation_tE2BE80352B0D72DB26B81EFD5A0845DEFEE994F8_0_0_32854 = { (void*)12174, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType RigidbodyInterpolation_tE2BE80352B0D72DB26B81EFD5A0845DEFEE994F8_0_0_32854 = { (void*)12176, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RigidbodyInterpolation2D_t4CD593E2644D64893D90456E6620846749728E83_0_0_0;
 Il2CppType RigidbodyInterpolation2D_t4CD593E2644D64893D90456E6620846749728E83_0_0_0 = { (void*)11231, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -59200,10 +59209,10 @@ extern Il2CppType RijndaelManagedTransformMode_t33650C741B47AA120D56BCD94B473406
 Il2CppType RijndaelManagedTransformMode_t33650C741B47AA120D56BCD94B473406BBFB436D_0_0_32854 = { (void*)742, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RingBufferExtensions_tB7E03F863566D78D946CBBFB56FE333971D29F13_0_0_0;
-Il2CppType RingBufferExtensions_tB7E03F863566D78D946CBBFB56FE333971D29F13_0_0_0 = { (void*)11877, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RingBufferExtensions_tB7E03F863566D78D946CBBFB56FE333971D29F13_0_0_0 = { (void*)11878, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RingBuffer_1_tD558ACFC3F11FFC8D3996E6DAB86075AF9DA7F80_0_0_0;
-Il2CppType RingBuffer_1_tD558ACFC3F11FFC8D3996E6DAB86075AF9DA7F80_0_0_0 = { (void*)11876, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RingBuffer_1_tD558ACFC3F11FFC8D3996E6DAB86075AF9DA7F80_0_0_0 = { (void*)11877, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Root_t463323264F920B00B289008CC149187F9D2B72A0_0_0_0;
 Il2CppType Root_t463323264F920B00B289008CC149187F9D2B72A0_0_0_0 = { (void*)4627, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59217,10 +59226,10 @@ extern Il2CppType RootFilter_t7FD2E86C7C2C5495F723F6082B2E5CA2ECC69A10_0_0_54;
 Il2CppType RootFilter_t7FD2E86C7C2C5495F723F6082B2E5CA2ECC69A10_0_0_54 = { (void*)6093, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RoundDealGenerator_tCFE97AC9DA58477424D4D134141E7DC03B3C19DB_0_0_0;
-Il2CppType RoundDealGenerator_tCFE97AC9DA58477424D4D134141E7DC03B3C19DB_0_0_0 = { (void*)12401, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RoundDealGenerator_tCFE97AC9DA58477424D4D134141E7DC03B3C19DB_0_0_0 = { (void*)12403, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RoundDealTemplate_t07A9D78B3B9C0EE7F7C444E129C212DA2C486933_0_0_0;
-Il2CppType RoundDealTemplate_t07A9D78B3B9C0EE7F7C444E129C212DA2C486933_0_0_0 = { (void*)12399, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RoundDealTemplate_t07A9D78B3B9C0EE7F7C444E129C212DA2C486933_0_0_0 = { (void*)12401, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RowNotInTableException_t8B7B96BB944A9922835DF1C8928075CDEC6C23E7_0_0_0;
 Il2CppType RowNotInTableException_t8B7B96BB944A9922835DF1C8928075CDEC6C23E7_0_0_0 = { (void*)7041, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59236,7 +59245,7 @@ extern Il2CppType RpcDelivery_tB7A36ECED0C36448C3C463B7AAA44AA0D23CE0C0_0_0_3285
 Il2CppType RpcDelivery_tB7A36ECED0C36448C3C463B7AAA44AA0D23CE0C0_0_0_32854 = { (void*)7427, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_0_0_0;
-Il2CppType RpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_0_0_0 = { (void*)12467, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType RpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_0_0_0 = { (void*)12469, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType RpcException_t7CC28FC888A8E6F31CFEEE0A69E4A8B66A36468C_0_0_0;
 Il2CppType RpcException_t7CC28FC888A8E6F31CFEEE0A69E4A8B66A36468C_0_0_0 = { (void*)7300, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59326,7 +59335,7 @@ extern Il2CppType Runtime_tCE6A44C19FEF6A8D28F17A01934A7989D46E6CAE_0_0_0;
 Il2CppType Runtime_tCE6A44C19FEF6A8D28F17A01934A7989D46E6CAE_0_0_0 = { (void*)17, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeAnimatorController_t6F7C753402B42EC23C163099CF935C5E0D7A7254_0_0_0;
-Il2CppType RuntimeAnimatorController_t6F7C753402B42EC23C163099CF935C5E0D7A7254_0_0_0 = { (void*)12222, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RuntimeAnimatorController_t6F7C753402B42EC23C163099CF935C5E0D7A7254_0_0_0 = { (void*)12224, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeArgumentHandle_t9E02154DF6FB692ED100B85C182D0684A8CC89D5_0_0_0;
 Il2CppType RuntimeArgumentHandle_t9E02154DF6FB692ED100B85C182D0684A8CC89D5_0_0_0 = { (void*)411, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -59413,7 +59422,7 @@ extern Il2CppType RuntimeModule_tF7DA9B52FC45487544703DCA49464B67CEA79633_0_0_0;
 Il2CppType RuntimeModule_tF7DA9B52FC45487544703DCA49464B67CEA79633_0_0_0 = { (void*)1272, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeOnlyContext_t8547E7AADC71CD68F486B346A8F346FBB0D5049F_0_0_0;
-Il2CppType RuntimeOnlyContext_t8547E7AADC71CD68F486B346A8F346FBB0D5049F_0_0_0 = { (void*)11863, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RuntimeOnlyContext_t8547E7AADC71CD68F486B346A8F346FBB0D5049F_0_0_0 = { (void*)11864, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeOps_t00A409D3C6B7227F49FF9AF10FE4CD0E98ADDFFA_0_0_0;
 Il2CppType RuntimeOps_t00A409D3C6B7227F49FF9AF10FE4CD0E98ADDFFA_0_0_0 = { (void*)9609, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59475,15 +59484,15 @@ extern Il2CppType RuntimeUIElementsBridge_t9EEE7D1376C2851F002D4394DE61CAB6DA831
 Il2CppType RuntimeUIElementsBridge_t9EEE7D1376C2851F002D4394DE61CAB6DA831777_0_0_0 = { (void*)2912, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeUpdater_t7537D59DF47998E67F0589195F728AE6AE15D062_0_0_0;
-Il2CppType RuntimeUpdater_t7537D59DF47998E67F0589195F728AE6AE15D062_0_0_0 = { (void*)11898, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RuntimeUpdater_t7537D59DF47998E67F0589195F728AE6AE15D062_0_0_0 = { (void*)11899, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeUpdaterBehaviour_t256D9FB4B909FD0E42BDDFF31FBD6B01FA87D263_0_0_0;
-Il2CppType RuntimeUpdaterBehaviour_t256D9FB4B909FD0E42BDDFF31FBD6B01FA87D263_0_0_0 = { (void*)11899, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RuntimeUpdaterBehaviour_t256D9FB4B909FD0E42BDDFF31FBD6B01FA87D263_0_0_0 = { (void*)11900, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType RuntimeUpdaterBehaviour_t256D9FB4B909FD0E42BDDFF31FBD6B01FA87D263_0_0_1;
-Il2CppType RuntimeUpdaterBehaviour_t256D9FB4B909FD0E42BDDFF31FBD6B01FA87D263_0_0_1 = { (void*)11899, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RuntimeUpdaterBehaviour_t256D9FB4B909FD0E42BDDFF31FBD6B01FA87D263_0_0_1 = { (void*)11900, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeUtils_t1E70C43782275E142C95D114792B03F37881D93C_0_0_0;
-Il2CppType RuntimeUtils_t1E70C43782275E142C95D114792B03F37881D93C_0_0_0 = { (void*)11855, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType RuntimeUtils_t1E70C43782275E142C95D114792B03F37881D93C_0_0_0 = { (void*)11856, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType RuntimeVariables_t5DDFC27F5D3A5073546D121872B40C2BC23569A8_0_0_0;
 Il2CppType RuntimeVariables_t5DDFC27F5D3A5073546D121872B40C2BC23569A8_0_0_0 = { (void*)9561, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59554,13 +59563,13 @@ extern Il2CppType SR_t6A32C805D5F7527751DF149FEBF5B3A8927C73D6_0_0_0;
 Il2CppType SR_t6A32C805D5F7527751DF149FEBF5B3A8927C73D6_0_0_0 = { (void*)7025, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SR_tA93BF61C879F26731B7618128E4973354DAA8D8A_0_0_0;
-Il2CppType SR_tA93BF61C879F26731B7618128E4973354DAA8D8A_0_0_0 = { (void*)11990, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SR_tA93BF61C879F26731B7618128E4973354DAA8D8A_0_0_0 = { (void*)11992, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SR_t89C10D8172151F8A1D55AEE28C31D3233CD919B3_0_0_0;
 Il2CppType SR_t89C10D8172151F8A1D55AEE28C31D3233CD919B3_0_0_0 = { (void*)3992, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SR_t17360262DBA1C15E170832205BCCDCF9257B1CD4_0_0_0;
-Il2CppType SR_t17360262DBA1C15E170832205BCCDCF9257B1CD4_0_0_0 = { (void*)12071, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SR_t17360262DBA1C15E170832205BCCDCF9257B1CD4_0_0_0 = { (void*)12073, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SR_t209CA5CC218F62F0CD9FF53A64F9D079F96ED8FD_0_0_0;
 Il2CppType SR_t209CA5CC218F62F0CD9FF53A64F9D079F96ED8FD_0_0_0 = { (void*)12, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59569,7 +59578,7 @@ extern Il2CppType STAThreadAttribute_t993973540EAE2F2F007571948AD4B0B6801C820F_0
 Il2CppType STAThreadAttribute_t993973540EAE2F2F007571948AD4B0B6801C820F_0_0_0 = { (void*)277, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7_0_0_0;
-Il2CppType SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7_0_0_0 = { (void*)12635, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7_0_0_0 = { (void*)12637, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SafeAsciiDecoder_tDA47373858021AD0271528093DF8C0C03FF90C23_0_0_0;
 Il2CppType SafeAsciiDecoder_tDA47373858021AD0271528093DF8C0C03FF90C23_0_0_0 = { (void*)4197, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59646,9 +59655,9 @@ extern Il2CppType SatelliteContractVersionAttribute_t53AECA20EF5658E31C4807D5B48
 Il2CppType SatelliteContractVersionAttribute_t53AECA20EF5658E31C4807D5B4887FE3831D9FDD_0_0_0 = { (void*)1173, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SaveOptions_t9AB03C2B1CF04E8EFD8DE36C647D84C22095F332_0_0_0;
-Il2CppType SaveOptions_t9AB03C2B1CF04E8EFD8DE36C647D84C22095F332_0_0_0 = { (void*)12096, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SaveOptions_t9AB03C2B1CF04E8EFD8DE36C647D84C22095F332_0_0_0 = { (void*)12098, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType SaveOptions_t9AB03C2B1CF04E8EFD8DE36C647D84C22095F332_0_0_32854;
-Il2CppType SaveOptions_t9AB03C2B1CF04E8EFD8DE36C647D84C22095F332_0_0_32854 = { (void*)12096, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SaveOptions_t9AB03C2B1CF04E8EFD8DE36C647D84C22095F332_0_0_32854 = { (void*)12098, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SavePersistentViewData_tFE77B8450170D95B16B3017D62F81F2139D4F716_0_0_0;
 Il2CppType SavePersistentViewData_tFE77B8450170D95B16B3017D62F81F2139D4F716_0_0_0 = { (void*)2396, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59695,7 +59704,7 @@ extern Il2CppType SceneEventMessage_tE156E8C393F2398028771693E05519F01B391601_0_
 Il2CppType SceneEventMessage_tE156E8C393F2398028771693E05519F01B391601_0_0_0 = { (void*)7409, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SceneEventMetric_tA698F44A9A76CFD517DAFC17B82BC424973E3D11_0_0_0;
-Il2CppType SceneEventMetric_tA698F44A9A76CFD517DAFC17B82BC424973E3D11_0_0_0 = { (void*)12468, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SceneEventMetric_tA698F44A9A76CFD517DAFC17B82BC424973E3D11_0_0_0 = { (void*)12470, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SceneEventProgress_t1A4AD3ADBAEF6B0F1BBD33E9F8BA79FC226F3826_0_0_0;
 Il2CppType SceneEventProgress_t1A4AD3ADBAEF6B0F1BBD33E9F8BA79FC226F3826_0_0_0 = { (void*)7549, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59742,10 +59751,10 @@ extern Il2CppType ScheduleMode_t5181E0744D68573082AE34BA5B388ECB27DFD1E2_0_0_328
 Il2CppType ScheduleMode_t5181E0744D68573082AE34BA5B388ECB27DFD1E2_0_0_32854 = { (void*)7749, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ScheduledInvocation_t049B2F607AC8AAA60877C47F1F9D5F8EBDBA0B93_0_0_0;
-Il2CppType ScheduledInvocation_t049B2F607AC8AAA60877C47F1F9D5F8EBDBA0B93_0_0_0 = { (void*)12608, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ScheduledInvocation_t049B2F607AC8AAA60877C47F1F9D5F8EBDBA0B93_0_0_0 = { (void*)12610, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ScheduledInvocationComparer_t785D4501646D05413E8F88FAECD14D9902742CC2_0_0_0;
-Il2CppType ScheduledInvocationComparer_t785D4501646D05413E8F88FAECD14D9902742CC2_0_0_0 = { (void*)12609, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ScheduledInvocationComparer_t785D4501646D05413E8F88FAECD14D9902742CC2_0_0_0 = { (void*)12611, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ScheduledItem_t423152D61DCAD8E5EC98FB4DEFC04FB023EDADE0_0_0_0;
 Il2CppType ScheduledItem_t423152D61DCAD8E5EC98FB4DEFC04FB023EDADE0_0_0_0 = { (void*)2437, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59844,7 +59853,7 @@ extern Il2CppType ScopeWithType_tE82C61C8FE4BBFB8C75A6CC55171C50B19ADD639_0_0_0;
 Il2CppType ScopeWithType_tE82C61C8FE4BBFB8C75A6CC55171C50B19ADD639_0_0_0 = { (void*)9134, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_0_0_0;
-Il2CppType Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_0_0_0 = { (void*)12255, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_0_0_0 = { (void*)12257, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Screen_t463ADEF6A34914AB4442B9D1E913DE374345F186_0_0_0;
 Il2CppType Screen_t463ADEF6A34914AB4442B9D1E913DE374345F186_0_0_0 = { (void*)7898, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59865,7 +59874,7 @@ extern Il2CppType ScriptPlayableOutput_t70DA4CCE83BAE5C0EE7D3BC19E3216DC8B6DCB1F
 Il2CppType ScriptPlayableOutput_t70DA4CCE83BAE5C0EE7D3BC19E3216DC8B6DCB1F_0_0_0 = { (void*)8371, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ScriptableGeneratorBindings_tB9FD8D788D5EDF66E708E851437C25CA5ECA514D_0_0_0;
-Il2CppType ScriptableGeneratorBindings_tB9FD8D788D5EDF66E708E851437C25CA5ECA514D_0_0_0 = { (void*)12303, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ScriptableGeneratorBindings_tB9FD8D788D5EDF66E708E851437C25CA5ECA514D_0_0_0 = { (void*)12305, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_0_0_0;
 Il2CppType ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_0_0_0 = { (void*)8066, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -59873,7 +59882,7 @@ extern Il2CppType ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_0_0
 Il2CppType ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_0_0_1 = { (void*)8066, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ScriptableProcessorBindings_t89BE2B31C684864ED0E1E5D6F978928182C9E9E8_0_0_0;
-Il2CppType ScriptableProcessorBindings_t89BE2B31C684864ED0E1E5D6F978928182C9E9E8_0_0_0 = { (void*)12307, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ScriptableProcessorBindings_t89BE2B31C684864ED0E1E5D6F978928182C9E9E8_0_0_0 = { (void*)12309, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ScriptableRuntimeReflectionSystemSettings_tC865DA64C8DC20410C83A10387A941F88C939AFF_0_0_0;
 Il2CppType ScriptableRuntimeReflectionSystemSettings_tC865DA64C8DC20410C83A10387A941F88C939AFF_0_0_0 = { (void*)8481, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60082,7 +60091,7 @@ extern Il2CppType SendEventOptions_t2CAF57A3D9AD197CBC8855BAFA743F0205B36D9B_0_0
 Il2CppType SendEventOptions_t2CAF57A3D9AD197CBC8855BAFA743F0205B36D9B_0_0_32854 = { (void*)8375, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SendGameBuildAnalytic_t02092F0B3864EB3D979A27ADF4A9A30B52CC5330_0_0_0;
-Il2CppType SendGameBuildAnalytic_t02092F0B3864EB3D979A27ADF4A9A30B52CC5330_0_0_0 = { (void*)12345, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SendGameBuildAnalytic_t02092F0B3864EB3D979A27ADF4A9A30B52CC5330_0_0_0 = { (void*)12347, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SendHandleFlags_t292B70471FC450200CEC505B4759F76A87011663_0_0_0;
 Il2CppType SendHandleFlags_t292B70471FC450200CEC505B4759F76A87011663_0_0_0 = { (void*)10120, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -60100,7 +60109,7 @@ extern Il2CppType SendMessageOptions_t8C6881C01B06BF874EE578D27D8CF237EC2BFD54_0
 Il2CppType SendMessageOptions_t8C6881C01B06BF874EE578D27D8CF237EC2BFD54_0_0_32854 = { (void*)7855, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SendMouseEvents_t30F6848ABBD277C51340A02CF6664B8D6183EC39_0_0_0;
-Il2CppType SendMouseEvents_t30F6848ABBD277C51340A02CF6664B8D6183EC39_0_0_0 = { (void*)12325, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SendMouseEvents_t30F6848ABBD277C51340A02CF6664B8D6183EC39_0_0_0 = { (void*)12327, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SendOrPostCallback_t5C292A12062F24027A98492F52ECFE9802AA6F0E_0_0_0;
 Il2CppType SendOrPostCallback_t5C292A12062F24027A98492F52ECFE9802AA6F0E_0_0_0 = { (void*)465, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60158,9 +60167,9 @@ extern Il2CppType SerializableAttribute_tFC886AD5E219D27EF8D36FC7335CF8676FBFF25
 Il2CppType SerializableAttribute_tFC886AD5E219D27EF8D36FC7335CF8676FBFF254_0_0_0 = { (void*)263, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SerializableProjectConfiguration_tBAE4D3A66EC38C1869E294396DB79F127B8F58EE_0_0_0;
-Il2CppType SerializableProjectConfiguration_tBAE4D3A66EC38C1869E294396DB79F127B8F58EE_0_0_0 = { (void*)12599, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SerializableProjectConfiguration_tBAE4D3A66EC38C1869E294396DB79F127B8F58EE_0_0_0 = { (void*)12601, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType SerializableProjectConfiguration_tBAE4D3A66EC38C1869E294396DB79F127B8F58EE_0_0_1;
-Il2CppType SerializableProjectConfiguration_tBAE4D3A66EC38C1869E294396DB79F127B8F58EE_0_0_1 = { (void*)12599, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SerializableProjectConfiguration_tBAE4D3A66EC38C1869E294396DB79F127B8F58EE_0_0_1 = { (void*)12601, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SerializableSessionProperty_t7AD6EDA1954DE94143E418810ED2DBF34119DEAD_0_0_0;
 Il2CppType SerializableSessionProperty_t7AD6EDA1954DE94143E418810ED2DBF34119DEAD_0_0_0 = { (void*)6571, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60250,7 +60259,7 @@ extern Il2CppType SerializedCommandType_tCCFFDB6712F9C2F7158BAF13B11DB958DC38721
 Il2CppType SerializedCommandType_tCCFFDB6712F9C2F7158BAF13B11DB958DC387213_0_0_32854 = { (void*)3090, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SerializedDictionary_2_t85EA4A0884CD09C0F037D3534CFF697B1341D95F_0_0_0;
-Il2CppType SerializedDictionary_2_t85EA4A0884CD09C0F037D3534CFF697B1341D95F_0_0_0 = { (void*)11878, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SerializedDictionary_2_t85EA4A0884CD09C0F037D3534CFF697B1341D95F_0_0_0 = { (void*)11879, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SerializedVirtualizationData_t8EA4D4340BC124E7FC98396C263F0FEC091B53CB_0_0_0;
 Il2CppType SerializedVirtualizationData_t8EA4D4340BC124E7FC98396C263F0FEC091B53CB_0_0_0 = { (void*)1831, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60286,7 +60295,7 @@ extern Il2CppType ServerIdentity_tCEA9C604C04F28C078FAD97838C53BD19AEA3767_0_0_1
 Il2CppType ServerIdentity_tCEA9C604C04F28C078FAD97838C53BD19AEA3767_0_0_1 = { (void*)819, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServerLogEvent_tC74D1D7C544E4874605F582EE3D3F9913AEBFDCF_0_0_0;
-Il2CppType ServerLogEvent_tC74D1D7C544E4874605F582EE3D3F9913AEBFDCF_0_0_0 = { (void*)12469, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ServerLogEvent_tC74D1D7C544E4874605F582EE3D3F9913AEBFDCF_0_0_0 = { (void*)12471, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ServerLogMessage_t45AF3BF04681628E36E6B5176B06EACA3543D52D_0_0_0;
 Il2CppType ServerLogMessage_t45AF3BF04681628E36E6B5176B06EACA3543D52D_0_0_0 = { (void*)7410, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -60353,7 +60362,7 @@ extern Il2CppType ServiceNameStore_t58D68EFA9BC0DF88B9FA9940086DCE0DEF08D843_0_0
 Il2CppType ServiceNameStore_t58D68EFA9BC0DF88B9FA9940086DCE0DEF08D843_0_0_1 = { (void*)5290, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServiceObserver_1_t454A6C609C2877D86056FC6404AFE45981602892_0_0_0;
-Il2CppType ServiceObserver_1_t454A6C609C2877D86056FC6404AFE45981602892_0_0_0 = { (void*)12521, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServiceObserver_1_t454A6C609C2877D86056FC6404AFE45981602892_0_0_0 = { (void*)12523, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServicePoint_t5DB5939994CAA6A0DF221C5F58D59D1A6131CE29_0_0_0;
 Il2CppType ServicePoint_t5DB5939994CAA6A0DF221C5F58D59D1A6131CE29_0_0_0 = { (void*)5380, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60381,30 +60390,30 @@ extern Il2CppType ServiceRegistry_t3B9BF30406B8019544A9D08DEBDBA3425C92B1D6_0_0_
 Il2CppType ServiceRegistry_t3B9BF30406B8019544A9D08DEBDBA3425C92B1D6_0_0_0 = { (void*)11591, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE_0_0_0;
-Il2CppType ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE_0_0_0 = { (void*)12625, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE_0_0_0 = { (void*)12627, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServicesCreationException_tB057220D19C53FC51D9017A208C8523E1783DE15_0_0_0;
-Il2CppType ServicesCreationException_tB057220D19C53FC51D9017A208C8523E1783DE15_0_0_0 = { (void*)12516, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServicesCreationException_tB057220D19C53FC51D9017A208C8523E1783DE15_0_0_0 = { (void*)12518, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D_0_0_0;
-Il2CppType ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D_0_0_0 = { (void*)12629, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D_0_0_0 = { (void*)12631, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D_0_0_6;
-Il2CppType ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D_0_0_6 = { (void*)12629, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D_0_0_6 = { (void*)12631, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06_0_0_0;
-Il2CppType ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06_0_0_0 = { (void*)12630, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06_0_0_0 = { (void*)12632, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06_0_0_6;
-Il2CppType ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06_0_0_6 = { (void*)12630, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06_0_0_6 = { (void*)12632, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServicesInitializationException_tBF84F1801B1054DE91A79436CA6D3FA5F0F68631_0_0_0;
-Il2CppType ServicesInitializationException_tBF84F1801B1054DE91A79436CA6D3FA5F0F68631_0_0_0 = { (void*)12517, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ServicesInitializationException_tBF84F1801B1054DE91A79436CA6D3FA5F0F68631_0_0_0 = { (void*)12519, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_0;
-Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_0 = { (void*)12518, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_0 = { (void*)12520, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_1;
-Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_1 = { (void*)12518, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_1 = { (void*)12520, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_32854;
-Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_32854 = { (void*)12518, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ServicesInitializationState_t3285FD49152B310475A0B1254422946A268764AD_0_0_32854 = { (void*)12520, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ServicesType_t2F1B24CBE5C80862CB09F3613F9698883753F483_0_0_0;
 Il2CppType ServicesType_t2F1B24CBE5C80862CB09F3613F9698883753F483_0_0_0 = { (void*)11592, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -60601,7 +60610,7 @@ extern Il2CppType SetupDragAndDropArgs_t3D6B6745EDF8BA073395EFEFA50B007FE94190F2
 Il2CppType SetupDragAndDropArgs_t3D6B6745EDF8BA073395EFEFA50B007FE94190F2_0_0_0 = { (void*)2102, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SetupHandler_t4F3AA051F183F00B9D96A3B762202C19188CB4D0_0_0_0;
-Il2CppType SetupHandler_t4F3AA051F183F00B9D96A3B762202C19188CB4D0_0_0_0 = { (void*)11861, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SetupHandler_t4F3AA051F183F00B9D96A3B762202C19188CB4D0_0_0_0 = { (void*)11862, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692_0_0_0;
 Il2CppType Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692_0_0_0 = { (void*)7912, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60659,7 +60668,7 @@ extern Il2CppType ShadowSplitData_tC276A96F461DD73CFF6D94DB557D42A1643640DF_0_0_
 Il2CppType ShadowSplitData_tC276A96F461DD73CFF6D94DB557D42A1643640DF_0_0_0 = { (void*)8451, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SharedBetweenAnimatorsAttribute_t44FFD5D3B5AEBB394182D66E2198FA398087449C_0_0_0;
-Il2CppType SharedBetweenAnimatorsAttribute_t44FFD5D3B5AEBB394182D66E2198FA398087449C_0_0_0 = { (void*)12203, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SharedBetweenAnimatorsAttribute_t44FFD5D3B5AEBB394182D66E2198FA398087449C_0_0_0 = { (void*)12205, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SharedStatic_t83F4045688B6DB97142DC2BCAE88140D165FFE35_0_0_0;
 Il2CppType SharedStatic_t83F4045688B6DB97142DC2BCAE88140D165FFE35_0_0_0 = { (void*)9728, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60700,9 +60709,9 @@ extern Il2CppType SignInResponse_t24C4D34796532E27179DCDDE50D3FCA88629CF47_0_0_6
 Il2CppType SignInResponse_t24C4D34796532E27179DCDDE50D3FCA88629CF47_0_0_6 = { (void*)10615, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80_0_0_0;
-Il2CppType SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80_0_0_0 = { (void*)12119, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80_0_0_0 = { (void*)12121, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80_0_0_1;
-Il2CppType SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80_0_0_1 = { (void*)12119, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80_0_0_1 = { (void*)12121, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SignInWithAppleGameCenterRequest_tDDD2D31A631D25DFB81D1082365F9F4591D3553F_0_0_0;
 Il2CppType SignInWithAppleGameCenterRequest_tDDD2D31A631D25DFB81D1082365F9F4591D3553F_0_0_0 = { (void*)10592, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60810,10 +60819,10 @@ extern Il2CppType SinkProviderData_t44E7CE230DCE7F13D6B8617F1E3E7EF6D6388387_0_0
 Il2CppType SinkProviderData_t44E7CE230DCE7F13D6B8617F1E3E7EF6D6388387_0_0_0 = { (void*)875, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Size_t9FCA8981191B4D1A693E50590137D636FEAC156D_0_0_0;
-Il2CppType Size_t9FCA8981191B4D1A693E50590137D636FEAC156D_0_0_0 = { (void*)11752, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Size_t9FCA8981191B4D1A693E50590137D636FEAC156D_0_0_0 = { (void*)11783, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SizeF_tB0FB4858D62AEB030B1E91200D1019C237518ACD_0_0_0;
-Il2CppType SizeF_tB0FB4858D62AEB030B1E91200D1019C237518ACD_0_0_0 = { (void*)11753, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SizeF_tB0FB4858D62AEB030B1E91200D1019C237518ACD_0_0_0 = { (void*)11784, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SizedArray_t7BB9CC53839B5B434D3C3F10B7FEA1F36936CCFA_0_0_0;
 Il2CppType SizedArray_t7BB9CC53839B5B434D3C3F10B7FEA1F36936CCFA_0_0_0 = { (void*)1037, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -60824,7 +60833,7 @@ extern Il2CppType SkeletonAsset_t211D5AEC04D78387911AD139F619D191E1A18FC0_0_0_0;
 Il2CppType SkeletonAsset_t211D5AEC04D78387911AD139F619D191E1A18FC0_0_0_0 = { (void*)11375, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SkeletonBone_tA999028EED923DB65E286BB99F81541872F5B126_0_0_0;
-Il2CppType SkeletonBone_tA999028EED923DB65E286BB99F81541872F5B126_0_0_0 = { (void*)12219, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SkeletonBone_tA999028EED923DB65E286BB99F81541872F5B126_0_0_0 = { (void*)12221, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SkewTextExample_t23E1D8362105119C600703D984514C02617441D1_0_0_0;
 Il2CppType SkewTextExample_t23E1D8362105119C600703D984514C02617441D1_0_0_0 = { (void*)11455, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -61011,11 +61020,11 @@ extern Il2CppType SortOrder_tB24CA1045CD7B7151B81808099D7E2BFA82968C3_0_0_32854;
 Il2CppType SortOrder_tB24CA1045CD7B7151B81808099D7E2BFA82968C3_0_0_32854 = { (void*)6532, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_0;
-Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_0 = { (void*)11788, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_0 = { (void*)11819, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_1;
-Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_1 = { (void*)11788, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_1 = { (void*)11819, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_32854;
-Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_32854 = { (void*)11788, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SortPriority_t309402416951EF7770352C3032EF3B0BF9B12632_0_0_32854 = { (void*)11819, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SortVersion_tBB62978F95905541FC817E11F73A0B1DB392F07E_0_0_0;
 Il2CppType SortVersion_tBB62978F95905541FC817E11F73A0B1DB392F07E_0_0_0 = { (void*)1325, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -61169,7 +61178,7 @@ extern Il2CppType SpriteResolver_t81A856596194E4138EA39A5E4353735B5B99374C_0_0_0
 Il2CppType SpriteResolver_t81A856596194E4138EA39A5E4353735B5B99374C_0_0_0 = { (void*)11406, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SpriteShapeRenderer_tE998BB73CF661079736CCC23617E597AB230A4AC_0_0_0;
-Il2CppType SpriteShapeRenderer_tE998BB73CF661079736CCC23617E597AB230A4AC_0_0_0 = { (void*)12555, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SpriteShapeRenderer_tE998BB73CF661079736CCC23617E597AB230A4AC_0_0_0 = { (void*)12557, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SpriteSkin_t0C4FB56E1C7E0661763D759BE4E40B281F5997A1_0_0_0;
 Il2CppType SpriteSkin_t0C4FB56E1C7E0661763D759BE4E40B281F5997A1_0_0_0 = { (void*)11412, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -61439,10 +61448,10 @@ extern Il2CppType StaleDataHandling_t4615731DFBA9ECEBFCC8733A016244BABB8A4164_0_
 Il2CppType StaleDataHandling_t4615731DFBA9ECEBFCC8733A016244BABB8A4164_0_0_32854 = { (void*)7471, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType StallMarkerAnalytic_tC1D60AF4C9F24333C1DF5BD3D237E0C74E63B839_0_0_0;
-Il2CppType StallMarkerAnalytic_tC1D60AF4C9F24333C1DF5BD3D237E0C74E63B839_0_0_0 = { (void*)12359, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StallMarkerAnalytic_tC1D60AF4C9F24333C1DF5BD3D237E0C74E63B839_0_0_0 = { (void*)12361, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StallSummaryAnalytic_tE5B942520E7621FE78CB893AAA72EC272DF43827_0_0_0;
-Il2CppType StallSummaryAnalytic_tE5B942520E7621FE78CB893AAA72EC272DF43827_0_0_0 = { (void*)12358, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StallSummaryAnalytic_tE5B942520E7621FE78CB893AAA72EC272DF43827_0_0_0 = { (void*)12360, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StandaloneInputModule_tD8B581E4A0A2A25B99EB002FF669C4EEED350530_0_0_0;
 Il2CppType StandaloneInputModule_tD8B581E4A0A2A25B99EB002FF669C4EEED350530_0_0_0 = { (void*)10088, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -61464,15 +61473,15 @@ extern Il2CppType StateEvent_tB93D5F08B084A2BC9FFC71B084409DBBD2516C0F_0_0_6;
 Il2CppType StateEvent_tB93D5F08B084A2BC9FFC71B084409DBBD2516C0F_0_0_6 = { (void*)3799, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType StateInfoIndex_t72A94D59B6A539A646B4D4E53807FB8337CF3BAE_0_0_0;
-Il2CppType StateInfoIndex_t72A94D59B6A539A646B4D4E53807FB8337CF3BAE_0_0_0 = { (void*)12211, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType StateInfoIndex_t72A94D59B6A539A646B4D4E53807FB8337CF3BAE_0_0_0 = { (void*)12213, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType StateInfoIndex_t72A94D59B6A539A646B4D4E53807FB8337CF3BAE_0_0_32854;
-Il2CppType StateInfoIndex_t72A94D59B6A539A646B4D4E53807FB8337CF3BAE_0_0_32854 = { (void*)12211, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType StateInfoIndex_t72A94D59B6A539A646B4D4E53807FB8337CF3BAE_0_0_32854 = { (void*)12213, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType StateMachineAttribute_t9D7900B1B0E39C142A948AFD6025BBE3CE09AA76_0_0_0;
 Il2CppType StateMachineAttribute_t9D7900B1B0E39C142A948AFD6025BBE3CE09AA76_0_0_0 = { (void*)1126, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StateMachineBehaviour_t59C5685227B06222F5AF7027E2DA530AB99AFDF7_0_0_0;
-Il2CppType StateMachineBehaviour_t59C5685227B06222F5AF7027E2DA530AB99AFDF7_0_0_0 = { (void*)12204, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StateMachineBehaviour_t59C5685227B06222F5AF7027E2DA530AB99AFDF7_0_0_0 = { (void*)12206, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StateUnion_tAB45AFD8261060A5F9F2D96314CC5073B168882D_0_0_0;
 Il2CppType StateUnion_tAB45AFD8261060A5F9F2D96314CC5073B168882D_0_0_0 = { (void*)4476, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -61480,14 +61489,14 @@ extern Il2CppType StateUnion_tAB45AFD8261060A5F9F2D96314CC5073B168882D_0_0_6;
 Il2CppType StateUnion_tAB45AFD8261060A5F9F2D96314CC5073B168882D_0_0_6 = { (void*)4476, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType StaticAccessorAttribute_tDE194716AED7A414D473DC570B2E0035A5CE130A_0_0_0;
-Il2CppType StaticAccessorAttribute_tDE194716AED7A414D473DC570B2E0035A5CE130A_0_0_0 = { (void*)12424, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StaticAccessorAttribute_tDE194716AED7A414D473DC570B2E0035A5CE130A_0_0_0 = { (void*)12426, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_0;
-Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_0 = { (void*)12423, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_0 = { (void*)12425, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_1;
-Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_1 = { (void*)12423, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_1 = { (void*)12425, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_32854;
-Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_32854 = { (void*)12423, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType StaticAccessorType_tF6A5EE60B92B64C8D7B8B7EA2B3DD226440FAFCD_0_0_32854 = { (void*)12425, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType StatusCode_tCFBABBFF302C8E7E77B398732A6D400AFFB4BF2A_0_0_0;
 Il2CppType StatusCode_tCFBABBFF302C8E7E77B398732A6D400AFFB4BF2A_0_0_0 = { (void*)10341, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -61634,12 +61643,12 @@ extern Il2CppType StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4_0_0_54;
 Il2CppType StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4_0_0_54 = { (void*)1576, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StreamingAssetsConfigurationLoader_tDB162F80417A64081A3F8D509A29D6A01A25D712_0_0_0;
-Il2CppType StreamingAssetsConfigurationLoader_tDB162F80417A64081A3F8D509A29D6A01A25D712_0_0_0 = { (void*)12601, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StreamingAssetsConfigurationLoader_tDB162F80417A64081A3F8D509A29D6A01A25D712_0_0_0 = { (void*)12603, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType StreamingAssetsConfigurationLoader_tDB162F80417A64081A3F8D509A29D6A01A25D712_0_0_6;
-Il2CppType StreamingAssetsConfigurationLoader_tDB162F80417A64081A3F8D509A29D6A01A25D712_0_0_6 = { (void*)12601, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StreamingAssetsConfigurationLoader_tDB162F80417A64081A3F8D509A29D6A01A25D712_0_0_6 = { (void*)12603, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StreamingAssetsUtils_tA32B07F0AAC9291ED90B0B55281F247B4A57911F_0_0_0;
-Il2CppType StreamingAssetsUtils_tA32B07F0AAC9291ED90B0B55281F247B4A57911F_0_0_0 = { (void*)12602, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StreamingAssetsUtils_tA32B07F0AAC9291ED90B0B55281F247B4A57911F_0_0_0 = { (void*)12604, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StreamingContext_t56760522A751890146EE45F82F866B55B7E33677_0_0_0;
 Il2CppType StreamingContext_t56760522A751890146EE45F82F866B55B7E33677_0_0_0 = { (void*)982, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -61667,7 +61676,7 @@ extern Il2CppType StringBuffer_tCDD0DF688243FC93296397311678087BDC2FDEEB_0_0_1;
 Il2CppType StringBuffer_tCDD0DF688243FC93296397311678087BDC2FDEEB_0_0_1 = { (void*)5908, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType StringBuilderCache_t79A8C09B300F15741A46DA2E76213B7A763A40CB_0_0_0;
-Il2CppType StringBuilderCache_t79A8C09B300F15741A46DA2E76213B7A763A40CB_0_0_0 = { (void*)12106, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StringBuilderCache_t79A8C09B300F15741A46DA2E76213B7A763A40CB_0_0_0 = { (void*)12108, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StringBuilderCache_t346AF256BEEDBE1015EE81E74CD279FBE10DD7C9_0_0_0;
 Il2CppType StringBuilderCache_t346AF256BEEDBE1015EE81E74CD279FBE10DD7C9_0_0_0 = { (void*)649, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -61695,10 +61704,10 @@ extern Il2CppType StringConcat_t8995382764BCE27EF906F99F1235E172D02C6FB9_0_0_1;
 Il2CppType StringConcat_t8995382764BCE27EF906F99F1235E172D02C6FB9_0_0_1 = { (void*)4318, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType StringConstants_tDCA61ECA11BFD97DF1DEAC36F189BD2BDBCD9DBA_0_0_0;
-Il2CppType StringConstants_tDCA61ECA11BFD97DF1DEAC36F189BD2BDBCD9DBA_0_0_0 = { (void*)11856, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StringConstants_tDCA61ECA11BFD97DF1DEAC36F189BD2BDBCD9DBA_0_0_0 = { (void*)11857, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StringConversionUtility_t4C35D6C1BF956AD677850941E8B762A826DF8E33_0_0_0;
-Il2CppType StringConversionUtility_t4C35D6C1BF956AD677850941E8B762A826DF8E33_0_0_0 = { (void*)12471, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StringConversionUtility_t4C35D6C1BF956AD677850941E8B762A826DF8E33_0_0_0 = { (void*)12473, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StringConverter_t1AE794D42AE414C00F2443B76F3EA694C310FF1E_0_0_0;
 Il2CppType StringConverter_t1AE794D42AE414C00F2443B76F3EA694C310FF1E_0_0_0 = { (void*)5076, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -61757,7 +61766,7 @@ extern Il2CppType StringSwitchInstruction_tAC76A9571E6022CF041714B05715E1185A8F8
 Il2CppType StringSwitchInstruction_tAC76A9571E6022CF041714B05715E1185A8F8479_0_0_0 = { (void*)9278, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StringUtil_t7E18FE9CC9CC73F2447046562152FAA17AE7BC43_0_0_0;
-Il2CppType StringUtil_t7E18FE9CC9CC73F2447046562152FAA17AE7BC43_0_0_0 = { (void*)11891, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType StringUtil_t7E18FE9CC9CC73F2447046562152FAA17AE7BC43_0_0_0 = { (void*)11892, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StringUtils_t75109D93154FD28B31CEBBBC5849300A7F7C3842_0_0_0;
 Il2CppType StringUtils_t75109D93154FD28B31CEBBBC5849300A7F7C3842_0_0_0 = { (void*)5913, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -61995,16 +62004,16 @@ extern Il2CppType Substring_t2E16755269E6716C22074D6BC0A9099915E67849_0_0_6;
 Il2CppType Substring_t2E16755269E6716C22074D6BC0A9099915E67849_0_0_6 = { (void*)3961, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SubsystemsAnalyticBase_tEBC9C39906A3938DF6371A96D84E14668C750567_0_0_0;
-Il2CppType SubsystemsAnalyticBase_tEBC9C39906A3938DF6371A96D84E14668C750567_0_0_0 = { (void*)12328, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SubsystemsAnalyticBase_tEBC9C39906A3938DF6371A96D84E14668C750567_0_0_0 = { (void*)12330, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SubsystemsAnalyticInfo_t945C0E6FA4B16B36DC2BFAC4B99C5DD07299A9A8_0_0_0;
-Il2CppType SubsystemsAnalyticInfo_t945C0E6FA4B16B36DC2BFAC4B99C5DD07299A9A8_0_0_0 = { (void*)12331, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SubsystemsAnalyticInfo_t945C0E6FA4B16B36DC2BFAC4B99C5DD07299A9A8_0_0_0 = { (void*)12333, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SubsystemsAnalyticStart_t0BFCD1790245475DB6B12E05EC184DA4802B52C9_0_0_0;
-Il2CppType SubsystemsAnalyticStart_t0BFCD1790245475DB6B12E05EC184DA4802B52C9_0_0_0 = { (void*)12329, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SubsystemsAnalyticStart_t0BFCD1790245475DB6B12E05EC184DA4802B52C9_0_0_0 = { (void*)12331, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SubsystemsAnalyticStop_t753AFA5933E6A14E5AFCF862CBF7A9CF824FA017_0_0_0;
-Il2CppType SubsystemsAnalyticStop_t753AFA5933E6A14E5AFCF862CBF7A9CF824FA017_0_0_0 = { (void*)12330, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SubsystemsAnalyticStop_t753AFA5933E6A14E5AFCF862CBF7A9CF824FA017_0_0_0 = { (void*)12332, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SupportedRenderingFeatures_t569A94D488395E4967F2CA349DB518EA7BD117A6_0_0_0;
 Il2CppType SupportedRenderingFeatures_t569A94D488395E4967F2CA349DB518EA7BD117A6_0_0_0 = { (void*)8455, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -62138,7 +62147,7 @@ extern Il2CppType TLSLayer_t1ECDC286A9C9DFF8E20786DAF5F18C29C6C50F28_0_0_0;
 Il2CppType TLSLayer_t1ECDC286A9C9DFF8E20786DAF5F18C29C6C50F28_0_0_0 = { (void*)10175, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TMPHelpURL_t8DC2B4A929F46C3F7E5809052038FB7BD9BC0AA4_0_0_0;
-Il2CppType TMPHelpURL_t8DC2B4A929F46C3F7E5809052038FB7BD9BC0AA4_0_0_0 = { (void*)12721, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TMPHelpURL_t8DC2B4A929F46C3F7E5809052038FB7BD9BC0AA4_0_0_0 = { (void*)12723, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969_0_0_0;
 Il2CppType TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969_0_0_0 = { (void*)8518, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -62517,11 +62526,11 @@ extern Il2CppType TargetParameterCountException_t06AE62DE58A6F9CAC9E33DBEFA5B224
 Il2CppType TargetParameterCountException_t06AE62DE58A6F9CAC9E33DBEFA5B224F08293859_0_0_0 = { (void*)1245, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_0;
-Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_0 = { (void*)12415, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_0 = { (void*)12417, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_1;
-Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_1 = { (void*)12415, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_1 = { (void*)12417, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_32854;
-Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_32854 = { (void*)12415, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TargetType_tA9EF51A449A4E7FC6D6E04F9F64D4AA62D4D44EC_0_0_32854 = { (void*)12417, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TargetingComponent_t173D773467ABAA8434DE759A9A6DD2B71EBBB692_0_0_0;
 Il2CppType TargetingComponent_t173D773467ABAA8434DE759A9A6DD2B71EBBB692_0_0_0 = { (void*)10578, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -62573,7 +62582,7 @@ extern Il2CppType TaskExceptionHolder_tE3E36ACC44FCADC414DCE422347262034A83CDF9_
 Il2CppType TaskExceptionHolder_tE3E36ACC44FCADC414DCE422347262034A83CDF9_0_0_3 = { (void*)601, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TaskExtensions_tE3D4C14EFF93047162B0DD0401D536453CF60FB3_0_0_0;
-Il2CppType TaskExtensions_tE3D4C14EFF93047162B0DD0401D536453CF60FB3_0_0_0 = { (void*)11893, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TaskExtensions_tE3D4C14EFF93047162B0DD0401D536453CF60FB3_0_0_0 = { (void*)11894, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TaskFactory_tF781BD37BE23917412AD83424D1497C7C1509DF0_0_0_0;
 Il2CppType TaskFactory_tF781BD37BE23917412AD83424D1497C7C1509DF0_0_0_0 = { (void*)603, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -62708,7 +62717,7 @@ extern Il2CppType Tessellator_t326D342857583A784CBCDC8732457EEF9291ECC3_0_0_0;
 Il2CppType Tessellator_t326D342857583A784CBCDC8732457EEF9291ECC3_0_0_0 = { (void*)11714, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TestAnalytic_tD5DCA82EB41AEDD8BAF9A8AFF6AB3828D74D0CF7_0_0_0;
-Il2CppType TestAnalytic_tD5DCA82EB41AEDD8BAF9A8AFF6AB3828D74D0CF7_0_0_0 = { (void*)12360, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TestAnalytic_tD5DCA82EB41AEDD8BAF9A8AFF6AB3828D74D0CF7_0_0_0 = { (void*)12362, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_0_0_0;
 Il2CppType Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_0_0_0 = { (void*)10008, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -62886,14 +62895,14 @@ extern Il2CppType TextGenerationInfo_t2DBFC299FFB2CD25FA27F0C306D5D4D00E159F62_0
 Il2CppType TextGenerationInfo_t2DBFC299FFB2CD25FA27F0C306D5D4D00E159F62_0_0_0 = { (void*)9869, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TextGenerationSettings_tBB6E86AC0B348D19158D6721BE790865B04993F3_0_0_0;
-Il2CppType TextGenerationSettings_tBB6E86AC0B348D19158D6721BE790865B04993F3_0_0_0 = { (void*)12484, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGenerationSettings_tBB6E86AC0B348D19158D6721BE790865B04993F3_0_0_0 = { (void*)12486, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextGenerationSettings_tBB6E86AC0B348D19158D6721BE790865B04993F3_0_0_1;
-Il2CppType TextGenerationSettings_tBB6E86AC0B348D19158D6721BE790865B04993F3_0_0_1 = { (void*)12484, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextGenerationSettings_tBB6E86AC0B348D19158D6721BE790865B04993F3_0_0_1 = { (void*)12486, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC_0_0_0;
-Il2CppType TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC_0_0_0 = { (void*)12486, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC_0_0_0 = { (void*)12488, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC_0_0_1;
-Il2CppType TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC_0_0_1 = { (void*)12486, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC_0_0_1 = { (void*)12488, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TextGenerator_t6B84DC798596D3A9944DC346DD453C075EE62366_0_0_0;
 Il2CppType TextGenerator_t6B84DC798596D3A9944DC346DD453C075EE62366_0_0_0 = { (void*)9851, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -62946,9 +62955,9 @@ extern Il2CppType TextInputBaseField_1_tB3A1BFAE93CC1240D425DE1C7303C39F08D01B66
 Il2CppType TextInputBaseField_1_tB3A1BFAE93CC1240D425DE1C7303C39F08D01B66_0_0_0 = { (void*)1939, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_0_0_0;
-Il2CppType TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_0_0_0 = { (void*)11968, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_0_0_0 = { (void*)11970, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_0_0_1;
-Il2CppType TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_0_0_1 = { (void*)11968, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_0_0_1 = { (void*)11970, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TextJobSystem_tD39340AA5454B9B2A3916996C6AB760449390A22_0_0_0;
 Il2CppType TextJobSystem_tD39340AA5454B9B2A3916996C6AB760449390A22_0_0_0 = { (void*)2889, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -62961,9 +62970,9 @@ extern Il2CppType TextLib_tEF7DFF87B9D7FF0F8B2C231A28CA4CE5A5B59F74_0_0_17;
 Il2CppType TextLib_tEF7DFF87B9D7FF0F8B2C231A28CA4CE5A5B59F74_0_0_17 = { (void*)9868, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_0_0_0;
-Il2CppType TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_0_0_0 = { (void*)12491, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_0_0_0 = { (void*)12493, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_0_0_1;
-Il2CppType TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_0_0_1 = { (void*)12491, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8_0_0_1 = { (void*)12493, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TextMeshPro_t4560AB28A3EAF503895A781A9C625273D833270E_0_0_0;
 Il2CppType TextMeshPro_t4560AB28A3EAF503895A781A9C625273D833270E_0_0_0 = { (void*)8680, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63268,7 +63277,7 @@ extern Il2CppType ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4
 Il2CppType ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_0_0_0 = { (void*)521, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ThreadAndSerializationSafeAttribute_t819C12E8106F42E7493B11DDA93C36F6FB864357_0_0_0;
-Il2CppType ThreadAndSerializationSafeAttribute_t819C12E8106F42E7493B11DDA93C36F6FB864357_0_0_0 = { (void*)12406, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ThreadAndSerializationSafeAttribute_t819C12E8106F42E7493B11DDA93C36F6FB864357_0_0_0 = { (void*)12408, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ThreadHelper_t0DFBAF2B7D854FEE4DCCED413495368876CC0EB1_0_0_0;
 Il2CppType ThreadHelper_t0DFBAF2B7D854FEE4DCCED413495368876CC0EB1_0_0_0 = { (void*)518, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63319,7 +63328,7 @@ extern Il2CppType ThreadPoolWorkQueueThreadLocals_t640C55FD5FA6248616BCCE816926A
 Il2CppType ThreadPoolWorkQueueThreadLocals_t640C55FD5FA6248616BCCE816926AB7F5816FCC3_0_0_22 = { (void*)531, 22, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ThreadSafeAttribute_t2535A209D57BDA2FF398C4CA766059277FC349FE_0_0_0;
-Il2CppType ThreadSafeAttribute_t2535A209D57BDA2FF398C4CA766059277FC349FE_0_0_0 = { (void*)12422, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ThreadSafeAttribute_t2535A209D57BDA2FF398C4CA766059277FC349FE_0_0_0 = { (void*)12424, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ThreadSafeStore_2_tDD26A495902B4CA4AB5A01702314742667F10261_0_0_0;
 Il2CppType ThreadSafeStore_2_tDD26A495902B4CA4AB5A01702314742667F10261_0_0_0 = { (void*)5915, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63355,10 +63364,10 @@ extern Il2CppType ThrowStub_tA028CA7941154A8E0F17F9AD0563D538617A7A47_0_0_0;
 Il2CppType ThrowStub_tA028CA7941154A8E0F17F9AD0563D538617A7A47_0_0_0 = { (void*)5572, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ThrowStub_t9161280E38728A40D9B1A975AEE62E89C379E400_0_0_0;
-Il2CppType ThrowStub_t9161280E38728A40D9B1A975AEE62E89C379E400_0_0_0 = { (void*)12696, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ThrowStub_t9161280E38728A40D9B1A975AEE62E89C379E400_0_0_0 = { (void*)12698, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ThrowStub_tE47642DAE0D0D59321D6067E1CA45B01BE72F8C5_0_0_0;
-Il2CppType ThrowStub_tE47642DAE0D0D59321D6067E1CA45B01BE72F8C5_0_0_0 = { (void*)12107, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ThrowStub_tE47642DAE0D0D59321D6067E1CA45B01BE72F8C5_0_0_0 = { (void*)12109, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ThrowStub_t98574FADF548B70B1F425B46CC940CEC3C38FB5F_0_0_0;
 Il2CppType ThrowStub_t98574FADF548B70B1F425B46CC940CEC3C38FB5F_0_0_0 = { (void*)1696, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63384,10 +63393,10 @@ extern Il2CppType TicketsApiClient_t66CEFEFC3C106EE1453A213FCF6E35BC4235E6E2_0_0
 Il2CppType TicketsApiClient_t66CEFEFC3C106EE1453A213FCF6E35BC4235E6E2_0_0_6 = { (void*)6726, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_0_0_0;
-Il2CppType Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_0_0_0 = { (void*)12547, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_0_0_0 = { (void*)12549, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TilemapRenderer_t1A45FD335E86172CFBB77D657E1D6705A477A6CB_0_0_0;
-Il2CppType TilemapRenderer_t1A45FD335E86172CFBB77D657E1D6705A477A6CB_0_0_0 = { (void*)12548, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TilemapRenderer_t1A45FD335E86172CFBB77D657E1D6705A477A6CB_0_0_0 = { (void*)12550, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Time_t5D177897BAE15375F3FDC18D602D9D0075C1EE93_0_0_0;
 Il2CppType Time_t5D177897BAE15375F3FDC18D602D9D0075C1EE93_0_0_0 = { (void*)8105, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63403,11 +63412,11 @@ extern Il2CppType TimeMsFunction_t1893856976EB95CF5608ACC3642AD8B79994CA2B_0_0_1
 Il2CppType TimeMsFunction_t1893856976EB95CF5608ACC3642AD8B79994CA2B_0_0_17 = { (void*)2393, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_0;
-Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_0 = { (void*)12248, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_0 = { (void*)12250, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_1;
-Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_1 = { (void*)12248, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_1 = { (void*)12250, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_32854;
-Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_32854 = { (void*)12248, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TimeScope_t20CB388177E885D6B11816946D623907E276F08E_0_0_32854 = { (void*)12250, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TimeSpanConverter_tB91A0347D2F1228A476F50705D3048A50F1A4B9F_0_0_0;
 Il2CppType TimeSpanConverter_tB91A0347D2F1228A476F50705D3048A50F1A4B9F_0_0_0 = { (void*)5077, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63476,7 +63485,7 @@ extern Il2CppType Timer_t10D85D58F4AC0CF80C625D0124B12098CE540A8B_0_0_1;
 Il2CppType Timer_t10D85D58F4AC0CF80C625D0124B12098CE540A8B_0_0_1 = { (void*)4875, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Timer_tE43A8BC1118DCFD83F224ACD7155CDC27C9B82EE_0_0_0;
-Il2CppType Timer_tE43A8BC1118DCFD83F224ACD7155CDC27C9B82EE_0_0_0 = { (void*)11794, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Timer_tE43A8BC1118DCFD83F224ACD7155CDC27C9B82EE_0_0_0 = { (void*)11825, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD_0_0_0;
 Il2CppType TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD_0_0_0 = { (void*)547, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63495,7 +63504,7 @@ extern Il2CppType TimerEventScheduler_tAF33EE8B1C54425235E4893B0C5088629FBE7862_
 Il2CppType TimerEventScheduler_tAF33EE8B1C54425235E4893B0C5088629FBE7862_0_0_6 = { (void*)2438, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TimerFactory_tA7B0E091FC9F29212E762E405B6C355C4CA51553_0_0_0;
-Il2CppType TimerFactory_tA7B0E091FC9F29212E762E405B6C355C4CA51553_0_0_0 = { (void*)11795, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TimerFactory_tA7B0E091FC9F29212E762E405B6C355C4CA51553_0_0_0 = { (void*)11826, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TimerHelpers_t2B695D224DB852C74FC7725E6C81A5B48101859C_0_0_0;
 Il2CppType TimerHelpers_t2B695D224DB852C74FC7725E6C81A5B48101859C_0_0_0 = { (void*)10372, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -63646,11 +63655,11 @@ extern Il2CppType TouchInputModule_t154B7CF685F02D5B9529572B1A96EBD75AAA945C_0_0
 Il2CppType TouchInputModule_t154B7CF685F02D5B9529572B1A96EBD75AAA945C_0_0_0 = { (void*)10089, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_0;
-Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_0 = { (void*)12315, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_0 = { (void*)12317, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_1;
-Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_1 = { (void*)12315, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_1 = { (void*)12317, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_32854;
-Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_32854 = { (void*)12315, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E_0_0_32854 = { (void*)12317, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TouchPhase_tC280DE0C3DA3652019BF3605D57099E6CE2F3B14_0_0_0;
 Il2CppType TouchPhase_tC280DE0C3DA3652019BF3605D57099E6CE2F3B14_0_0_0 = { (void*)3538, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -63696,11 +63705,11 @@ extern Il2CppType TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_0_0_
 Il2CppType TouchSimulation_t56E75C9AC1BC6738A9606287BA789062C910F0A0_0_0_19 = { (void*)3709, 19, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_0;
-Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_0 = { (void*)12317, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_0 = { (void*)12319, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_1;
-Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_1 = { (void*)12317, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_1 = { (void*)12319, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_32854;
-Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_32854 = { (void*)12317, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F_0_0_32854 = { (void*)12319, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_0_0_0;
 Il2CppType Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_0_0_0 = { (void*)3539, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64168,7 +64177,7 @@ extern Il2CppType TypePathVisitor_t654A63AF43DC56C53E3D776E5DAD7FE2C00DD81E_0_0_
 Il2CppType TypePathVisitor_t654A63AF43DC56C53E3D776E5DAD7FE2C00DD81E_0_0_0 = { (void*)3330, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TypeRegistration_tBB1861F33579628AC75343D8FB42E5D9625DB83C_0_0_0;
-Il2CppType TypeRegistration_tBB1861F33579628AC75343D8FB42E5D9625DB83C_0_0_0 = { (void*)11796, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType TypeRegistration_tBB1861F33579628AC75343D8FB42E5D9625DB83C_0_0_0 = { (void*)11827, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType TypeSpec_tF8774DE64880F02B3E058A09D0F03F3B129672BF_0_0_0;
 Il2CppType TypeSpec_tF8774DE64880F02B3E058A09D0F03F3B129672BF_0_0_0 = { (void*)433, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64232,7 +64241,7 @@ extern Il2CppType UEventType_t1586CBD284891810DC60B628669FE3689AF345E4_0_0_32854
 Il2CppType UEventType_t1586CBD284891810DC60B628669FE3689AF345E4_0_0_32854 = { (void*)11717, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UGUIHelpURL_t0809333A723DBCE4278D11DCC128534BA5864AAF_0_0_0;
-Il2CppType UGUIHelpURL_t0809333A723DBCE4278D11DCC128534BA5864AAF_0_0_0 = { (void*)12265, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UGUIHelpURL_t0809333A723DBCE4278D11DCC128534BA5864AAF_0_0_0 = { (void*)12267, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UGUIOnScreenControlUtils_t45CB447C4567105C20CDAD4A7743F7534C36D1F4_0_0_0;
 Il2CppType UGUIOnScreenControlUtils_t45CB447C4567105C20CDAD4A7743F7534C36D1F4_0_0_0 = { (void*)3674, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64244,7 +64253,7 @@ extern Il2CppType UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D_0_0_0;
 Il2CppType UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D_0_0_0 = { (void*)10097, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UICharInfo_t24C2EA0F2F3A938100C271891D9DEB015ABA5FBD_0_0_0;
-Il2CppType UICharInfo_t24C2EA0F2F3A938100C271891D9DEB015ABA5FBD_0_0_0 = { (void*)12492, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UICharInfo_t24C2EA0F2F3A938100C271891D9DEB015ABA5FBD_0_0_0 = { (void*)12494, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UIDocumentList_tA2A8305DE916298E4C586EC8235085560914E7C3_0_0_0;
 Il2CppType UIDocumentList_tA2A8305DE916298E4C586EC8235085560914E7C3_0_0_0 = { (void*)2337, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64281,7 +64290,7 @@ extern Il2CppType UIEventRegistration_tAA631D040C6CE46FC9C0542976AAEEE5CE9CDE7A_
 Il2CppType UIEventRegistration_tAA631D040C6CE46FC9C0542976AAEEE5CE9CDE7A_0_0_0 = { (void*)2920, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UILineInfo_tC6FF4F85BD2316FADA2148A1789B3FF0B05A6CAC_0_0_0;
-Il2CppType UILineInfo_tC6FF4F85BD2316FADA2148A1789B3FF0B05A6CAC_0_0_0 = { (void*)12493, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UILineInfo_tC6FF4F85BD2316FADA2148A1789B3FF0B05A6CAC_0_0_0 = { (void*)12495, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UIModuleHelpURL_tF0DA7D43BD31FA7774C84B5EE210172A9BBE0D20_0_0_0;
 Il2CppType UIModuleHelpURL_tF0DA7D43BD31FA7774C84B5EE210172A9BBE0D20_0_0_0 = { (void*)8115, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64340,7 +64349,7 @@ extern Il2CppType UISupport_tB8269F5A3D5A4CF739B666B246D95C84E72D7355_0_0_0;
 Il2CppType UISupport_tB8269F5A3D5A4CF739B666B246D95C84E72D7355_0_0_0 = { (void*)3667, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UISystemProfilerApi_t891AC4E16D3C12EAFD2748AE04F7A070F632396A_0_0_0;
-Il2CppType UISystemProfilerApi_t891AC4E16D3C12EAFD2748AE04F7A070F632396A_0_0_0 = { (void*)12275, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UISystemProfilerApi_t891AC4E16D3C12EAFD2748AE04F7A070F632396A_0_0_0 = { (void*)12277, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UITKTextHandle_t1FF3B4EC2367C05F42D61C660D6FE30DF91C06CE_0_0_0;
 Il2CppType UITKTextHandle_t1FF3B4EC2367C05F42D61C660D6FE30DF91C06CE_0_0_0 = { (void*)2873, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64520,10 +64529,10 @@ extern Il2CppType UnexceptionalStreamWriter_tF3DBFED31D3D9EAB7CD7B58F89F817D69DE
 Il2CppType UnexceptionalStreamWriter_tF3DBFED31D3D9EAB7CD7B58F89F817D69DE71EDD_0_0_0 = { (void*)1623, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnhandledEnumBackingTypeException_2_t1F6C874123FB065A9FEEA11E30584DC111E63231_0_0_0;
-Il2CppType UnhandledEnumBackingTypeException_2_t1F6C874123FB065A9FEEA11E30584DC111E63231_0_0_0 = { (void*)11868, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnhandledEnumBackingTypeException_2_t1F6C874123FB065A9FEEA11E30584DC111E63231_0_0_0 = { (void*)11869, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnhandledEnumUnderlyingTypeException_2_t94651C4CFACF7F09CE0ADF6D5F68AC72583E2B66_0_0_0;
-Il2CppType UnhandledEnumUnderlyingTypeException_2_t94651C4CFACF7F09CE0ADF6D5F68AC72583E2B66_0_0_0 = { (void*)11886, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnhandledEnumUnderlyingTypeException_2_t94651C4CFACF7F09CE0ADF6D5F68AC72583E2B66_0_0_0 = { (void*)11887, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnhandledExceptionEventArgs_tA03BC4C11522215795EF708F89F187AD312310C0_0_0_0;
 Il2CppType UnhandledExceptionEventArgs_tA03BC4C11522215795EF708F89F187AD312310C0_0_0_0 = { (void*)296, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64582,17 +64591,17 @@ extern Il2CppType UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6_0_0
 Il2CppType UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6_0_0_3 = { (void*)7164, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnitExtensions_t432C6436EDE22F81757C89243F181A7C27557687_0_0_0;
-Il2CppType UnitExtensions_t432C6436EDE22F81757C89243F181A7C27557687_0_0_0 = { (void*)11818, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnitExtensions_t432C6436EDE22F81757C89243F181A7C27557687_0_0_0 = { (void*)11849, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnitPrefixExtensions_tAFB9E6D508472FDFCABDF622122C1326781BD456_0_0_0;
-Il2CppType UnitPrefixExtensions_tAFB9E6D508472FDFCABDF622122C1326781BD456_0_0_0 = { (void*)11817, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnitPrefixExtensions_tAFB9E6D508472FDFCABDF622122C1326781BD456_0_0_0 = { (void*)11848, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_0;
-Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_0 = { (void*)11819, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_0 = { (void*)11850, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_1;
-Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_1 = { (void*)11819, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_1 = { (void*)11850, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_32854;
-Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_32854 = { (void*)11819, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Units_tA63DF22D3DB32BC8A444A1D82A866321C270993B_0_0_32854 = { (void*)11850, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_0_0_0;
 Il2CppType UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_0_0_0 = { (void*)8147, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64616,10 +64625,10 @@ extern Il2CppType UnityAction_4_t9C9A09491F66E3359F6B238B3B24455B9DF8F000_0_0_0;
 Il2CppType UnityAction_4_t9C9A09491F66E3359F6B238B3B24455B9DF8F000_0_0_0 = { (void*)8155, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityAdsIdentifier_t8D3A8D6DB9A1FB469E2E7F3D58B30C3D0D71DA56_0_0_0;
-Il2CppType UnityAdsIdentifier_t8D3A8D6DB9A1FB469E2E7F3D58B30C3D0D71DA56_0_0_0 = { (void*)12654, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityAdsIdentifier_t8D3A8D6DB9A1FB469E2E7F3D58B30C3D0D71DA56_0_0_0 = { (void*)12656, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityAnalyticsIdentifier_tAB8DD85C666D878FC108C324E10DF6528B5BDA5D_0_0_0;
-Il2CppType UnityAnalyticsIdentifier_tAB8DD85C666D878FC108C324E10DF6528B5BDA5D_0_0_0 = { (void*)12655, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityAnalyticsIdentifier_tAB8DD85C666D878FC108C324E10DF6528B5BDA5D_0_0_0 = { (void*)12657, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityAppAttributes_tC3BB5E826F6B548DBF6820A6647439F843AFACE5_0_0_0;
 Il2CppType UnityAppAttributes_tC3BB5E826F6B548DBF6820A6647439F843AFACE5_0_0_0 = { (void*)10561, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64632,10 +64641,10 @@ extern Il2CppType UnityAttributes_t436CAE158E7DC03C682F708F743304AAC543BCB5_0_0_
 Il2CppType UnityAttributes_t436CAE158E7DC03C682F708F743304AAC543BCB5_0_0_35 = { (void*)10560, 35, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityEngineIdentifier_t1EB294A627497D2103614B8365E7861F72E0DA83_0_0_0;
-Il2CppType UnityEngineIdentifier_t1EB294A627497D2103614B8365E7861F72E0DA83_0_0_0 = { (void*)12656, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityEngineIdentifier_t1EB294A627497D2103614B8365E7861F72E0DA83_0_0_0 = { (void*)12658, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityEngineModuleAssembly_tB6587DA5BA2569921894019758C4D69095012710_0_0_0;
-Il2CppType UnityEngineModuleAssembly_tB6587DA5BA2569921894019758C4D69095012710_0_0_0 = { (void*)12408, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityEngineModuleAssembly_tB6587DA5BA2569921894019758C4D69095012710_0_0_0 = { (void*)12410, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_0_0_0;
 Il2CppType UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_0_0_0 = { (void*)8148, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64674,30 +64683,30 @@ extern Il2CppType UnityLogWriter_t2E05964E2BD4D4CD39396AA37A43D2F9175214D6_0_0_0
 Il2CppType UnityLogWriter_t2E05964E2BD4D4CD39396AA37A43D2F9175214D6_0_0_0 = { (void*)7969, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityMarshalAsAttribute_t3A4FF16D17EEC62388806239D6B9C870715685B7_0_0_0;
-Il2CppType UnityMarshalAsAttribute_t3A4FF16D17EEC62388806239D6B9C870715685B7_0_0_0 = { (void*)12429, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityMarshalAsAttribute_t3A4FF16D17EEC62388806239D6B9C870715685B7_0_0_0 = { (void*)12431, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_0_0_0;
-Il2CppType UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_0_0_0 = { (void*)12129, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_0_0_0 = { (void*)12131, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_0_0_33;
-Il2CppType UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_0_0_33 = { (void*)12129, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_0_0_33 = { (void*)12131, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityProjectNotLinkedException_t59C31CD6D4353D68B7205AAC8E35391D88B0ABF8_0_0_0;
-Il2CppType UnityProjectNotLinkedException_t59C31CD6D4353D68B7205AAC8E35391D88B0ABF8_0_0_0 = { (void*)12519, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityProjectNotLinkedException_t59C31CD6D4353D68B7205AAC8E35391D88B0ABF8_0_0_0 = { (void*)12521, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnitySerializationHolder_t605707CD583034571F3951CE2F3BFA0E447A3B1C_0_0_0;
 Il2CppType UnitySerializationHolder_t605707CD583034571F3951CE2F3BFA0E447A3B1C_0_0_0 = { (void*)370, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_0_0_0;
-Il2CppType UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_0_0_0 = { (void*)12523, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_0_0_0 = { (void*)12525, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityServicesBuilder_tA733917766742A74C8F796EEA334C8CA22F2C8DB_0_0_0;
-Il2CppType UnityServicesBuilder_tA733917766742A74C8F796EEA334C8CA22F2C8DB_0_0_0 = { (void*)12525, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityServicesBuilder_tA733917766742A74C8F796EEA334C8CA22F2C8DB_0_0_0 = { (void*)12527, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityServicesExtensions_tAE76014FB9F21F27F24B8C4E00B68657FE422BF7_0_0_0;
 Il2CppType UnityServicesExtensions_tAE76014FB9F21F27F24B8C4E00B68657FE422BF7_0_0_0 = { (void*)10517, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityServicesExtensions_t0A09B7F1A6261CA538C4CC2B4168351FDF501747_0_0_0;
-Il2CppType UnityServicesExtensions_t0A09B7F1A6261CA538C4CC2B4168351FDF501747_0_0_0 = { (void*)12109, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityServicesExtensions_t0A09B7F1A6261CA538C4CC2B4168351FDF501747_0_0_0 = { (void*)12111, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityServicesExtensions_tDF371A2FF043074174B3E602681FC774362B029A_0_0_0;
 Il2CppType UnityServicesExtensions_tDF371A2FF043074174B3E602681FC774362B029A_0_0_0 = { (void*)6180, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64714,7 +64723,7 @@ extern Il2CppType UnityServicesInternal_tE99B8F5B128E716B81D1A54474B758048BFFDBB
 Il2CppType UnityServicesInternal_tE99B8F5B128E716B81D1A54474B758048BFFDBBE_0_0_6 = { (void*)11604, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tB0711B22A0E1701A911D120A3F7C3B316E599C42_0_0_0;
-Il2CppType UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tB0711B22A0E1701A911D120A3F7C3B316E599C42_0_0_0 = { (void*)12699, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tB0711B22A0E1701A911D120A3F7C3B316E599C42_0_0_0 = { (void*)12701, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnitySynchronizationContext_tE50092E48C2EA4570475F25D7A25DB415B7B0EC3_0_0_0;
 Il2CppType UnitySynchronizationContext_tE50092E48C2EA4570475F25D7A25DB415B7B0EC3_0_0_0 = { (void*)8087, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64728,12 +64737,12 @@ extern Il2CppType UnityTLSConfiguration_t0327CB974E8899ABADC02CAB31DAF49D472DEFD
 Il2CppType UnityTLSConfiguration_t0327CB974E8899ABADC02CAB31DAF49D472DEFDD_0_0_1 = { (void*)10317, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UnityThreadUtils_tCC1D0915CC9C90AEB5B27F2A9D791544FAC0DEBA_0_0_0;
-Il2CppType UnityThreadUtils_tCC1D0915CC9C90AEB5B27F2A9D791544FAC0DEBA_0_0_0 = { (void*)12526, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityThreadUtils_tCC1D0915CC9C90AEB5B27F2A9D791544FAC0DEBA_0_0_0 = { (void*)12528, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityThreadUtilsInternal_t80A0011DD0CD9318DC38466ABEEAE4AD8B07B2AC_0_0_0;
-Il2CppType UnityThreadUtilsInternal_t80A0011DD0CD9318DC38466ABEEAE4AD8B07B2AC_0_0_0 = { (void*)12681, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityThreadUtilsInternal_t80A0011DD0CD9318DC38466ABEEAE4AD8B07B2AC_0_0_0 = { (void*)12683, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType UnityThreadUtilsInternal_t80A0011DD0CD9318DC38466ABEEAE4AD8B07B2AC_0_0_1;
-Il2CppType UnityThreadUtilsInternal_t80A0011DD0CD9318DC38466ABEEAE4AD8B07B2AC_0_0_1 = { (void*)12681, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityThreadUtilsInternal_t80A0011DD0CD9318DC38466ABEEAE4AD8B07B2AC_0_0_1 = { (void*)12683, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityTls_t71011C0BD4A30AEBAA7ABCA771FA604C31970F85_0_0_0;
 Il2CppType UnityTls_t71011C0BD4A30AEBAA7ABCA771FA604C31970F85_0_0_0 = { (void*)4723, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64759,14 +64768,14 @@ extern Il2CppType UnityTransportNotificationHandler_t53EFE05649136982D415A212045
 Il2CppType UnityTransportNotificationHandler_t53EFE05649136982D415A2120456DD4FE7191C4A_0_0_1 = { (void*)7616, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_0;
-Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_0 = { (void*)12066, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_0 = { (void*)12068, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_1;
-Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_1 = { (void*)12066, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_1 = { (void*)12068, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_6;
-Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_6 = { (void*)12066, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_0_0_6 = { (void*)12068, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C_0_0_0;
-Il2CppType UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C_0_0_0 = { (void*)12061, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C_0_0_0 = { (void*)12063, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnityWebRequestHelpers_t9E61D568F60F64B17B59CB8A15C2D2AAE45859B9_0_0_0;
 Il2CppType UnityWebRequestHelpers_t9E61D568F60F64B17B59CB8A15C2D2AAE45859B9_0_0_0 = { (void*)6996, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64873,7 +64882,7 @@ extern Il2CppType UnnamedMessage_t898AD6C7ED277D4C847E155D992D68ACFB256977_0_0_0
 Il2CppType UnnamedMessage_t898AD6C7ED277D4C847E155D992D68ACFB256977_0_0_0 = { (void*)7413, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_0_0_0;
-Il2CppType UnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_0_0_0 = { (void*)12472, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_0_0_0 = { (void*)12474, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UnobservedTaskExceptionEventArgs_tCEC9720EE76432B9CB2AEA906818DC6FA0886E98_0_0_0;
 Il2CppType UnobservedTaskExceptionEventArgs_tCEC9720EE76432B9CB2AEA906818DC6FA0886E98_0_0_0 = { (void*)608, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -64893,7 +64902,7 @@ extern Il2CppType Unsafe_t013486CBD5A88F5F394651AB34F2AC5AE97E71E4_0_0_0;
 Il2CppType Unsafe_t013486CBD5A88F5F394651AB34F2AC5AE97E71E4_0_0_0 = { (void*)1167, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Unsafe_t7A5BFA4CCC4DE54D6A25FB6312C3DB95A35D2B9E_0_0_0;
-Il2CppType Unsafe_t7A5BFA4CCC4DE54D6A25FB6312C3DB95A35D2B9E_0_0_0 = { (void*)12674, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Unsafe_t7A5BFA4CCC4DE54D6A25FB6312C3DB95A35D2B9E_0_0_0 = { (void*)12676, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnsafeAtomicCounter32_tB925055F9F609BFEE32CC1CB3AA04D0B75690B62_0_0_0;
 Il2CppType UnsafeAtomicCounter32_tB925055F9F609BFEE32CC1CB3AA04D0B75690B62_0_0_0 = { (void*)8950, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -65050,9 +65059,9 @@ extern Il2CppType Unsubscribe_t13A77426E0F5D1EE8B173410F1D7491E4B588E8A_0_0_6;
 Il2CppType Unsubscribe_t13A77426E0F5D1EE8B173410F1D7491E4B588E8A_0_0_6 = { (void*)11625, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnsubscribeFromAllAdapters_t2C59AA45D1C66736C7F8B20FD0A85FF292D43CD3_0_0_0;
-Il2CppType UnsubscribeFromAllAdapters_t2C59AA45D1C66736C7F8B20FD0A85FF292D43CD3_0_0_0 = { (void*)12585, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnsubscribeFromAllAdapters_t2C59AA45D1C66736C7F8B20FD0A85FF292D43CD3_0_0_0 = { (void*)12587, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType UnsubscribeFromAllAdapters_t2C59AA45D1C66736C7F8B20FD0A85FF292D43CD3_0_0_17;
-Il2CppType UnsubscribeFromAllAdapters_t2C59AA45D1C66736C7F8B20FD0A85FF292D43CD3_0_0_17 = { (void*)12585, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnsubscribeFromAllAdapters_t2C59AA45D1C66736C7F8B20FD0A85FF292D43CD3_0_0_17 = { (void*)12587, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437_0_0_0;
 Il2CppType UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437_0_0_0 = { (void*)11626, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65133,12 +65142,12 @@ extern Il2CppType UpdateRequest_t12363626389A71ADCC34C4346232CDEA34311084_0_0_41
 Il2CppType UpdateRequest_t12363626389A71ADCC34C4346232CDEA34311084_0_0_4112 = { (void*)6838, 4112, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6_0_0_0;
-Il2CppType UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6_0_0_0 = { (void*)12068, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6_0_0_0 = { (void*)12070, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6_0_0_131;
-Il2CppType UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6_0_0_131 = { (void*)12068, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6_0_0_131 = { (void*)12070, 131, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A_0_0_0;
-Il2CppType UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A_0_0_0 = { (void*)12069, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A_0_0_0 = { (void*)12071, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UriBuilder_t7931690A4195FCF7400D95D3107C3FB1D55A1C72_0_0_0;
 Il2CppType UriBuilder_t7931690A4195FCF7400D95D3107C3FB1D55A1C72_0_0_0 = { (void*)4841, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65157,7 +65166,7 @@ extern Il2CppType UriHelper_tDE60EC9B07466916279EC0867FD20BAFA8F55635_0_0_0;
 Il2CppType UriHelper_tDE60EC9B07466916279EC0867FD20BAFA8F55635_0_0_0 = { (void*)4858, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UriHelper_tA2D3AB13084BA58503164BDF601CA51CFE1DD97D_0_0_0;
-Il2CppType UriHelper_tA2D3AB13084BA58503164BDF601CA51CFE1DD97D_0_0_0 = { (void*)12151, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UriHelper_tA2D3AB13084BA58503164BDF601CA51CFE1DD97D_0_0_0 = { (void*)12153, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UriHostNameType_t9BDBA62A4F46D00945BB64D0E6E8FF14EB5B7409_0_0_0;
 Il2CppType UriHostNameType_t9BDBA62A4F46D00945BB64D0E6E8FF14EB5B7409_0_0_0 = { (void*)4859, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -65197,7 +65206,7 @@ extern Il2CppType UsageHints_t2C29E97E6A37FA32178EA7E8A715008BD4834C42_0_0_32854
 Il2CppType UsageHints_t2C29E97E6A37FA32178EA7E8A715008BD4834C42_0_0_32854 = { (void*)2383, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UsedByNativeCodeAttribute_t3FE9A7CDCC6A3A4122D8BF44F1D0A37BB38894C1_0_0_0;
-Il2CppType UsedByNativeCodeAttribute_t3FE9A7CDCC6A3A4122D8BF44F1D0A37BB38894C1_0_0_0 = { (void*)12430, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UsedByNativeCodeAttribute_t3FE9A7CDCC6A3A4122D8BF44F1D0A37BB38894C1_0_0_0 = { (void*)12432, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType User_t6AFC685D5648DDB4AFA9D36C25BE2BEA70E40F90_0_0_0;
 Il2CppType User_t6AFC685D5648DDB4AFA9D36C25BE2BEA70E40F90_0_0_0 = { (void*)10617, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65213,21 +65222,21 @@ extern Il2CppType UserNetworkVariableSerialization_1_tE57C875FC0F9619CEA8A9D6C7A
 Il2CppType UserNetworkVariableSerialization_1_tE57C875FC0F9619CEA8A9D6C7A2010528E604846_0_0_0 = { (void*)7518, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_0_0_0;
-Il2CppType UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_0_0_0 = { (void*)12252, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_0_0_0 = { (void*)12254, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_0;
-Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_0 = { (void*)12247, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_0 = { (void*)12249, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_1;
-Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_1 = { (void*)12247, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_1 = { (void*)12249, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_32854;
-Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_32854 = { (void*)12247, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UserScope_tD27617E6435462ACDBA346FC900FA351797D09E0_0_0_32854 = { (void*)12249, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_0;
-Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_0 = { (void*)12242, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_0 = { (void*)12244, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_4;
-Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_4 = { (void*)12242, 4, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_4 = { (void*)12244, 4, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_32854;
-Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_32854 = { (void*)12242, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UserState_t4C54A6F5CE00515F37F91DFB88AEB8FC56C6934C_0_0_32854 = { (void*)12244, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UsernameInfo_t2C47716116B90A9FEB54D53744D24EFC41AE76CA_0_0_0;
 Il2CppType UsernameInfo_t2C47716116B90A9FEB54D53744D24EFC41AE76CA_0_0_0 = { (void*)10618, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65243,7 +65252,7 @@ extern Il2CppType UshortSerializer_tD3982C819EFF1AD573D2C2D34B856D78E60A44E2_0_0
 Il2CppType UshortSerializer_tD3982C819EFF1AD573D2C2D34B856D78E60A44E2_0_0_0 = { (void*)7498, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UtcTimeProvider_t45FE04D3C9372C9089808CBF396C87E62AA26743_0_0_0;
-Il2CppType UtcTimeProvider_t45FE04D3C9372C9089808CBF396C87E62AA26743_0_0_0 = { (void*)12611, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UtcTimeProvider_t45FE04D3C9372C9089808CBF396C87E62AA26743_0_0_0 = { (void*)12613, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Utilities_t47DFEED0E704B42BDB4499194D7C812E763E6186_0_0_0;
 Il2CppType Utilities_t47DFEED0E704B42BDB4499194D7C812E763E6186_0_0_0 = { (void*)1548, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65258,7 +65267,7 @@ extern Il2CppType Utils_tA596F246AFFFDA0D6A1322D0A798405231382A88_0_0_0;
 Il2CppType Utils_tA596F246AFFFDA0D6A1322D0A798405231382A88_0_0_0 = { (void*)767, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3_0_0_0;
-Il2CppType Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3_0_0_0 = { (void*)12663, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3_0_0_0 = { (void*)12665, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UxmlAsset_t3390B2BDC40F2F8C1E82D9E0E724998D51BA109A_0_0_0;
 Il2CppType UxmlAsset_t3390B2BDC40F2F8C1E82D9E0E724998D51BA109A_0_0_0 = { (void*)2993, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65435,22 +65444,22 @@ extern Il2CppType V64DebugView_t0B1182DE831E8DCC53C85904B1F3D75DC1D7F82F_0_0_0;
 Il2CppType V64DebugView_t0B1182DE831E8DCC53C85904B1F3D75DC1D7F82F_0_0_0 = { (void*)9733, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VCProviderAnalytics_t0D585C39525F8F60AC99D0B36CDEA25E5D29C356_0_0_0;
-Il2CppType VCProviderAnalytics_t0D585C39525F8F60AC99D0B36CDEA25E5D29C356_0_0_0 = { (void*)12361, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VCProviderAnalytics_t0D585C39525F8F60AC99D0B36CDEA25E5D29C356_0_0_0 = { (void*)12363, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VRDeviceActiveControllersAnalytic_t9A4E3228B274062CFA7B41EF94A335F25C8B11BC_0_0_0;
-Il2CppType VRDeviceActiveControllersAnalytic_t9A4E3228B274062CFA7B41EF94A335F25C8B11BC_0_0_0 = { (void*)12336, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VRDeviceActiveControllersAnalytic_t9A4E3228B274062CFA7B41EF94A335F25C8B11BC_0_0_0 = { (void*)12338, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VRDeviceAnalyticAspect_tB3710E3DECE161363AD4ECB0386B7F0A81510697_0_0_0;
-Il2CppType VRDeviceAnalyticAspect_tB3710E3DECE161363AD4ECB0386B7F0A81510697_0_0_0 = { (void*)12333, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VRDeviceAnalyticAspect_tB3710E3DECE161363AD4ECB0386B7F0A81510697_0_0_0 = { (void*)12335, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VRDeviceAnalyticBase_t549A0FA7CE7BE6329A5663FF211BF07C6EB12DBE_0_0_0;
-Il2CppType VRDeviceAnalyticBase_t549A0FA7CE7BE6329A5663FF211BF07C6EB12DBE_0_0_0 = { (void*)12332, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VRDeviceAnalyticBase_t549A0FA7CE7BE6329A5663FF211BF07C6EB12DBE_0_0_0 = { (void*)12334, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VRDeviceMirrorAnalytic_t41CDC93A658EE982004C9CFCCBF4C37BC603D0DE_0_0_0;
-Il2CppType VRDeviceMirrorAnalytic_t41CDC93A658EE982004C9CFCCBF4C37BC603D0DE_0_0_0 = { (void*)12334, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VRDeviceMirrorAnalytic_t41CDC93A658EE982004C9CFCCBF4C37BC603D0DE_0_0_0 = { (void*)12336, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VRDeviceUserAnalytic_t4E9431DB74D2A4520E889C482FED0D8465FD5A52_0_0_0;
-Il2CppType VRDeviceUserAnalytic_t4E9431DB74D2A4520E889C482FED0D8465FD5A52_0_0_0 = { (void*)12335, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VRDeviceUserAnalytic_t4E9431DB74D2A4520E889C482FED0D8465FD5A52_0_0_0 = { (void*)12337, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VRTextureUsage_t57FAA0077810142A461D74EDC5E33FC3D78BD2E8_0_0_0;
 Il2CppType VRTextureUsage_t57FAA0077810142A461D74EDC5E33FC3D78BD2E8_0_0_0 = { (void*)7939, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -65820,16 +65829,16 @@ extern Il2CppType VerticalVirtualizationController_1_t0ACFA4EEE17A5124665039291F
 Il2CppType VerticalVirtualizationController_1_t0ACFA4EEE17A5124665039291F99700AAD17E606_0_0_0 = { (void*)1806, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_0;
-Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_0 = { (void*)12490, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_0 = { (void*)12492, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_1;
-Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_1 = { (void*)12490, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_1 = { (void*)12492, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_6;
-Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_6 = { (void*)12490, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_6 = { (void*)12492, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_32854;
-Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_32854 = { (void*)12490, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType VerticalWrapMode_t16A70E87910F9A8784E74B8F3E0DCEFA3F98DEB3_0_0_32854 = { (void*)12492, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ViewModel_1_tB128261BF37F69578152D67CABC1CD91DA09C7A1_0_0_0;
-Il2CppType ViewModel_1_tB128261BF37F69578152D67CABC1CD91DA09C7A1_0_0_0 = { (void*)11903, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ViewModel_1_tB128261BF37F69578152D67CABC1CD91DA09C7A1_0_0_0 = { (void*)11904, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VirtualMouseInput_t7DAE88BEFCCD26EFEF42AD51A4E85D97604F1603_0_0_0;
 Il2CppType VirtualMouseInput_t7DAE88BEFCCD26EFEF42AD51A4E85D97604F1603_0_0_0 = { (void*)3669, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65852,7 +65861,7 @@ extern Il2CppType VisibilityPropertyOptions_t8614C40EDCAC82F56FB05D05F2A0837DB39
 Il2CppType VisibilityPropertyOptions_t8614C40EDCAC82F56FB05D05F2A0837DB39FF1F7_0_0_32854 = { (void*)6470, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType VisibleToOtherModulesAttribute_tE7803AC6A0462A18B7EEF17C4A1036DEE993B489_0_0_0;
-Il2CppType VisibleToOtherModulesAttribute_tE7803AC6A0462A18B7EEF17C4A1036DEE993B489_0_0_0 = { (void*)12410, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VisibleToOtherModulesAttribute_tE7803AC6A0462A18B7EEF17C4A1036DEE993B489_0_0_0 = { (void*)12412, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VisitExceptionKind_t7E6C3EABD5439F2B4CA31C246B2AA4AC16A77DF5_0_0_0;
 Il2CppType VisitExceptionKind_t7E6C3EABD5439F2B4CA31C246B2AA4AC16A77DF5_0_0_0 = { (void*)11061, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -65877,7 +65886,7 @@ extern Il2CppType VisualElementAsset_t558B207D551F8C727D1CD0F443F7211D095C3FA9_0
 Il2CppType VisualElementAsset_t558B207D551F8C727D1CD0F443F7211D095C3FA9_0_0_6 = { (void*)3001, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VisualElementExtensions_t8DA36C38A77F9564714C9D55D474F0D727DB7A89_0_0_0;
-Il2CppType VisualElementExtensions_t8DA36C38A77F9564714C9D55D474F0D727DB7A89_0_0_0 = { (void*)11896, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType VisualElementExtensions_t8DA36C38A77F9564714C9D55D474F0D727DB7A89_0_0_0 = { (void*)11897, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType VisualElementExtensions_t5F9CD76F92E7BD4E3F3B6FEF246057D6FEAF9A61_0_0_0;
 Il2CppType VisualElementExtensions_t5F9CD76F92E7BD4E3F3B6FEF246057D6FEAF9A61_0_0_0 = { (void*)3034, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -65982,10 +65991,10 @@ extern Il2CppType WMRSpatialController_t98A4B6E93CA2D6DBEEEA904979A2AEEE4B47D11B
 Il2CppType WMRSpatialController_t98A4B6E93CA2D6DBEEEA904979A2AEEE4B47D11B_0_0_0 = { (void*)3369, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WWWForm_t0DAE123504AB1B2BC17C18714741B92AB3B3B045_0_0_0;
-Il2CppType WWWForm_t0DAE123504AB1B2BC17C18714741B92AB3B3B045_0_0_0 = { (void*)12051, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WWWForm_t0DAE123504AB1B2BC17C18714741B92AB3B3B045_0_0_0 = { (void*)12053, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WWWTranscoder_t551AAF7200BB7381823C52321E9A60A9EE63641B_0_0_0;
-Il2CppType WWWTranscoder_t551AAF7200BB7381823C52321E9A60A9EE63641B_0_0_0 = { (void*)12052, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WWWTranscoder_t551AAF7200BB7381823C52321E9A60A9EE63641B_0_0_0 = { (void*)12054, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WaitCallback_tFB2C7FD58D024BBC2B0333DC7A4CB63B8DEBD5D3_0_0_0;
 Il2CppType WaitCallback_tFB2C7FD58D024BBC2B0333DC7A4CB63B8DEBD5D3_0_0_0 = { (void*)524, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66048,7 +66057,7 @@ extern Il2CppType WeakReference_1_tD10AC4136BE2983714D2C6A29E6C5C5C5D2F8ACC_0_0_
 Il2CppType WeakReference_1_tD10AC4136BE2983714D2C6A29E6C5C5C5D2F8ACC_0_0_0 = { (void*)439, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6_0_0_0;
-Il2CppType WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6_0_0_0 = { (void*)11931, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6_0_0_0 = { (void*)11932, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WebCompletionSource_tA2A9E04ED689218A1B2FAFCFD8F358CE4CBD30C5_0_0_0;
 Il2CppType WebCompletionSource_tA2A9E04ED689218A1B2FAFCFD8F358CE4CBD30C5_0_0_0 = { (void*)5393, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66157,15 +66166,15 @@ extern Il2CppType WebRequest_tE5622473581945D112800D97E1EB0E04D900D707_0_0_6;
 Il2CppType WebRequest_tE5622473581945D112800D97E1EB0E04D900D707_0_0_6 = { (void*)10660, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_0_0_0;
-Il2CppType WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_0_0_0 = { (void*)12149, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_0_0_0 = { (void*)12151, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_0_0_6;
-Il2CppType WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_0_0_6 = { (void*)12149, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_0_0_6 = { (void*)12151, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WebRequestException_tC89463E8DA261727023A442077F4B18678240BDF_0_0_0;
 Il2CppType WebRequestException_tC89463E8DA261727023A442077F4B18678240BDF_0_0_0 = { (void*)10661, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736_0_0_0;
-Il2CppType WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736_0_0_0 = { (void*)12150, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736_0_0_0 = { (void*)12152, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WebRequestModuleElement_t9856A4B94D713299F842F672DFD60557C38349FD_0_0_0;
 Il2CppType WebRequestModuleElement_t9856A4B94D713299F842F672DFD60557C38349FD_0_0_0 = { (void*)5570, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66189,7 +66198,7 @@ extern Il2CppType WebRequestStream_t731AE4852452BAA73C240BDC7DCBA42ADAD2BAAB_0_0
 Il2CppType WebRequestStream_t731AE4852452BAA73C240BDC7DCBA42ADAD2BAAB_0_0_33 = { (void*)5417, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WebRequestUtils_t23F1FB533DBFDA3BE5624D901D535B4C6EFAD443_0_0_0;
-Il2CppType WebRequestUtils_t23F1FB533DBFDA3BE5624D901D535B4C6EFAD443_0_0_0 = { (void*)12050, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WebRequestUtils_t23F1FB533DBFDA3BE5624D901D535B4C6EFAD443_0_0_0 = { (void*)12052, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WebRequestVerb_tF2538FF3DD3CADBFB3C11AB85E1B78F8B837EFA5_0_0_0;
 Il2CppType WebRequestVerb_tF2538FF3DD3CADBFB3C11AB85E1B78F8B837EFA5_0_0_0 = { (void*)10662, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -66201,11 +66210,11 @@ extern Il2CppType WebRequestVerb_tF2538FF3DD3CADBFB3C11AB85E1B78F8B837EFA5_0_0_3
 Il2CppType WebRequestVerb_tF2538FF3DD3CADBFB3C11AB85E1B78F8B837EFA5_0_0_32854 = { (void*)10662, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_0;
-Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_0 = { (void*)12146, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_0 = { (void*)12148, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_33;
-Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_33 = { (void*)12146, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_33 = { (void*)12148, 33, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_32854;
-Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_32854 = { (void*)12146, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_0_0_32854 = { (void*)12148, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType WebResponse_t7CDE1F20895C8D5AD392425F9AD4BE8E8696B682_0_0_0;
 Il2CppType WebResponse_t7CDE1F20895C8D5AD392425F9AD4BE8E8696B682_0_0_0 = { (void*)5278, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66479,7 +66488,7 @@ extern Il2CppType WrappedRelayService_tC58014036A9C6FA0B515010FA6AE597CEE4E3B62_
 Il2CppType WrappedRelayService_tC58014036A9C6FA0B515010FA6AE597CEE4E3B62_0_0_6 = { (void*)6199, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WritableAttribute_t7D85DADDFD6751C94E2E9594E562AD281A3B6E7B_0_0_0;
-Il2CppType WritableAttribute_t7D85DADDFD6751C94E2E9594E562AD281A3B6E7B_0_0_0 = { (void*)12407, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WritableAttribute_t7D85DADDFD6751C94E2E9594E562AD281A3B6E7B_0_0_0 = { (void*)12409, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WriteAccessRequiredAttribute_t4A88A5EC5FAE9808A23990A76828F8C016BEC1FE_0_0_0;
 Il2CppType WriteAccessRequiredAttribute_t4A88A5EC5FAE9808A23990A76828F8C016BEC1FE_0_0_0 = { (void*)7819, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66761,20 +66770,20 @@ extern Il2CppType X86_tD56146C8451281BCAFDC46416641110725542EE2_0_0_0;
 Il2CppType X86_tD56146C8451281BCAFDC46416641110725542EE2_0_0_0 = { (void*)9764, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_0;
-Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_0 = { (void*)12075, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_0 = { (void*)12077, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_1;
-Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_1 = { (void*)12075, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_1 = { (void*)12077, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_3;
-Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_3 = { (void*)12075, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XAttribute_tA7C325029CA82AA067080AEA6BDDC52E08987FDF_0_0_3 = { (void*)12077, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XAttributeWrapper_t1FC7334561AD249FF39775D06CEF7BCECEBD9547_0_0_0;
 Il2CppType XAttributeWrapper_t1FC7334561AD249FF39775D06CEF7BCECEBD9547_0_0_0 = { (void*)6136, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XCData_tCE86E0709C47284A8D0A6CBE09CDFD6B8609BF3B_0_0_0;
-Il2CppType XCData_tCE86E0709C47284A8D0A6CBE09CDFD6B8609BF3B_0_0_0 = { (void*)12076, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XCData_tCE86E0709C47284A8D0A6CBE09CDFD6B8609BF3B_0_0_0 = { (void*)12078, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XComment_t2FD9205AC70AF739D97E5CE8B1CC29459191F43D_0_0_0;
-Il2CppType XComment_t2FD9205AC70AF739D97E5CE8B1CC29459191F43D_0_0_0 = { (void*)12077, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XComment_t2FD9205AC70AF739D97E5CE8B1CC29459191F43D_0_0_0 = { (void*)12079, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XCommentWrapper_t1BFE83CA1648036FAD8B8C6E79806055D34F2782_0_0_0;
 Il2CppType XCommentWrapper_t1BFE83CA1648036FAD8B8C6E79806055D34F2782_0_0_0 = { (void*)6132, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66783,13 +66792,13 @@ extern Il2CppType XCompare_t30819BBDCD8A7E8AB523C32D8630CE7C5587083E_0_0_0;
 Il2CppType XCompare_t30819BBDCD8A7E8AB523C32D8630CE7C5587083E_0_0_0 = { (void*)11726, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_0;
-Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_0 = { (void*)12080, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_0 = { (void*)12082, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_1;
-Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_1 = { (void*)12080, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_1 = { (void*)12082, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_3;
-Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_3 = { (void*)12080, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_3 = { (void*)12082, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_6;
-Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_6 = { (void*)12080, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XContainer_tF94A2D69B11B71834E4E5531DD59E627CBFE2BBF_0_0_6 = { (void*)12082, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XContainerWrapper_t7B103CDF831C64B07E4BABE6307FB7D605328AF9_0_0_0;
 Il2CppType XContainerWrapper_t7B103CDF831C64B07E4BABE6307FB7D605328AF9_0_0_0 = { (void*)6134, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66798,22 +66807,22 @@ extern Il2CppType XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F_0_0_0;
 Il2CppType XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F_0_0_0 = { (void*)7166, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_0;
-Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_0 = { (void*)12081, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_0 = { (void*)12083, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_1;
-Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_1 = { (void*)12081, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_1 = { (void*)12083, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_33;
-Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_33 = { (void*)12081, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XDeclaration_t62AAE9A25589F7D4C5B016DDF6DF858D11A2A990_0_0_33 = { (void*)12083, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XDeclarationWrapper_t30D8572D5BECE3E49B4F5BF8C17EE1A37A89AAE9_0_0_0;
 Il2CppType XDeclarationWrapper_t30D8572D5BECE3E49B4F5BF8C17EE1A37A89AAE9_0_0_0 = { (void*)6128, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XDocument_tFD643046CAF39623C3D8AA1693390D5EE08E82F1_0_0_0;
-Il2CppType XDocument_tFD643046CAF39623C3D8AA1693390D5EE08E82F1_0_0_0 = { (void*)12082, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XDocument_tFD643046CAF39623C3D8AA1693390D5EE08E82F1_0_0_0 = { (void*)12084, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XDocumentType_t195D491B418C3696FBCAEE34E53D734E0B53A817_0_0_0;
-Il2CppType XDocumentType_t195D491B418C3696FBCAEE34E53D734E0B53A817_0_0_0 = { (void*)12083, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XDocumentType_t195D491B418C3696FBCAEE34E53D734E0B53A817_0_0_0 = { (void*)12085, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XDocumentType_t195D491B418C3696FBCAEE34E53D734E0B53A817_0_0_33;
-Il2CppType XDocumentType_t195D491B418C3696FBCAEE34E53D734E0B53A817_0_0_33 = { (void*)12083, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XDocumentType_t195D491B418C3696FBCAEE34E53D734E0B53A817_0_0_33 = { (void*)12085, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XDocumentTypeWrapper_tE70B54A200381660327029F12CDB902FF2EF26DA_0_0_0;
 Il2CppType XDocumentTypeWrapper_tE70B54A200381660327029F12CDB902FF2EF26DA_0_0_0 = { (void*)6129, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66822,15 +66831,15 @@ extern Il2CppType XDocumentWrapper_t3C3117E449826BEB20F7BFB77214046EE4D86AD6_0_0
 Il2CppType XDocumentWrapper_t3C3117E449826BEB20F7BFB77214046EE4D86AD6_0_0_0 = { (void*)6130, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XElement_t545ABA4BFF2045168A2E472A68FE2FCAA5E1F909_0_0_0;
-Il2CppType XElement_t545ABA4BFF2045168A2E472A68FE2FCAA5E1F909_0_0_0 = { (void*)12085, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XElement_t545ABA4BFF2045168A2E472A68FE2FCAA5E1F909_0_0_0 = { (void*)12087, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XElement_t545ABA4BFF2045168A2E472A68FE2FCAA5E1F909_0_0_6;
-Il2CppType XElement_t545ABA4BFF2045168A2E472A68FE2FCAA5E1F909_0_0_6 = { (void*)12085, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XElement_t545ABA4BFF2045168A2E472A68FE2FCAA5E1F909_0_0_6 = { (void*)12087, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XElementWrapper_t15082EFC96DF60AC9ACF10A1D60C1E04207FCA61_0_0_0;
 Il2CppType XElementWrapper_t15082EFC96DF60AC9ACF10A1D60C1E04207FCA61_0_0_0 = { (void*)6137, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XHashtable_1_t16960A592968B9D60749BEFF15FE40CEC91A80D9_0_0_0;
-Il2CppType XHashtable_1_t16960A592968B9D60749BEFF15FE40CEC91A80D9_0_0_0 = { (void*)12089, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XHashtable_1_t16960A592968B9D60749BEFF15FE40CEC91A80D9_0_0_0 = { (void*)12091, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XInputController_t8DB31CC6BD9BB1B280AB37DA697D0AF92E6A6B19_0_0_0;
 Il2CppType XInputController_t8DB31CC6BD9BB1B280AB37DA697D0AF92E6A6B19_0_0_0 = { (void*)3635, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66845,47 +66854,47 @@ extern Il2CppType XMLSchema_t9EDB17EF8C9AFCB233D33028808DB72EB139EBB1_0_0_0;
 Il2CppType XMLSchema_t9EDB17EF8C9AFCB233D33028808DB72EB139EBB1_0_0_0 = { (void*)7168, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_0;
-Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_0 = { (void*)12097, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_0 = { (void*)12099, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_1;
-Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_1 = { (void*)12097, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_1 = { (void*)12099, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_3;
-Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_3 = { (void*)12097, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_3 = { (void*)12099, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_6;
-Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_6 = { (void*)12097, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XName_tAF6D9533A7D11AC27118F656985AC325C2A50E5C_0_0_6 = { (void*)12099, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_0;
-Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_0 = { (void*)12098, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_0 = { (void*)12100, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_1;
-Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_1 = { (void*)12098, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_1 = { (void*)12100, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_6;
-Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_6 = { (void*)12098, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XNamespace_t86B6F8515F5E20D387B83EBDE0890C4559A4012C_0_0_6 = { (void*)12100, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_0;
-Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_0 = { (void*)12099, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_0 = { (void*)12101, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_1;
-Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_1 = { (void*)12099, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_1 = { (void*)12101, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_3;
-Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_3 = { (void*)12099, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XNode_t185C922661054AAD14F49676DD6F3CB10D652A30_0_0_3 = { (void*)12101, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XObject_t1E867FBE626AA0DC878BDDFC1ABCF19F1A4B5C29_0_0_0;
-Il2CppType XObject_t1E867FBE626AA0DC878BDDFC1ABCF19F1A4B5C29_0_0_0 = { (void*)12100, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XObject_t1E867FBE626AA0DC878BDDFC1ABCF19F1A4B5C29_0_0_0 = { (void*)12102, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XObject_t1E867FBE626AA0DC878BDDFC1ABCF19F1A4B5C29_0_0_33;
-Il2CppType XObject_t1E867FBE626AA0DC878BDDFC1ABCF19F1A4B5C29_0_0_33 = { (void*)12100, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XObject_t1E867FBE626AA0DC878BDDFC1ABCF19F1A4B5C29_0_0_33 = { (void*)12102, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_0;
-Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_0 = { (void*)12094, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_0 = { (void*)12096, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_1;
-Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_1 = { (void*)12094, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_1 = { (void*)12096, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_32854;
-Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_32854 = { (void*)12094, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType XObjectChange_tCC74076AF1B3B21D8B7208A32CAF5134F233233E_0_0_32854 = { (void*)12096, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType XObjectChangeAnnotation_t15A3BFA1AFCED540C4FDE5CD931F282377BD5AE5_0_0_0;
-Il2CppType XObjectChangeAnnotation_t15A3BFA1AFCED540C4FDE5CD931F282377BD5AE5_0_0_0 = { (void*)12101, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XObjectChangeAnnotation_t15A3BFA1AFCED540C4FDE5CD931F282377BD5AE5_0_0_0 = { (void*)12103, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XObjectChangeEventArgs_tD06978690A72B3D2B986EBA7E166B736F909B55F_0_0_0;
-Il2CppType XObjectChangeEventArgs_tD06978690A72B3D2B986EBA7E166B736F909B55F_0_0_0 = { (void*)12102, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XObjectChangeEventArgs_tD06978690A72B3D2B986EBA7E166B736F909B55F_0_0_0 = { (void*)12104, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType XObjectChangeEventArgs_tD06978690A72B3D2B986EBA7E166B736F909B55F_0_0_54;
-Il2CppType XObjectChangeEventArgs_tD06978690A72B3D2B986EBA7E166B736F909B55F_0_0_54 = { (void*)12102, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XObjectChangeEventArgs_tD06978690A72B3D2B986EBA7E166B736F909B55F_0_0_54 = { (void*)12104, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XObjectWrapper_t1932FA32F64A100673DEC2063AF00052A6CE1B16_0_0_0;
 Il2CppType XObjectWrapper_t1932FA32F64A100673DEC2063AF00052A6CE1B16_0_0_0 = { (void*)6135, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66959,7 +66968,7 @@ extern Il2CppType XPathScanner_t89A9C630A6B7164DD7A3EFB07A80829132BF608C_0_0_1;
 Il2CppType XPathScanner_t89A9C630A6B7164DD7A3EFB07A80829132BF608C_0_0_1 = { (void*)4632, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XProcessingInstruction_t920C9022DAD590F61972E400D46FC1C443265795_0_0_0;
-Il2CppType XProcessingInstruction_t920C9022DAD590F61972E400D46FC1C443265795_0_0_0 = { (void*)12103, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XProcessingInstruction_t920C9022DAD590F61972E400D46FC1C443265795_0_0_0 = { (void*)12105, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XProcessingInstructionWrapper_t73B2F6F52C84FBAB7AC112F1262C085959ED6D80_0_0_0;
 Il2CppType XProcessingInstructionWrapper_t73B2F6F52C84FBAB7AC112F1262C085959ED6D80_0_0_0 = { (void*)6133, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -66996,10 +67005,10 @@ extern Il2CppType XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C_0_0_0;
 Il2CppType XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C_0_0_0 = { (void*)7171, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XStreamingElement_tBFE55346CC9502AAFB3E9818881332DC4C984664_0_0_0;
-Il2CppType XStreamingElement_tBFE55346CC9502AAFB3E9818881332DC4C984664_0_0_0 = { (void*)12104, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XStreamingElement_tBFE55346CC9502AAFB3E9818881332DC4C984664_0_0_0 = { (void*)12106, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XText_t006159E7F735736D41BBC0738FFB066A14B31AE2_0_0_0;
-Il2CppType XText_t006159E7F735736D41BBC0738FFB066A14B31AE2_0_0_0 = { (void*)12105, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XText_t006159E7F735736D41BBC0738FFB066A14B31AE2_0_0_0 = { (void*)12107, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XTextWrapper_t54304AAC4CEF7C32A60F7D6519B28810027EC797_0_0_0;
 Il2CppType XTextWrapper_t54304AAC4CEF7C32A60F7D6519B28810027EC797_0_0_0 = { (void*)6131, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -68206,16 +68215,16 @@ extern Il2CppType __Error_t858F8633B2BB18A0B92EB904D4CD8FAB9DF5F2CF_0_0_0;
 Il2CppType __Error_t858F8633B2BB18A0B92EB904D4CD8FAB9DF5F2CF_0_0_0 = { (void*)1607, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType __Il2CppComDelegate_tD0DD2BBA6AC8F151D32B6DFD02F6BDA339F8DC4D_0_0_0;
-Il2CppType __Il2CppComDelegate_tD0DD2BBA6AC8F151D32B6DFD02F6BDA339F8DC4D_0_0_0 = { (void*)12735, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType __Il2CppComDelegate_tD0DD2BBA6AC8F151D32B6DFD02F6BDA339F8DC4D_0_0_0 = { (void*)12737, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Il2CppComObject_0_0_0;
-Il2CppType Il2CppComObject_0_0_0 = { (void*)12734, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Il2CppComObject_0_0_0 = { (void*)12736, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Il2CppFullySharedGenericStruct_0_0_0;
-Il2CppType Il2CppFullySharedGenericStruct_0_0_0 = { (void*)12737, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Il2CppFullySharedGenericStruct_0_0_0 = { (void*)12739, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Il2CppFullySharedGenericAny_0_0_0;
-Il2CppType Il2CppFullySharedGenericAny_0_0_0 = { (void*)12736, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 0 };
+Il2CppType Il2CppFullySharedGenericAny_0_0_0 = { (void*)12738, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 0 };
 
 extern Il2CppType __JobReflectionRegistrationOutput__12582928334401220093_t4BF479A4FEBF98BC8B9CA4D79015AA5FB5D7BFF4_0_0_0;
 Il2CppType __JobReflectionRegistrationOutput__12582928334401220093_t4BF479A4FEBF98BC8B9CA4D79015AA5FB5D7BFF4_0_0_0 = { (void*)10393, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -68583,14 +68592,14 @@ extern Il2CppType xxHashDefaultKey_t49877330BBC3D18AF360A7F7AC9F76189DBF8148_0_0
 Il2CppType xxHashDefaultKey_t49877330BBC3D18AF360A7F7AC9F76189DBF8148_0_0_0 = { (void*)8942, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D16_tA53E93433EA2526A7FFE932EF2AC64C837ACF465_0_0_0;
-Il2CppType __StaticArrayInitTypeSizeU3D16_tA53E93433EA2526A7FFE932EF2AC64C837ACF465_0_0_0 = { (void*)12402, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D16_tA53E93433EA2526A7FFE932EF2AC64C837ACF465_0_0_0 = { (void*)12404, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType __StaticArrayInitTypeSizeU3D16_tA53E93433EA2526A7FFE932EF2AC64C837ACF465_0_0_307;
-Il2CppType __StaticArrayInitTypeSizeU3D16_tA53E93433EA2526A7FFE932EF2AC64C837ACF465_0_0_307 = { (void*)12402, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D16_tA53E93433EA2526A7FFE932EF2AC64C837ACF465_0_0_307 = { (void*)12404, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D16_t26CBA5F746C683AD8B37499B70AC2661B3A24AE1_0_0_0;
-Il2CppType __StaticArrayInitTypeSizeU3D16_t26CBA5F746C683AD8B37499B70AC2661B3A24AE1_0_0_0 = { (void*)11939, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D16_t26CBA5F746C683AD8B37499B70AC2661B3A24AE1_0_0_0 = { (void*)11941, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType __StaticArrayInitTypeSizeU3D16_t26CBA5F746C683AD8B37499B70AC2661B3A24AE1_0_0_307;
-Il2CppType __StaticArrayInitTypeSizeU3D16_t26CBA5F746C683AD8B37499B70AC2661B3A24AE1_0_0_307 = { (void*)11939, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D16_t26CBA5F746C683AD8B37499B70AC2661B3A24AE1_0_0_307 = { (void*)11941, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D10_t1320800A84A593C0C545AA86F56DB35F62D3F3B2_0_0_0;
 Il2CppType __StaticArrayInitTypeSizeU3D10_t1320800A84A593C0C545AA86F56DB35F62D3F3B2_0_0_0 = { (void*)11001, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -68933,14 +68942,14 @@ extern Il2CppType __StaticArrayInitTypeSizeU3D64_tF011FE6F8503BAA92D5564CE72ABDF
 Il2CppType __StaticArrayInitTypeSizeU3D64_tF011FE6F8503BAA92D5564CE72ABDFBE2F4E27C2_0_0_307 = { (void*)9025, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D144_t06D01053C1B21D5B3C37F7D6FF412200ABEBA0F0_0_0_0;
-Il2CppType __StaticArrayInitTypeSizeU3D144_t06D01053C1B21D5B3C37F7D6FF412200ABEBA0F0_0_0_0 = { (void*)12702, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D144_t06D01053C1B21D5B3C37F7D6FF412200ABEBA0F0_0_0_0 = { (void*)12704, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType __StaticArrayInitTypeSizeU3D144_t06D01053C1B21D5B3C37F7D6FF412200ABEBA0F0_0_0_307;
-Il2CppType __StaticArrayInitTypeSizeU3D144_t06D01053C1B21D5B3C37F7D6FF412200ABEBA0F0_0_0_307 = { (void*)12702, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D144_t06D01053C1B21D5B3C37F7D6FF412200ABEBA0F0_0_0_307 = { (void*)12704, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D48_tF3DEBBA8574A3C45AF33F5FCD44BB749A86CCCC2_0_0_0;
-Il2CppType __StaticArrayInitTypeSizeU3D48_tF3DEBBA8574A3C45AF33F5FCD44BB749A86CCCC2_0_0_0 = { (void*)12701, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D48_tF3DEBBA8574A3C45AF33F5FCD44BB749A86CCCC2_0_0_0 = { (void*)12703, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType __StaticArrayInitTypeSizeU3D48_tF3DEBBA8574A3C45AF33F5FCD44BB749A86CCCC2_0_0_307;
-Il2CppType __StaticArrayInitTypeSizeU3D48_tF3DEBBA8574A3C45AF33F5FCD44BB749A86CCCC2_0_0_307 = { (void*)12701, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D48_tF3DEBBA8574A3C45AF33F5FCD44BB749A86CCCC2_0_0_307 = { (void*)12703, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D1036_t2B134D3D9BE43DDBF0CAE23F8520454B58F30720_0_0_0;
 Il2CppType __StaticArrayInitTypeSizeU3D1036_t2B134D3D9BE43DDBF0CAE23F8520454B58F30720_0_0_0 = { (void*)3987, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -68993,9 +69002,9 @@ extern Il2CppType __StaticArrayInitTypeSizeU3D976_t61AF54C311BB0D3BB3FA5795EB3A6
 Il2CppType __StaticArrayInitTypeSizeU3D976_t61AF54C311BB0D3BB3FA5795EB3A69AFB6A26BA0_0_0_307 = { (void*)3986, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D20_tEF2AB6302C937DEB42D48CA2A46EA7DF57499638_0_0_0;
-Il2CppType __StaticArrayInitTypeSizeU3D20_tEF2AB6302C937DEB42D48CA2A46EA7DF57499638_0_0_0 = { (void*)11820, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D20_tEF2AB6302C937DEB42D48CA2A46EA7DF57499638_0_0_0 = { (void*)11851, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType __StaticArrayInitTypeSizeU3D20_tEF2AB6302C937DEB42D48CA2A46EA7DF57499638_0_0_307;
-Il2CppType __StaticArrayInitTypeSizeU3D20_tEF2AB6302C937DEB42D48CA2A46EA7DF57499638_0_0_307 = { (void*)11820, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D20_tEF2AB6302C937DEB42D48CA2A46EA7DF57499638_0_0_307 = { (void*)11851, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D128_t657EFE1E055635FB0333044E0D63FE348A0F2A13_0_0_0;
 Il2CppType __StaticArrayInitTypeSizeU3D128_t657EFE1E055635FB0333044E0D63FE348A0F2A13_0_0_0 = { (void*)7685, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -69033,14 +69042,14 @@ extern Il2CppType __StaticArrayInitTypeSizeU3D6_t7C3B7CC74F701C3685BB71F45ECC137
 Il2CppType __StaticArrayInitTypeSizeU3D6_t7C3B7CC74F701C3685BB71F45ECC1376E5183EDA_0_0_307 = { (void*)8497, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D6_t3F7E002845CFD62E198EEE5A8D415CF5E997E024_0_0_0;
-Il2CppType __StaticArrayInitTypeSizeU3D6_t3F7E002845CFD62E198EEE5A8D415CF5E997E024_0_0_0 = { (void*)12047, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D6_t3F7E002845CFD62E198EEE5A8D415CF5E997E024_0_0_0 = { (void*)12049, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType __StaticArrayInitTypeSizeU3D6_t3F7E002845CFD62E198EEE5A8D415CF5E997E024_0_0_307;
-Il2CppType __StaticArrayInitTypeSizeU3D6_t3F7E002845CFD62E198EEE5A8D415CF5E997E024_0_0_307 = { (void*)12047, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D6_t3F7E002845CFD62E198EEE5A8D415CF5E997E024_0_0_307 = { (void*)12049, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D12_t8C7295F580C7C4DCE48A7C274C5728DCA69786B3_0_0_0;
-Il2CppType __StaticArrayInitTypeSizeU3D12_t8C7295F580C7C4DCE48A7C274C5728DCA69786B3_0_0_0 = { (void*)11987, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D12_t8C7295F580C7C4DCE48A7C274C5728DCA69786B3_0_0_0 = { (void*)11989, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType __StaticArrayInitTypeSizeU3D12_t8C7295F580C7C4DCE48A7C274C5728DCA69786B3_0_0_307;
-Il2CppType __StaticArrayInitTypeSizeU3D12_t8C7295F580C7C4DCE48A7C274C5728DCA69786B3_0_0_307 = { (void*)11987, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType __StaticArrayInitTypeSizeU3D12_t8C7295F580C7C4DCE48A7C274C5728DCA69786B3_0_0_307 = { (void*)11989, 307, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType __StaticArrayInitTypeSizeU3D24_t6C1D7D8549C6ECBA08A4ED10D4037FF73D818BDC_0_0_0;
 Il2CppType __StaticArrayInitTypeSizeU3D24_t6C1D7D8549C6ECBA08A4ED10D4037FF73D818BDC_0_0_0 = { (void*)11332, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -69519,14 +69528,14 @@ extern Il2CppType Context_t1FF58BC127515BCF7F41AD752577280B942F5A48_0_0_0;
 Il2CppType Context_t1FF58BC127515BCF7F41AD752577280B942F5A48_0_0_0 = { (void*)10132, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395_0_0_0;
-Il2CppType IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395_0_0_0 = { (void*)12506, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395_0_0_0 = { (void*)12508, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395_0_0_17;
-Il2CppType IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395_0_0_17 = { (void*)12506, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395_0_0_17 = { (void*)12508, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C_0_0_0;
-Il2CppType SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C_0_0_0 = { (void*)12505, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C_0_0_0 = { (void*)12507, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C_0_0_17;
-Il2CppType SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C_0_0_17 = { (void*)12505, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C_0_0_17 = { (void*)12507, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AndBoolean_tB728104451990E3B50CC96A5A13AE12CDEBAF708_0_0_0;
 Il2CppType AndBoolean_tB728104451990E3B50CC96A5A13AE12CDEBAF708_0_0_0 = { (void*)9245, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -69569,9 +69578,9 @@ extern Il2CppType BindingsMarshaller_t7C521C32BB74710F46FAA2328C9F341002A4D19B_0
 Il2CppType BindingsMarshaller_t7C521C32BB74710F46FAA2328C9F341002A4D19B_0_0_0 = { (void*)7844, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType OnOverrideControllerDirtyCallback_tDC67F7661A27502AD804BDE0B696955AFD4A44D5_0_0_0;
-Il2CppType OnOverrideControllerDirtyCallback_tDC67F7661A27502AD804BDE0B696955AFD4A44D5_0_0_0 = { (void*)12217, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType OnOverrideControllerDirtyCallback_tDC67F7661A27502AD804BDE0B696955AFD4A44D5_0_0_0 = { (void*)12219, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType OnOverrideControllerDirtyCallback_tDC67F7661A27502AD804BDE0B696955AFD4A44D5_0_0_3;
-Il2CppType OnOverrideControllerDirtyCallback_tDC67F7661A27502AD804BDE0B696955AFD4A44D5_0_0_3 = { (void*)12217, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType OnOverrideControllerDirtyCallback_tDC67F7661A27502AD804BDE0B696955AFD4A44D5_0_0_3 = { (void*)12219, 3, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnticipatedObject_t3B8ED4DC2BA5E6E61ACD0805B46637B970C897B8_0_0_0;
 Il2CppType AnticipatedObject_t3B8ED4DC2BA5E6E61ACD0805B46637B970C897B8_0_0_0 = { (void*)7633, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -69793,27 +69802,27 @@ extern Il2CppType AttributeEntry_t646320DFCA1CFF9E19700C8AEBF785FE35BB2A9D_0_0_0
 Il2CppType AttributeEntry_t646320DFCA1CFF9E19700C8AEBF785FE35BB2A9D_0_0_0 = { (void*)5018, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E_0_0_0;
-Il2CppType PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E_0_0_0 = { (void*)12282, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E_0_0_0 = { (void*)12284, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E_0_0_1;
-Il2CppType PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E_0_0_1 = { (void*)12282, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E_0_0_1 = { (void*)12284, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072_0_0_0;
-Il2CppType PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072_0_0_0 = { (void*)12283, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072_0_0_0 = { (void*)12285, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072_0_0_1;
-Il2CppType PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072_0_0_1 = { (void*)12283, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072_0_0_1 = { (void*)12285, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SampleFramesHandler_tFE84FF9BBCEFB880D46227188F375BEF680AAA30_0_0_0;
-Il2CppType SampleFramesHandler_tFE84FF9BBCEFB880D46227188F375BEF680AAA30_0_0_0 = { (void*)12287, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SampleFramesHandler_tFE84FF9BBCEFB880D46227188F375BEF680AAA30_0_0_0 = { (void*)12289, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType SampleFramesHandler_tFE84FF9BBCEFB880D46227188F375BEF680AAA30_0_0_1;
-Il2CppType SampleFramesHandler_tFE84FF9BBCEFB880D46227188F375BEF680AAA30_0_0_1 = { (void*)12287, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SampleFramesHandler_tFE84FF9BBCEFB880D46227188F375BEF680AAA30_0_0_1 = { (void*)12289, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AudioConfigurationChangeHandler_tE071B0CBA3B3A77D3E41F5FCB65B4017885B3177_0_0_0;
-Il2CppType AudioConfigurationChangeHandler_tE071B0CBA3B3A77D3E41F5FCB65B4017885B3177_0_0_0 = { (void*)12279, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioConfigurationChangeHandler_tE071B0CBA3B3A77D3E41F5FCB65B4017885B3177_0_0_0 = { (void*)12281, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType AudioConfigurationChangeHandler_tE071B0CBA3B3A77D3E41F5FCB65B4017885B3177_0_0_17;
-Il2CppType AudioConfigurationChangeHandler_tE071B0CBA3B3A77D3E41F5FCB65B4017885B3177_0_0_17 = { (void*)12279, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AudioConfigurationChangeHandler_tE071B0CBA3B3A77D3E41F5FCB65B4017885B3177_0_0_17 = { (void*)12281, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Mobile_t304A73480DF447472BDB16BA19A9E4FE2C8CB2DD_0_0_0;
-Il2CppType Mobile_t304A73480DF447472BDB16BA19A9E4FE2C8CB2DD_0_0_0 = { (void*)12280, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Mobile_t304A73480DF447472BDB16BA19A9E4FE2C8CB2DD_0_0_0 = { (void*)12282, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CSendAsyncU3Ed__18_t1F254041C7AFE8CEBDAFF60502D951F3C3723092_0_0_0;
 Il2CppType U3CSendAsyncU3Ed__18_t1F254041C7AFE8CEBDAFF60502D951F3C3723092_0_0_0 = { (void*)10630, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -70062,7 +70071,7 @@ extern Il2CppType PropertyBag_t7770ED240E30CA3B6088AE6B9EEDD31AF2316DA3_0_0_0;
 Il2CppType PropertyBag_t7770ED240E30CA3B6088AE6B9EEDD31AF2316DA3_0_0_0 = { (void*)1722, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass16_0_t2BB74CD69463CE4FC349F5431BB5368B5D75CB73_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass16_0_t2BB74CD69463CE4FC349F5431BB5368B5D75CB73_0_0_0 = { (void*)11916, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass16_0_t2BB74CD69463CE4FC349F5431BB5368B5D75CB73_0_0_0 = { (void*)11917, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType InternalData_t7825C14D736C88C288CBF752410AFB903635C3D5_0_0_0;
 Il2CppType InternalData_t7825C14D736C88C288CBF752410AFB903635C3D5_0_0_0 = { (void*)10381, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -70256,9 +70265,9 @@ extern Il2CppType Sign_t1C211F0737AEDA6EBBFB17A8A0A8B7B3EB3FA758_0_0_32854;
 Il2CppType Sign_t1C211F0737AEDA6EBBFB17A8A0A8B7B3EB3FA758_0_0_32854 = { (void*)78, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GetBytesMode_t10F7F6AF54F643F5F547BAA25748B942F70EF3BB_0_0_0;
-Il2CppType GetBytesMode_t10F7F6AF54F643F5F547BAA25748B942F70EF3BB_0_0_0 = { (void*)11991, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GetBytesMode_t10F7F6AF54F643F5F547BAA25748B942F70EF3BB_0_0_0 = { (void*)11993, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType GetBytesMode_t10F7F6AF54F643F5F547BAA25748B942F70EF3BB_0_0_32854;
-Il2CppType GetBytesMode_t10F7F6AF54F643F5F547BAA25748B942F70EF3BB_0_0_32854 = { (void*)11991, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GetBytesMode_t10F7F6AF54F643F5F547BAA25748B942F70EF3BB_0_0_32854 = { (void*)11993, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType DataTypePrecedence_t5481FC2BFE743DB75D4F025BB1CD783F3C55BB49_0_0_0;
 Il2CppType DataTypePrecedence_t5481FC2BFE743DB75D4F025BB1CD783F3C55BB49_0_0_0 = { (void*)7111, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -70380,24 +70389,24 @@ extern Il2CppType Baselib_SourceLocation_tF95EB643DECFDB7A2AB5C6C0AFFD8B215B1FD0
 Il2CppType Baselib_SourceLocation_tF95EB643DECFDB7A2AB5C6C0AFFD8B215B1FD073_0_0_6 = { (void*)7730, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType unitytls_client_t24835A1F9F3B994DE3AE5B3B84792289F563AC80_0_0_0;
-Il2CppType unitytls_client_t24835A1F9F3B994DE3AE5B3B84792289F563AC80_0_0_0 = { (void*)12535, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType unitytls_client_t24835A1F9F3B994DE3AE5B3B84792289F563AC80_0_0_0 = { (void*)12537, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType unitytls_client_config_t573FD029CCF308C0D922A8643773696C20726F4F_0_0_0;
-Il2CppType unitytls_client_config_t573FD029CCF308C0D922A8643773696C20726F4F_0_0_0 = { (void*)12534, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType unitytls_client_config_t573FD029CCF308C0D922A8643773696C20726F4F_0_0_0 = { (void*)12536, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType unitytls_client_data_receive_callback_tECB295DCE81436DB820825B50A360D64B4195637_0_0_0;
-Il2CppType unitytls_client_data_receive_callback_tECB295DCE81436DB820825B50A360D64B4195637_0_0_0 = { (void*)12532, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType unitytls_client_data_receive_callback_tECB295DCE81436DB820825B50A360D64B4195637_0_0_0 = { (void*)12534, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType unitytls_client_data_send_callback_tB5FB8708A9D65A75EAE308331AF01EC223ADEC0D_0_0_0;
-Il2CppType unitytls_client_data_send_callback_tB5FB8708A9D65A75EAE308331AF01EC223ADEC0D_0_0_0 = { (void*)12531, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType unitytls_client_data_send_callback_tB5FB8708A9D65A75EAE308331AF01EC223ADEC0D_0_0_0 = { (void*)12533, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType unitytls_client_log_callback_t316ED06A603AC66CC04F473FF704D80AD502BFA1_0_0_0;
-Il2CppType unitytls_client_log_callback_t316ED06A603AC66CC04F473FF704D80AD502BFA1_0_0_0 = { (void*)12533, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType unitytls_client_log_callback_t316ED06A603AC66CC04F473FF704D80AD502BFA1_0_0_0 = { (void*)12535, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType unitytls_dataRef_t1BFC0BF3A4F679AA362BA5EB11A849C82D5F64B8_0_0_0;
-Il2CppType unitytls_dataRef_t1BFC0BF3A4F679AA362BA5EB11A849C82D5F64B8_0_0_0 = { (void*)12530, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType unitytls_dataRef_t1BFC0BF3A4F679AA362BA5EB11A849C82D5F64B8_0_0_0 = { (void*)12532, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType unitytls_dataRef_t1BFC0BF3A4F679AA362BA5EB11A849C82D5F64B8_0_0_6;
-Il2CppType unitytls_dataRef_t1BFC0BF3A4F679AA362BA5EB11A849C82D5F64B8_0_0_6 = { (void*)12530, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType unitytls_dataRef_t1BFC0BF3A4F679AA362BA5EB11A849C82D5F64B8_0_0_6 = { (void*)12532, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BindingRestrictionsProxy_tE8D0B5D2BBB517E37546A17FAD3CD0A9FF88E552_0_0_0;
 Il2CppType BindingRestrictionsProxy_tE8D0B5D2BBB517E37546A17FAD3CD0A9FF88E552_0_0_0 = { (void*)9630, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -70460,7 +70469,7 @@ extern Il2CppType ClearJob_t305217E05238D7ABEE4D58E4F1FCF69DED240055_0_0_0;
 Il2CppType ClearJob_t305217E05238D7ABEE4D58E4F1FCF69DED240055_0_0_0 = { (void*)10135, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec__DisplayClass17_0_t108863E6525A3CD7D51E9012FDD56F6D307C0465_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass17_0_t108863E6525A3CD7D51E9012FDD56F6D307C0465_0_0_0 = { (void*)12633, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass17_0_t108863E6525A3CD7D51E9012FDD56F6D307C0465_0_0_0 = { (void*)12635, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UxmlFactory_t4BBE66C53A623B879F9347C4B7E444A2DE7756C4_0_0_0;
 Il2CppType UxmlFactory_t4BBE66C53A623B879F9347C4B7E444A2DE7756C4_0_0_0 = { (void*)1844, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -70692,9 +70701,9 @@ extern Il2CppType LinkedNCancellationTokenSource_t8213F88CAA2FB25F23EDC33D2E7D6C
 Il2CppType LinkedNCancellationTokenSource_t8213F88CAA2FB25F23EDC33D2E7D6CC1D560903F_0_0_0 = { (void*)483, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC_0_0_0;
-Il2CppType WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC_0_0_0 = { (void*)12272, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC_0_0_0 = { (void*)12274, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC_0_0_17;
-Il2CppType WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC_0_0_17 = { (void*)12272, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC_0_0_17 = { (void*)12274, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ScaleMode_t75E9A207156237F5D22C180106611A6AEB45D765_0_0_0;
 Il2CppType ScaleMode_t75E9A207156237F5D22C180106611A6AEB45D765_0_0_0 = { (void*)9952, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -70735,7 +70744,7 @@ extern Il2CppType AlgorithmIdentifier_tCF880F72315F1725C33F59BB2F5D213BB22275A8_
 Il2CppType AlgorithmIdentifier_tCF880F72315F1725C33F59BB2F5D213BB22275A8_0_0_3 = { (void*)4833, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BindingsMarshaller_t167C4F7F00F3AF5CBC1BC90CDC2A035E02B39F5C_0_0_0;
-Il2CppType BindingsMarshaller_t167C4F7F00F3AF5CBC1BC90CDC2A035E02B39F5C_0_0_0 = { (void*)12053, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_t167C4F7F00F3AF5CBC1BC90CDC2A035E02B39F5C_0_0_0 = { (void*)12055, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass11_0_tAA6FF214AE681D87C566414EF7C30A3CEA0C9211_0_0_0;
 Il2CppType U3CU3Ec__DisplayClass11_0_tAA6FF214AE681D87C566414EF7C30A3CEA0C9211_0_0_0 = { (void*)4741, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -70925,27 +70934,27 @@ extern Il2CppType UxmlObjectTraits_1_tEC35626415FF962342C2509E6A746C74061EA694_0
 Il2CppType UxmlObjectTraits_1_tEC35626415FF962342C2509E6A746C74061EA694_0_0_0 = { (void*)1973, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SpawnerRuntime_t334E5CCF0A934A531EC90301B2CF0D90283A84BB_0_0_0;
-Il2CppType SpawnerRuntime_t334E5CCF0A934A531EC90301B2CF0D90283A84BB_0_0_0 = { (void*)12385, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType SpawnerRuntime_t334E5CCF0A934A531EC90301B2CF0D90283A84BB_0_0_0 = { (void*)12387, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UnitRuntime_t8A60862069CEECE972D367981A3DC547955D6BD2_0_0_0;
-Il2CppType UnitRuntime_t8A60862069CEECE972D367981A3DC547955D6BD2_0_0_0 = { (void*)12386, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UnitRuntime_t8A60862069CEECE972D367981A3DC547955D6BD2_0_0_0 = { (void*)12388, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingsMarshaller_t92C58E9A2C0F767C0DEB3144CB6C822200C4DC46_0_0_0;
 Il2CppType BindingsMarshaller_t92C58E9A2C0F767C0DEB3144CB6C822200C4DC46_0_0_0 = { (void*)8399, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_0;
-Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_0 = { (void*)11943, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_0 = { (void*)11945, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_6;
-Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_6 = { (void*)11943, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_6 = { (void*)11945, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_32854;
-Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_32854 = { (void*)11943, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Command_t8AE6C32AB4C4E5FC4B8C77082D0EE5275B3414B9_0_0_32854 = { (void*)11945, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_0;
-Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_0 = { (void*)11942, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_0 = { (void*)11944, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_6;
-Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_6 = { (void*)11942, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_6 = { (void*)11944, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_32854;
-Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_32854 = { (void*)11942, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_0_0_32854 = { (void*)11944, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA_0_0_0;
 Il2CppType U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA_0_0_0 = { (void*)11653, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -71163,22 +71172,22 @@ extern Il2CppType U3CSendCoreDiagnosticsAsyncU3Ed__25_tB26FCD03E31E6B9780153BFD3
 Il2CppType U3CSendCoreDiagnosticsAsyncU3Ed__25_tB26FCD03E31E6B9780153BFD3E6FFB84A648B096_0_0_0 = { (void*)11594, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CCreateDiagnosticsComponentsU3Ed__69_t83E848FEFB6326FDD6F171A8BEBFB2F767C6EFA2_0_0_0;
-Il2CppType U3CCreateDiagnosticsComponentsU3Ed__69_t83E848FEFB6326FDD6F171A8BEBFB2F767C6EFA2_0_0_0 = { (void*)12443, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CCreateDiagnosticsComponentsU3Ed__69_t83E848FEFB6326FDD6F171A8BEBFB2F767C6EFA2_0_0_0 = { (void*)12445, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CGenerateProjectConfigurationAsyncU3Ed__60_tF23A68076BF45F1210E535617239826344C025DA_0_0_0;
-Il2CppType U3CGenerateProjectConfigurationAsyncU3Ed__60_tF23A68076BF45F1210E535617239826344C025DA_0_0_0 = { (void*)12444, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CGenerateProjectConfigurationAsyncU3Ed__60_tF23A68076BF45F1210E535617239826344C025DA_0_0_0 = { (void*)12446, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CGetSerializedConfigOrEmptyAsyncU3Ed__61_t7D37AA76F948EE8FFF84BF55622959F26F7BC8F4_0_0_0;
-Il2CppType U3CGetSerializedConfigOrEmptyAsyncU3Ed__61_t7D37AA76F948EE8FFF84BF55622959F26F7BC8F4_0_0_0 = { (void*)12445, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CGetSerializedConfigOrEmptyAsyncU3Ed__61_t7D37AA76F948EE8FFF84BF55622959F26F7BC8F4_0_0_0 = { (void*)12447, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CGetSerializedProjectConfigurationAsyncU3Ed__71_tC3A0D2374B077CCE3A9CAE643A9F824188B9EB92_0_0_0;
-Il2CppType U3CGetSerializedProjectConfigurationAsyncU3Ed__71_tC3A0D2374B077CCE3A9CAE643A9F824188B9EB92_0_0_0 = { (void*)12446, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CGetSerializedProjectConfigurationAsyncU3Ed__71_tC3A0D2374B077CCE3A9CAE643A9F824188B9EB92_0_0_0 = { (void*)12448, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CInitializeComponentsU3Ed__54_t5E65CE0B5A1EACED53674BA651D3FEADFA431FC4_0_0_0;
-Il2CppType U3CInitializeComponentsU3Ed__54_t5E65CE0B5A1EACED53674BA651D3FEADFA431FC4_0_0_0 = { (void*)12447, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CInitializeComponentsU3Ed__54_t5E65CE0B5A1EACED53674BA651D3FEADFA431FC4_0_0_0 = { (void*)12449, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CInitializeProjectConfigAsyncU3Ed__59_t7F9942BB954C9A4C170C417038C8862BEFF0019D_0_0_0;
-Il2CppType U3CInitializeProjectConfigAsyncU3Ed__59_t7F9942BB954C9A4C170C417038C8862BEFF0019D_0_0_0 = { (void*)12448, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CInitializeProjectConfigAsyncU3Ed__59_t7F9942BB954C9A4C170C417038C8862BEFF0019D_0_0_0 = { (void*)12450, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec__DisplayClass3_0_t67413D92BE4451DA622A60CC1DEAE97836993FC0_0_0_0;
 Il2CppType U3CU3Ec__DisplayClass3_0_t67413D92BE4451DA622A60CC1DEAE97836993FC0_0_0_0 = { (void*)11570, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -71716,7 +71725,7 @@ extern Il2CppType UxmlTraits_t7C602AD390A4D26AD461534BEB088E0D800AE8BB_0_0_0;
 Il2CppType UxmlTraits_t7C602AD390A4D26AD461534BEB088E0D800AE8BB_0_0_0 = { (void*)1887, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingsMarshaller_t5C272BF9AD5616D87959F9BD5767F2FF159E7C83_0_0_0;
-Il2CppType BindingsMarshaller_t5C272BF9AD5616D87959F9BD5767F2FF159E7C83_0_0_0 = { (void*)12055, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_t5C272BF9AD5616D87959F9BD5767F2FF159E7C83_0_0_0 = { (void*)12057, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ButtonBits_t1C2951CFE59EC00974F02DAC8705312D6C8CE14E_0_0_0;
 Il2CppType ButtonBits_t1C2951CFE59EC00974F02DAC8705312D6C8CE14E_0_0_0 = { (void*)3888, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -72059,10 +72068,10 @@ extern Il2CppType EnumMapMember_tB7A0813F20CFA0758843C38C2ECE325B13893E38_0_0_0;
 Il2CppType EnumMapMember_tB7A0813F20CFA0758843C38C2ECE325B13893E38_0_0_0 = { (void*)4315, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CGetEnumeratorU3Ed__14_t811848EBE5C78E1C93B1CB58B0C46A1361011593_0_0_0;
-Il2CppType U3CGetEnumeratorU3Ed__14_t811848EBE5C78E1C93B1CB58B0C46A1361011593_0_0_0 = { (void*)11865, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CGetEnumeratorU3Ed__14_t811848EBE5C78E1C93B1CB58B0C46A1361011593_0_0_0 = { (void*)11866, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CGetValuesAndNamesU3Ed__2_1_tD88BB5979C16D2602CDC01F175F5948EDBA4AE09_0_0_0;
-Il2CppType U3CGetValuesAndNamesU3Ed__2_1_tD88BB5979C16D2602CDC01F175F5948EDBA4AE09_0_0_0 = { (void*)11881, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CGetValuesAndNamesU3Ed__2_1_tD88BB5979C16D2602CDC01F175F5948EDBA4AE09_0_0_0 = { (void*)11882, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_tD681B370A69AEC21C13653948AA94CAEAB5BFF9A_0_0_0;
 Il2CppType U3CU3Ec_tD681B370A69AEC21C13653948AA94CAEAB5BFF9A_0_0_0 = { (void*)5865, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -72212,23 +72221,23 @@ extern Il2CppType BindingsMarshaller_t2B56DBF6A943ABE7E90ADBECDE101C4D3ACBCF14_0
 Il2CppType BindingsMarshaller_t2B56DBF6A943ABE7E90ADBECDE101C4D3ACBCF14_0_0_0 = { (void*)11011, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IMapFn_1_tFE70D89AEC12DB2213A9DEF4B3516933BC2A655E_0_0_0;
-Il2CppType IMapFn_1_tFE70D89AEC12DB2213A9DEF4B3516933BC2A655E_0_0_0 = { (void*)11946, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IMapFn_1_tFE70D89AEC12DB2213A9DEF4B3516933BC2A655E_0_0_0 = { (void*)11948, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MapAsEventModifiers_tF20A8B576C4F70671CD57A0C466EC517FCED868D_0_0_0;
-Il2CppType MapAsEventModifiers_tF20A8B576C4F70671CD57A0C466EC517FCED868D_0_0_0 = { (void*)11949, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MapAsEventModifiers_tF20A8B576C4F70671CD57A0C466EC517FCED868D_0_0_0 = { (void*)11951, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MapAsEventSource_tF3B0B67D1398F73BE53FCA44ABAA4ABD49FDAA00_0_0_0;
-Il2CppType MapAsEventSource_tF3B0B67D1398F73BE53FCA44ABAA4ABD49FDAA00_0_0_0 = { (void*)11948, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MapAsEventSource_tF3B0B67D1398F73BE53FCA44ABAA4ABD49FDAA00_0_0_0 = { (void*)11950, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MapAsObject_t3A424A3C0B860D6EF6990AC34989BAAB7335DF23_0_0_0;
-Il2CppType MapAsObject_t3A424A3C0B860D6EF6990AC34989BAAB7335DF23_0_0_0 = { (void*)11947, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MapAsObject_t3A424A3C0B860D6EF6990AC34989BAAB7335DF23_0_0_0 = { (void*)11949, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_0;
-Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_0 = { (void*)11945, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_0 = { (void*)11947, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_1;
-Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_1 = { (void*)11945, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_1 = { (void*)11947, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_32854;
-Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_32854 = { (void*)11945, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tDE4005CDD70E001C9402FEE8D2F2431154FED092_0_0_32854 = { (void*)11947, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventPropagation_t024AF56F7A787C03AA21B065B624553EF52E7B83_0_0_0;
 Il2CppType EventPropagation_t024AF56F7A787C03AA21B065B624553EF52E7B83_0_0_0 = { (void*)2145, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -72277,29 +72286,29 @@ extern Il2CppType DefaultEventInterests_tF62D361FCDFA26C0E0A55ECCD8C20A64B3F2D8F
 Il2CppType DefaultEventInterests_tF62D361FCDFA26C0E0A55ECCD8C20A64B3F2D8F0_0_0_0 = { (void*)3039, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType EventMetricFactoryImpl_1_tD5A7456014D5398C5431210979F9B9BA4A9B9CA4_0_0_0;
-Il2CppType EventMetricFactoryImpl_1_tD5A7456014D5398C5431210979F9B9BA4A9B9CA4_0_0_0 = { (void*)11768, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType EventMetricFactoryImpl_1_tD5A7456014D5398C5431210979F9B9BA4A9B9CA4_0_0_0 = { (void*)11799, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType IEventMetricFactory_t72673E32A79DC35650B7BB80250F9301AA86FCB5_0_0_0;
-Il2CppType IEventMetricFactory_t72673E32A79DC35650B7BB80250F9301AA86FCB5_0_0_0 = { (void*)11767, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventMetricFactory_t72673E32A79DC35650B7BB80250F9301AA86FCB5_0_0_0 = { (void*)11798, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Modifiers_tB890B37C9C2F4E52E1FE6CC87A0C3B728E2250DB_0_0_0;
-Il2CppType Modifiers_tB890B37C9C2F4E52E1FE6CC87A0C3B728E2250DB_0_0_0 = { (void*)11951, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Modifiers_tB890B37C9C2F4E52E1FE6CC87A0C3B728E2250DB_0_0_0 = { (void*)11953, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Modifiers_tB890B37C9C2F4E52E1FE6CC87A0C3B728E2250DB_0_0_32854;
-Il2CppType Modifiers_tB890B37C9C2F4E52E1FE6CC87A0C3B728E2250DB_0_0_32854 = { (void*)11951, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Modifiers_tB890B37C9C2F4E52E1FE6CC87A0C3B728E2250DB_0_0_32854 = { (void*)11953, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_0_0_0;
-Il2CppType U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_0_0_0 = { (void*)11970, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_0_0_0 = { (void*)11972, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_0_0_54;
-Il2CppType U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_0_0_54 = { (void*)11970, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_0_0_54 = { (void*)11972, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass8_0_tABA7BC934EAA21D10FF7034A3373786D3B7D9727_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass8_0_tABA7BC934EAA21D10FF7034A3373786D3B7D9727_0_0_0 = { (void*)11971, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass8_0_tABA7BC934EAA21D10FF7034A3373786D3B7D9727_0_0_0 = { (void*)11973, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7_0_0_0;
-Il2CppType Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7_0_0_0 = { (void*)11969, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7_0_0_0 = { (void*)11971, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IEventSanitizer_tCD4ADA27B02A3019977E7A95A0CE4BE8B6FD6FAA_0_0_0;
-Il2CppType IEventSanitizer_tCD4ADA27B02A3019977E7A95A0CE4BE8B6FD6FAA_0_0_0 = { (void*)11985, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IEventSanitizer_tCD4ADA27B02A3019977E7A95A0CE4BE8B6FD6FAA_0_0_0 = { (void*)11987, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType EventData_tEB579D26516CF33445B84ADE75307FA8EAF6CA4D_0_0_0;
 Il2CppType EventData_tEB579D26516CF33445B84ADE75307FA8EAF6CA4D_0_0_0 = { (void*)1392, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -72592,13 +72601,13 @@ extern Il2CppType FacetsCompiler_t65A6917F6CE74E049E1914BB6CB0BEE4BF463663_0_0_0
 Il2CppType FacetsCompiler_t65A6917F6CE74E049E1914BB6CB0BEE4BF463663_0_0_0 = { (void*)4433, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ReaderHandle_t098E77ED5F9EECB54BBB136544FF910614B417E8_0_0_0;
-Il2CppType ReaderHandle_t098E77ED5F9EECB54BBB136544FF910614B417E8_0_0_0 = { (void*)11803, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ReaderHandle_t098E77ED5F9EECB54BBB136544FF910614B417E8_0_0_0 = { (void*)11834, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ReaderHandle_t7A818FF1A9ACF79E6D6322AFF494B9FB12C48CC8_0_0_0;
 Il2CppType ReaderHandle_t7A818FF1A9ACF79E6D6322AFF494B9FB12C48CC8_0_0_0 = { (void*)7560, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType WriterHandle_t09D6CAC7C96C65EFA84ABCEB42C480438E1F632D_0_0_0;
-Il2CppType WriterHandle_t09D6CAC7C96C65EFA84ABCEB42C480438E1F632D_0_0_0 = { (void*)11805, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType WriterHandle_t09D6CAC7C96C65EFA84ABCEB42C480438E1F632D_0_0_0 = { (void*)11836, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ForEnums_tD6A048FB8E80A3A6DC7DE4B6DE48D635362F7511_0_0_0;
 Il2CppType ForEnums_tD6A048FB8E80A3A6DC7DE4B6DE48D635362F7511_0_0_0 = { (void*)7564, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -72805,9 +72814,9 @@ extern Il2CppType UxmlTraits_t20BCC06498102C4B242E6F80B424A7D6C9EA6AC2_0_0_0;
 Il2CppType UxmlTraits_t20BCC06498102C4B242E6F80B424A7D6C9EA6AC2_0_0_0 = { (void*)1903, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1_0_0_0;
-Il2CppType FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1_0_0_0 = { (void*)12495, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1_0_0_0 = { (void*)12497, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1_0_0_1;
-Il2CppType FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1_0_0_1 = { (void*)12495, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1_0_0_1 = { (void*)12497, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_tE3434A696CF5060D63A69C93A84379DBF90E9948_0_0_0;
 Il2CppType U3CU3Ec_tE3434A696CF5060D63A69C93A84379DBF90E9948_0_0_0 = { (void*)9826, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -72829,7 +72838,7 @@ extern Il2CppType ForDevice_t262FA471E18D6021E182BAE26D2AD560624CE35E_0_0_0;
 Il2CppType ForDevice_t262FA471E18D6021E182BAE26D2AD560624CE35E_0_0_0 = { (void*)3936, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Number_t006CBC9914386BB171582F4C3A3EEB2EE404D461_0_0_0;
-Il2CppType Number_t006CBC9914386BB171582F4C3A3EEB2EE404D461_0_0_0 = { (void*)11999, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Number_t006CBC9914386BB171582F4C3A3EEB2EE404D461_0_0_0 = { (void*)12001, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConcreteFormattableString_t47C7F2C4F733AE22689099DCD047DCE9E66E7CBD_0_0_0;
 Il2CppType ConcreteFormattableString_t47C7F2C4F733AE22689099DCD047DCE9E66E7CBD_0_0_0 = { (void*)1112, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -72928,7 +72937,7 @@ extern Il2CppType BindingsMarshaller_t51B5BB7D4CED26853A132CC054BB93300FA07521_0
 Il2CppType BindingsMarshaller_t51B5BB7D4CED26853A132CC054BB93300FA07521_0_0_0 = { (void*)11032, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1_0_0_0 = { (void*)12261, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1_0_0_0 = { (void*)12263, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CStartAsyncU3Ed__5_tB560D2AEFC13B8BC0105E3EDFDF23AB7B142523A_0_0_0;
 Il2CppType U3CStartAsyncU3Ed__5_tB560D2AEFC13B8BC0105E3EDFDF23AB7B142523A_0_0_0 = { (void*)6386, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -72941,25 +72950,25 @@ extern Il2CppType BurstCompatibleCompileTarget_tD18589733079FDEB1A7BBD113D1AE0FD
 Il2CppType BurstCompatibleCompileTarget_tD18589733079FDEB1A7BBD113D1AE0FDF0E63891_0_0_32854 = { (void*)8817, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Configuration_t6237CF0DD0C43C64808F31B712BA308606D3F060_0_0_0;
-Il2CppType Configuration_t6237CF0DD0C43C64808F31B712BA308606D3F060_0_0_0 = { (void*)12295, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Configuration_t6237CF0DD0C43C64808F31B712BA308606D3F060_0_0_0 = { (void*)12297, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Configuration_t6237CF0DD0C43C64808F31B712BA308606D3F060_0_0_3;
-Il2CppType Configuration_t6237CF0DD0C43C64808F31B712BA308606D3F060_0_0_3 = { (void*)12295, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Configuration_t6237CF0DD0C43C64808F31B712BA308606D3F060_0_0_3 = { (void*)12297, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType GeneratorHeader_t73B89668B0DA457A4F3141DE6AC8B72D5ED0BDF0_0_0_0;
-Il2CppType GeneratorHeader_t73B89668B0DA457A4F3141DE6AC8B72D5ED0BDF0_0_0_0 = { (void*)12296, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType GeneratorHeader_t73B89668B0DA457A4F3141DE6AC8B72D5ED0BDF0_0_0_0 = { (void*)12298, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ICapabilities_tF49934ED8BF0930F82A0A54F794949FB61194793_0_0_0;
-Il2CppType ICapabilities_tF49934ED8BF0930F82A0A54F794949FB61194793_0_0_0 = { (void*)12292, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ICapabilities_tF49934ED8BF0930F82A0A54F794949FB61194793_0_0_0 = { (void*)12294, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Properties_tA0A739E222CC4DF46C8E1F08B908950539845092_0_0_0;
-Il2CppType Properties_tA0A739E222CC4DF46C8E1F08B908950539845092_0_0_0 = { (void*)12294, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Properties_tA0A739E222CC4DF46C8E1F08B908950539845092_0_0_0 = { (void*)12296, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Properties_tA0A739E222CC4DF46C8E1F08B908950539845092_0_0_3;
-Il2CppType Properties_tA0A739E222CC4DF46C8E1F08B908950539845092_0_0_3 = { (void*)12294, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Properties_tA0A739E222CC4DF46C8E1F08B908950539845092_0_0_3 = { (void*)12296, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Setup_t24BE50E09A2A2C409ED7EC3BCEB0B8ACD458A503_0_0_0;
-Il2CppType Setup_t24BE50E09A2A2C409ED7EC3BCEB0B8ACD458A503_0_0_0 = { (void*)12293, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Setup_t24BE50E09A2A2C409ED7EC3BCEB0B8ACD458A503_0_0_0 = { (void*)12295, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Setup_t24BE50E09A2A2C409ED7EC3BCEB0B8ACD458A503_0_0_3;
-Il2CppType Setup_t24BE50E09A2A2C409ED7EC3BCEB0B8ACD458A503_0_0_3 = { (void*)12293, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Setup_t24BE50E09A2A2C409ED7EC3BCEB0B8ACD458A503_0_0_3 = { (void*)12295, 3, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType PreallocatedStore_t23F47F157D5D5A9BEF6A7C32CAA44030424BB1E8_0_0_0;
 Il2CppType PreallocatedStore_t23F47F157D5D5A9BEF6A7C32CAA44030424BB1E8_0_0_0 = { (void*)7623, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -73215,7 +73224,7 @@ extern Il2CppType HIDPageUsage_t13808EE79B93302D9F7E841A0DEEAA6671BA591F_0_0_0;
 Il2CppType HIDPageUsage_t13808EE79B93302D9F7E841A0DEEAA6671BA591F_0_0_0 = { (void*)3698, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Node_tE9DD997AC2A1CDC0DF9579D3B88467E7F42142C8_0_0_0;
-Il2CppType Node_tE9DD997AC2A1CDC0DF9579D3B88467E7F42142C8_0_0_0 = { (void*)12312, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Node_tE9DD997AC2A1CDC0DF9579D3B88467E7F42142C8_0_0_0 = { (void*)12314, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Hash128Input_t94B94C100C2738F62CA4E60A9310FB0C05DE04EB_0_0_0;
 Il2CppType Hash128Input_t94B94C100C2738F62CA4E60A9310FB0C05DE04EB_0_0_0 = { (void*)1915, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -73282,68 +73291,68 @@ extern Il2CppType UxmlTraits_t611EDC3B512CAE6E921E7ABDD1B58281AA17B104_0_0_0;
 Il2CppType UxmlTraits_t611EDC3B512CAE6E921E7ABDD1B58281AA17B104_0_0_0 = { (void*)1919, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingsMarshaller_t371538C315DEE3364CA381BC2E15E4EC2A0DEA48_0_0_0;
-Il2CppType BindingsMarshaller_t371538C315DEE3364CA381BC2E15E4EC2A0DEA48_0_0_0 = { (void*)12023, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_t371538C315DEE3364CA381BC2E15E4EC2A0DEA48_0_0_0 = { (void*)12025, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954_0_0_0;
-Il2CppType HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954_0_0_0 = { (void*)12024, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954_0_0_0 = { (void*)12026, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954_0_0_1;
-Il2CppType HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954_0_0_1 = { (void*)12024, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954_0_0_1 = { (void*)12026, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingsMarshaller_t152867C47EA565F410B642FBCD7A53E1FCB262D4_0_0_0;
-Il2CppType BindingsMarshaller_t152867C47EA565F410B642FBCD7A53E1FCB262D4_0_0_0 = { (void*)12026, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_t152867C47EA565F410B642FBCD7A53E1FCB262D4_0_0_0 = { (void*)12028, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingsMarshaller_tA74204E4F3F5394DD4E807539921436B49549069_0_0_0;
-Il2CppType BindingsMarshaller_tA74204E4F3F5394DD4E807539921436B49549069_0_0_0 = { (void*)12028, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_tA74204E4F3F5394DD4E807539921436B49549069_0_0_0 = { (void*)12030, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Enumerator_t3AC67C8B779D2845485FD4B327A6DBB2294F3FF7_0_0_0;
-Il2CppType Enumerator_t3AC67C8B779D2845485FD4B327A6DBB2294F3FF7_0_0_0 = { (void*)12029, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_t3AC67C8B779D2845485FD4B327A6DBB2294F3FF7_0_0_0 = { (void*)12031, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Enumerator_t3AC67C8B779D2845485FD4B327A6DBB2294F3FF7_0_0_1;
-Il2CppType Enumerator_t3AC67C8B779D2845485FD4B327A6DBB2294F3FF7_0_0_1 = { (void*)12029, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_t3AC67C8B779D2845485FD4B327A6DBB2294F3FF7_0_0_1 = { (void*)12031, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Enumerator_t28938591DB7102A66DDBCDE59F8D453F3CCA0F46_0_0_0;
-Il2CppType Enumerator_t28938591DB7102A66DDBCDE59F8D453F3CCA0F46_0_0_0 = { (void*)12005, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_t28938591DB7102A66DDBCDE59F8D453F3CCA0F46_0_0_0 = { (void*)12007, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Enumerator_t28938591DB7102A66DDBCDE59F8D453F3CCA0F46_0_0_1;
-Il2CppType Enumerator_t28938591DB7102A66DDBCDE59F8D453F3CCA0F46_0_0_1 = { (void*)12005, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_t28938591DB7102A66DDBCDE59F8D453F3CCA0F46_0_0_1 = { (void*)12007, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Enumerator_tB394F581EA54AC1A1E8074FCA63A756754BD1235_0_0_0;
-Il2CppType Enumerator_tB394F581EA54AC1A1E8074FCA63A756754BD1235_0_0_0 = { (void*)12007, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_tB394F581EA54AC1A1E8074FCA63A756754BD1235_0_0_0 = { (void*)12009, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Enumerator_tB394F581EA54AC1A1E8074FCA63A756754BD1235_0_0_1;
-Il2CppType Enumerator_tB394F581EA54AC1A1E8074FCA63A756754BD1235_0_0_1 = { (void*)12007, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_tB394F581EA54AC1A1E8074FCA63A756754BD1235_0_0_1 = { (void*)12009, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BindingsMarshaller_tB3DB2F7860BFB10DD569624A7B1AEDEA4B6905D9_0_0_0;
-Il2CppType BindingsMarshaller_tB3DB2F7860BFB10DD569624A7B1AEDEA4B6905D9_0_0_0 = { (void*)12010, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_tB3DB2F7860BFB10DD569624A7B1AEDEA4B6905D9_0_0_0 = { (void*)12012, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_0_0_0;
-Il2CppType ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_0_0_0 = { (void*)12011, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_0_0_0 = { (void*)12013, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26_0_0_0;
-Il2CppType Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26_0_0_0 = { (void*)12013, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26_0_0_0 = { (void*)12015, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_0_0_0;
-Il2CppType U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_0_0_0 = { (void*)12040, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_0_0_0 = { (void*)12042, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_0_0_54;
-Il2CppType U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_0_0_54 = { (void*)12040, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_0_0_54 = { (void*)12042, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingsMarshaller_tE55EC557C153781342013D49405551DC05A00482_0_0_0;
-Il2CppType BindingsMarshaller_tE55EC557C153781342013D49405551DC05A00482_0_0_0 = { (void*)12043, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_tE55EC557C153781342013D49405551DC05A00482_0_0_0 = { (void*)12045, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Enumerator_t12BF7D8AA68701F79CA061E8E716BAD4D6BA89A6_0_0_0;
-Il2CppType Enumerator_t12BF7D8AA68701F79CA061E8E716BAD4D6BA89A6_0_0_0 = { (void*)12045, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_t12BF7D8AA68701F79CA061E8E716BAD4D6BA89A6_0_0_0 = { (void*)12047, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Enumerator_t12BF7D8AA68701F79CA061E8E716BAD4D6BA89A6_0_0_1;
-Il2CppType Enumerator_t12BF7D8AA68701F79CA061E8E716BAD4D6BA89A6_0_0_1 = { (void*)12045, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_t12BF7D8AA68701F79CA061E8E716BAD4D6BA89A6_0_0_1 = { (void*)12047, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9_0_0_0;
-Il2CppType FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9_0_0_0 = { (void*)12044, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9_0_0_0 = { (void*)12046, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9_0_0_1;
-Il2CppType FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9_0_0_1 = { (void*)12044, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9_0_0_1 = { (void*)12046, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Enumerator_tF07083C62000FBA50B3EEA5080B7FD241C897D39_0_0_0;
-Il2CppType Enumerator_tF07083C62000FBA50B3EEA5080B7FD241C897D39_0_0_0 = { (void*)12019, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Enumerator_tF07083C62000FBA50B3EEA5080B7FD241C897D39_0_0_0 = { (void*)12021, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Predicate_t24351A5E1CD4041489E44BE301F15022A5158CC6_0_0_0;
-Il2CppType Predicate_t24351A5E1CD4041489E44BE301F15022A5158CC6_0_0_0 = { (void*)12018, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Predicate_t24351A5E1CD4041489E44BE301F15022A5158CC6_0_0_0 = { (void*)12020, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType Predicate_t24351A5E1CD4041489E44BE301F15022A5158CC6_0_0_33;
-Il2CppType Predicate_t24351A5E1CD4041489E44BE301F15022A5158CC6_0_0_33 = { (void*)12018, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Predicate_t24351A5E1CD4041489E44BE301F15022A5158CC6_0_0_33 = { (void*)12020, 33, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CApplyMigrationDataAsyncU3Ed__8_t77378E83695DB869D14FB02227664A1CB9E735E4_0_0_0;
 Il2CppType U3CApplyMigrationDataAsyncU3Ed__8_t77378E83695DB869D14FB02227664A1CB9E735E4_0_0_0 = { (void*)6455, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -73638,7 +73647,7 @@ extern Il2CppType TextHandleTuple_t0CFBF92DB45281CC684373BE4A40C825E1EAF436_0_0_
 Il2CppType TextHandleTuple_t0CFBF92DB45281CC684373BE4A40C825E1EAF436_0_0_0 = { (void*)11041, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AuthSessionCallback_t704CF2F5F3565A20EAC5CFBBE2364BC1046F01E9_0_0_0;
-Il2CppType AuthSessionCallback_t704CF2F5F3565A20EAC5CFBBE2364BC1046F01E9_0_0_0 = { (void*)12132, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType AuthSessionCallback_t704CF2F5F3565A20EAC5CFBBE2364BC1046F01E9_0_0_0 = { (void*)12134, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ReadOnlyIPAddress_t1FB2E22B01EEDE37F828218A245EA1FF5960B00C_0_0_0;
 Il2CppType ReadOnlyIPAddress_t1FB2E22B01EEDE37F828218A245EA1FF5960B00C_0_0_0 = { (void*)5213, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -73653,10 +73662,10 @@ extern Il2CppType SendUpdate_t6166804EB8940870DB85A30D1B38CFB311ED41A7_0_0_0;
 Il2CppType SendUpdate_t6166804EB8940870DB85A30D1B38CFB311ED41A7_0_0_0 = { (void*)10129, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ViewModelChangedEventHandler_t42DD994981A1CF766EC93EB08D41A9D88CF0721C_0_0_0;
-Il2CppType ViewModelChangedEventHandler_t42DD994981A1CF766EC93EB08D41A9D88CF0721C_0_0_0 = { (void*)11900, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ViewModelChangedEventHandler_t42DD994981A1CF766EC93EB08D41A9D88CF0721C_0_0_0 = { (void*)11901, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ViewModelChangedPropertyEventHandler_tE7596D86F7C3958D69BF171AB0A4C16E354661C6_0_0_0;
-Il2CppType ViewModelChangedPropertyEventHandler_tE7596D86F7C3958D69BF171AB0A4C16E354661C6_0_0_0 = { (void*)11901, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ViewModelChangedPropertyEventHandler_tE7596D86F7C3958D69BF171AB0A4C16E354661C6_0_0_0 = { (void*)11902, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_t6047C6BBBAD8A7A5A5CD4F88E2D409228C3E18D9_0_0_0;
 Il2CppType U3CU3Ec_t6047C6BBBAD8A7A5A5CD4F88E2D409228C3E18D9_0_0_0 = { (void*)9072, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -74557,28 +74566,28 @@ extern Il2CppType DeviceDisableScope_t78C9244BCF3AABB7B4764DB5C7F1714783276742_0
 Il2CppType DeviceDisableScope_t78C9244BCF3AABB7B4764DB5C7F1714783276742_0_0_32854 = { (void*)3545, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC_0_0_0;
-Il2CppType ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC_0_0_0 = { (void*)11976, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC_0_0_0 = { (void*)11978, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A_0_0_0;
-Il2CppType Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A_0_0_0 = { (void*)11977, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A_0_0_0 = { (void*)11979, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A_0_0_1;
-Il2CppType Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A_0_0_1 = { (void*)11977, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A_0_0_1 = { (void*)11979, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_0_0_0;
-Il2CppType IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_0_0_0 = { (void*)11978, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_0_0_0 = { (void*)11980, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_0_0_1;
-Il2CppType IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_0_0_1 = { (void*)11978, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_0_0_1 = { (void*)11980, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ITime_t27BB9E6ACAE2A4A8EFFB064FCFEE31903EADCEDE_0_0_0;
-Il2CppType ITime_t27BB9E6ACAE2A4A8EFFB064FCFEE31903EADCEDE_0_0_0 = { (void*)11980, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ITime_t27BB9E6ACAE2A4A8EFFB064FCFEE31903EADCEDE_0_0_0 = { (void*)11982, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ITime_t27BB9E6ACAE2A4A8EFFB064FCFEE31903EADCEDE_0_0_1;
-Il2CppType ITime_t27BB9E6ACAE2A4A8EFFB064FCFEE31903EADCEDE_0_0_1 = { (void*)11980, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ITime_t27BB9E6ACAE2A4A8EFFB064FCFEE31903EADCEDE_0_0_1 = { (void*)11982, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Input_t965247F58C84B4223B8192EC828E67E285BA3A23_0_0_0;
-Il2CppType Input_t965247F58C84B4223B8192EC828E67E285BA3A23_0_0_0 = { (void*)11979, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Input_t965247F58C84B4223B8192EC828E67E285BA3A23_0_0_0 = { (void*)11981, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Time_t99142530A23A50FA80D849F6980E4BC026B53D3E_0_0_0;
-Il2CppType Time_t99142530A23A50FA80D849F6980E4BC026B53D3E_0_0_0 = { (void*)11981, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Time_t99142530A23A50FA80D849F6980E4BC026B53D3E_0_0_0 = { (void*)11983, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE_0_0_0;
 Il2CppType StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE_0_0_0 = { (void*)3553, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -74726,12 +74735,12 @@ extern Il2CppType StateEventBuffer_tD7EB124C1C161995156015D35DAA8740259097C2_0_0
 Il2CppType StateEventBuffer_tD7EB124C1C161995156015D35DAA8740259097C2_0_0_0 = { (void*)3372, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_t23CB30A6CEF3A7D4A20288C6705B6C08F793D37B_0_0_0;
-Il2CppType U3CU3Ec_t23CB30A6CEF3A7D4A20288C6705B6C08F793D37B_0_0_0 = { (void*)12539, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t23CB30A6CEF3A7D4A20288C6705B6C08F793D37B_0_0_0 = { (void*)12541, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType U3CU3Ec_t23CB30A6CEF3A7D4A20288C6705B6C08F793D37B_0_0_54;
-Il2CppType U3CU3Ec_t23CB30A6CEF3A7D4A20288C6705B6C08F793D37B_0_0_54 = { (void*)12539, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t23CB30A6CEF3A7D4A20288C6705B6C08F793D37B_0_0_54 = { (void*)12541, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Actions_tEFF1EE7A3C53E94DF9D6D78EB647282B424C4801_0_0_0;
-Il2CppType Actions_tEFF1EE7A3C53E94DF9D6D78EB647282B424C4801_0_0_0 = { (void*)12538, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType Actions_tEFF1EE7A3C53E94DF9D6D78EB647282B424C4801_0_0_0 = { (void*)12540, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CursorLockBehavior_t9141355F41B4E0611F5F963716D819E6EB8C9D55_0_0_0;
 Il2CppType CursorLockBehavior_t9141355F41B4E0611F5F963716D819E6EB8C9D55_0_0_0 = { (void*)3657, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -75308,18 +75317,18 @@ extern Il2CppType U3CU3Ec_t8E991482770964D84486E1DB3E7EB0112FC0409E_0_0_54;
 Il2CppType U3CU3Ec_t8E991482770964D84486E1DB3E7EB0112FC0409E_0_0_54 = { (void*)2180, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_0;
-Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_0 = { (void*)11959, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_0 = { (void*)11961, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_1;
-Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_1 = { (void*)11959, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_1 = { (void*)11961, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_6;
-Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_6 = { (void*)11959, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3_0_0_6 = { (void*)11961, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_0;
-Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_0 = { (void*)11956, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_0 = { (void*)11958, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_6;
-Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_6 = { (void*)11956, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_6 = { (void*)11958, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_32854;
-Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_32854 = { (void*)11956, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_0_0_32854 = { (void*)11958, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_tADE8BB9A3CE47C36E9082AE519CBCDEAD07A068A_0_0_0;
 Il2CppType U3CU3Ec_tADE8BB9A3CE47C36E9082AE519CBCDEAD07A068A_0_0_0 = { (void*)2183, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -75707,7 +75716,7 @@ extern Il2CppType U3CUnsubscribeAsyncU3Ed__13_t11D15A93AAC7AC215155318C48446A218
 Il2CppType U3CUnsubscribeAsyncU3Ed__13_t11D15A93AAC7AC215155318C48446A2181EB2AD6_0_0_0 = { (void*)6773, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3COnClickSearchMatchU3Ed__15_tCB6AC83B1DEE660D44A4F8CEC2FC58F5C32AC150_0_0_0;
-Il2CppType U3COnClickSearchMatchU3Ed__15_tCB6AC83B1DEE660D44A4F8CEC2FC58F5C32AC150_0_0_0 = { (void*)11824, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3COnClickSearchMatchU3Ed__15_tCB6AC83B1DEE660D44A4F8CEC2FC58F5C32AC150_0_0_0 = { (void*)11745, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_t3E6ADB69BDAE2CA8FCDC89AF0A05F3632244DDC5_0_0_0;
 Il2CppType U3CU3Ec_t3E6ADB69BDAE2CA8FCDC89AF0A05F3632244DDC5_0_0_0 = { (void*)6282, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -76077,14 +76086,14 @@ extern Il2CppType DictionaryEnumerator_t1ACD9C506B0140606DDB21BD8C84A6224FBFCE62
 Il2CppType DictionaryEnumerator_t1ACD9C506B0140606DDB21BD8C84A6224FBFCE62_0_0_0 = { (void*)923, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_tF89B83E1BE4B4882695A898A160515F8A55CFAD0_0_0_0;
-Il2CppType U3CU3Ec_tF89B83E1BE4B4882695A898A160515F8A55CFAD0_0_0_0 = { (void*)11760, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_tF89B83E1BE4B4882695A898A160515F8A55CFAD0_0_0_0 = { (void*)11791, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType U3CU3Ec_tF89B83E1BE4B4882695A898A160515F8A55CFAD0_0_0_54;
-Il2CppType U3CU3Ec_tF89B83E1BE4B4882695A898A160515F8A55CFAD0_0_0_54 = { (void*)11760, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_tF89B83E1BE4B4882695A898A160515F8A55CFAD0_0_0_54 = { (void*)11791, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_tDBD20D4CA4F826BECF27FAD103CE35F803EAC22E_0_0_0;
-Il2CppType U3CU3Ec_tDBD20D4CA4F826BECF27FAD103CE35F803EAC22E_0_0_0 = { (void*)11790, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_tDBD20D4CA4F826BECF27FAD103CE35F803EAC22E_0_0_0 = { (void*)11821, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType U3CU3Ec_tDBD20D4CA4F826BECF27FAD103CE35F803EAC22E_0_0_54;
-Il2CppType U3CU3Ec_tDBD20D4CA4F826BECF27FAD103CE35F803EAC22E_0_0_54 = { (void*)11790, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_tDBD20D4CA4F826BECF27FAD103CE35F803EAC22E_0_0_54 = { (void*)11821, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType DragState_tE2FBE98DE250DCDD1A11FC12589CC2A7B1239FE0_0_0_0;
 Il2CppType DragState_tE2FBE98DE250DCDD1A11FC12589CC2A7B1239FE0_0_0_0 = { (void*)1957, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -76100,7 +76109,7 @@ extern Il2CppType UxmlTraits_t08DC5DF23E20974D61F11ED9543B130C9C9A4471_0_0_0;
 Il2CppType UxmlTraits_t08DC5DF23E20974D61F11ED9543B130C9C9A4471_0_0_0 = { (void*)1956, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass21_0_t7FB28D18F7C7F5EFDAC45513CFE9FE599A5382C8_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass21_0_t7FB28D18F7C7F5EFDAC45513CFE9FE599A5382C8_0_0_0 = { (void*)12606, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CU3Ec__DisplayClass21_0_t7FB28D18F7C7F5EFDAC45513CFE9FE599A5382C8_0_0_0 = { (void*)12608, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CEveryNthU3Ed__1_1_t58F35FFFC25EB3986F22274C39B3388FD4B45231_0_0_0;
 Il2CppType U3CEveryNthU3Ed__1_1_t58F35FFFC25EB3986F22274C39B3388FD4B45231_0_0_0 = { (void*)3930, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -76428,22 +76437,22 @@ extern Il2CppType U3CU3Ec__DisplayClass0_0_t6C0A4409D4AA5BA97C87C2CB987D7C8430E2
 Il2CppType U3CU3Ec__DisplayClass0_0_t6C0A4409D4AA5BA97C87C2CB987D7C8430E25216_0_0_0 = { (void*)6560, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CCancelSearchU3Ed__22_t5A09A5B769EAA25D7F9A64AF3C3DD2BA3C672EBA_0_0_0;
-Il2CppType U3CCancelSearchU3Ed__22_t5A09A5B769EAA25D7F9A64AF3C3DD2BA3C672EBA_0_0_0 = { (void*)11827, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CCancelSearchU3Ed__22_t5A09A5B769EAA25D7F9A64AF3C3DD2BA3C672EBA_0_0_0 = { (void*)11748, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CEnsureSignedInAsyncU3Ed__23_t7DA5511AE48FB1C4DA25D54D04867EFFEDEB15BD_0_0_0;
-Il2CppType U3CEnsureSignedInAsyncU3Ed__23_t7DA5511AE48FB1C4DA25D54D04867EFFEDEB15BD_0_0_0 = { (void*)11828, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CEnsureSignedInAsyncU3Ed__23_t7DA5511AE48FB1C4DA25D54D04867EFFEDEB15BD_0_0_0 = { (void*)11749, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CFindOrCreateMatchAsyncU3Ed__24_t516DF1D4CA3816439CC9EC0CAE25401DF72696D7_0_0_0;
-Il2CppType U3CFindOrCreateMatchAsyncU3Ed__24_t516DF1D4CA3816439CC9EC0CAE25401DF72696D7_0_0_0 = { (void*)11829, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CFindOrCreateMatchAsyncU3Ed__24_t516DF1D4CA3816439CC9EC0CAE25401DF72696D7_0_0_0 = { (void*)11750, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CLeaveSessionAsyncU3Ed__27_t74DBE8D764242560615DEB803B5C3241C8109FC0_0_0_0;
-Il2CppType U3CLeaveSessionAsyncU3Ed__27_t74DBE8D764242560615DEB803B5C3241C8109FC0_0_0_0 = { (void*)11830, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CLeaveSessionAsyncU3Ed__27_t74DBE8D764242560615DEB803B5C3241C8109FC0_0_0_0 = { (void*)11751, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3COnApplicationPauseU3Ed__28_tDA0A06F96DA38C3E25CB053C18797C12BB9D5FD2_0_0_0;
-Il2CppType U3COnApplicationPauseU3Ed__28_tDA0A06F96DA38C3E25CB053C18797C12BB9D5FD2_0_0_0 = { (void*)11831, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3COnApplicationPauseU3Ed__28_tDA0A06F96DA38C3E25CB053C18797C12BB9D5FD2_0_0_0 = { (void*)11752, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CTryReconnectLastSessionAsyncU3Ed__26_t8A6142AB5C9C21D53F45C2FFC269E28CBF3D0063_0_0_0;
-Il2CppType U3CTryReconnectLastSessionAsyncU3Ed__26_t8A6142AB5C9C21D53F45C2FFC269E28CBF3D0063_0_0_0 = { (void*)11832, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CTryReconnectLastSessionAsyncU3Ed__26_t8A6142AB5C9C21D53F45C2FFC269E28CBF3D0063_0_0_0 = { (void*)11753, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_0_0_0;
 Il2CppType U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_0_0_0 = { (void*)3932, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -76476,11 +76485,11 @@ extern Il2CppType ListType_tF2CA5BE9E4142CB44BF7A6F1C2FD2066C0B9A262_0_0_32854;
 Il2CppType ListType_tF2CA5BE9E4142CB44BF7A6F1C2FD2066C0B9A262_0_0_32854 = { (void*)4449, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_0;
-Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_0 = { (void*)12092, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_0 = { (void*)12094, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_1;
-Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_1 = { (void*)12092, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_1 = { (void*)12094, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_6;
-Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_6 = { (void*)12092, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType NamespaceDeclaration_t1B428579610F47A74ABF90A16624C48E27796DC9_0_0_6 = { (void*)12094, 6, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NativeArrayStaticId_1_t4D99ED470E60088BA55990F9274D24F2AEEC3F9B_0_0_0;
 Il2CppType NativeArrayStaticId_1_t4D99ED470E60088BA55990F9274D24F2AEEC3F9B_0_0_0 = { (void*)8825, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -76593,9 +76602,9 @@ extern Il2CppType U3CU3Ec_t28C7FDE5C1BDC2484F9D3E43A13830C0CA48A80B_0_0_54;
 Il2CppType U3CU3Ec_t28C7FDE5C1BDC2484F9D3E43A13830C0CA48A80B_0_0_54 = { (void*)9782, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_0_0_0;
-Il2CppType OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_0_0_0 = { (void*)12542, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_0_0_0 = { (void*)12544, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_0_0_22;
-Il2CppType OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_0_0_22 = { (void*)12542, 22, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_0_0_22 = { (void*)12544, 22, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ChangeDirection_tA00E410F9A4FF0901C437006BD5AFA4E42251523_0_0_0;
 Il2CppType ChangeDirection_tA00E410F9A4FF0901C437006BD5AFA4E42251523_0_0_0 = { (void*)2315, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -76620,20 +76629,20 @@ extern Il2CppType U3CU3Ec_t1142166098325D971D87DA857EC88FD87F1D7053_0_0_54;
 Il2CppType U3CU3Ec_t1142166098325D971D87DA857EC88FD87F1D7053_0_0_54 = { (void*)2222, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_0;
-Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_0 = { (void*)11962, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_0 = { (void*)11964, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_1;
-Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_1 = { (void*)11962, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_1 = { (void*)11964, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_6;
-Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_6 = { (void*)11962, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_6 = { (void*)11964, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_32854;
-Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_32854 = { (void*)11962, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Direction_tCF5F04CE76DF556D8ABCA537FC7C977681A14996_0_0_32854 = { (void*)11964, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_0;
-Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_0 = { (void*)11961, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_0 = { (void*)11963, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_6;
-Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_6 = { (void*)11961, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_6 = { (void*)11963, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_32854;
-Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_32854 = { (void*)11961, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_0_0_32854 = { (void*)11963, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_t60F2E43CA5738E8B7BA7398DFEC0BC1AC6562C8A_0_0_0;
 Il2CppType U3CU3Ec_t60F2E43CA5738E8B7BA7398DFEC0BC1AC6562C8A_0_0_0 = { (void*)2220, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -76680,7 +76689,7 @@ extern Il2CppType Keywords_t85085F817CDB8F4F8B89A9B71FF4D5ECABEF36F7_0_0_0;
 Il2CppType Keywords_t85085F817CDB8F4F8B89A9B71FF4D5ECABEF36F7_0_0_0 = { (void*)5207, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass11_0_t99DDD4FC1B7C42AF41E0B49455FCF87BC132F5B8_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass11_0_t99DDD4FC1B7C42AF41E0B49455FCF87BC132F5B8_0_0_0 = { (void*)12586, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass11_0_t99DDD4FC1B7C42AF41E0B49455FCF87BC132F5B8_0_0_0 = { (void*)12588, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType AnimationMessage_tF1A1A3CF56E776370CB13D68C38EB2433C4CC187_0_0_0;
 Il2CppType AnimationMessage_tF1A1A3CF56E776370CB13D68C38EB2433C4CC187_0_0_0 = { (void*)7656, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -76795,7 +76804,7 @@ extern Il2CppType ContentType_t89F0EEDD9421B105931E30A394AB63FEFA4C0B8E_0_0_0;
 Il2CppType ContentType_t89F0EEDD9421B105931E30A394AB63FEFA4C0B8E_0_0_0 = { (void*)10656, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ContentType_t588E1B9DCDBC8EA8438F7B9EFD835937123E4107_0_0_0;
-Il2CppType ContentType_t588E1B9DCDBC8EA8438F7B9EFD835937123E4107_0_0_0 = { (void*)12144, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContentType_t588E1B9DCDBC8EA8438F7B9EFD835937123E4107_0_0_0 = { (void*)12146, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Bind_Arguments_t2DF40C28FEA464612FA8D1D4DCF42894AF38CADA_0_0_0;
 Il2CppType Bind_Arguments_t2DF40C28FEA464612FA8D1D4DCF42894AF38CADA_0_0_0 = { (void*)10210, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -77263,13 +77272,13 @@ extern Il2CppType OnValueChangedDelegate_t2EDB462BD1DE52D88EDE3B27746253633AC8FA
 Il2CppType OnValueChangedDelegate_t2EDB462BD1DE52D88EDE3B27746253633AC8FA91_0_0_0 = { (void*)7480, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass26_0_t63D8D937FA02B6E35E1B0524EE0EA1EEC099D822_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass26_0_t63D8D937FA02B6E35E1B0524EE0EA1EEC099D822_0_0_0 = { (void*)12433, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass26_0_t63D8D937FA02B6E35E1B0524EE0EA1EEC099D822_0_0_0 = { (void*)12435, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CGetNetworkManagerAsyncU3Ed__8_tD9FFF67E7799FE6F84A44229C8B08E814F5D23EF_0_0_0;
-Il2CppType U3CGetNetworkManagerAsyncU3Ed__8_tD9FFF67E7799FE6F84A44229C8B08E814F5D23EF_0_0_0 = { (void*)12435, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CGetNetworkManagerAsyncU3Ed__8_tD9FFF67E7799FE6F84A44229C8B08E814F5D23EF_0_0_0 = { (void*)12437, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CInitializeAdapterAsyncU3Ed__7_t115069085DF32DFB14A850E64CD7E6CA24C6B5CE_0_0_0;
-Il2CppType U3CInitializeAdapterAsyncU3Ed__7_t115069085DF32DFB14A850E64CD7E6CA24C6B5CE_0_0_0 = { (void*)12436, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CInitializeAdapterAsyncU3Ed__7_t115069085DF32DFB14A850E64CD7E6CA24C6B5CE_0_0_0 = { (void*)12438, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ListPrivateFieldAccess_1_tE422507568B96785DFE29528600891EA3B14C5DF_0_0_0;
 Il2CppType ListPrivateFieldAccess_1_tE422507568B96785DFE29528600891EA3B14C5DF_0_0_0 = { (void*)8061, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -77648,9 +77657,9 @@ extern Il2CppType State_tFB00B3EA2D57E6225C7263776E09346061BCA939_0_0_32854;
 Il2CppType State_tFB00B3EA2D57E6225C7263776E09346061BCA939_0_0_32854 = { (void*)7293, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContactEventDelegate_t0C12A4C4BCCBB815C830E63B3AE93E420C0ADB32_0_0_0;
-Il2CppType ContactEventDelegate_t0C12A4C4BCCBB815C830E63B3AE93E420C0ADB32_0_0_0 = { (void*)12160, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContactEventDelegate_t0C12A4C4BCCBB815C830E63B3AE93E420C0ADB32_0_0_0 = { (void*)12162, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType ContactEventDelegate_t0C12A4C4BCCBB815C830E63B3AE93E420C0ADB32_0_0_17;
-Il2CppType ContactEventDelegate_t0C12A4C4BCCBB815C830E63B3AE93E420C0ADB32_0_0_17 = { (void*)12160, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContactEventDelegate_t0C12A4C4BCCBB815C830E63B3AE93E420C0ADB32_0_0_17 = { (void*)12162, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BodyConstraints_t7796323B03F9B28FB0CEC8255836FF2553584729_0_0_0;
 Il2CppType BodyConstraints_t7796323B03F9B28FB0CEC8255836FF2553584729_0_0_0 = { (void*)11262, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -77847,16 +77856,16 @@ extern Il2CppType CreateOutputMethod_tD18AFE3B69E6DDD913D82D5FA1D5D909CEEC8509_0
 Il2CppType CreateOutputMethod_tD18AFE3B69E6DDD913D82D5FA1D5D909CEEC8509_0_0_1 = { (void*)8365, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass60_0_tD74AFAD70EBFCE00658D5F569B9F105CD83929F2_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass60_0_tD74AFAD70EBFCE00658D5F569B9F105CD83929F2_0_0_0 = { (void*)12121, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass60_0_tD74AFAD70EBFCE00658D5F569B9F105CD83929F2_0_0_0 = { (void*)12123, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass65_0_tDFC1DF48BCCC6B192E08078D139E78B1AF779F44_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass65_0_tDFC1DF48BCCC6B192E08078D139E78B1AF779F44_0_0_0 = { (void*)12122, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass65_0_tDFC1DF48BCCC6B192E08078D139E78B1AF779F44_0_0_0 = { (void*)12124, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CHandleSignInRequestAsyncU3Ed__66_t93CDE6D607841A6F44AD5E9487F77EE9E053077F_0_0_0;
-Il2CppType U3CHandleSignInRequestAsyncU3Ed__66_t93CDE6D607841A6F44AD5E9487F77EE9E053077F_0_0_0 = { (void*)12123, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CHandleSignInRequestAsyncU3Ed__66_t93CDE6D607841A6F44AD5E9487F77EE9E053077F_0_0_0 = { (void*)12125, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CStartSignInAsyncU3Ed__59_t1F3C29C58BFBF856C1FCE6CBEB615CD7C6D7D195_0_0_0;
-Il2CppType U3CStartSignInAsyncU3Ed__59_t1F3C29C58BFBF856C1FCE6CBEB615CD7C6D7D195_0_0_0 = { (void*)12124, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CStartSignInAsyncU3Ed__59_t1F3C29C58BFBF856C1FCE6CBEB615CD7C6D7D195_0_0_0 = { (void*)12126, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CFetchPlayerInfoAsyncU3Ed__21_t0B0F626FD814B0350F2E82207674AE3E746BB2EE_0_0_0;
 Il2CppType U3CFetchPlayerInfoAsyncU3Ed__21_t0B0F626FD814B0350F2E82207674AE3E746BB2EE_0_0_0 = { (void*)10698, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -78018,27 +78027,27 @@ extern Il2CppType U3CU3Ec_tD4819C30B6AE327176F513289AC7140A4C859EAC_0_0_54;
 Il2CppType U3CU3Ec_tD4819C30B6AE327176F513289AC7140A4C859EAC_0_0_54 = { (void*)2255, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_0;
-Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_0 = { (void*)11965, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_0 = { (void*)11967, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_1;
-Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_1 = { (void*)11965, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_1 = { (void*)11967, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_6;
-Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_6 = { (void*)11965, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_6 = { (void*)11967, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_32854;
-Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_32854 = { (void*)11965, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Button_tA3E7AF5F245F630CB38476BAB013B509F53B35B8_0_0_32854 = { (void*)11967, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_0;
-Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_0 = { (void*)11966, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_0 = { (void*)11968, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_1;
-Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_1 = { (void*)11966, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_1 = { (void*)11968, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_6;
-Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_6 = { (void*)11966, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996_0_0_6 = { (void*)11968, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_0;
-Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_0 = { (void*)11964, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_0 = { (void*)11966, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_6;
-Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_6 = { (void*)11964, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_6 = { (void*)11966, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_32854;
-Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_32854 = { (void*)11964, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Type_tAD126B1DC1FD450FB4C782B18131374A55C28858_0_0_32854 = { (void*)11966, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType FramePressState_t1C7FDAE5827219BC328972DD7E496343581BDF95_0_0_0;
 Il2CppType FramePressState_t1C7FDAE5827219BC328972DD7E496343581BDF95_0_0_0 = { (void*)10050, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -78382,37 +78391,37 @@ extern Il2CppType StreamReadMode_t9BB209E11ECE790AE4D08C4534C3499DA966B4E2_0_0_3
 Il2CppType StreamReadMode_t9BB209E11ECE790AE4D08C4534C3499DA966B4E2_0_0_32854 = { (void*)4929, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CreationParameters_tC3AF64A7D0E7DAF87A587B34097DF91B377A9BD7_0_0_0;
-Il2CppType CreationParameters_tC3AF64A7D0E7DAF87A587B34097DF91B377A9BD7_0_0_0 = { (void*)12298, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType CreationParameters_tC3AF64A7D0E7DAF87A587B34097DF91B377A9BD7_0_0_0 = { (void*)12300, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Message_tBD40926CA51B245E5907EA3415980470455D8945_0_0_0;
-Il2CppType Message_tBD40926CA51B245E5907EA3415980470455D8945_0_0_0 = { (void*)12300, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Message_tBD40926CA51B245E5907EA3415980470455D8945_0_0_0 = { (void*)12302, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_0;
-Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_0 = { (void*)12299, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_0 = { (void*)12301, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_1;
-Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_1 = { (void*)12299, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_1 = { (void*)12301, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_32854;
-Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_32854 = { (void*)12299, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UpdateSetting_tA679554B453B4685917A94E3D213100F94791EEE_0_0_32854 = { (void*)12301, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139_0_0_0;
 Il2CppType AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139_0_0_0 = { (void*)7761, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AutoScope_tCA6F1E1B6B13B79779640F123E2716AC2422755A_0_0_0;
-Il2CppType AutoScope_tCA6F1E1B6B13B79779640F123E2716AC2422755A_0_0_0 = { (void*)12641, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AutoScope_tCA6F1E1B6B13B79779640F123E2716AC2422755A_0_0_0 = { (void*)12643, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AutoScope_t8B0F812B587290D8B3F9100D929CFF31FB60F1CD_0_0_0;
-Il2CppType AutoScope_t8B0F812B587290D8B3F9100D929CFF31FB60F1CD_0_0_0 = { (void*)12643, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AutoScope_t8B0F812B587290D8B3F9100D929CFF31FB60F1CD_0_0_0 = { (void*)12645, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType AutoScope_t72729415BDF30E25C11C6935A21D8737322BA4AD_0_0_0;
-Il2CppType AutoScope_t72729415BDF30E25C11C6935A21D8737322BA4AD_0_0_0 = { (void*)12645, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType AutoScope_t72729415BDF30E25C11C6935A21D8737322BA4AD_0_0_0 = { (void*)12647, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UxmlFactory_tE9EC1F2EEB1D16C012FCCA983EB08631DD8A4BE4_0_0_0;
 Il2CppType UxmlFactory_tE9EC1F2EEB1D16C012FCCA983EB08631DD8A4BE4_0_0_0 = { (void*)2000, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_t6520A1FBE29CA9972B831C3DDBF3153B6E7E858F_0_0_0;
-Il2CppType U3CU3Ec_t6520A1FBE29CA9972B831C3DDBF3153B6E7E858F_0_0_0 = { (void*)12597, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t6520A1FBE29CA9972B831C3DDBF3153B6E7E858F_0_0_0 = { (void*)12599, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType U3CU3Ec_t6520A1FBE29CA9972B831C3DDBF3153B6E7E858F_0_0_54;
-Il2CppType U3CU3Ec_t6520A1FBE29CA9972B831C3DDBF3153B6E7E858F_0_0_54 = { (void*)12597, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_t6520A1FBE29CA9972B831C3DDBF3153B6E7E858F_0_0_54 = { (void*)12599, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_t36DFF542B7E93A16BD3CB0DC1AF4666EF5B6EF2F_0_0_0;
 Il2CppType U3CU3Ec_t36DFF542B7E93A16BD3CB0DC1AF4666EF5B6EF2F_0_0_0 = { (void*)2263, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -78442,11 +78451,14 @@ Il2CppType GetValueVisitor_1_t1396ACD1E395057027556B3A24697A14FD1EB133_0_0_0 = {
 extern Il2CppType PropertyDescriptorEnumerator_t1008D0013E8DE1AB7B00FD1EF37C5256F9E53811_0_0_0;
 Il2CppType PropertyDescriptorEnumerator_t1008D0013E8DE1AB7B00FD1EF37C5256F9E53811_0_0_0 = { (void*)5066, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
-extern Il2CppType U3COnClickPlayAgainU3Ed__17_tE34A9F6E2B124523D30A862482A98C03E8A470C7_0_0_0;
-Il2CppType U3COnClickPlayAgainU3Ed__17_tE34A9F6E2B124523D30A862482A98C03E8A470C7_0_0_0 = { (void*)11841, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+extern Il2CppType U3COnClickPlayAgainU3Ed__22_t9615B94CA7354D9DEA23B9C665AE3B807CAD7104_0_0_0;
+Il2CppType U3COnClickPlayAgainU3Ed__22_t9615B94CA7354D9DEA23B9C665AE3B807CAD7104_0_0_0 = { (void*)11762, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
-extern Il2CppType U3COnClickSearchOnlineMatchU3Ed__15_tC7036E44C7B9032CEF3D76757419503CB5FC0EFD_0_0_0;
-Il2CppType U3COnClickSearchOnlineMatchU3Ed__15_tC7036E44C7B9032CEF3D76757419503CB5FC0EFD_0_0_0 = { (void*)11842, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+extern Il2CppType U3COnClickSearchOnlineMatchU3Ed__20_tD6E565C97BB26BB3C7C0CCDCD2A17E49ACC2A0A6_0_0_0;
+Il2CppType U3COnClickSearchOnlineMatchU3Ed__20_tD6E565C97BB26BB3C7C0CCDCD2A17E49ACC2A0A6_0_0_0 = { (void*)11763, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+
+extern Il2CppType U3CPlaybackCombatRoutineU3Ed__31_tF618BB6130039EB45994F16E46D756AF95ECC246_0_0_0;
+Il2CppType U3CPlaybackCombatRoutineU3Ed__31_tF618BB6130039EB45994F16E46D756AF95ECC246_0_0_0 = { (void*)11764, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_tA2D4D42B65E78D1EB9798997DAAA8096EF968C04_0_0_0;
 Il2CppType U3CU3Ec_tA2D4D42B65E78D1EB9798997DAAA8096EF968C04_0_0_0 = { (void*)6347, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -78889,17 +78901,17 @@ extern Il2CppType Statistics_t11CF93D4C83ABFDDFD0BBAD848B752181939A2E5_0_0_6;
 Il2CppType Statistics_t11CF93D4C83ABFDDFD0BBAD848B752181939A2E5_0_0_6 = { (void*)10350, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Tag_t65C719EEBD4BD6BC3814607DC26A76E97D24E034_0_0_0;
-Il2CppType Tag_t65C719EEBD4BD6BC3814607DC26A76E97D24E034_0_0_0 = { (void*)12501, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Tag_t65C719EEBD4BD6BC3814607DC26A76E97D24E034_0_0_0 = { (void*)12503, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Tag_t65C719EEBD4BD6BC3814607DC26A76E97D24E034_0_0_32854;
-Il2CppType Tag_t65C719EEBD4BD6BC3814607DC26A76E97D24E034_0_0_32854 = { (void*)12501, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Tag_t65C719EEBD4BD6BC3814607DC26A76E97D24E034_0_0_32854 = { (void*)12503, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Subscriber_t63E20F12ACB64582EEE0294EBD24F345AE88EC26_0_0_0;
 Il2CppType Subscriber_t63E20F12ACB64582EEE0294EBD24F345AE88EC26_0_0_0 = { (void*)3522, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4_0_0_0;
-Il2CppType UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4_0_0_0 = { (void*)12498, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4_0_0_0 = { (void*)12500, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4_0_0_17;
-Il2CppType UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4_0_0_17 = { (void*)12498, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4_0_0_17 = { (void*)12500, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType CACD_t4A1FCA2818C7648399B1E86D4CBA7861D3FEB022_0_0_0;
 Il2CppType CACD_t4A1FCA2818C7648399B1E86D4CBA7861D3FEB022_0_0_0 = { (void*)817, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -79430,7 +79442,7 @@ extern Il2CppType JobResultStruct_tBD1D0707FFBD74E5A1A3D918D176DEC8055C1F30_0_0_
 Il2CppType JobResultStruct_tBD1D0707FFBD74E5A1A3D918D176DEC8055C1F30_0_0_0 = { (void*)7682, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CGetEnumeratorU3Ed__38_t51BD381572984D2B6B445E2BEE52561A47DC6394_0_0_0;
-Il2CppType U3CGetEnumeratorU3Ed__38_t51BD381572984D2B6B445E2BEE52561A47DC6394_0_0_0 = { (void*)11875, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CGetEnumeratorU3Ed__38_t51BD381572984D2B6B445E2BEE52561A47DC6394_0_0_0 = { (void*)11876, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType PropertyBag_tA8FAEDC4A71A3EDCF2B14BEB28E428C05EEB5BAB_0_0_0;
 Il2CppType PropertyBag_tA8FAEDC4A71A3EDCF2B14BEB28E428C05EEB5BAB_0_0_0 = { (void*)2730, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -79659,7 +79671,7 @@ extern Il2CppType U3CbufferU3Ee__FixedBuffer_tB4EA1F2A29AF2E22AE2613C49F54F51557
 Il2CppType U3CbufferU3Ee__FixedBuffer_tB4EA1F2A29AF2E22AE2613C49F54F51557C44304_0_0_1 = { (void*)3627, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType HitInfo_t34AF939575E1C059D581AB7ED8F039BCFFC70314_0_0_0;
-Il2CppType HitInfo_t34AF939575E1C059D581AB7ED8F039BCFFC70314_0_0_0 = { (void*)12324, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType HitInfo_t34AF939575E1C059D581AB7ED8F039BCFFC70314_0_0_0 = { (void*)12326, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SequenceConstructPosContext_tDEC4FB1B8F19EFD1AC27C150D561C2D4F6090BA7_0_0_0;
 Il2CppType SequenceConstructPosContext_tDEC4FB1B8F19EFD1AC27C150D561C2D4F6090BA7_0_0_0 = { (void*)4347, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -79694,13 +79706,13 @@ extern Il2CppType ConnectionGroup_tCCD63C39E616C7AA50A627F059CF0ED69D58C037_0_0_
 Il2CppType ConnectionGroup_tCCD63C39E616C7AA50A627F059CF0ED69D58C037_0_0_1 = { (void*)5383, 1, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CInitializeOnStartAsyncU3Ed__13_t8D0A1B99D1096E019342FEE3ACEECC787CBC6BA9_0_0_0;
-Il2CppType U3CInitializeOnStartAsyncU3Ed__13_t8D0A1B99D1096E019342FEE3ACEECC787CBC6BA9_0_0_0 = { (void*)12626, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CInitializeOnStartAsyncU3Ed__13_t8D0A1B99D1096E019342FEE3ACEECC787CBC6BA9_0_0_0 = { (void*)12628, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3COnServicesReadyU3Ed__9_t5C5C2D7167E7423DFBAC65F2EEC420D5A1F5ED63_0_0_0;
-Il2CppType U3COnServicesReadyU3Ed__9_t5C5C2D7167E7423DFBAC65F2EEC420D5A1F5ED63_0_0_0 = { (void*)12627, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3COnServicesReadyU3Ed__9_t5C5C2D7167E7423DFBAC65F2EEC420D5A1F5ED63_0_0_0 = { (void*)12629, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CSetupAsyncU3Ed__12_t1CB5F64262A3851B9CC662DCDC077252B726B97D_0_0_0;
-Il2CppType U3CSetupAsyncU3Ed__12_t1CB5F64262A3851B9CC662DCDC077252B726B97D_0_0_0 = { (void*)12628, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CSetupAsyncU3Ed__12_t1CB5F64262A3851B9CC662DCDC077252B726B97D_0_0_0 = { (void*)12630, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CExecuteCreateAsyncU3Ed__55_t17CC86BB51A251D58857498885441F95763EC69C_0_0_0;
 Il2CppType U3CExecuteCreateAsyncU3Ed__55_t17CC86BB51A251D58857498885441F95763EC69C_0_0_0 = { (void*)6572, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -79842,11 +79854,11 @@ extern Il2CppType Slot_tE77390C1BD6C1E3AD390BE2F0DA5EADD9FB1F8C8_0_0_0;
 Il2CppType Slot_tE77390C1BD6C1E3AD390BE2F0DA5EADD9FB1F8C8_0_0_0 = { (void*)9080, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_0;
-Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_0 = { (void*)11860, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_0 = { (void*)11861, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_1;
-Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_1 = { (void*)11860, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_1 = { (void*)11861, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_32854;
-Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_32854 = { (void*)11860, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType ContextStatus_tF705DBD8A9609E08A3008654709427DF4F624A60_0_0_32854 = { (void*)11861, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_t4DE01057A44361C0B94259D0EC47686EF7255D30_0_0_0;
 Il2CppType U3CU3Ec_t4DE01057A44361C0B94259D0EC47686EF7255D30_0_0_0 = { (void*)3186, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -80311,7 +80323,7 @@ extern Il2CppType U3CWriteAsyncInternalU3Ed__62_t4107B91C61D123AE21D81AD81511BD8
 Il2CppType U3CWriteAsyncInternalU3Ed__62_t4107B91C61D123AE21D81AD81511BD806FFE18A8_0_0_0 = { (void*)1574, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CGetConfigAsyncU3Ed__2_tF7D4A87AA0217216CDAE3FFB007ABC2AFA3CB152_0_0_0;
-Il2CppType U3CGetConfigAsyncU3Ed__2_tF7D4A87AA0217216CDAE3FFB007ABC2AFA3CB152_0_0_0 = { (void*)12600, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CGetConfigAsyncU3Ed__2_tF7D4A87AA0217216CDAE3FFB007ABC2AFA3CB152_0_0_0 = { (void*)12602, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType ProbabilisticMap_t0DA8A558FAD7B468FD97F480BFF8CDFA5E1F024B_0_0_0;
 Il2CppType ProbabilisticMap_t0DA8A558FAD7B468FD97F480BFF8CDFA5E1F024B_0_0_0 = { (void*)102, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -80328,9 +80340,9 @@ extern Il2CppType U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B_0
 Il2CppType U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B_0_0_0 = { (void*)3959, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_tFB118A78E4F30BBE349824C68A88924546CC4E77_0_0_0;
-Il2CppType U3CU3Ec_tFB118A78E4F30BBE349824C68A88924546CC4E77_0_0_0 = { (void*)11890, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_tFB118A78E4F30BBE349824C68A88924546CC4E77_0_0_0 = { (void*)11891, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType U3CU3Ec_tFB118A78E4F30BBE349824C68A88924546CC4E77_0_0_54;
-Il2CppType U3CU3Ec_tFB118A78E4F30BBE349824C68A88924546CC4E77_0_0_54 = { (void*)11890, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec_tFB118A78E4F30BBE349824C68A88924546CC4E77_0_0_54 = { (void*)11891, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass14_0_1_t9D9F84AC395791F96032329F33624C91980C33B0_0_0_0;
 Il2CppType U3CU3Ec__DisplayClass14_0_1_t9D9F84AC395791F96032329F33624C91980C33B0_0_0_0 = { (void*)5912, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -80939,7 +80951,7 @@ extern Il2CppType U3CU3Ec__DisplayClass11_0_tB7B1F386CA9953B1210B656FEA797A052CC
 Il2CppType U3CU3Ec__DisplayClass11_0_tB7B1F386CA9953B1210B656FEA797A052CC7E9C0_0_0_0 = { (void*)1134, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3CForgetU3Eg__ForgetAwaitedU7C0_0U3Ed_tB2ED05BD046AF44B57DAE92984337A6BC43978ED_0_0_0;
-Il2CppType U3CU3CForgetU3Eg__ForgetAwaitedU7C0_0U3Ed_tB2ED05BD046AF44B57DAE92984337A6BC43978ED_0_0_0 = { (void*)11892, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CU3CForgetU3Eg__ForgetAwaitedU7C0_0U3Ed_tB2ED05BD046AF44B57DAE92984337A6BC43978ED_0_0_0 = { (void*)11893, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CompleteOnInvokePromise_t6C71F17C7298C41A6A42081811C7D5BA67702142_0_0_0;
 Il2CppType CompleteOnInvokePromise_t6C71F17C7298C41A6A42081811C7D5BA67702142_0_0_0 = { (void*)602, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -81066,7 +81078,7 @@ extern Il2CppType UxmlTraits_t473412CE714743D77336C6FA51CF128CAD55ED3D_0_0_0;
 Il2CppType UxmlTraits_t473412CE714743D77336C6FA51CF128CAD55ED3D_0_0_0 = { (void*)1934, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType BindingsMarshaller_t645B9F8ECA5E1D216886FC8572FB3BD7DDEC7D00_0_0_0;
-Il2CppType BindingsMarshaller_t645B9F8ECA5E1D216886FC8572FB3BD7DDEC7D00_0_0_0 = { (void*)12485, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_t645B9F8ECA5E1D216886FC8572FB3BD7DDEC7D00_0_0_0 = { (void*)12487, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType MissingCharacterEventCallback_t26E0AD04BD27B7E35AD648D0B549D13330921DED_0_0_0;
 Il2CppType MissingCharacterEventCallback_t26E0AD04BD27B7E35AD648D0B549D13330921DED_0_0_0 = { (void*)9849, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -81314,7 +81326,7 @@ extern Il2CppType TimerComparer_tA489751F7F61781F51DFF2033BCA60B91C1B2C50_0_0_0;
 Il2CppType TimerComparer_tA489751F7F61781F51DFF2033BCA60B91C1B2C50_0_0_0 = { (void*)544, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType TimerScope_tA1F23C53DC2847CFFC29D7A8956F639954716702_0_0_0;
-Il2CppType TimerScope_tA1F23C53DC2847CFFC29D7A8956F639954716702_0_0_0 = { (void*)11793, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType TimerScope_tA1F23C53DC2847CFFC29D7A8956F639954716702_0_0_0 = { (void*)11824, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Callback_tA82FB058E98BD8625CF1B4DC6D63600B1B129835_0_0_0;
 Il2CppType Callback_tA82FB058E98BD8625CF1B4DC6D63600B1B129835_0_0_0 = { (void*)5293, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -81744,9 +81756,9 @@ extern Il2CppType EvaluationFlags_t67C5A1107F2D15642FDDE4F4DBA15642290BDEF2_0_0_
 Il2CppType EvaluationFlags_t67C5A1107F2D15642FDDE4F4DBA15642290BDEF2_0_0_32854 = { (void*)3102, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SampleType_tBCAED52D217E8C3FC3A26223617D217726CCF4E6_0_0_0;
-Il2CppType SampleType_tBCAED52D217E8C3FC3A26223617D217726CCF4E6_0_0_0 = { (void*)12274, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SampleType_tBCAED52D217E8C3FC3A26223617D217726CCF4E6_0_0_0 = { (void*)12276, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType SampleType_tBCAED52D217E8C3FC3A26223617D217726CCF4E6_0_0_32854;
-Il2CppType SampleType_tBCAED52D217E8C3FC3A26223617D217726CCF4E6_0_0_32854 = { (void*)12274, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SampleType_tBCAED52D217E8C3FC3A26223617D217726CCF4E6_0_0_32854 = { (void*)12276, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec_tFB1EA0550FFA3092839A8C6FE8E170BD5D84FFD6_0_0_0;
 Il2CppType U3CU3Ec_tFB1EA0550FFA3092839A8C6FE8E170BD5D84FFD6_0_0_0 = { (void*)2895, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -81839,17 +81851,17 @@ extern Il2CppType Decoder_t956CCB06937C196AFF9C2ECB9557C4469F2FAF2E_0_0_0;
 Il2CppType Decoder_t956CCB06937C196AFF9C2ECB9557C4469F2FAF2E_0_0_0 = { (void*)661, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType SupportedScopesEnum_tB31C50569430F49DE4A78C99C1B18324C50D978A_0_0_0;
-Il2CppType SupportedScopesEnum_tB31C50569430F49DE4A78C99C1B18324C50D978A_0_0_0 = { (void*)12128, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SupportedScopesEnum_tB31C50569430F49DE4A78C99C1B18324C50D978A_0_0_0 = { (void*)12130, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType SupportedScopesEnum_tB31C50569430F49DE4A78C99C1B18324C50D978A_0_0_32854;
-Il2CppType SupportedScopesEnum_tB31C50569430F49DE4A78C99C1B18324C50D978A_0_0_32854 = { (void*)12128, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType SupportedScopesEnum_tB31C50569430F49DE4A78C99C1B18324C50D978A_0_0_32854 = { (void*)12130, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CInitializeAsyncU3Ed__27_t4103A49D93AF697568852E0844F564E409AF434B_0_0_0;
-Il2CppType U3CInitializeAsyncU3Ed__27_t4103A49D93AF697568852E0844F564E409AF434B_0_0_0 = { (void*)12522, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CInitializeAsyncU3Ed__27_t4103A49D93AF697568852E0844F564E409AF434B_0_0_0 = { (void*)12524, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType CreationDelegate_tFBFDFC77F9F874CD9C3B966D1AD564BF5315E405_0_0_0;
-Il2CppType CreationDelegate_tFBFDFC77F9F874CD9C3B966D1AD564BF5315E405_0_0_0 = { (void*)12524, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CreationDelegate_tFBFDFC77F9F874CD9C3B966D1AD564BF5315E405_0_0_0 = { (void*)12526, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 extern Il2CppType CreationDelegate_tFBFDFC77F9F874CD9C3B966D1AD564BF5315E405_0_0_17;
-Il2CppType CreationDelegate_tFBFDFC77F9F874CD9C3B966D1AD564BF5315E405_0_0_17 = { (void*)12524, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType CreationDelegate_tFBFDFC77F9F874CD9C3B966D1AD564BF5315E405_0_0_17 = { (void*)12526, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CEnableServicesInitializationAsyncU3Ed__1_tAC20D219AB4876F92E378792660AF104511FA482_0_0_0;
 Il2CppType U3CEnableServicesInitializationAsyncU3Ed__1_tAC20D219AB4876F92E378792660AF104511FA482_0_0_0 = { (void*)11597, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -81871,7 +81883,7 @@ extern Il2CppType U3CInitializeServicesAsyncU3Ed__33_t1D393D66BFA719C6BC0E8BDB25
 Il2CppType U3CInitializeServicesAsyncU3Ed__33_t1D393D66BFA719C6BC0E8BDB254B8187B4777CE8_0_0_0 = { (void*)11603, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400_0_0_0;
-Il2CppType MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400_0_0_0 = { (void*)12698, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400_0_0_0 = { (void*)12700, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType WorkRequest_t8AF542F2E248D9234341817CDB5F76C27D348B44_0_0_0;
 Il2CppType WorkRequest_t8AF542F2E248D9234341817CDB5F76C27D348B44_0_0_0 = { (void*)8086, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -82010,25 +82022,25 @@ extern Il2CppType SimulatorParameters_tC3C55F01C7027F7CBEA00FBD6828ACBBE16F3A67_
 Il2CppType SimulatorParameters_tC3C55F01C7027F7CBEA00FBD6828ACBBE16F3A67_0_0_6 = { (void*)7610, 6, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BindingsMarshaller_t691BC6DD6926DEDAF7ADF1E3647128657E65747E_0_0_0;
-Il2CppType BindingsMarshaller_t691BC6DD6926DEDAF7ADF1E3647128657E65747E_0_0_0 = { (void*)12065, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_t691BC6DD6926DEDAF7ADF1E3647128657E65747E_0_0_0 = { (void*)12067, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Result_tFB98154F15BF37A66902802D441FEFADC68D4C87_0_0_0;
-Il2CppType Result_tFB98154F15BF37A66902802D441FEFADC68D4C87_0_0_0 = { (void*)12064, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Result_tFB98154F15BF37A66902802D441FEFADC68D4C87_0_0_0 = { (void*)12066, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType Result_tFB98154F15BF37A66902802D441FEFADC68D4C87_0_0_32854;
-Il2CppType Result_tFB98154F15BF37A66902802D441FEFADC68D4C87_0_0_32854 = { (void*)12064, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Result_tFB98154F15BF37A66902802D441FEFADC68D4C87_0_0_32854 = { (void*)12066, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UnityWebRequestError_t7CF32767F0B965DF6DF5FA7A6E2E59A7C662A1E5_0_0_0;
-Il2CppType UnityWebRequestError_t7CF32767F0B965DF6DF5FA7A6E2E59A7C662A1E5_0_0_0 = { (void*)12063, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UnityWebRequestError_t7CF32767F0B965DF6DF5FA7A6E2E59A7C662A1E5_0_0_0 = { (void*)12065, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UnityWebRequestError_t7CF32767F0B965DF6DF5FA7A6E2E59A7C662A1E5_0_0_32854;
-Il2CppType UnityWebRequestError_t7CF32767F0B965DF6DF5FA7A6E2E59A7C662A1E5_0_0_32854 = { (void*)12063, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UnityWebRequestError_t7CF32767F0B965DF6DF5FA7A6E2E59A7C662A1E5_0_0_32854 = { (void*)12065, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType UnityWebRequestMethod_tF87F2372BD1188EDFA1122DC4A809B345440778D_0_0_0;
-Il2CppType UnityWebRequestMethod_tF87F2372BD1188EDFA1122DC4A809B345440778D_0_0_0 = { (void*)12062, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UnityWebRequestMethod_tF87F2372BD1188EDFA1122DC4A809B345440778D_0_0_0 = { (void*)12064, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType UnityWebRequestMethod_tF87F2372BD1188EDFA1122DC4A809B345440778D_0_0_32854;
-Il2CppType UnityWebRequestMethod_tF87F2372BD1188EDFA1122DC4A809B345440778D_0_0_32854 = { (void*)12062, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType UnityWebRequestMethod_tF87F2372BD1188EDFA1122DC4A809B345440778D_0_0_32854 = { (void*)12064, 32854, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BindingsMarshaller_tD0BF40CCE3EC41823960F5FA57E2C728623A5C64_0_0_0;
-Il2CppType BindingsMarshaller_tD0BF40CCE3EC41823960F5FA57E2C728623A5C64_0_0_0 = { (void*)12060, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_tD0BF40CCE3EC41823960F5FA57E2C728623A5C64_0_0_0 = { (void*)12062, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass0_0_t897BCE995DA45176E7EDC0C4DB94E7EFEB52072C_0_0_0;
 Il2CppType U3CU3Ec__DisplayClass0_0_t897BCE995DA45176E7EDC0C4DB94E7EFEB52072C_0_0_0 = { (void*)6995, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -82207,7 +82219,7 @@ extern Il2CppType ScriptRunDelayedTasks_t836195796CF358BFA2A1A24B90C69DB7F95EEC8
 Il2CppType ScriptRunDelayedTasks_t836195796CF358BFA2A1A24B90C69DB7F95EEC80_0_0_0 = { (void*)8266, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType BindingsMarshaller_t32D0012375DDCE50C6552AA78583C1256BBEC3BA_0_0_0;
-Il2CppType BindingsMarshaller_t32D0012375DDCE50C6552AA78583C1256BBEC3BA_0_0_0 = { (void*)12067, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType BindingsMarshaller_t32D0012375DDCE50C6552AA78583C1256BBEC3BA_0_0_0 = { (void*)12069, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Check_t9871FC2033ABF87812304D4DB64241F2D0981230_0_0_0;
 Il2CppType Check_t9871FC2033ABF87812304D4DB64241F2D0981230_0_0_0 = { (void*)4849, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -82539,10 +82551,10 @@ extern Il2CppType VisualElementScheduledItem_1_t86E5C9184D9AABB89ABEFF75D924FE51
 Il2CppType VisualElementScheduledItem_1_t86E5C9184D9AABB89ABEFF75D924FE51A9BBA07D_0_0_0 = { (void*)2593, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass3_0_1_t3D45CCA898CA27CA406C03788D801789D48D6083_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass3_0_1_t3D45CCA898CA27CA406C03788D801789D48D6083_0_0_0 = { (void*)11894, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass3_0_1_t3D45CCA898CA27CA406C03788D801789D48D6083_0_0_0 = { (void*)11895, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec__DisplayClass3_1_1_tF2D00EE1DDC5E03CEBD9B623307A4AD52B165DDB_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass3_1_1_tF2D00EE1DDC5E03CEBD9B623307A4AD52B165DDB_0_0_0 = { (void*)11895, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass3_1_1_tF2D00EE1DDC5E03CEBD9B623307A4AD52B165DDB_0_0_0 = { (void*)11896, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CU3Ec_tBEF0E1FD392BAD0A893949AFC4DA7439F19842C5_0_0_0;
 Il2CppType U3CU3Ec_tBEF0E1FD392BAD0A893949AFC4DA7439F19842C5_0_0_0 = { (void*)3049, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -82696,10 +82708,10 @@ extern Il2CppType U3CSendAsyncU3Ed__15_1_tFE83422E6920CCA586CBB869BB956CFFBF8110
 Il2CppType U3CSendAsyncU3Ed__15_1_tFE83422E6920CCA586CBB869BB956CFFBF811083_0_0_0 = { (void*)10659, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39_0_0_0;
-Il2CppType U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39_0_0_0 = { (void*)12147, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39_0_0_0 = { (void*)12149, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CSendAsyncU3Ed__15_1_tC421854763B35E476BC08A08CA6A64E386CD5CC0_0_0_0;
-Il2CppType U3CSendAsyncU3Ed__15_1_tC421854763B35E476BC08A08CA6A64E386CD5CC0_0_0_0 = { (void*)12148, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CSendAsyncU3Ed__15_1_tC421854763B35E476BC08A08CA6A64E386CD5CC0_0_0_0 = { (void*)12150, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType U3CFinishWritingU3Ed__31_tDF8831289CD8BAA1681E38852916D2E3EF13E977_0_0_0;
 Il2CppType U3CFinishWritingU3Ed__31_tDF8831289CD8BAA1681E38852916D2E3EF13E977_0_0_0 = { (void*)5409, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -83282,10 +83294,10 @@ extern Il2CppType Ssse3_t1E587EE3779FDCFC9F8D76A14EEEB4F2BB5881FE_0_0_0;
 Il2CppType Ssse3_t1E587EE3779FDCFC9F8D76A14EEEB4F2BB5881FE_0_0_0 = { (void*)9759, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CNodesU3Ed__18_t7A83FD09099FD062B2BCC201FEC49C58CF13C4C1_0_0_0;
-Il2CppType U3CNodesU3Ed__18_t7A83FD09099FD062B2BCC201FEC49C58CF13C4C1_0_0_0 = { (void*)12079, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CNodesU3Ed__18_t7A83FD09099FD062B2BCC201FEC49C58CF13C4C1_0_0_0 = { (void*)12081, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ContentReader_t56371E0C4A048375E6F67D1055871BE63348066E_0_0_0;
-Il2CppType ContentReader_t56371E0C4A048375E6F67D1055871BE63348066E_0_0_0 = { (void*)12078, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ContentReader_t56371E0C4A048375E6F67D1055871BE63348066E_0_0_0 = { (void*)12080, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8_0_0_0;
 Il2CppType NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8_0_0_0 = { (void*)7165, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -83293,13 +83305,13 @@ extern Il2CppType NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8_0_0_17;
 Il2CppType NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8_0_0_17 = { (void*)7165, 17, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CGetAttributesU3Ed__116_t349AC65AB20D47B0EFABF0BA61E89C063BEE2E84_0_0_0;
-Il2CppType U3CGetAttributesU3Ed__116_t349AC65AB20D47B0EFABF0BA61E89C063BEE2E84_0_0_0 = { (void*)12084, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CGetAttributesU3Ed__116_t349AC65AB20D47B0EFABF0BA61E89C063BEE2E84_0_0_0 = { (void*)12086, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType ExtractKeyDelegate_t1DB43AE5BFC1EF26C7E4C5B72C91777F9F50C16C_0_0_0;
-Il2CppType ExtractKeyDelegate_t1DB43AE5BFC1EF26C7E4C5B72C91777F9F50C16C_0_0_0 = { (void*)12086, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType ExtractKeyDelegate_t1DB43AE5BFC1EF26C7E4C5B72C91777F9F50C16C_0_0_0 = { (void*)12088, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType XHashtableState_t28918D0F9685666DED43200F6BD50F3EB96E05ED_0_0_0;
-Il2CppType XHashtableState_t28918D0F9685666DED43200F6BD50F3EB96E05ED_0_0_0 = { (void*)12088, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType XHashtableState_t28918D0F9685666DED43200F6BD50F3EB96E05ED_0_0_0 = { (void*)12090, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType Capabilities_tA8B3A54A042CC9F32CA34A6A12E0253868A44257_0_0_0;
 Il2CppType Capabilities_tA8B3A54A042CC9F32CA34A6A12E0253868A44257_0_0_0 = { (void*)3634, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
@@ -84410,12 +84422,12 @@ extern Il2CppType U3CU3Ec_tA5B81A6073847609CE4731650ABA0A75D7D8B88A_0_0_54;
 Il2CppType U3CU3Ec_tA5B81A6073847609CE4731650ABA0A75D7D8B88A_0_0_54 = { (void*)5786, 54, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025_0_0_0;
-Il2CppType U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025_0_0_0 = { (void*)11957, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
+Il2CppType U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025_0_0_0 = { (void*)11959, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
 
 extern Il2CppType U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F_0_0_0;
-Il2CppType U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F_0_0_0 = { (void*)11958, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F_0_0_0 = { (void*)11960, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 extern Il2CppType U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F_0_0_1;
-Il2CppType U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F_0_0_1 = { (void*)11958, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F_0_0_1 = { (void*)11960, 1, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Enumerator_t1C21D4286E444F1B6BB681DEB0EF061F194C4165_0_0_0;
 Il2CppType Enumerator_t1C21D4286E444F1B6BB681DEB0EF061F194C4165_0_0_0 = { (void*)11116, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -85020,7 +85032,7 @@ extern Il2CppType StrBoolArray_tCA66E1F688A4BC6FA749195F867F59E523508DD6_0_0_0;
 Il2CppType StrBoolArray_tCA66E1F688A4BC6FA749195F867F59E523508DD6_0_0_0 = { (void*)9757, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType Entry_tCF3010B34FF66E2AD38F9D9E759EDFF9D0B620F9_0_0_0;
-Il2CppType Entry_tCF3010B34FF66E2AD38F9D9E759EDFF9D0B620F9_0_0_0 = { (void*)12087, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
+Il2CppType Entry_tCF3010B34FF66E2AD38F9D9E759EDFF9D0B620F9_0_0_0 = { (void*)12089, 0, IL2CPP_TYPE_VALUETYPE, 0, 0, 0, 1 };
 
 extern Il2CppType SingleObjectEnumerator_t4A92C1B8B2E37167742E12C10D13D6B3D6124D91_0_0_0;
 Il2CppType SingleObjectEnumerator_t4A92C1B8B2E37167742E12C10D13D6B3D6124D91_0_0_0 = { (void*)4151, 0, IL2CPP_TYPE_CLASS, 0, 0, 0, 0 };
@@ -85090,7 +85102,7 @@ extern Il2CppType ExecuteEvents_ShouldSendToComponent_mA3AF51B7FCEF81FF3C4A5A770
 Il2CppType ExecuteEvents_ShouldSendToComponent_mA3AF51B7FCEF81FF3C4A5A7708397CC58DB8661F_gp_0_0_0_0 = { (void*)4272, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferWriter_GetWriteSize_m20AB64B558C9482C9B602D93AC68707D36809058_gp_0_0_0_0;
-Il2CppType FastBufferWriter_GetWriteSize_m20AB64B558C9482C9B602D93AC68707D36809058_gp_0_0_0_0 = { (void*)4818, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType FastBufferWriter_GetWriteSize_m20AB64B558C9482C9B602D93AC68707D36809058_gp_0_0_0_0 = { (void*)4821, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType FastBufferWriter_GetWriteSize_mB650187A1A27C3495265AE0E194A463E8400BEA4_gp_0_0_0_0;
 Il2CppType FastBufferWriter_GetWriteSize_mB650187A1A27C3495265AE0E194A463E8400BEA4_gp_0_0_0_0 = { (void*)1787, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -85129,7 +85141,7 @@ extern Il2CppType MemoryExtensions_IsTypeComparableAsBytes_mCEA80F5B68D8BEDF699B
 Il2CppType MemoryExtensions_IsTypeComparableAsBytes_mCEA80F5B68D8BEDF699B87583C23305D24C5B661_gp_0_0_0_0 = { (void*)143, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType MetricIdTypeLibrary_RegisterType_m606BEE5A900E28B734F93D8C4ED3900AFB1CDAD9_gp_0_0_0_0;
-Il2CppType MetricIdTypeLibrary_RegisterType_m606BEE5A900E28B734F93D8C4ED3900AFB1CDAD9_gp_0_0_0_0 = { (void*)4781, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
+Il2CppType MetricIdTypeLibrary_RegisterType_m606BEE5A900E28B734F93D8C4ED3900AFB1CDAD9_gp_0_0_0_0 = { (void*)4784, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
 
 extern Il2CppType NetworkMessageManager_CreateMessageAndGetVersion_mD8072B669394616C315353C0277A3BFEE9D8E559_gp_0_0_0_0;
 Il2CppType NetworkMessageManager_CreateMessageAndGetVersion_mD8072B669394616C315353C0277A3BFEE9D8E559_gp_0_0_0_0 = { (void*)1569, 0, IL2CPP_TYPE_MVAR, 0, 0, 0, 0 };
@@ -118600,6 +118612,12 @@ const Il2CppType NetworkVariable_1_t3A617CF1B445C5BFCF75116BCE02D18623C05548_0_0
 extern const Il2CppType NetworkVariable_1_t3A617CF1B445C5BFCF75116BCE02D18623C05548_0_0_0;
 const Il2CppType NetworkVariable_1_t3A617CF1B445C5BFCF75116BCE02D18623C05548_0_0_0 = { &NetworkVariable_1_t3A617CF1B445C5BFCF75116BCE02D18623C05548_GenericClass, 0, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
 
+Il2CppGenericClass NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_GenericClass = { &NetworkVariable_1_t94C3F01C7229B6FB666B8D00F83BCDEE8F69E601_0_0_0, { &GenInst_UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B, NULL }, NULL };
+extern const Il2CppType NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_0_0_33;
+const Il2CppType NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_0_0_33 = { &NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_GenericClass, 33, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
+extern const Il2CppType NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_0_0_0;
+const Il2CppType NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_0_0_0 = { &NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_GenericClass, 0, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
+
 Il2CppGenericClass NetworkVariable_1_t975D4310742252DEE875A762C9247BAE9738AA81_GenericClass = { &NetworkVariable_1_t94C3F01C7229B6FB666B8D00F83BCDEE8F69E601_0_0_0, { &GenInst_NetworkTransformState_tCCC77820160AFE28825DDD9C3F090B523CA8F5ED, NULL }, NULL };
 extern const Il2CppType NetworkVariable_1_t975D4310742252DEE875A762C9247BAE9738AA81_0_0_0;
 const Il2CppType NetworkVariable_1_t975D4310742252DEE875A762C9247BAE9738AA81_0_0_0 = { &NetworkVariable_1_t975D4310742252DEE875A762C9247BAE9738AA81_GenericClass, 0, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
@@ -135274,6 +135292,10 @@ Il2CppGenericClass IReadOnlyCollection_1_t9FEEEEA7E8A9D487AC634350B7832639B86990
 extern const Il2CppType IReadOnlyCollection_1_t9FEEEEA7E8A9D487AC634350B7832639B869902A_0_0_0;
 const Il2CppType IReadOnlyCollection_1_t9FEEEEA7E8A9D487AC634350B7832639B869902A_0_0_0 = { &IReadOnlyCollection_1_t9FEEEEA7E8A9D487AC634350B7832639B869902A_GenericClass, 0, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
 
+Il2CppGenericClass IReadOnlyCollection_1_t15C8B3644D8263CCFA1C9403CA96B33BB5B94FCA_GenericClass = { &IReadOnlyCollection_1_t60DE5F929F49FC3DBD6AA43FA67D366F82560A51_0_0_0, { &GenInst_CombatEvent_tD2AABDD9A6F18630B18145365B46B8D9E00C0CFB, NULL }, NULL };
+extern const Il2CppType IReadOnlyCollection_1_t15C8B3644D8263CCFA1C9403CA96B33BB5B94FCA_0_0_0;
+const Il2CppType IReadOnlyCollection_1_t15C8B3644D8263CCFA1C9403CA96B33BB5B94FCA_0_0_0 = { &IReadOnlyCollection_1_t15C8B3644D8263CCFA1C9403CA96B33BB5B94FCA_GenericClass, 0, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
+
 Il2CppGenericClass IReadOnlyCollection_1_t9844C78999204FB2034D4F813ABA374B1DEA4474_GenericClass = { &IReadOnlyCollection_1_t60DE5F929F49FC3DBD6AA43FA67D366F82560A51_0_0_0, { &GenInst_Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785, NULL }, NULL };
 extern const Il2CppType IReadOnlyCollection_1_t9844C78999204FB2034D4F813ABA374B1DEA4474_0_0_0;
 const Il2CppType IReadOnlyCollection_1_t9844C78999204FB2034D4F813ABA374B1DEA4474_0_0_0 = { &IReadOnlyCollection_1_t9844C78999204FB2034D4F813ABA374B1DEA4474_GenericClass, 0, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
@@ -140228,7 +140250,7 @@ Il2CppGenericClass XHashtable_1_t90FECC8F1A1D788B570F64C55948894D00060891_Generi
 extern const Il2CppType XHashtable_1_t90FECC8F1A1D788B570F64C55948894D00060891_0_0_0;
 const Il2CppType XHashtable_1_t90FECC8F1A1D788B570F64C55948894D00060891_0_0_0 = { &XHashtable_1_t90FECC8F1A1D788B570F64C55948894D00060891_GenericClass, 0, IL2CPP_TYPE_GENERICINST, 0, 0, 0, 0 };
 IL2CPP_EXTERN_C const Il2CppType* const  g_Il2CppTypeTable[];
-const Il2CppType* const  g_Il2CppTypeTable[45270] = 
+const Il2CppType* const  g_Il2CppTypeTable[45278] = 
 {
 &Activator_CreateInstance_m81E0487BEFEFBF40ADA151C0920E9030EA6182C3_gp_0_0_0_0,
 &Aliasing_ExpectAliased_m5F522D3E7377882109D94A2EF00E09CE68D469E0_gp_0_0_0_0,
@@ -153201,6 +153223,7 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &NetworkVariable_1_t83AA5AC1A273FE4FC792592FD29B47ED88273C71_0_0_1,
 &NetworkVariable_1_tFC314B8E3B7625A7D11664C73ED20EFF23F15FD9_0_0_33,
 &NetworkVariable_1_t3A617CF1B445C5BFCF75116BCE02D18623C05548_0_0_33,
+&NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_0_0_33,
 &NetworkVariable_1_t975D4310742252DEE875A762C9247BAE9738AA81_0_0_0,
 &Node_t82E36EC90A91286397D275B6DF030BB9AC0A8928_0_0_0,
 &Node_t82E36EC90A91286397D275B6DF030BB9AC0A8928_0_0_1,
@@ -157669,7 +157692,8 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &DynamicCallbackListU26_t84C94E5A7B80BC9E25FDA6CF44968C8D5BFD6C85_1_0_0,
 &ExpressionU26_t65CDACEE7C38DB38BB61E90143F02B7DE41A768D_1_0_2,
 &U3CU3Ec__DisplayClass56_0U26_t922BE201302EA57589D59F6BDBD1134E85AB043A_1_0_0,
-&U3CU3Ec__DisplayClass77_0U26_t2F06BDBE019BBCBA044E69C79506BE97A2E0F393_1_0_0,
+&U3CU3Ec__DisplayClass54_0U26_t55A2B517F13CD9B9817B2E7CBF23112E351E8004_1_0_0,
+&U3CU3Ec__DisplayClass80_0U26_t3FC773E03090FAD4B37F4A603CCFE7F3FF8BBC3B_1_0_0,
 &GuidResultU26_t520418D2E34174087BFA6446A4AB05DA34D7B169_1_0_0,
 &HIDDeviceDescriptorU26_tA1807F3E6B9B84E25E8C548A75453B6841657D48_1_0_0,
 &HIDElementDescriptorU26_t3ABE1276E41ADD6A11304F1A90CB0829562E78BA_1_0_0,
@@ -161112,6 +161136,7 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &CombatConfig_t31AA41B37369B19452D02699E3B2A9BBF0C54DA0_0_0_0,
 &CombatEvent_tD2AABDD9A6F18630B18145365B46B8D9E00C0CFB_0_0_0,
 &CombatResult_t1E099F82136246B9117F4BB0F904CACD2E8D3E25_0_0_0,
+&CombatResult_t1E099F82136246B9117F4BB0F904CACD2E8D3E25_0_0_6,
 &CombatSimulator_t9A8C17B4A5D5E27BDA24C733864EB5BA1421DFB0_0_0_0,
 &CombatStartPayloadNet_tD0D1891142CE6133D7359649BCE3EDF16078B61A_0_0_0,
 &Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC_0_0_0,
@@ -163573,6 +163598,7 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &GridCoord_t68F529F60F61F285A4E8C2C01498A32F8D08DA54_0_0_0,
 &GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_0,
 &GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_1,
+&GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29_0_0_6,
 &GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_0,
 &GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_1,
 &GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74_0_0_6,
@@ -175000,7 +175026,8 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &GreaterThanOrEqualUInt16_t2E3CC34AB11D35B9C5E28DE8CD91598F40CACFC4_0_0_0,
 &GreaterThanOrEqualUInt32_tA287838BB9B9AC513BC8BAD9A1D818C99DE0781F_0_0_0,
 &GreaterThanOrEqualUInt64_t191F986900630D1A3F06BDCE35B839270812EA05_0_0_0,
-&U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA_0_0_0,
+&U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232_0_0_0,
+&U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D_0_0_0,
 &Axis_t6697888ECDE627B530C294F2BF8B76AD38220B38_0_0_0,
 &Axis_t6697888ECDE627B530C294F2BF8B76AD38220B38_0_0_4,
 &Axis_t6697888ECDE627B530C294F2BF8B76AD38220B38_0_0_32854,
@@ -177042,8 +177069,9 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &GetValueVisitor_1_t1396ACD1E395057027556B3A24697A14FD1EB133_0_0_0,
 &PropertyDescriptorEnumerator_t1008D0013E8DE1AB7B00FD1EF37C5256F9E53811_0_0_0,
 &U3CU3Ec__DisplayClass36_0_t2EF6701E046D7D850BC6828B0999C54472091851_0_0_0,
-&U3COnClickPlayAgainU3Ed__17_tE34A9F6E2B124523D30A862482A98C03E8A470C7_0_0_0,
-&U3COnClickSearchOnlineMatchU3Ed__15_tC7036E44C7B9032CEF3D76757419503CB5FC0EFD_0_0_0,
+&U3COnClickPlayAgainU3Ed__22_t9615B94CA7354D9DEA23B9C665AE3B807CAD7104_0_0_0,
+&U3COnClickSearchOnlineMatchU3Ed__20_tD6E565C97BB26BB3C7C0CCDCD2A17E49ACC2A0A6_0_0_0,
+&U3CPlaybackCombatRoutineU3Ed__31_tF618BB6130039EB45994F16E46D756AF95ECC246_0_0_0,
 &U3CU3Ec_tA2D4D42B65E78D1EB9798997DAAA8096EF968C04_0_0_0,
 &U3CU3Ec_tA2D4D42B65E78D1EB9798997DAAA8096EF968C04_0_0_54,
 &U3CU3Ec__DisplayClass3_0_t2FCD624A39012D19F2FA803420AE0E6550FA0866_0_0_0,
@@ -182286,6 +182314,7 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &IReadOnlyCollection_1_t71D7D303E73CB73A9D96EEB366774075DC8CFBF1_0_0_0,
 &IReadOnlyCollection_1_t14C84E66A7DC0212251CB1B7D555503EED77E3EB_0_0_0,
 &IReadOnlyCollection_1_t9FEEEEA7E8A9D487AC634350B7832639B869902A_0_0_0,
+&IReadOnlyCollection_1_t15C8B3644D8263CCFA1C9403CA96B33BB5B94FCA_0_0_0,
 &IReadOnlyCollection_1_t9844C78999204FB2034D4F813ABA374B1DEA4474_0_0_0,
 &IReadOnlyCollection_1_t79D7DEBF8DAB2D60CB90AC5B88C2E0B12B2BD420_0_0_0,
 &IReadOnlyCollection_1_tBC5119158FB55C0F6D545E6B0F7C2E645B2EBDC2_0_0_0,
@@ -182950,6 +182979,7 @@ const Il2CppType* const  g_Il2CppTypeTable[45270] =
 &NetworkVariable_1_tB915BB6FBC6C105E1E200566260B741FD84F8F6D_0_0_0,
 &NetworkVariable_1_tFC314B8E3B7625A7D11664C73ED20EFF23F15FD9_0_0_0,
 &NetworkVariable_1_t3A617CF1B445C5BFCF75116BCE02D18623C05548_0_0_0,
+&NetworkVariable_1_t772F4C51616390A48BE990A6B7F96F00D793AC55_0_0_0,
 &Node_t67072FD48E4F8870CBFBBC65D20A021C6EA712BC_0_0_0,
 &Node_t1297ECC886689B1BC10CFA385D36A4DC65580851_0_0_0,
 &NodePath_t298673C1DD22E5F0DE341598DF9B54CB2775CEF7_0_0_0,

@@ -65,6 +65,7 @@ struct IReadOnlyList_1_t72C2EA48B7DB789630603768D6298B25B7D98E60;
 struct IReadOnlyList_1_tB4711DED5A389D6068DE7AEC5E8F1DC840148FE9;
 struct IReadOnlyList_1_t3C79C7AD35E0617D0B2B941CF2FDF06F10557120;
 struct IReadOnlyList_1_t5DDD9827188FBF2322D02F7D19E7417C80A2A8C7;
+struct IReadOnlyList_1_t7BB300FE9C8B0D3BCB34B752D2516BD12EB5E8CF;
 struct IReadOnlyList_1_tB3E752EEDBD3569DACFC893BFF0AD60E0EAFA188;
 struct InputControl_1_tC164085710F2FAA9161295C9B7FE273AF893CF66;
 struct InputProcessor_1_tFE49B42CB371A9A2A3F29802695BD251947AD0B4;
@@ -157,6 +158,7 @@ struct MethodInfo_t;
 struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
 struct PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD;
+struct PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93;
 struct Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A;
 struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF;
 struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
@@ -202,7 +204,9 @@ IL2CPP_EXTERN_C RuntimeClass* HashSet_1_tCB46B4AD1520B01206C401CB589E8E82300C26F
 IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_t14C84E66A7DC0212251CB1B7D555503EED77E3EB_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_t1C55FA618307BB01477CA57A7359D1AC4DDEBFC4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_t71D7D303E73CB73A9D96EEB366774075DC8CFBF1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_tBA250D556D09440D4C5D53F04CABE5CE3A25D83C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_t72C2EA48B7DB789630603768D6298B25B7D98E60_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_t7BB300FE9C8B0D3BCB34B752D2516BD12EB5E8CF_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_tB3E752EEDBD3569DACFC893BFF0AD60E0EAFA188_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_tC86A6C23D29687253548309A9B8B284FF8334E1E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var;
@@ -503,6 +507,12 @@ struct GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74  : public R
 	Action_1_tFF0AB6C7248077AEE42A284633FFEAABD74B1AB7* ___OnConnectionsChanged;
 	Action_1_t1123D8780C912D3DF9972E67D988A0CA4CA19D03* ___OnItemMerged;
 	Action_2_t89103F084419C0E3B56E3E7C2FDD1DDE0BDEEB79* ___OnItemRemoved;
+};
+struct PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93  : public RuntimeObject
+{
+	RuntimeObject* ___U3CCharacterIdsU3Ek__BackingField;
+	RuntimeObject* ___U3CWeaponIdsU3Ek__BackingField;
+	RuntimeObject* ___U3CExpansionIdsU3Ek__BackingField;
 };
 struct String_t  : public RuntimeObject
 {
@@ -812,7 +822,12 @@ struct __StaticArrayInitTypeSizeU3D16_t26CBA5F746C683AD8B37499B70AC2661B3A24AE1
 	};
 };
 #pragma pack(pop, tp)
-struct U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA 
+struct U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232 
+{
+	GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* ___U3CU3E4__this;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___parent;
+};
+struct U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D 
 {
 	Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D* ___dict;
 };
@@ -3183,15 +3198,22 @@ inline void List_1_Add_mDC1440FA2AF011C4A77DBD98A812346AA1A0E88E_inline (List_1_
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_SummonPoolPrefabs_m8FBA55CC25AD453AF5AEA30F0926AF61BDF0CC7D_inline (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68 (int32_t ___0_minInclusive, int32_t ___1_maxExclusive, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_ClearUnplacedTrayPieces_m5488941FB094F39662A01AB691DE06123D14813E (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* PlayerRoundDeal_get_CharacterIds_m9D19647D042BA38D0F6917CEA876747981B6C88F_inline (PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C54_0_mDF4A541EDF23A1979F8EADAD4E6E052BBAA63CD5 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, String_t* ___0_itemId, U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232* ___1_p, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* PlayerRoundDeal_get_WeaponIds_m85E2B942A379096ACEFC543CBD63FDB8DCA9CD99_inline (PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* PlayerRoundDeal_get_ExpansionIds_mC8696903A5D1122563A09A00DF2B13F035A5A416_inline (PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* __this, const RuntimeMethod* method) ;
+inline BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6 (List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* (*) (List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606_inline (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
 inline bool List_1_Remove_m3E8143C95B4D55B71D134D9178283C80B7904738 (List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_item, const RuntimeMethod* method)
 {
 	return ((  bool (*) (List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB*, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*, const RuntimeMethod*))List_1_Remove_m4DFA48F4CEB9169601E75FC28517C5C06EFA5AD7_gshared)(__this, ___0_item, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_UnplaceItem_mF0AB67F414A9C7DCA16AA1B4F1849C840254A0D9 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, const RuntimeMethod* method) ;
-inline BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6 (List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* __this, int32_t ___0_index, const RuntimeMethod* method)
-{
-	return ((  BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* (*) (List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BagItemInstance_CanMergeWith_m763A9EBD894F1F0E68F340813290747452BAB498 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_target, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GridInventoryController_GetTrayCenterWorld_mEA90C8FE95D90843683638976EF511C1ECCBCD5A (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) ;
 inline void Action_1_Invoke_mAC3C34BA1905AB5B79E483CD9BB082B7D667F703_inline (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* __this, int32_t ___0_obj, const RuntimeMethod* method)
@@ -3280,7 +3302,7 @@ inline void Dictionary_2__ctor_m5D39E1EAB58192BA85FF02385C8859FE9652A634 (Dictio
 {
 	((  void (*) (Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C77_0_m4A7587803A49D3F3040C912982E05347DA98191B (RuntimeObject* ___0_list, U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA* ___1_p, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C80_0_m0305DD3F60CFD2B3146E841A48597B5B808DD669 (RuntimeObject* ___0_list, U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D* ___1_p, const RuntimeMethod* method) ;
 inline BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* KeyValuePair_2_get_Key_mE86B9B232EF45D9D3CF2DC88ACE86BD50F814F32_inline (KeyValuePair_2_t2B1D9846E5AB5D55A9EA51A9B7D8428833347FFE* __this, const RuntimeMethod* method)
 {
 	return ((  BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* (*) (KeyValuePair_2_t2B1D9846E5AB5D55A9EA51A9B7D8428833347FFE*, const RuntimeMethod*))KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline)(__this, method);
@@ -3303,7 +3325,7 @@ inline void List_1__ctor_m1A188AF140AA0FA166DDACEE72301EBE48A6FC3F (List_1_t3220
 {
 	((  void (*) (List_1_t3220EEFA7EAE9FE793043C7840282A14D3661680*, int32_t, const RuntimeMethod*))List_1__ctor_m76CBBC3E2F0583F5AD30CE592CEA1225C06A0428_gshared)(__this, ___0_capacity, method);
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606_inline (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* GridInventoryController_FindPiecePrefabById_m429C0A1D277840481C09AAEC85F266876F8F121A (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, String_t* ___0_itemId, const RuntimeMethod* method) ;
 inline void List_1__ctor_m570B65B5A07920E580FDC6AED701BC6925F79A86 (List_1_t6604FAE65F69A2D215D49296DE73A3DC4C3792D2* __this, const RuntimeMethod* method)
 {
 	((  void (*) (List_1_t6604FAE65F69A2D215D49296DE73A3DC4C3792D2*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
@@ -3475,7 +3497,7 @@ IL2CPP_EXTERN_C void BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573_mar
 IL2CPP_EXTERN_C void BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573_marshal_com_cleanup(BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 95576
+// Method Definition Index: 95588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagConnection_get_Character_m148AA5C8A5A349EEB7E04A1A3AE6ED98246E6360 (BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3493,7 +3515,7 @@ IL2CPP_EXTERN_C  BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagC
 	_returnValue = BagConnection_get_Character_m148AA5C8A5A349EEB7E04A1A3AE6ED98246E6360_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 95577
+// Method Definition Index: 95589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagConnection_get_Weapon_mB70F5232658EA5070F70C7E2FE6496822826956E (BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3511,7 +3533,7 @@ IL2CPP_EXTERN_C  BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagC
 	_returnValue = BagConnection_get_Weapon_mB70F5232658EA5070F70C7E2FE6496822826956E_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 95578
+// Method Definition Index: 95590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagConnection__ctor_m8539D88619A9842A6CFD3C747283C6BCA3FDA207 (BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_character, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___1_weapon, const RuntimeMethod* method) 
 {
 	{
@@ -3542,7 +3564,7 @@ IL2CPP_EXTERN_C  void BagConnection__ctor_m8539D88619A9842A6CFD3C747283C6BCA3FDA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95579
+// Method Definition Index: 95591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController_Awake_m142238FF27D7FC60EFEAD4B7A7D4B08343F1BCBA (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3607,7 +3629,7 @@ IL_0049:
 		return;
 	}
 }
-// Method Definition Index: 95580
+// Method Definition Index: 95592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController_Update_m66F00C50E3C8A5BEB16EBD4E7DCB62758628AE3A (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3780,7 +3802,7 @@ IL_009d:
 		return;
 	}
 }
-// Method Definition Index: 95581
+// Method Definition Index: 95593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController_TryBeginDrag_m92F4A3A19C4D5C38647655BA0CE9ACA773F61660 (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4018,7 +4040,7 @@ IL_00f2:
 		return;
 	}
 }
-// Method Definition Index: 95582
+// Method Definition Index: 95594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController_StartDraggingPiece_mB91D9AAC65A91B1213699BB1B3EF3345226F9649 (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_piece, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_pointerWorldPos, const RuntimeMethod* method) 
 {
 	BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* G_B2_0 = NULL;
@@ -4108,7 +4130,7 @@ IL_001e:
 		return;
 	}
 }
-// Method Definition Index: 95583
+// Method Definition Index: 95595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController_UpdateDrag_m74C6D76576EEFC58C4CAF31029E336FB7E081246 (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_pointerWorldPos, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -4227,7 +4249,7 @@ IL_00b2:
 		return;
 	}
 }
-// Method Definition Index: 95584
+// Method Definition Index: 95596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController_EndDrag_mB30BFE560D0336275F89FADC81BFCCE1CB5E8263 (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_pointerWorldPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4835,7 +4857,7 @@ IL_0335:
 		return;
 	}
 }
-// Method Definition Index: 95585
+// Method Definition Index: 95597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BagDragController_ScreenToWorld2D_m52512F930DBDA591AC9A99B4785357F5222AD41A (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPos, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -4875,7 +4897,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_13;
 	}
 }
-// Method Definition Index: 95586
+// Method Definition Index: 95598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController__ctor_m1787593B0E66803DB4A22559018C661ED1F855BC (BagDragController_t2BE7E410320ECFB85DFA01DC83926EF5137593B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4907,7 +4929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagDragController__ctor_m1787593B0E66803
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95587
+// Method Definition Index: 95599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0__ctor_m3633C06EA767EE83C64D25BC2DC23904FBA66777 (U3CU3Ec__DisplayClass16_0_t2BB74CD69463CE4FC349F5431BB5368B5D75CB73* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4916,7 +4938,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0__ctor_m3633C06
 		return;
 	}
 }
-// Method Definition Index: 95588
+// Method Definition Index: 95600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0_U3CEndDragU3Eb__0_m0D68664B355B4D3D8919F3DE62F976A95F02CFD1 (U3CU3Ec__DisplayClass16_0_t2BB74CD69463CE4FC349F5431BB5368B5D75CB73* __this, bool ___0_confirmed, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4986,7 +5008,7 @@ IL_0056:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95589
+// Method Definition Index: 95601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BagItemInstance_get_InstanceId_m024AC3DC73DF92A8954366111CF72CCDD8F95138 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4995,7 +5017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BagItemInstance_get_InstanceId_m024
 		return L_0;
 	}
 }
-// Method Definition Index: 95590
+// Method Definition Index: 95602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* BagItemInstance_get_Data_m78848BD06324EEAA7681AFA90BAECA22F9C76886 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5004,7 +5026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50
 		return L_0;
 	}
 }
-// Method Definition Index: 95591
+// Method Definition Index: 95603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Level_m43E65D2915F121F3ABCCEABBB615D5486DD1FFB2 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5013,7 +5035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Level_m43E65D2915
 		return L_0;
 	}
 }
-// Method Definition Index: 95592
+// Method Definition Index: 95604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_Level_mC1C6598D297BDEFC404136A8589B413E869028B7 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5023,7 +5045,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_Level_mC1C6598D297BD
 		return;
 	}
 }
-// Method Definition Index: 95593
+// Method Definition Index: 95605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_OriginX_m51714960A7FD4553A9B47951D12801588C4D7830 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5032,7 +5054,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_OriginX_m51714960
 		return L_0;
 	}
 }
-// Method Definition Index: 95594
+// Method Definition Index: 95606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_OriginX_m9EC74ABA420CC6C42F4CEC500C0318C9E2359BB8 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5042,7 +5064,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_OriginX_m9EC74ABA420
 		return;
 	}
 }
-// Method Definition Index: 95595
+// Method Definition Index: 95607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_OriginY_m9B23A56556A5BFDFC93FABE25CFBCE93ABC4A722 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5051,7 +5073,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_OriginY_m9B23A565
 		return L_0;
 	}
 }
-// Method Definition Index: 95596
+// Method Definition Index: 95608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_OriginY_m98BCDC9F0A1C099644CBC563FE7C74EEABBB6DC0 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5061,7 +5083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_OriginY_m98BCDC9F0A1
 		return;
 	}
 }
-// Method Definition Index: 95597
+// Method Definition Index: 95609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BagItemInstance_get_IsPlaced_mB57C99178317B10D8557E567F013B5F946CA7328 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5084,7 +5106,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 95598
+// Method Definition Index: 95610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BagItemInstance_get_IsActive_mF8ABCD49F934CF408B8985A41A5E8196152ABA52 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5093,7 +5115,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BagItemInstance_get_IsActive_mF8ABCD49F9
 		return L_0;
 	}
 }
-// Method Definition Index: 95599
+// Method Definition Index: 95611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_IsActive_mA7CEE88B52E5E631966438B585B84D1EBC0E818D (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5103,7 +5125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance_set_IsActive_mA7CEE88B52
 		return;
 	}
 }
-// Method Definition Index: 95600
+// Method Definition Index: 95612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BagItemInstance_get_ShapeCells_mF7D4B76619B8E865BF88AC347FDC90B507869133 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5116,7 +5138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BagItemInstance_get_ShapeCells
 		return L_1;
 	}
 }
-// Method Definition Index: 95601
+// Method Definition Index: 95613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Width_m0E593276DEF965F016B538528460D5FFA15C0C39 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5129,7 +5151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Width_m0E593276DE
 		return L_1;
 	}
 }
-// Method Definition Index: 95602
+// Method Definition Index: 95614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Height_mB2D5FB3A085413F6D1A3AAF114A701E6E2D66FE8 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5142,7 +5164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Height_mB2D5FB3A0
 		return L_1;
 	}
 }
-// Method Definition Index: 95603
+// Method Definition Index: 95615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Category_m6FF158411029B2D083B3E218588469B48CB56961 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5155,7 +5177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Category_m6FF1584
 		return L_1;
 	}
 }
-// Method Definition Index: 95604
+// Method Definition Index: 95616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemInstance__ctor_mC30171BE22171D2BEB830A2C5BA4F0DFF31191AF (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* ___0_data, int32_t ___1_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5231,7 +5253,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 95605
+// Method Definition Index: 95617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BagItemInstance_CanMergeWith_m763A9EBD894F1F0E68F340813290747452BAB498 (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_target, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5324,7 +5346,7 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95606
+// Method Definition Index: 95618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5333,7 +5355,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50
 		return L_0;
 	}
 }
-// Method Definition Index: 95607
+// Method Definition Index: 95619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagPieceView_get_Instance_m3A8C980FAAC29B945E3354DA6F03387436C9278B (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5342,7 +5364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37
 		return L_0;
 	}
 }
-// Method Definition Index: 95608
+// Method Definition Index: 95620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_set_Instance_m7FD0C79D1175ED62A0ECC00B646C4FBAE44D7170 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5353,7 +5375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_set_Instance_m7FD0C79D1175E
 		return;
 	}
 }
-// Method Definition Index: 95609
+// Method Definition Index: 95621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_Awake_mEEA9E75DCC32366BB4DE9EEA3F289AE7ED41CC5D (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5363,7 +5385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_Awake_mEEA9E75DCC32366BB4DE
 		return;
 	}
 }
-// Method Definition Index: 95610
+// Method Definition Index: 95622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_EnsureInitialized_mC0F9619EAD0267A90D86D6C63457E9BFF5F433A1 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5409,7 +5431,7 @@ IL_002d:
 		return;
 	}
 }
-// Method Definition Index: 95611
+// Method Definition Index: 95623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_BindInstance_mAF2135F1C2EB9ACB2B468E7B6BF8818A4FA044F9 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_instance, const RuntimeMethod* method) 
 {
 	{
@@ -5447,7 +5469,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 95612
+// Method Definition Index: 95624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_SetTrayHome_m02779C2E02BFB6D5F5E4C0863A27CB2697AE1756 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_traySlot, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_trayScale, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5510,7 +5532,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 95613
+// Method Definition Index: 95625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_SetTrayHomeWorld_m6ECE8039246CB472B15150CD2B7B2CFCE2F5FDA6 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_trayParent, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_trayScale, const RuntimeMethod* method) 
 {
 	{
@@ -5528,7 +5550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_SetTrayHomeWorld_m6ECE80392
 		return;
 	}
 }
-// Method Definition Index: 95614
+// Method Definition Index: 95626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_ReturnToTrayHome_m8E9D1CEA2D9D53558204BC9C74C02DA434038CE6 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5579,7 +5601,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 95615
+// Method Definition Index: 95627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_RefreshVisual_m288273079C7DB71E17E1B945ECA2D43FF14CECDD (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5849,7 +5871,7 @@ IL_00f3:
 		return;
 	}
 }
-// Method Definition Index: 95616
+// Method Definition Index: 95628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView_SetSortingOrderOffset_mF7E59FE0314C81AB1E02E40513F81DB9F30D2776 (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, int32_t ___0_offset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5946,7 +5968,7 @@ IL_0057:
 		return;
 	}
 }
-// Method Definition Index: 95617
+// Method Definition Index: 95629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F BagPieceView_GetTileColor_m0B974398E4F096D79336CD6D4FECAB337A1BD791 (int32_t ___0_category, int32_t ___1_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5990,7 +6012,7 @@ IL_000a:
 		return L_8;
 	}
 }
-// Method Definition Index: 95618
+// Method Definition Index: 95630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView__ctor_m05D05692DB58CAAD959C807A5608C8129D06CD2A (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6002,7 +6024,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView__ctor_m05D05692DB58CAAD959C
 		return;
 	}
 }
-// Method Definition Index: 95619
+// Method Definition Index: 95631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView__cctor_m2B110D8E2FC04FA74A68F9AA6CFD0B69FE097433 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6068,7 +6090,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagPieceView__cctor_m2B110D8E2FC04FA74A6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95620
+// Method Definition Index: 95632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagSummonButton_TriggerSummon_mC9F9E4842FD680EF831D85ABC2D860E363AA62EA (BagSummonButton_t286D9F210E6891D7449D8F6ACF5884F127AF9CBA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6123,7 +6145,7 @@ IL_0032:
 		return;
 	}
 }
-// Method Definition Index: 95621
+// Method Definition Index: 95633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagSummonButton__ctor_mA72654F379635433634EA62B3A78B6B9ACC5C084 (BagSummonButton_t286D9F210E6891D7449D8F6ACF5884F127AF9CBA* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6140,7 +6162,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagSummonButton__ctor_mA72654F3796354336
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95622
+// Method Definition Index: 95634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PieceDefinition_tB64882E1B50A7FD5696FCA371ACE76511C967FAD* CoreCatalogAdapter_ToCoreDefinition_m594A64CEEA76D6C40F0CC42AD5B6ABA4B691EF65 (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6414,7 +6436,7 @@ IL_010e:
 		return L_65;
 	}
 }
-// Method Definition Index: 95623
+// Method Definition Index: 95635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB* CoreCatalogAdapter_ExportPublicSnapshot_m4F765D67DADB9B8B81846EF5809EE4963A5C87B1 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* ___0_system, int32_t ___1_sequenceNumber, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6666,7 +6688,7 @@ IL2CPP_EXTERN_C void ItemStatEntry_t50721E1081587182448C29085286E8CBBDDA2019_mar
 	il2cpp_codegen_com_destroy_safe_array(marshaled.___valuesPerLevel);
 	marshaled.___valuesPerLevel = NULL;
 }
-// Method Definition Index: 95624
+// Method Definition Index: 95636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ItemStatEntry_GetValueForLevel_mB889F2AEAF4478A871959261A84A360216A30761 (ItemStatEntry_t50721E1081587182448C29085286E8CBBDDA2019* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -6728,7 +6750,7 @@ IL2CPP_EXTERN_C  float ItemStatEntry_GetValueForLevel_mB889F2AEAF4478A871959261A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95625
+// Method Definition Index: 95637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BagItemDataSO_get_ItemId_mF866BE14FF1421383A86F23C67AEA0594D0E86CA (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6737,7 +6759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BagItemDataSO_get_ItemId_mF866BE14F
 		return L_0;
 	}
 }
-// Method Definition Index: 95626
+// Method Definition Index: 95638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BagItemDataSO_get_DisplayName_mEAE5EBB3461888AD01AC319752DA6E123131916A (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6746,7 +6768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BagItemDataSO_get_DisplayName_mEAE5
 		return L_0;
 	}
 }
-// Method Definition Index: 95628
+// Method Definition Index: 95640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemDataSO_get_MaxLevel_m6BD124FA9B5D4E3B78F6E9923C68DCD1BD81D879 (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6757,7 +6779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemDataSO_get_MaxLevel_m6BD124FA9
 		return L_1;
 	}
 }
-// Method Definition Index: 95629
+// Method Definition Index: 95641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BagItemDataSO_get_CustomStats_m6FC6B98FC0BB10740DD689DD5984825FC5C79077 (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6766,7 +6788,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BagItemDataSO_get_CustomStats_
 		return L_0;
 	}
 }
-// Method Definition Index: 95630
+// Method Definition Index: 95642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BagItemDataSO_get_ShapeCells_m7BFD311E57667EC6F4227D45F9136595DE9F1C36 (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6777,7 +6799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BagItemDataSO_get_ShapeCells_m
 		return (RuntimeObject*)L_0;
 	}
 }
-// Method Definition Index: 95631
+// Method Definition Index: 95643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemDataSO_get_BoundingWidth_m869FB826E7F377D6672CF72257E8A96F6C6C6328 (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6788,7 +6810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemDataSO_get_BoundingWidth_m869F
 		return L_0;
 	}
 }
-// Method Definition Index: 95632
+// Method Definition Index: 95644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemDataSO_get_BoundingHeight_m23D70329D04B5C8333BFD653A3BCBFDB5A9C589A (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6799,7 +6821,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemDataSO_get_BoundingHeight_m23D
 		return L_0;
 	}
 }
-// Method Definition Index: 95633
+// Method Definition Index: 95645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO_OnValidate_m24F13F642BE0C11CDB23678AAFE54749342C648F (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6809,7 +6831,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO_OnValidate_m24F13F642BE0C1
 		return;
 	}
 }
-// Method Definition Index: 95634
+// Method Definition Index: 95646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* BagItemDataSO_GetSpriteForLevel_m28C05103CB74CD814D970E44B0AC144DCC33E47C (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6874,7 +6896,7 @@ IL_003e:
 		return L_14;
 	}
 }
-// Method Definition Index: 95635
+// Method Definition Index: 95647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BagItemDataSO_GetSellValue_mBA7F09897CF7E3C97396A7FDAD93C0AB24F132EF (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -6924,7 +6946,7 @@ IL_0019:
 		return L_11;
 	}
 }
-// Method Definition Index: 95636
+// Method Definition Index: 95648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO_ConfigureForTest_m93C2B008D296815BB4A23DF211D121682850C56E (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, String_t* ___0_id, String_t* ___1_name, int32_t ___2_width, int32_t ___3_height, int32_t ___4_maxLvl, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___5_sellValues, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7026,7 +7048,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 95637
+// Method Definition Index: 95649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO_ConfigureForTest_m7AEE4C07EC23A219BB460F06460351E61A2B20A6 (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, String_t* ___0_id, String_t* ___1_name, Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* ___2_cells, int32_t ___3_maxLvl, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___4_sellValues, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7129,7 +7151,7 @@ IL_004d:
 		return;
 	}
 }
-// Method Definition Index: 95638
+// Method Definition Index: 95650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO_EnsureNormalizedShape_mF353EA165F7D358C5FC111B104B87F09CCCF83A0 (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7161,7 +7183,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 95639
+// Method Definition Index: 95651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO_RebuildNormalizedShape_mCEB397439EB38AD48D965E0E5CA63C46D217B65A (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7468,7 +7490,7 @@ IL_013e:
 		return;
 	}
 }
-// Method Definition Index: 95640
+// Method Definition Index: 95652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO__ctor_m97642AC9821FE140DF559428DC0704B5303BA58A (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7550,7 +7572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BagItemDataSO__ctor_m97642AC9821FE140DF5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95641
+// Method Definition Index: 95653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CharacterUnitDataSO_get_Category_mC1D053C6C28F875206E0C78A282202E1C3EF3346 (CharacterUnitDataSO_t741006C9D48A3DBA128580BD3FC81453807AC544* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7558,7 +7580,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CharacterUnitDataSO_get_Category_mC1D
 		return (int32_t)(0);
 	}
 }
-// Method Definition Index: 95642
+// Method Definition Index: 95654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CharacterLevelStats_tB3E297B26491191967A5138E5990D7DEFD58A6F4 CharacterUnitDataSO_GetStatsForLevel_m0D5EFCE2A10C2DEFB5CE4821BBC97C17FD613268 (CharacterUnitDataSO_t741006C9D48A3DBA128580BD3FC81453807AC544* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -7609,7 +7631,7 @@ IL_0033:
 		return L_9;
 	}
 }
-// Method Definition Index: 95643
+// Method Definition Index: 95655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterUnitDataSO__ctor_m4D4FF730C2581BD6C8046C82452F8A11426DCA41 (CharacterUnitDataSO_t741006C9D48A3DBA128580BD3FC81453807AC544* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7671,7 +7693,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterUnitDataSO__ctor_m4D4FF730C2581
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95644
+// Method Definition Index: 95656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ExpansionItemDataSO_get_Category_m868A481B017830FDFBC9BB55ED2F60E7D14D9F7F (ExpansionItemDataSO_t572C47176D887C65E2A53E0FF130610A54946B05* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7679,7 +7701,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ExpansionItemDataSO_get_Category_m868
 		return (int32_t)(2);
 	}
 }
-// Method Definition Index: 95645
+// Method Definition Index: 95657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionItemDataSO__ctor_m70CB03868A6E7DD95605BE5112501F0144A56E37 (ExpansionItemDataSO_t572C47176D887C65E2A53E0FF130610A54946B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7704,7 +7726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionItemDataSO__ctor_m70CB03868A6E7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95646
+// Method Definition Index: 95658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridBoardConfigSO_get_GridWidth_m8E74F3F4F47CA2740238C878BFD26DF63920517B (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7715,7 +7737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridBoardConfigSO_get_GridWidth_m8E74
 		return L_1;
 	}
 }
-// Method Definition Index: 95647
+// Method Definition Index: 95659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridBoardConfigSO_get_GridHeight_m22D01787FD392CB1D8205917B9EF9D63C32C68BF (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7726,7 +7748,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridBoardConfigSO_get_GridHeight_m22D
 		return L_1;
 	}
 }
-// Method Definition Index: 95648
+// Method Definition Index: 95660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float GridBoardConfigSO_get_CellStep_m0B6C8EAB04820763C8CFDBE9802B326B5D461DC5 (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7737,7 +7759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float GridBoardConfigSO_get_CellStep_m0B6C8EA
 		return L_1;
 	}
 }
-// Method Definition Index: 95649
+// Method Definition Index: 95661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* GridBoardConfigSO_get_UnlockedCellSprite_m5584568182A9E0DAD38C4E29D2EAD791D31CF6FB (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7746,7 +7768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		return L_0;
 	}
 }
-// Method Definition Index: 95650
+// Method Definition Index: 95662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* GridBoardConfigSO_get_UnlockableCellSprite_mE389DE5281C0E6F6F28F3D78048D3DFF4183561E (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7755,7 +7777,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		return L_0;
 	}
 }
-// Method Definition Index: 95651
+// Method Definition Index: 95663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridBoardConfigSO_get_UseDefaultCenter3x3_m75EB5A937DDCBDEF6B953ED675154B37064F319F (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7764,7 +7786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridBoardConfigSO_get_UseDefaultCenter3x
 		return L_0;
 	}
 }
-// Method Definition Index: 95652
+// Method Definition Index: 95664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridBoardConfigSO_get_BaseFillState_m0B89C82F933911A411554971CADCE8984320FCB1 (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7773,7 +7795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridBoardConfigSO_get_BaseFillState_m
 		return L_0;
 	}
 }
-// Method Definition Index: 95653
+// Method Definition Index: 95665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_CellOverrides_mD3984C8168599C42AB90962770781096F66E8907 (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7782,7 +7804,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_CellOver
 		return L_0;
 	}
 }
-// Method Definition Index: 95654
+// Method Definition Index: 95666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_InitialTrayPrefabs_m9E6E6411FDDDC3B9D483DB58369AF29F9E8A2F2B (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7791,7 +7813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_InitialT
 		return L_0;
 	}
 }
-// Method Definition Index: 95655
+// Method Definition Index: 95667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_SummonPoolPrefabs_m8FBA55CC25AD453AF5AEA30F0926AF61BDF0CC7D (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7800,7 +7822,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_SummonPo
 		return L_0;
 	}
 }
-// Method Definition Index: 95656
+// Method Definition Index: 95668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridBoardConfigSO_ApplyToSystem_m16826EE13E77EEE98A5AC45A7F22C14270583A98 (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* ___0_system, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7988,7 +8010,7 @@ IL_008e:
 		return;
 	}
 }
-// Method Definition Index: 95657
+// Method Definition Index: 95669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridBoardConfigSO__ctor_mE798F55AA603ECFFBCDEA32A1A19EF7A4EAEF5D0 (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8038,7 +8060,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridBoardConfigSO__ctor_mE798F55AA603ECF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95658
+// Method Definition Index: 95670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WeaponItemDataSO_get_Category_m3538DB6B8BDC215BC0046EB73325CA8C65AA2E16 (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8046,7 +8068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WeaponItemDataSO_get_Category_m3538DB
 		return (int32_t)(1);
 	}
 }
-// Method Definition Index: 95659
+// Method Definition Index: 95671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* WeaponItemDataSO_get_WeaponArchetype_mBAB6F60A7EC0D067C2A83F256249995FF6CA037D (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8075,7 +8097,7 @@ IL_0014:
 		return _stringLiteralF3B033A62DB67D648B31CC4390B0BD983ABD2CD9;
 	}
 }
-// Method Definition Index: 95660
+// Method Definition Index: 95672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_SpawnCooldown_mA6E2741E1C7F39FCC79B76C2B7DA5EEED56F8491 (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8086,7 +8108,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_SpawnCooldown_mA6E
 		return L_1;
 	}
 }
-// Method Definition Index: 95661
+// Method Definition Index: 95673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_AttackRange_mC1CA9985D9FB758A3A185ED7C945720CC1F762D3 (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8097,7 +8119,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_AttackRange_mC1CA9
 		return L_1;
 	}
 }
-// Method Definition Index: 95662
+// Method Definition Index: 95674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_AttackRate_m39CE7FC2B55C85FFB49997F968E1006FD5EDE39F (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8108,7 +8130,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_AttackRate_m39CE7F
 		return L_1;
 	}
 }
-// Method Definition Index: 95663
+// Method Definition Index: 95675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_ExplosionRadius_m49914F2D29B546A4689FDE1E9C24F6C2F90151A3 (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8119,7 +8141,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_get_ExplosionRadius_m4
 		return L_1;
 	}
 }
-// Method Definition Index: 95664
+// Method Definition Index: 95676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float WeaponItemDataSO_GetDamageForLevel_m3D652A58D5F1774A0181FEBDCA12B813995CCF85 (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -8166,7 +8188,7 @@ IL_0017:
 		return L_9;
 	}
 }
-// Method Definition Index: 95665
+// Method Definition Index: 95677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WeaponItemDataSO__ctor_mEF56C73B0ABFADF11D0BB563DD82DE5BD396078B (WeaponItemDataSO_tF08702DDDA152BBCFA326D7458EB12C690D209E6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8206,7 +8228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WeaponItemDataSO__ctor_mEF56C73B0ABFADF1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95666
+// Method Definition Index: 95678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog_Show_mA1E3EF0E60C667B5FD00A77F670D8E7D61326220 (ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B* __this, String_t* ___0_message, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___1_onDecision, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8249,7 +8271,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 95667
+// Method Definition Index: 95679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog_Confirm_m662AE2D743549FA9AE0C6175D6998ED9F2503992 (ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8259,7 +8281,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog_Confirm_m662AE2D7
 		return;
 	}
 }
-// Method Definition Index: 95668
+// Method Definition Index: 95680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog_Cancel_mD10438753D0E4EB78017512775816E1056DFC188 (ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8269,7 +8291,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog_Cancel_mD10438753
 		return;
 	}
 }
-// Method Definition Index: 95669
+// Method Definition Index: 95681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog_Resolve_mF51DA9A31D014B9F878194395757B74CD91ED567 (ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B* __this, bool ___0_accepted, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8337,7 +8359,7 @@ IL_003a:
 		return;
 	}
 }
-// Method Definition Index: 95670
+// Method Definition Index: 95682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog__ctor_mA9BBF50EB9F71BE1B317457B839F34D3405C59A0 (ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8354,7 +8376,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionConfirmDialog__ctor_mA9BBF50EB9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95671
+// Method Definition Index: 95683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridX_m624469527AE7CB8F927404B5DB45C0B0FB555EC0 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8363,7 +8385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridX_m624469527AE7C
 		return L_0;
 	}
 }
-// Method Definition Index: 95672
+// Method Definition Index: 95684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridY_m335598E8EDC992A0038D2A9F968B84F8CBA9AAD2 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8372,7 +8394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridY_m335598E8EDC99
 		return L_0;
 	}
 }
-// Method Definition Index: 95673
+// Method Definition Index: 95685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_InitialState_mF46081C73EA1BE51D4AD274EF453AB40059B4BDC (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8381,7 +8403,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_InitialState_mF46081
 		return L_0;
 	}
 }
-// Method Definition Index: 95674
+// Method Definition Index: 95686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_CurrentState_mFE2B0009BE64983D13AF883FE93D20385414FB64 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8390,7 +8412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_CurrentState_mFE2B00
 		return L_0;
 	}
 }
-// Method Definition Index: 95675
+// Method Definition Index: 95687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_Awake_mFA5A3DA9F4CF64CD2E46E242E88C448323DA12C0 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8430,7 +8452,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 95676
+// Method Definition Index: 95688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_OnValidate_mC54B0B88C36C67E1F81A61285B9EBC21B61A9E2A (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8470,7 +8492,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 95677
+// Method Definition Index: 95689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_Configure_mC4CB4C0403D7D3C7164DAF77F2688ADC11F8A2B8 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, int32_t ___0_x, int32_t ___1_y, int32_t ___2_state, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___3_unlockedOverride, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___4_unlockableOverride, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8538,7 +8560,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 95678
+// Method Definition Index: 95690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_SetState_mD705964AED4BADB19F466E4940EFEBBF1CB88778 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, int32_t ___0_state, const RuntimeMethod* method) 
 {
 	{
@@ -8551,7 +8573,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_SetState_mD705964AED4BADB19
 		return;
 	}
 }
-// Method Definition Index: 95679
+// Method Definition Index: 95691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_SetHighlight_mEA8FC0297305EC8CDA17F464F3D0AB54629DD1C5 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, bool ___0_active, bool ___1_valid, const RuntimeMethod* method) 
 {
 	{
@@ -8567,7 +8589,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_SetHighlight_mEA8FC0297305E
 		return;
 	}
 }
-// Method Definition Index: 95680
+// Method Definition Index: 95692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot_RefreshVisual_m39F2B5B6D54E4D8959E95FBEC738BE9DA4631961 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8772,7 +8794,7 @@ IL_00d0:
 		return;
 	}
 }
-// Method Definition Index: 95681
+// Method Definition Index: 95693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridCellSlot__ctor_m79ACFB205910A24FFA6A1642FAEB22351C9305E7 (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8864,7 +8886,7 @@ IL2CPP_EXTERN_C void ExpansionOverlapRequest_t29D7563E48F17625AF98B3A0C6A3CFA7DB
 IL2CPP_EXTERN_C void ExpansionOverlapRequest_t29D7563E48F17625AF98B3A0C6A3CFA7DB605B67_marshal_com_cleanup(ExpansionOverlapRequest_t29D7563E48F17625AF98B3A0C6A3CFA7DB605B67_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 95682
+// Method Definition Index: 95694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpansionOverlapRequest__ctor_mF89A0FEE9E8C4EAFF0F0391B3925B92856965CDA (ExpansionOverlapRequest_t29D7563E48F17625AF98B3A0C6A3CFA7DB605B67* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_expansionItem, int32_t ___1_anchorCol, int32_t ___2_anchorRow, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___3_respond, const RuntimeMethod* method) 
 {
 	{
@@ -8901,7 +8923,7 @@ IL2CPP_EXTERN_C  void ExpansionOverlapRequest__ctor_mF89A0FEE9E8C4EAFF0F0391B392
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95683
+// Method Definition Index: 95695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_add_OnExpansionOverlapConfirmationRequested_mEDD18AB7370AAB3293A7D40231F4C93AA2FF0E21 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Action_1_tC5366E6128E8C861B864E924F1A6CD3BAF49DB5D* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8945,7 +8967,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95684
+// Method Definition Index: 95696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_remove_OnExpansionOverlapConfirmationRequested_m3BE94B99FD4BF87575BBE40F1D56516428A4B061 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Action_1_tC5366E6128E8C861B864E924F1A6CD3BAF49DB5D* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8989,7 +9011,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95685
+// Method Definition Index: 95697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_add_OnTrayClearedAndSold_mC410164952C29F3F39B8C71F39904BC9F92D3965 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9033,7 +9055,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95686
+// Method Definition Index: 95698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_remove_OnTrayClearedAndSold_m9E29562F9E6E231B37A7CEEBF48DB28E1284FAF7 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9077,7 +9099,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95687
+// Method Definition Index: 95699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_add_OnBoardSnapshotChanged_m645CBC0D345D44196DD26245910B674B02100B21 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Action_1_t8066791B002917423FBF7D9677C737A0FBCAB2C9* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9121,7 +9143,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95688
+// Method Definition Index: 95700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_remove_OnBoardSnapshotChanged_m3CF199E78D63CB487E8CFFC20446FFE82D3F27D5 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Action_1_t8066791B002917423FBF7D9677C737A0FBCAB2C9* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9165,7 +9187,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95689
+// Method Definition Index: 95701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* GridInventoryController_get_System_mE85F029CC27978AD33D600532644790EFCF39788 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9188,7 +9210,7 @@ IL_000e:
 		return L_1;
 	}
 }
-// Method Definition Index: 95690
+// Method Definition Index: 95702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* GridInventoryController_get_TrashZone_mA139D3416F149DCB1CAE6D5C2032581663E9775D (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9197,7 +9219,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Collider2D_t6A17BA7734600EF3F26588E9ED903617D
 		return L_0;
 	}
 }
-// Method Definition Index: 95691
+// Method Definition Index: 95703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GridInventoryController_get_PlacedPiecesContainer_mA988274D8FB82A505115684C11B1D5B4DB273B73 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9229,7 +9251,7 @@ IL_0015:
 		return L_3;
 	}
 }
-// Method Definition Index: 95692
+// Method Definition Index: 95704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventoryController_get_TrayPieces_mE326A8B3FF0AF158A1CB6A17460477684E79B0A6 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9238,7 +9260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventoryController_get_Tr
 		return L_0;
 	}
 }
-// Method Definition Index: 95693
+// Method Definition Index: 95705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_Awake_m0860C5EEF9C0FE440E46E44E0F29CD661CB975F9 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9252,7 +9274,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_Awake_m0860C5EEF
 		return;
 	}
 }
-// Method Definition Index: 95694
+// Method Definition Index: 95706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_InitializeSystem_mE48A3DD0498A525D11AC70F565409D5979E69B70 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9413,7 +9435,7 @@ IL_0122:
 		return;
 	}
 }
-// Method Definition Index: 95695
+// Method Definition Index: 95707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_OnDestroy_m053B6ECA38698A25D31C689A3803A47755ADC6CC (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9446,7 +9468,7 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 95696
+// Method Definition Index: 95708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_BuildOrBindGridCells_m1E7EEB9A285E9BC99F26C4B073E2543EA2DE677B (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10167,7 +10189,7 @@ IL_0365:
 		return;
 	}
 }
-// Method Definition Index: 95697
+// Method Definition Index: 95709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RegisterExistingTrayPieces_m3FE7AC5BF6478FEABC7D513D7F41DBFE9AB15DA0 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10336,7 +10358,7 @@ IL_0093:
 		return;
 	}
 }
-// Method Definition Index: 95698
+// Method Definition Index: 95710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_SpawnInitialTrayIfEmpty_m77EA312751E0C7D00234647C0F9AD72D09117550 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10528,7 +10550,7 @@ IL_009e:
 		return;
 	}
 }
-// Method Definition Index: 95699
+// Method Definition Index: 95711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_SummonTrayPieces_mB0FE80B8D93181EDCA461F9CE529C167286BB278 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10710,7 +10732,456 @@ IL_00a9:
 		return;
 	}
 }
-// Method Definition Index: 95700
+// Method Definition Index: 95712
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_DealSymmetricRound_mDF72A7700ECE3DA0DBD144221C29DE076D984FB9 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* ___0_deal, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_tBA250D556D09440D4C5D53F04CABE5CE3A25D83C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t7BB300FE9C8B0D3BCB34B752D2516BD12EB5E8CF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		(&V_0)->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___U3CU3E4__this), (void*)__this);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:324>
+		GridInventoryController_ClearUnplacedTrayPieces_m5488941FB094F39662A01AB691DE06123D14813E(__this, NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:325>
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_0 = ___0_deal;
+		if (L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:325>
+		return;
+	}
+
+IL_0012:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:327>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = GridInventoryController_GetTrayParent_mA8DCAE3E7320B47E79B33DEA7187B3EFD409CE95(__this, NULL);
+		(&V_0)->___parent = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___parent), (void*)L_1);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:339>
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_2 = ___0_deal;
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = PlayerRoundDeal_get_CharacterIds_m9D19647D042BA38D0F6917CEA876747981B6C88F_inline(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:341>
+		V_1 = 0;
+		goto IL_0043;
+	}
+
+IL_002b:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:341>
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_4 = ___0_deal;
+		NullCheck(L_4);
+		RuntimeObject* L_5;
+		L_5 = PlayerRoundDeal_get_CharacterIds_m9D19647D042BA38D0F6917CEA876747981B6C88F_inline(L_4, NULL);
+		int32_t L_6 = V_1;
+		NullCheck(L_5);
+		String_t* L_7;
+		L_7 = InterfaceFuncInvoker1< String_t*, int32_t >::Invoke(0, IReadOnlyList_1_t7BB300FE9C8B0D3BCB34B752D2516BD12EB5E8CF_il2cpp_TypeInfo_var, L_5, L_6);
+		GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C54_0_mDF4A541EDF23A1979F8EADAD4E6E052BBAA63CD5(__this, L_7, (&V_0), NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:341>
+		int32_t L_8 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+	}
+
+IL_0043:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:341>
+		int32_t L_9 = V_1;
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_10 = ___0_deal;
+		NullCheck(L_10);
+		RuntimeObject* L_11;
+		L_11 = PlayerRoundDeal_get_CharacterIds_m9D19647D042BA38D0F6917CEA876747981B6C88F_inline(L_10, NULL);
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_tBA250D556D09440D4C5D53F04CABE5CE3A25D83C_il2cpp_TypeInfo_var, L_11);
+		if ((((int32_t)L_9) < ((int32_t)L_12)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0051:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:343>
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_13 = ___0_deal;
+		NullCheck(L_13);
+		RuntimeObject* L_14;
+		L_14 = PlayerRoundDeal_get_WeaponIds_m85E2B942A379096ACEFC543CBD63FDB8DCA9CD99_inline(L_13, NULL);
+		if (!L_14)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:345>
+		V_2 = 0;
+		goto IL_0075;
+	}
+
+IL_005d:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:345>
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_15 = ___0_deal;
+		NullCheck(L_15);
+		RuntimeObject* L_16;
+		L_16 = PlayerRoundDeal_get_WeaponIds_m85E2B942A379096ACEFC543CBD63FDB8DCA9CD99_inline(L_15, NULL);
+		int32_t L_17 = V_2;
+		NullCheck(L_16);
+		String_t* L_18;
+		L_18 = InterfaceFuncInvoker1< String_t*, int32_t >::Invoke(0, IReadOnlyList_1_t7BB300FE9C8B0D3BCB34B752D2516BD12EB5E8CF_il2cpp_TypeInfo_var, L_16, L_17);
+		GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C54_0_mDF4A541EDF23A1979F8EADAD4E6E052BBAA63CD5(__this, L_18, (&V_0), NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:345>
+		int32_t L_19 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_0075:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:345>
+		int32_t L_20 = V_2;
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_21 = ___0_deal;
+		NullCheck(L_21);
+		RuntimeObject* L_22;
+		L_22 = PlayerRoundDeal_get_WeaponIds_m85E2B942A379096ACEFC543CBD63FDB8DCA9CD99_inline(L_21, NULL);
+		NullCheck(L_22);
+		int32_t L_23;
+		L_23 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_tBA250D556D09440D4C5D53F04CABE5CE3A25D83C_il2cpp_TypeInfo_var, L_22);
+		if ((((int32_t)L_20) < ((int32_t)L_23)))
+		{
+			goto IL_005d;
+		}
+	}
+
+IL_0083:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:347>
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_24 = ___0_deal;
+		NullCheck(L_24);
+		RuntimeObject* L_25;
+		L_25 = PlayerRoundDeal_get_ExpansionIds_mC8696903A5D1122563A09A00DF2B13F035A5A416_inline(L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_00b5;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:349>
+		V_3 = 0;
+		goto IL_00a7;
+	}
+
+IL_008f:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:349>
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_26 = ___0_deal;
+		NullCheck(L_26);
+		RuntimeObject* L_27;
+		L_27 = PlayerRoundDeal_get_ExpansionIds_mC8696903A5D1122563A09A00DF2B13F035A5A416_inline(L_26, NULL);
+		int32_t L_28 = V_3;
+		NullCheck(L_27);
+		String_t* L_29;
+		L_29 = InterfaceFuncInvoker1< String_t*, int32_t >::Invoke(0, IReadOnlyList_1_t7BB300FE9C8B0D3BCB34B752D2516BD12EB5E8CF_il2cpp_TypeInfo_var, L_27, L_28);
+		GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C54_0_mDF4A541EDF23A1979F8EADAD4E6E052BBAA63CD5(__this, L_29, (&V_0), NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:349>
+		int32_t L_30 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_30, 1));
+	}
+
+IL_00a7:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:349>
+		int32_t L_31 = V_3;
+		PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* L_32 = ___0_deal;
+		NullCheck(L_32);
+		RuntimeObject* L_33;
+		L_33 = PlayerRoundDeal_get_ExpansionIds_mC8696903A5D1122563A09A00DF2B13F035A5A416_inline(L_32, NULL);
+		NullCheck(L_33);
+		int32_t L_34;
+		L_34 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_tBA250D556D09440D4C5D53F04CABE5CE3A25D83C_il2cpp_TypeInfo_var, L_33);
+		if ((((int32_t)L_31) < ((int32_t)L_34)))
+		{
+			goto IL_008f;
+		}
+	}
+
+IL_00b5:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:352>
+		GridInventoryController_RelayoutTray_m28EDCA107BDA828DEA714C68D242A16392B94A10(__this, NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:353>
+		return;
+	}
+}
+// Method Definition Index: 95713
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_ClearUnplacedTrayPieces_m5488941FB094F39662A01AB691DE06123D14813E (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_mB1ACC83E2A81074C744BA1CA41C850A7B7AD00C0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mB8F4D651ACD37CB14DDAB07AEB00D5444A66EC44_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:357>
+		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_0 = __this->____trayPieces;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = List_1_get_Count_mB8F4D651ACD37CB14DDAB07AEB00D5444A66EC44_inline(L_0, List_1_get_Count_mB8F4D651ACD37CB14DDAB07AEB00D5444A66EC44_RuntimeMethod_var);
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, 1));
+		goto IL_003e;
+	}
+
+IL_0010:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:359>
+		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_2 = __this->____trayPieces;
+		int32_t L_3 = V_0;
+		NullCheck(L_2);
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_4;
+		L_4 = List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6(L_2, L_3, List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:361>
+		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_6 = __this->____trayPieces;
+		int32_t L_7 = V_0;
+		NullCheck(L_6);
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_8;
+		L_8 = List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6(L_6, L_7, List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6_RuntimeMethod_var);
+		NullCheck(L_8);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
+		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_8, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_9, NULL);
+	}
+
+IL_003a:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:357>
+		int32_t L_10 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_10, 1));
+	}
+
+IL_003e:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:357>
+		int32_t L_11 = V_0;
+		if ((((int32_t)L_11) >= ((int32_t)0)))
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:364>
+		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_12 = __this->____trayPieces;
+		NullCheck(L_12);
+		List_1_Clear_mB1ACC83E2A81074C744BA1CA41C850A7B7AD00C0_inline(L_12, List_1_Clear_mB1ACC83E2A81074C744BA1CA41C850A7B7AD00C0_RuntimeMethod_var);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:365>
+		return;
+	}
+}
+// Method Definition Index: 95714
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* GridInventoryController_FindPiecePrefabById_m429C0A1D277840481C09AAEC85F266876F8F121A (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, String_t* ___0_itemId, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t14C84E66A7DC0212251CB1B7D555503EED77E3EB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t72C2EA48B7DB789630603768D6298B25B7D98E60_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	int32_t V_2 = 0;
+	RuntimeObject* G_B4_0 = NULL;
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:369>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:370>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:371>
+		GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* L_0 = __this->___boardConfig;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* L_2 = __this->___boardConfig;
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = GridBoardConfigSO_get_SummonPoolPrefabs_m8FBA55CC25AD453AF5AEA30F0926AF61BDF0CC7D_inline(L_2, NULL);
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t14C84E66A7DC0212251CB1B7D555503EED77E3EB_il2cpp_TypeInfo_var, L_3);
+		if ((((int32_t)L_4) > ((int32_t)0)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0021:
+	{
+		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_5 = __this->___summonablePiecePrefabs;
+		V_1 = L_5;
+		RuntimeObject* L_6 = V_1;
+		G_B4_0 = L_6;
+		goto IL_0036;
+	}
+
+IL_002b:
+	{
+		GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* L_7 = __this->___boardConfig;
+		NullCheck(L_7);
+		RuntimeObject* L_8;
+		L_8 = GridBoardConfigSO_get_SummonPoolPrefabs_m8FBA55CC25AD453AF5AEA30F0926AF61BDF0CC7D_inline(L_7, NULL);
+		G_B4_0 = L_8;
+	}
+
+IL_0036:
+	{
+		V_0 = G_B4_0;
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:373>
+		RuntimeObject* L_9 = V_0;
+		if (L_9)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:373>
+		return (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*)NULL;
+	}
+
+IL_003c:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:374>
+		V_2 = 0;
+		goto IL_0088;
+	}
+
+IL_0040:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:376>
+		RuntimeObject* L_10 = V_0;
+		int32_t L_11 = V_2;
+		NullCheck(L_10);
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_12;
+		L_12 = InterfaceFuncInvoker1< BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*, int32_t >::Invoke(0, IReadOnlyList_1_t72C2EA48B7DB789630603768D6298B25B7D98E60_il2cpp_TypeInfo_var, L_10, L_11);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_13;
+		L_13 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_13)
+		{
+			goto IL_0084;
+		}
+	}
+	{
+		RuntimeObject* L_14 = V_0;
+		int32_t L_15 = V_2;
+		NullCheck(L_14);
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_16;
+		L_16 = InterfaceFuncInvoker1< BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*, int32_t >::Invoke(0, IReadOnlyList_1_t72C2EA48B7DB789630603768D6298B25B7D98E60_il2cpp_TypeInfo_var, L_14, L_15);
+		NullCheck(L_16);
+		BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* L_17;
+		L_17 = BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606_inline(L_16, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_18;
+		L_18 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_18)
+		{
+			goto IL_0084;
+		}
+	}
+	{
+		RuntimeObject* L_19 = V_0;
+		int32_t L_20 = V_2;
+		NullCheck(L_19);
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_21;
+		L_21 = InterfaceFuncInvoker1< BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*, int32_t >::Invoke(0, IReadOnlyList_1_t72C2EA48B7DB789630603768D6298B25B7D98E60_il2cpp_TypeInfo_var, L_19, L_20);
+		NullCheck(L_21);
+		BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* L_22;
+		L_22 = BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606_inline(L_21, NULL);
+		NullCheck(L_22);
+		String_t* L_23;
+		L_23 = BagItemDataSO_get_ItemId_mF866BE14FF1421383A86F23C67AEA0594D0E86CA_inline(L_22, NULL);
+		String_t* L_24 = ___0_itemId;
+		bool L_25;
+		L_25 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_23, L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0084;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:378>
+		RuntimeObject* L_26 = V_0;
+		int32_t L_27 = V_2;
+		NullCheck(L_26);
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_28;
+		L_28 = InterfaceFuncInvoker1< BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*, int32_t >::Invoke(0, IReadOnlyList_1_t72C2EA48B7DB789630603768D6298B25B7D98E60_il2cpp_TypeInfo_var, L_26, L_27);
+		return L_28;
+	}
+
+IL_0084:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:374>
+		int32_t L_29 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_29, 1));
+	}
+
+IL_0088:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:374>
+		int32_t L_30 = V_2;
+		RuntimeObject* L_31 = V_0;
+		NullCheck(L_31);
+		int32_t L_32;
+		L_32 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t14C84E66A7DC0212251CB1B7D555503EED77E3EB_il2cpp_TypeInfo_var, L_31);
+		if ((((int32_t)L_30) < ((int32_t)L_32)))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:381>
+		return (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*)NULL;
+	}
+}
+// Method Definition Index: 95715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_AddPieceToTray_m8F843F2AC8F5D5DC37920968FA3B853AB204783D (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_piece, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10720,7 +11191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_AddPieceToTray_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:320>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:386>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_piece;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10731,22 +11202,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_AddPieceToTray_m
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:320>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:386>
 		return;
 	}
 
 IL_000a:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:321>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:387>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_2 = ___0_piece;
 		GridInventoryController_RegisterTrayPieceInternal_mE7ADB59F5B25940554BBDFFD841C97FEA7D91440(__this, L_2, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:322>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:388>
 		GridInventoryController_RelayoutTray_m28EDCA107BDA828DEA714C68D242A16392B94A10(__this, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:323>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:389>
 		return;
 	}
 }
-// Method Definition Index: 95701
+// Method Definition Index: 95716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RemovePieceFromTray_mCBC1A078E7380192046E5BA0AE17C703571E963E (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_piece, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10757,7 +11228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RemovePieceFromT
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:327>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:393>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_piece;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10768,13 +11239,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RemovePieceFromT
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:327>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:393>
 		return;
 	}
 
 IL_000a:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:328>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:394>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_2 = __this->____trayPieces;
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_3 = ___0_piece;
 		NullCheck(L_2);
@@ -10786,17 +11257,17 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:330>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:396>
 		GridInventoryController_RelayoutTray_m28EDCA107BDA828DEA714C68D242A16392B94A10(__this, NULL);
 	}
 
 IL_001e:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:332>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:398>
 		return;
 	}
 }
-// Method Definition Index: 95702
+// Method Definition Index: 95717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_ReturnPlacedPieceToTray_m8F8403FB18A2AA03CDEB49DD104016721C5FE03D (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_piece, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10806,7 +11277,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_ReturnPlacedPiec
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:336>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:402>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_piece;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10829,13 +11300,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_ReturnPlacedPiec
 
 IL_0011:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:336>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:402>
 		return;
 	}
 
 IL_0012:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:338>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:404>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_4 = ___0_piece;
 		NullCheck(L_4);
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_5;
@@ -10849,7 +11320,7 @@ IL_0012:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:340>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:406>
 		GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* L_7;
 		L_7 = GridInventoryController_get_System_mE85F029CC27978AD33D600532644790EFCF39788(__this, NULL);
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_8 = ___0_piece;
@@ -10859,7 +11330,7 @@ IL_0012:
 		NullCheck(L_7);
 		bool L_10;
 		L_10 = GridInventorySystem_UnplaceItem_mF0AB67F414A9C7DCA16AA1B4F1849C840254A0D9(L_7, L_9, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:341>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:407>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_11 = ___0_piece;
 		NullCheck(L_11);
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_12;
@@ -10869,16 +11340,16 @@ IL_0012:
 
 IL_003d:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:344>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:410>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_13 = ___0_piece;
 		GridInventoryController_RegisterTrayPieceInternal_mE7ADB59F5B25940554BBDFFD841C97FEA7D91440(__this, L_13, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:345>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:411>
 		GridInventoryController_RelayoutTray_m28EDCA107BDA828DEA714C68D242A16392B94A10(__this, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:346>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:412>
 		return;
 	}
 }
-// Method Definition Index: 95703
+// Method Definition Index: 95718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_TryMergeInTray_m6C4CD5361033063068D34D2B26ED3CBC52C88CD1 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_dragged, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___1_target, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10889,7 +11360,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_TryMergeInTray_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:350>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:416>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_dragged;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10923,13 +11394,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_TryMergeInTray_m
 
 IL_001b:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:350>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:416>
 		return (bool)0;
 	}
 
 IL_001d:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:351>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:417>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_7 = ___0_dragged;
 		NullCheck(L_7);
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_8;
@@ -10952,13 +11423,13 @@ IL_001d:
 
 IL_002d:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:351>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:417>
 		return (bool)0;
 	}
 
 IL_002f:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:353>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:419>
 		GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* L_11;
 		L_11 = GridInventoryController_get_System_mE85F029CC27978AD33D600532644790EFCF39788(__this, NULL);
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_12 = ___0_dragged;
@@ -10978,42 +11449,42 @@ IL_002f:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:355>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:421>
 		return (bool)0;
 	}
 
 IL_004a:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:358>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:424>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_17 = ___0_dragged;
 		NullCheck(L_17);
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_18;
 		L_18 = BagPieceView_get_Instance_m3A8C980FAAC29B945E3354DA6F03387436C9278B_inline(L_17, NULL);
 		GridInventoryController_UnregisterPlacedView_m8F8D8ECA23652BAA3DBFED128B7F2E0C58BFFEA2(__this, L_18, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:359>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:425>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_19 = __this->____trayPieces;
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_20 = ___0_dragged;
 		NullCheck(L_19);
 		bool L_21;
 		L_21 = List_1_Remove_m3E8143C95B4D55B71D134D9178283C80B7904738(L_19, L_20, List_1_Remove_m3E8143C95B4D55B71D134D9178283C80B7904738_RuntimeMethod_var);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:360>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:426>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_22 = ___1_target;
 		NullCheck(L_22);
 		BagPieceView_RefreshVisual_m288273079C7DB71E17E1B945ECA2D43FF14CECDD(L_22, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:361>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:427>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_23 = ___0_dragged;
 		NullCheck(L_23);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_24;
 		L_24 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_23, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_24, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:362>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:428>
 		GridInventoryController_RelayoutTray_m28EDCA107BDA828DEA714C68D242A16392B94A10(__this, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:363>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:429>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95704
+// Method Definition Index: 95719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* GridInventoryController_FindTrayMergeTarget_m14901EC891C8F70328A7C52E6C47C4261FA6FD5C (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_dragged, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_worldPos, float ___2_maxDistance, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11031,7 +11502,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35
 	float V_4 = 0.0f;
 	float V_5 = 0.0f;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:368>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:434>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_dragged;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11054,33 +11525,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35
 
 IL_0011:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:368>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:434>
 		return (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*)NULL;
 	}
 
 IL_0013:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:370>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:436>
 		V_0 = (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841*)NULL;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:371>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:437>
 		float L_4 = ___2_maxDistance;
 		float L_5 = ___2_maxDistance;
 		V_1 = ((float)il2cpp_codegen_multiply(L_4, L_5));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:373>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:439>
 		V_2 = 0;
 		goto IL_00a2;
 	}
 
 IL_0020:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:375>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:441>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_6 = __this->____trayPieces;
 		int32_t L_7 = V_2;
 		NullCheck(L_6);
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_8;
 		L_8 = List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6(L_6, L_7, List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6_RuntimeMethod_var);
 		V_3 = L_8;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:376>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:442>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_9 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_10;
@@ -11112,7 +11583,7 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:377>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:443>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_16 = ___0_dragged;
 		NullCheck(L_16);
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_17;
@@ -11130,7 +11601,7 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:379>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:445>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_21 = V_3;
 		NullCheck(L_21);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22;
@@ -11141,7 +11612,7 @@ IL_0020:
 		float L_24 = L_23.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = ___1_worldPos;
 		float L_26 = L_25.___x;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:380>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:446>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_27 = V_3;
 		NullCheck(L_27);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_28;
@@ -11153,12 +11624,12 @@ IL_0020:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = ___1_worldPos;
 		float L_32 = L_31.___y;
 		V_4 = ((float)il2cpp_codegen_subtract(L_30, L_32));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:381>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:447>
 		float L_33 = ((float)il2cpp_codegen_subtract(L_24, L_26));
 		float L_34 = V_4;
 		float L_35 = V_4;
 		V_5 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_33, L_33)), ((float)il2cpp_codegen_multiply(L_34, L_35))));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:382>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:448>
 		float L_36 = V_5;
 		float L_37 = V_1;
 		if ((!(((float)L_36) <= ((float)L_37))))
@@ -11167,24 +11638,24 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:384>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:450>
 		float L_38 = V_5;
 		V_1 = L_38;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:385>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:451>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_39 = V_3;
 		V_0 = L_39;
 	}
 
 IL_009e:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:373>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:439>
 		int32_t L_40 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_00a2:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:373>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:439>
 		int32_t L_41 = V_2;
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_42 = __this->____trayPieces;
 		NullCheck(L_42);
@@ -11196,12 +11667,12 @@ IL_00a2:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:389>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:455>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_44 = V_0;
 		return L_44;
 	}
 }
-// Method Definition Index: 95705
+// Method Definition Index: 95720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_IsInTrayZone_mB30FC4975796A67EA2A340080A64E4C73B88E49C (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11214,7 +11685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_IsInTrayZone_mB3
 	memset((&V_0), 0, sizeof(V_0));
 	float V_1 = 0.0f;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:394>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:460>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = __this->___trayZone;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11225,7 +11696,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_IsInTrayZone_mB3
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:396>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:462>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_2 = __this->___trayZone;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_worldPos;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4;
@@ -11238,15 +11709,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_IsInTrayZone_mB3
 
 IL_0020:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:399>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:465>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = GridInventoryController_GetTrayCenterWorld_mEA90C8FE95D90843683638976EF511C1ECCBCD5A(__this, NULL);
 		V_0 = L_6;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:400>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:466>
 		float L_7 = __this->___trayMaxRowWidth;
 		V_1 = ((float)il2cpp_codegen_multiply(L_7, (0.550000012f)));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:401>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:402>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:467>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:468>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_worldPos;
 		float L_9 = L_8.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
@@ -11275,7 +11746,7 @@ IL_0067:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 95706
+// Method Definition Index: 95721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventoryController_SellAndClearAllTrayPieces_m761EEC5E22838D4C9E0B99C94A7744DF1E9C7262 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11293,9 +11764,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventoryController_SellAndClearA
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* G_B9_0 = NULL;
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* G_B8_0 = NULL;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:410>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:476>
 		V_0 = 0;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:411>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:477>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_0 = __this->____trayPieces;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -11306,14 +11777,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventoryController_SellAndClearA
 
 IL_0012:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:413>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:479>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_2 = __this->____trayPieces;
 		int32_t L_3 = V_1;
 		NullCheck(L_2);
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_4;
 		L_4 = List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6(L_2, L_3, List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6_RuntimeMethod_var);
 		V_2 = L_4;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:414>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:480>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_5 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -11324,7 +11795,7 @@ IL_0012:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:416>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:482>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_7 = V_2;
 		NullCheck(L_7);
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_8;
@@ -11335,7 +11806,7 @@ IL_0012:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:418>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:484>
 		int32_t L_9 = V_0;
 		GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* L_10;
 		L_10 = GridInventoryController_get_System_mE85F029CC27978AD33D600532644790EFCF39788(__this, NULL);
@@ -11351,7 +11822,7 @@ IL_0012:
 
 IL_0044:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:420>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:486>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_14 = V_2;
 		NullCheck(L_14);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15;
@@ -11362,14 +11833,14 @@ IL_0044:
 
 IL_004f:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:411>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:477>
 		int32_t L_16 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
 	}
 
 IL_0053:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:411>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:477>
 		int32_t L_17 = V_1;
 		if ((((int32_t)L_17) >= ((int32_t)0)))
 		{
@@ -11377,11 +11848,11 @@ IL_0053:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:424>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:490>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_18 = __this->____trayPieces;
 		NullCheck(L_18);
 		List_1_Clear_mB1ACC83E2A81074C744BA1CA41C850A7B7AD00C0_inline(L_18, List_1_Clear_mB1ACC83E2A81074C744BA1CA41C850A7B7AD00C0_RuntimeMethod_var);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:425>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:491>
 		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_19 = __this->___OnTrayClearedAndSold;
 		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_20 = L_19;
 		if (L_20)
@@ -11404,12 +11875,12 @@ IL_006e:
 
 IL_0074:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:426>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:492>
 		int32_t L_22 = V_0;
 		return L_22;
 	}
 }
-// Method Definition Index: 95707
+// Method Definition Index: 95722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RelayoutTray_m28EDCA107BDA828DEA714C68D242A16392B94A10 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11439,7 +11910,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RelayoutTray_m28
 	float G_B15_0 = 0.0f;
 	float G_B18_0 = 0.0f;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:431>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:497>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_0 = __this->____trayPieces;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -11450,7 +11921,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RelayoutTray_m28
 
 IL_0011:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:433>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:499>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_2 = __this->____trayPieces;
 		int32_t L_3 = V_8;
 		NullCheck(L_2);
@@ -11498,7 +11969,7 @@ IL_0011:
 
 IL_0053:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:435>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:501>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_15 = __this->____trayPieces;
 		int32_t L_16 = V_8;
 		NullCheck(L_15);
@@ -11507,14 +11978,14 @@ IL_0053:
 
 IL_0060:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:431>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:497>
 		int32_t L_17 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_17, 1));
 	}
 
 IL_0066:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:431>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:497>
 		int32_t L_18 = V_8;
 		if ((((int32_t)L_18) >= ((int32_t)0)))
 		{
@@ -11522,13 +11993,13 @@ IL_0066:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:439>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:505>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_19 = __this->____trayPieces;
 		NullCheck(L_19);
 		int32_t L_20;
 		L_20 = List_1_get_Count_mB8F4D651ACD37CB14DDAB07AEB00D5444A66EC44_inline(L_19, List_1_get_Count_mB8F4D651ACD37CB14DDAB07AEB00D5444A66EC44_RuntimeMethod_var);
 		V_0 = L_20;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:440>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:506>
 		int32_t L_21 = V_0;
 		if (L_21)
 		{
@@ -11536,23 +12007,23 @@ IL_0066:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:440>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:506>
 		return;
 	}
 
 IL_007b:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:442>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:508>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22;
 		L_22 = GridInventoryController_GetTrayParent_mA8DCAE3E7320B47E79B33DEA7187B3EFD409CE95(__this, NULL);
 		V_1 = L_22;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:443>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:509>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
 		L_23 = GridInventoryController_GetTrayCenterWorld_mEA90C8FE95D90843683638976EF511C1ECCBCD5A(__this, NULL);
 		V_2 = L_23;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:445>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:446>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:447>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:511>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:512>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:513>
 		int32_t L_24 = V_0;
 		if ((((int32_t)L_24) > ((int32_t)1)))
 		{
@@ -11577,9 +12048,9 @@ IL_0094:
 IL_00a8:
 	{
 		V_3 = G_B12_0;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:449>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:450>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:451>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:515>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:516>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:517>
 		float L_29 = __this->___trayMaxSpacing;
 		if ((((float)L_29) > ((float)(0.00100000005f))))
 		{
@@ -11603,9 +12074,9 @@ IL_00bd:
 IL_00ca:
 	{
 		V_4 = G_B15_0;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:453>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:454>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:455>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:519>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:520>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:521>
 		int32_t L_33 = V_0;
 		if ((((int32_t)L_33) <= ((int32_t)3)))
 		{
@@ -11631,33 +12102,33 @@ IL_00e6:
 IL_00ec:
 	{
 		V_5 = G_B18_0;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:457>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:523>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
 		L_39 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
 		float L_40 = V_5;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41;
 		L_41 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_39, L_40, NULL);
 		V_6 = L_41;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:458>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:524>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_2;
 		float L_43 = L_42.___x;
 		int32_t L_44 = V_0;
 		float L_45 = V_3;
 		V_7 = ((float)il2cpp_codegen_subtract(L_43, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)((int32_t)il2cpp_codegen_subtract(L_44, 1))), (0.5f))), L_45))));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:460>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:526>
 		V_9 = 0;
 		goto IL_0154;
 	}
 
 IL_0116:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:462>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:528>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_46 = __this->____trayPieces;
 		int32_t L_47 = V_9;
 		NullCheck(L_46);
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_48;
 		L_48 = List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6(L_46, L_47, List_1_get_Item_m1C6D8DD01B6224184B76007D55BB0053AB0FD0C6_RuntimeMethod_var);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:463>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:529>
 		float L_49 = V_7;
 		int32_t L_50 = V_9;
 		float L_51 = V_3;
@@ -11666,24 +12137,24 @@ IL_0116:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54 = V_2;
 		float L_55 = L_54.___z;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_10), ((float)il2cpp_codegen_add(L_49, ((float)il2cpp_codegen_multiply(((float)L_50), L_51)))), L_53, L_55, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:464>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:530>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_56 = L_48;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57 = V_10;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_58 = V_1;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59 = V_6;
 		NullCheck(L_56);
 		BagPieceView_SetTrayHomeWorld_m6ECE8039246CB472B15150CD2B7B2CFCE2F5FDA6(L_56, L_57, L_58, L_59, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:465>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:531>
 		NullCheck(L_56);
 		BagPieceView_ReturnToTrayHome_m8E9D1CEA2D9D53558204BC9C74C02DA434038CE6(L_56, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:460>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:526>
 		int32_t L_60 = V_9;
 		V_9 = ((int32_t)il2cpp_codegen_add(L_60, 1));
 	}
 
 IL_0154:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:460>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:526>
 		int32_t L_61 = V_9;
 		int32_t L_62 = V_0;
 		if ((((int32_t)L_61) < ((int32_t)L_62)))
@@ -11692,11 +12163,11 @@ IL_0154:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:467>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:533>
 		return;
 	}
 }
-// Method Definition Index: 95708
+// Method Definition Index: 95723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RequestExpansionOverlapConfirmation_m4CEA88E937E0908DAD38A1DC1795459EDCD4EFC2 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_expansionItem, int32_t ___1_anchorCol, int32_t ___2_anchorRow, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___3_onDecision, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11709,7 +12180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RequestExpansion
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:471>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:537>
 		Action_1_tC5366E6128E8C861B864E924F1A6CD3BAF49DB5D* L_0 = __this->___OnExpansionOverlapConfirmationRequested;
 		if (!L_0)
 		{
@@ -11717,7 +12188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RequestExpansion
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:473>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:539>
 		Action_1_tC5366E6128E8C861B864E924F1A6CD3BAF49DB5D* L_1 = __this->___OnExpansionOverlapConfirmationRequested;
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_2 = ___0_expansionItem;
 		int32_t L_3 = ___1_anchorCol;
@@ -11728,13 +12199,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RequestExpansion
 		ExpansionOverlapRequest__ctor_mF89A0FEE9E8C4EAFF0F0391B3925B92856965CDA((&L_6), L_2, L_3, L_4, L_5, NULL);
 		NullCheck(L_1);
 		Action_1_Invoke_mEB03981957FDEE25030DE1E119BF5267AEEF9662_inline(L_1, L_6, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:474>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:540>
 		return;
 	}
 
 IL_001e:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:477>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:543>
 		ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B* L_7 = __this->___overlapConfirmDialog;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_8;
@@ -11745,23 +12216,23 @@ IL_001e:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:479>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:480>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:481>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:545>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:546>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:547>
 		ExpansionConfirmDialog_t5834590FE56E6732A576A74E55F354771F4C703B* L_9 = __this->___overlapConfirmDialog;
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_10 = ___3_onDecision;
 		NullCheck(L_9);
 		ExpansionConfirmDialog_Show_mA1E3EF0E60C667B5FD00A77F670D8E7D61326220(L_9, _stringLiteral1D64FF88EB64E452366250981363A75FF18D6A30, L_10, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:482>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:548>
 		return;
 	}
 
 IL_003f:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:485>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:551>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralC117CBCCEFE963B342E0C0CB5A5C5C4BD4852D4A, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:486>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:552>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_11 = ___3_onDecision;
 		if (!L_11)
 		{
@@ -11776,11 +12247,11 @@ IL_003f:
 
 IL_0055:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:487>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:553>
 		return;
 	}
 }
-// Method Definition Index: 95709
+// Method Definition Index: 95724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* GridInventoryController_GetPlacedView_mD747FEEECC73870D110EF19F801082E2E2041C5D (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_instance, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11791,7 +12262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35
 	}
 	BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* V_0 = NULL;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:491>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:557>
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_0 = ___0_instance;
 		if (!L_0)
 		{
@@ -11821,7 +12292,7 @@ IL_0015:
 		return L_4;
 	}
 }
-// Method Definition Index: 95710
+// Method Definition Index: 95725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RegisterPlacedView_mB3A3FBFD16EC8AB0A254B0FE68972A10B8C53A8A (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_view, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11833,7 +12304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RegisterPlacedVi
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:496>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:562>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_view;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11856,19 +12327,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RegisterPlacedVi
 
 IL_0011:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:496>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:562>
 		return;
 	}
 
 IL_0012:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:497>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:563>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_4 = __this->____trayPieces;
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_5 = ___0_view;
 		NullCheck(L_4);
 		bool L_6;
 		L_6 = List_1_Remove_m3E8143C95B4D55B71D134D9178283C80B7904738(L_4, L_5, List_1_Remove_m3E8143C95B4D55B71D134D9178283C80B7904738_RuntimeMethod_var);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:498>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:564>
 		Dictionary_2_t4095495EACBA965F5B23D8FA2203611B0030DF92* L_7 = __this->____placedViews;
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_8 = ___0_view;
 		NullCheck(L_8);
@@ -11877,16 +12348,16 @@ IL_0012:
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_10 = ___0_view;
 		NullCheck(L_7);
 		Dictionary_2_set_Item_m0C317DDCE67D035AEEED6B39444984294672AA81(L_7, L_9, L_10, Dictionary_2_set_Item_m0C317DDCE67D035AEEED6B39444984294672AA81_RuntimeMethod_var);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:499>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:565>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_11 = ___0_view;
 		GridInventoryController_SnapPieceToGrid_m5814104E74CAE6A3EFA0D08E27E94AB7F0A1A6E5(__this, L_11, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:500>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:566>
 		GridInventoryController_RelayoutTray_m28EDCA107BDA828DEA714C68D242A16392B94A10(__this, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:501>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:567>
 		return;
 	}
 }
-// Method Definition Index: 95711
+// Method Definition Index: 95726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_UnregisterPlacedView_m8F8D8ECA23652BAA3DBFED128B7F2E0C58BFFEA2 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_instance, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11896,7 +12367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_UnregisterPlaced
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:505>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:571>
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_0 = ___0_instance;
 		if (!L_0)
 		{
@@ -11904,7 +12375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_UnregisterPlaced
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:507>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:573>
 		Dictionary_2_t4095495EACBA965F5B23D8FA2203611B0030DF92* L_1 = __this->____placedViews;
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_2 = ___0_instance;
 		NullCheck(L_1);
@@ -11914,11 +12385,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_UnregisterPlaced
 
 IL_0010:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:509>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:575>
 		return;
 	}
 }
-// Method Definition Index: 95712
+// Method Definition Index: 95727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_SnapPieceToGrid_m5814104E74CAE6A3EFA0D08E27E94AB7F0A1A6E5 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_view, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11928,7 +12399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_SnapPieceToGrid_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:513>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:579>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_view;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11964,13 +12435,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_SnapPieceToGrid_
 
 IL_001e:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:513>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:579>
 		return;
 	}
 
 IL_001f:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:515>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:581>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_7 = ___0_view;
 		NullCheck(L_7);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
@@ -11979,7 +12450,7 @@ IL_001f:
 		L_9 = GridInventoryController_get_PlacedPiecesContainer_mA988274D8FB82A505115684C11B1D5B4DB273B73(__this, NULL);
 		NullCheck(L_8);
 		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_8, L_9, (bool)1, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:516>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:582>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_10 = ___0_view;
 		NullCheck(L_10);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
@@ -11988,7 +12459,7 @@ IL_001f:
 		L_12 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
 		NullCheck(L_11);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_11, L_12, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:517>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:583>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_13 = ___0_view;
 		NullCheck(L_13);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
@@ -12011,25 +12482,25 @@ IL_001f:
 		L_21 = GridInventoryController_CellToLocalPosition_m673929D49F922AE73DC8C5A78860308E2177DC29(__this, L_17, L_20, NULL);
 		NullCheck(L_14);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_14, L_21, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:518>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:584>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_22 = ___0_view;
 		NullCheck(L_22);
 		BagPieceView_SetSortingOrderOffset_mF7E59FE0314C81AB1E02E40513F81DB9F30D2776(L_22, 0, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:519>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:585>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_23 = ___0_view;
 		NullCheck(L_23);
 		BagPieceView_RefreshVisual_m288273079C7DB71E17E1B945ECA2D43FF14CECDD(L_23, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:520>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:586>
 		return;
 	}
 }
-// Method Definition Index: 95713
+// Method Definition Index: 95728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_WorldToCell_mE54BC0293C161A6FDCD54FEB7ECAE39FB363AE77 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, int32_t* ___1_col, int32_t* ___2_row, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:524>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:590>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
 		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_worldPos;
@@ -12037,7 +12508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_WorldToCell_mE54
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
 		L_2 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_0, L_1, NULL);
 		V_0 = L_2;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:525>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:591>
 		int32_t* L_3 = ___1_col;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
 		float L_5 = L_4.___x;
@@ -12047,7 +12518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_WorldToCell_mE54
 		int32_t L_9;
 		L_9 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)(((float)il2cpp_codegen_subtract(L_5, L_7))/L_8)), NULL);
 		*((int32_t*)L_3) = (int32_t)L_9;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:526>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:592>
 		int32_t* L_10 = ___2_row;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
 		float L_12 = L_11.___y;
@@ -12057,7 +12528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_WorldToCell_mE54
 		int32_t L_16;
 		L_16 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)(((float)il2cpp_codegen_subtract(L_12, L_14))/L_15)), NULL);
 		*((int32_t*)L_10) = (int32_t)L_16;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:527>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:593>
 		GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* L_17;
 		L_17 = GridInventoryController_get_System_mE85F029CC27978AD33D600532644790EFCF39788(__this, NULL);
 		int32_t* L_18 = ___1_col;
@@ -12070,13 +12541,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventoryController_WorldToCell_mE54
 		return L_22;
 	}
 }
-// Method Definition Index: 95714
+// Method Definition Index: 95729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_WorldCenterToAnchorCell_m0199171B6F52B9546544AD7871BCC7A23A782743 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPieceOriginPos, int32_t* ___1_anchorCol, int32_t* ___2_anchorRow, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:532>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:598>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
 		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_worldPieceOriginPos;
@@ -12084,7 +12555,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_WorldCenterToAnc
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
 		L_2 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_0, L_1, NULL);
 		V_0 = L_2;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:533>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:599>
 		int32_t* L_3 = ___1_anchorCol;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
 		float L_5 = L_4.___x;
@@ -12094,7 +12565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_WorldCenterToAnc
 		int32_t L_9;
 		L_9 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)(((float)il2cpp_codegen_subtract(L_5, L_7))/L_8)), NULL);
 		*((int32_t*)L_3) = (int32_t)L_9;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:534>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:600>
 		int32_t* L_10 = ___2_anchorRow;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
 		float L_12 = L_11.___y;
@@ -12104,18 +12575,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_WorldCenterToAnc
 		int32_t L_16;
 		L_16 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)(((float)il2cpp_codegen_subtract(L_12, L_14))/L_15)), NULL);
 		*((int32_t*)L_10) = (int32_t)L_16;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:535>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:601>
 		return;
 	}
 }
-// Method Definition Index: 95715
+// Method Definition Index: 95730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GridInventoryController_CellToLocalPosition_m673929D49F922AE73DC8C5A78860308E2177DC29 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, int32_t ___0_col, int32_t ___1_row, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:539>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:540>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:541>
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:542>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:605>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:606>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:607>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:608>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_0 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___localOriginCell00);
 		float L_1 = L_0->___x;
 		int32_t L_2 = ___0_col;
@@ -12130,7 +12601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_8;
 	}
 }
-// Method Definition Index: 95716
+// Method Definition Index: 95731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_HighlightFootprint_mA0739964C13115C66DC6BE8D7F18CBC6CDFB90CD (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, int32_t ___1_anchorCol, int32_t ___2_anchorRow, bool ___3_valid, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12150,9 +12621,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_HighlightFootpri
 	memset((&V_4), 0, sizeof(V_4));
 	GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* V_5 = NULL;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:547>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:613>
 		GridInventoryController_ClearHighlights_m630C55E878515B5436C0F8A615E17762B9B44DA7(__this, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:548>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:614>
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_0 = ___0_item;
 		if (!L_0)
 		{
@@ -12169,26 +12640,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_HighlightFootpri
 
 IL_0011:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:548>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:614>
 		return;
 	}
 
 IL_0012:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:550>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:616>
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_2 = ___0_item;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
 		L_3 = BagItemInstance_get_ShapeCells_mF7D4B76619B8E865BF88AC347FDC90B507869133(L_2, NULL);
 		V_0 = L_3;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:551>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:617>
 		V_1 = 0;
 		goto IL_0091;
 	}
 
 IL_001d:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:553>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:619>
 		int32_t L_4 = ___1_anchorCol;
 		RuntimeObject* L_5 = V_0;
 		int32_t L_6 = V_1;
@@ -12199,7 +12670,7 @@ IL_001d:
 		int32_t L_8;
 		L_8 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&V_4), NULL);
 		V_2 = ((int32_t)il2cpp_codegen_add(L_4, L_8));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:554>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:620>
 		int32_t L_9 = ___2_anchorRow;
 		RuntimeObject* L_10 = V_0;
 		int32_t L_11 = V_1;
@@ -12210,7 +12681,7 @@ IL_001d:
 		int32_t L_13;
 		L_13 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline((&V_4), NULL);
 		V_3 = ((int32_t)il2cpp_codegen_add(L_9, L_13));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:555>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:621>
 		GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* L_14;
 		L_14 = GridInventoryController_get_System_mE85F029CC27978AD33D600532644790EFCF39788(__this, NULL);
 		int32_t L_15 = V_2;
@@ -12239,7 +12710,7 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:557>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:623>
 		GridCellSlotU5BU2CU5D_t51A32EB4558FD17E4FA1D67D17263924EBA76D31* L_23 = __this->____slotLookup;
 		int32_t L_24 = V_2;
 		int32_t L_25 = V_3;
@@ -12247,12 +12718,12 @@ IL_001d:
 		GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* L_26;
 		L_26 = (L_23)->GetAt(L_24, L_25);
 		V_5 = L_26;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:558>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:624>
 		GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* L_27 = V_5;
 		bool L_28 = ___3_valid;
 		NullCheck(L_27);
 		GridCellSlot_SetHighlight_mEA8FC0297305EC8CDA17F464F3D0AB54629DD1C5(L_27, (bool)1, L_28, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:559>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:625>
 		List_1_t3220EEFA7EAE9FE793043C7840282A14D3661680* L_29 = __this->____highlightedSlots;
 		GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* L_30 = V_5;
 		NullCheck(L_29);
@@ -12261,14 +12732,14 @@ IL_001d:
 
 IL_008d:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:551>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:617>
 		int32_t L_31 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_31, 1));
 	}
 
 IL_0091:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:551>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:617>
 		int32_t L_32 = V_1;
 		RuntimeObject* L_33 = V_0;
 		NullCheck(L_33);
@@ -12280,11 +12751,11 @@ IL_0091:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:562>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:628>
 		return;
 	}
 }
-// Method Definition Index: 95717
+// Method Definition Index: 95732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_ClearHighlights_m630C55E878515B5436C0F8A615E17762B9B44DA7 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12298,14 +12769,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_ClearHighlights_
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:566>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:632>
 		V_0 = 0;
 		goto IL_002f;
 	}
 
 IL_0004:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:568>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:634>
 		List_1_t3220EEFA7EAE9FE793043C7840282A14D3661680* L_0 = __this->____highlightedSlots;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -12320,7 +12791,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:570>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:636>
 		List_1_t3220EEFA7EAE9FE793043C7840282A14D3661680* L_4 = __this->____highlightedSlots;
 		int32_t L_5 = V_0;
 		NullCheck(L_4);
@@ -12332,14 +12803,14 @@ IL_0004:
 
 IL_002b:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:566>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:632>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_002f:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:566>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:632>
 		int32_t L_8 = V_0;
 		List_1_t3220EEFA7EAE9FE793043C7840282A14D3661680* L_9 = __this->____highlightedSlots;
 		NullCheck(L_9);
@@ -12351,15 +12822,15 @@ IL_002f:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:573>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:639>
 		List_1_t3220EEFA7EAE9FE793043C7840282A14D3661680* L_11 = __this->____highlightedSlots;
 		NullCheck(L_11);
 		List_1_Clear_m09AA0ABD9D9CAAEDABD6D5E52B012639BC78ACBB_inline(L_11, List_1_Clear_m09AA0ABD9D9CAAEDABD6D5E52B012639BC78ACBB_RuntimeMethod_var);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:574>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:640>
 		return;
 	}
 }
-// Method Definition Index: 95718
+// Method Definition Index: 95733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RegisterTrayPieceInternal_mE7ADB59F5B25940554BBDFFD841C97FEA7D91440 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* ___0_piece, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12371,7 +12842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RegisterTrayPiec
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:578>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:644>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_0 = ___0_piece;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12382,17 +12853,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RegisterTrayPiec
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:578>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:644>
 		return;
 	}
 
 IL_000a:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:579>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:645>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_2 = ___0_piece;
 		NullCheck(L_2);
 		BagPieceView_EnsureInitialized_mC0F9619EAD0267A90D86D6C63457E9BFF5F433A1(L_2, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:580>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:646>
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_3 = ___0_piece;
 		NullCheck(L_3);
 		BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_4;
@@ -12416,13 +12887,13 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:580>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:646>
 		return;
 	}
 
 IL_0026:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:581>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:647>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_8 = __this->____trayPieces;
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_9 = ___0_piece;
 		NullCheck(L_8);
@@ -12434,7 +12905,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:583>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:649>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_11 = __this->____trayPieces;
 		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_12 = ___0_piece;
 		NullCheck(L_11);
@@ -12443,11 +12914,11 @@ IL_0026:
 
 IL_0040:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:585>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:651>
 		return;
 	}
 }
-// Method Definition Index: 95719
+// Method Definition Index: 95734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GridInventoryController_GetTrayParent_mA8DCAE3E7320B47E79B33DEA7187B3EFD409CE95 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12457,7 +12928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:589>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:655>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___trayContainer;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12468,14 +12939,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:589>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:655>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___trayContainer;
 		return L_2;
 	}
 
 IL_0015:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:590>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:656>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_3 = __this->___traySlots;
 		if (!L_3)
 		{
@@ -12504,7 +12975,7 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:592>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:658>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_9 = __this->___traySlots;
 		NullCheck(L_9);
 		int32_t L_10 = 0;
@@ -12542,13 +13013,13 @@ IL_0054:
 
 IL_0062:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:594>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:660>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
 		L_21 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		return L_21;
 	}
 }
-// Method Definition Index: 95720
+// Method Definition Index: 95735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GridInventoryController_GetTrayCenterWorld_mEA90C8FE95D90843683638976EF511C1ECCBCD5A (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12562,7 +13033,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:599>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:665>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___trayContainer;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12573,7 +13044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:599>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:665>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___trayContainer;
 		NullCheck(L_2);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
@@ -12583,7 +13054,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 
 IL_001a:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:601>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:667>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_4 = __this->___traySlots;
 		if (!L_4)
 		{
@@ -12599,20 +13070,20 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:603>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:669>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_0 = L_6;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:604>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:670>
 		V_1 = 0;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:605>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:671>
 		V_2 = 0;
 		goto IL_0063;
 	}
 
 IL_0037:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:607>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:673>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_7 = __this->___traySlots;
 		int32_t L_8 = V_2;
 		NullCheck(L_7);
@@ -12627,7 +13098,7 @@ IL_0037:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:609>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:675>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_13 = __this->___traySlots;
 		int32_t L_14 = V_2;
@@ -12640,21 +13111,21 @@ IL_0037:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
 		L_18 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_12, L_17, NULL);
 		V_0 = L_18;
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:610>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:676>
 		int32_t L_19 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_005f:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:605>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:671>
 		int32_t L_20 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_0063:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:605>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:671>
 		int32_t L_21 = V_2;
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_22 = __this->___traySlots;
 		NullCheck(L_22);
@@ -12664,7 +13135,7 @@ IL_0063:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:613>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:679>
 		int32_t L_23 = V_1;
 		if ((((int32_t)L_23) <= ((int32_t)0)))
 		{
@@ -12672,7 +13143,7 @@ IL_0063:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:613>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:679>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = V_0;
 		int32_t L_25 = V_1;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
@@ -12682,7 +13153,7 @@ IL_0063:
 
 IL_007b:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:616>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:682>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_27;
 		L_27 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_27);
@@ -12696,7 +13167,7 @@ IL_007b:
 		return L_30;
 	}
 }
-// Method Definition Index: 95721
+// Method Definition Index: 95736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_HandleGridUpdated_mDD3BE0F6C4679206BEF16729719E2289AA7A61CE (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12717,9 +13188,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_HandleGridUpdate
 	Action_1_t8066791B002917423FBF7D9677C737A0FBCAB2C9* G_B9_0 = NULL;
 	Action_1_t8066791B002917423FBF7D9677C737A0FBCAB2C9* G_B8_0 = NULL;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:621>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:687>
 		GridInventoryController_RefreshAllCellVisuals_mD88E96F814F6AF642F44C9E1B01D4F4883650B96(__this, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:622>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:688>
 		Dictionary_2_t4095495EACBA965F5B23D8FA2203611B0030DF92* L_0 = __this->____placedViews;
 		NullCheck(L_0);
 		Enumerator_tF4812EE9461609EC1B07AE693903AB0A830553B0 L_1;
@@ -12744,11 +13215,11 @@ FINALLY_0042:
 
 IL_0014_1:
 			{
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:622>
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:688>
 				KeyValuePair_2_t2B1D9846E5AB5D55A9EA51A9B7D8428833347FFE L_2;
 				L_2 = Enumerator_get_Current_m0AA8D597A58B350502B34ED331CF6DB105973A03_inline((&V_0), Enumerator_get_Current_m0AA8D597A58B350502B34ED331CF6DB105973A03_RuntimeMethod_var);
 				V_1 = L_2;
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:624>
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:690>
 				BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_3;
 				L_3 = KeyValuePair_2_get_Value_mC2A79A899599AF610F99862B3E15EAC47737A694_inline((&V_1), KeyValuePair_2_get_Value_mC2A79A899599AF610F99862B3E15EAC47737A694_RuntimeMethod_var);
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -12760,7 +13231,7 @@ IL_0014_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:626>
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:692>
 				BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_5;
 				L_5 = KeyValuePair_2_get_Value_mC2A79A899599AF610F99862B3E15EAC47737A694_inline((&V_1), KeyValuePair_2_get_Value_mC2A79A899599AF610F99862B3E15EAC47737A694_RuntimeMethod_var);
 				NullCheck(L_5);
@@ -12769,7 +13240,7 @@ IL_0014_1:
 
 IL_0037_1:
 			{
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:622>
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:688>
 				bool L_6;
 				L_6 = Enumerator_MoveNext_m3FE8E8F6E02EEBD6C0398093072D8E8E3BEE2C8E((&V_0), Enumerator_MoveNext_m3FE8E8F6E02EEBD6C0398093072D8E8E3BEE2C8E_RuntimeMethod_var);
 				if (L_6)
@@ -12789,10 +13260,10 @@ IL_0037_1:
 
 IL_0050:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:630>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:696>
 		int32_t L_7 = __this->____boardSequence;
 		__this->____boardSequence = ((int32_t)il2cpp_codegen_add(L_7, 1));
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:631>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:697>
 		Action_1_t8066791B002917423FBF7D9677C737A0FBCAB2C9* L_8 = __this->___OnBoardSnapshotChanged;
 		Action_1_t8066791B002917423FBF7D9677C737A0FBCAB2C9* L_9 = L_8;
 		if (L_9)
@@ -12814,15 +13285,15 @@ IL_0069:
 		L_12 = CoreCatalogAdapter_ExportPublicSnapshot_m4F765D67DADB9B8B81846EF5809EE4963A5C87B1(L_10, L_11, NULL);
 		NullCheck(G_B9_0);
 		Action_1_Invoke_mD6CC5E4929DF4535B56FDB16763E1B3B8D1D008E_inline(G_B9_0, L_12, NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:632>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:698>
 		return;
 	}
 }
-// Method Definition Index: 95722
+// Method Definition Index: 95737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E41059A18B60EB* GridInventoryController_ExportCurrentBoardSnapshot_mC53B9331164D14A0B29D98AB05671B888CA14A19 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:636>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:702>
 		GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* L_0;
 		L_0 = GridInventoryController_get_System_mE85F029CC27978AD33D600532644790EFCF39788(__this, NULL);
 		int32_t L_1 = __this->____boardSequence;
@@ -12831,7 +13302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoardSnapshot_tD87CDAF3DADE67DE9AECEF4B41E410
 		return L_2;
 	}
 }
-// Method Definition Index: 95723
+// Method Definition Index: 95738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventoryController_BuildCoreCatalog_m5BE27EBAD0AD61BC3A676AE7D98F3822439F5944 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12849,25 +13320,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventoryController_BuildC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA V_0;
+	U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Enumerator_tF4812EE9461609EC1B07AE693903AB0A830553B0 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	KeyValuePair_2_t2B1D9846E5AB5D55A9EA51A9B7D8428833347FFE V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:641>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:707>
 		Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D* L_0 = (Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D*)il2cpp_codegen_object_new(Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m5D39E1EAB58192BA85FF02385C8859FE9652A634(L_0, Dictionary_2__ctor_m5D39E1EAB58192BA85FF02385C8859FE9652A634_RuntimeMethod_var);
 		(&V_0)->___dict = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___dict), (void*)L_0);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:653>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:719>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_1 = __this->___summonablePiecePrefabs;
-		GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C77_0_m4A7587803A49D3F3040C912982E05347DA98191B(L_1, (&V_0), NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:654>
+		GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C80_0_m0305DD3F60CFD2B3146E841A48597B5B808DD669(L_1, (&V_0), NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:720>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_2 = __this->___initialTrayPrefabs;
-		GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C77_0_m4A7587803A49D3F3040C912982E05347DA98191B(L_2, (&V_0), NULL);
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:655>
+		GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C80_0_m0305DD3F60CFD2B3146E841A48597B5B808DD669(L_2, (&V_0), NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:721>
 		Dictionary_2_t4095495EACBA965F5B23D8FA2203611B0030DF92* L_3 = __this->____placedViews;
 		NullCheck(L_3);
 		Enumerator_tF4812EE9461609EC1B07AE693903AB0A830553B0 L_4;
@@ -12892,11 +13363,11 @@ FINALLY_00af:
 
 IL_0034_1:
 			{
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:655>
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:721>
 				KeyValuePair_2_t2B1D9846E5AB5D55A9EA51A9B7D8428833347FFE L_5;
 				L_5 = Enumerator_get_Current_m0AA8D597A58B350502B34ED331CF6DB105973A03_inline((&V_1), Enumerator_get_Current_m0AA8D597A58B350502B34ED331CF6DB105973A03_RuntimeMethod_var);
 				V_2 = L_5;
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:657>
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:723>
 				BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_6;
 				L_6 = KeyValuePair_2_get_Key_mE86B9B232EF45D9D3CF2DC88ACE86BD50F814F32_inline((&V_2), KeyValuePair_2_get_Key_mE86B9B232EF45D9D3CF2DC88ACE86BD50F814F32_RuntimeMethod_var);
 				if (!L_6)
@@ -12919,7 +13390,7 @@ IL_0034_1:
 				}
 			}
 			{
-				U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA L_10 = V_0;
+				U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D L_10 = V_0;
 				Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D* L_11 = L_10.___dict;
 				BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_12;
 				L_12 = KeyValuePair_2_get_Key_mE86B9B232EF45D9D3CF2DC88ACE86BD50F814F32_inline((&V_2), KeyValuePair_2_get_Key_mE86B9B232EF45D9D3CF2DC88ACE86BD50F814F32_RuntimeMethod_var);
@@ -12938,8 +13409,8 @@ IL_0034_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:659>
-				U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA L_16 = V_0;
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:725>
+				U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D L_16 = V_0;
 				Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D* L_17 = L_16.___dict;
 				BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* L_18;
 				L_18 = KeyValuePair_2_get_Key_mE86B9B232EF45D9D3CF2DC88ACE86BD50F814F32_inline((&V_2), KeyValuePair_2_get_Key_mE86B9B232EF45D9D3CF2DC88ACE86BD50F814F32_RuntimeMethod_var);
@@ -12962,7 +13433,7 @@ IL_0034_1:
 
 IL_00a4_1:
 			{
-				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:655>
+				//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:721>
 				bool L_24;
 				L_24 = Enumerator_MoveNext_m3FE8E8F6E02EEBD6C0398093072D8E8E3BEE2C8E((&V_1), Enumerator_MoveNext_m3FE8E8F6E02EEBD6C0398093072D8E8E3BEE2C8E_RuntimeMethod_var);
 				if (L_24)
@@ -12982,13 +13453,13 @@ IL_00a4_1:
 
 IL_00bd:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:662>
-		U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA L_25 = V_0;
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:728>
+		U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D L_25 = V_0;
 		Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D* L_26 = L_25.___dict;
 		return L_26;
 	}
 }
-// Method Definition Index: 95724
+// Method Definition Index: 95739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RefreshAllCellVisuals_mD88E96F814F6AF642F44C9E1B01D4F4883650B96 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13000,7 +13471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RefreshAllCellVi
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:667>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:733>
 		GridCellSlotU5BU2CU5D_t51A32EB4558FD17E4FA1D67D17263924EBA76D31* L_0 = __this->____slotLookup;
 		if (!L_0)
 		{
@@ -13017,27 +13488,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_RefreshAllCellVi
 
 IL_0010:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:667>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:733>
 		return;
 	}
 
 IL_0011:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:669>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:735>
 		V_0 = 0;
 		goto IL_005e;
 	}
 
 IL_0015:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:671>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:737>
 		V_1 = 0;
 		goto IL_0051;
 	}
 
 IL_0019:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:673>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:739>
 		GridCellSlotU5BU2CU5D_t51A32EB4558FD17E4FA1D67D17263924EBA76D31* L_2 = __this->____slotLookup;
 		int32_t L_3 = V_0;
 		int32_t L_4 = V_1;
@@ -13053,7 +13524,7 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:675>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:741>
 		GridCellSlotU5BU2CU5D_t51A32EB4558FD17E4FA1D67D17263924EBA76D31* L_7 = __this->____slotLookup;
 		int32_t L_8 = V_0;
 		int32_t L_9 = V_1;
@@ -13072,14 +13543,14 @@ IL_0019:
 
 IL_004d:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:671>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:737>
 		int32_t L_15 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0051:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:671>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:737>
 		int32_t L_16 = V_1;
 		int32_t L_17 = __this->___gridHeight;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -13088,14 +13559,14 @@ IL_0051:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:669>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:735>
 		int32_t L_18 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_005e:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:669>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:735>
 		int32_t L_19 = V_0;
 		int32_t L_20 = __this->___gridWidth;
 		if ((((int32_t)L_19) < ((int32_t)L_20)))
@@ -13104,11 +13575,11 @@ IL_005e:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:679>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:745>
 		return;
 	}
 }
-// Method Definition Index: 95725
+// Method Definition Index: 95740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController__ctor_mACCE6119A19E79EC4DCA56A16FB85C65024C12D6 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13179,8 +13650,88 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController__ctor_mACCE6119A
 		return;
 	}
 }
-// Method Definition Index: 95726
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C77_0_m4A7587803A49D3F3040C912982E05347DA98191B (RuntimeObject* ___0_list, U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA* ___1_p, const RuntimeMethod* method) 
+// Method Definition Index: 95741
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C54_0_mDF4A541EDF23A1979F8EADAD4E6E052BBAA63CD5 (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, String_t* ___0_itemId, U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232* ___1_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mDC1440FA2AF011C4A77DBD98A812346AA1A0E88E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_Instantiate_TisBagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_m5420D9935D23A38FD092145898DC50AA6088089E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* V_0 = NULL;
+	BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* V_1 = NULL;
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:330>
+		String_t* L_0 = ___0_itemId;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:330>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:331>
+		String_t* L_2 = ___0_itemId;
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_3;
+		L_3 = GridInventoryController_FindPiecePrefabById_m429C0A1D277840481C09AAEC85F266876F8F121A(__this, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:332>
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_4 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:332>
+		return;
+	}
+
+IL_001b:
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:334>
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_6 = V_0;
+		U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232* L_7 = ___1_p;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = L_7->___parent;
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_8, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_10;
+		L_10 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		U3CU3Ec__DisplayClass54_0_t656156E6A11372129F2A7ED193EA27B4F3D85232* L_11 = ___1_p;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = L_11->___parent;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_13;
+		L_13 = Object_Instantiate_TisBagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_m5420D9935D23A38FD092145898DC50AA6088089E(L_6, L_9, L_10, L_12, Object_Instantiate_TisBagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841_m5420D9935D23A38FD092145898DC50AA6088089E_RuntimeMethod_var);
+		V_1 = L_13;
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:335>
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_14 = V_1;
+		NullCheck(L_14);
+		BagPieceView_EnsureInitialized_mC0F9619EAD0267A90D86D6C63457E9BFF5F433A1(L_14, NULL);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:336>
+		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_15 = __this->____trayPieces;
+		BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* L_16 = V_1;
+		NullCheck(L_15);
+		List_1_Add_mDC1440FA2AF011C4A77DBD98A812346AA1A0E88E_inline(L_15, L_16, List_1_Add_mDC1440FA2AF011C4A77DBD98A812346AA1A0E88E_RuntimeMethod_var);
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:337>
+		return;
+	}
+}
+// Method Definition Index: 95742
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C80_0_m0305DD3F60CFD2B3146E841A48597B5B808DD669 (RuntimeObject* ___0_list, U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D* ___1_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
@@ -13194,7 +13745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CBuildCoreCata
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:644>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:710>
 		RuntimeObject* L_0 = ___0_list;
 		if (L_0)
 		{
@@ -13202,20 +13753,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventoryController_U3CBuildCoreCata
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:644>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:710>
 		return;
 	}
 
 IL_0004:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:645>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:711>
 		V_0 = 0;
 		goto IL_007a;
 	}
 
 IL_0008:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:647>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:713>
 		RuntimeObject* L_1 = ___0_list;
 		int32_t L_2 = V_0;
 		NullCheck(L_1);
@@ -13247,7 +13798,7 @@ IL_0008:
 		}
 	}
 	{
-		U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA* L_10 = ___1_p;
+		U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D* L_10 = ___1_p;
 		Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D* L_11 = L_10->___dict;
 		RuntimeObject* L_12 = ___0_list;
 		int32_t L_13 = V_0;
@@ -13269,8 +13820,8 @@ IL_0008:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:649>
-		U3CU3Ec__DisplayClass77_0_tC047476C4FD8B7F0A771CA54088B0D3F053FC7DA* L_18 = ___1_p;
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:715>
+		U3CU3Ec__DisplayClass80_0_tD2A58F4FDC617A998D839619B7B6218DC6F6BB4D* L_18 = ___1_p;
 		Dictionary_2_t62293B344CFB2D7220BC0D3E57D29745F600774D* L_19 = L_18->___dict;
 		RuntimeObject* L_20 = ___0_list;
 		int32_t L_21 = V_0;
@@ -13299,14 +13850,14 @@ IL_0008:
 
 IL_0076:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:645>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:711>
 		int32_t L_30 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_30, 1));
 	}
 
 IL_007a:
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:645>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:711>
 		int32_t L_31 = V_0;
 		RuntimeObject* L_32 = ___0_list;
 		NullCheck(L_32);
@@ -13318,7 +13869,7 @@ IL_007a:
 		}
 	}
 	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:652>
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/GridInventoryController.cs:718>
 		return;
 	}
 }
@@ -13346,7 +13897,15 @@ IL_007a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95727
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 95743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_Width_mC7A61A65AED336794DB84F84502F6EE193A4AC00 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13355,7 +13914,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_Width_mC7A61A
 		return L_0;
 	}
 }
-// Method Definition Index: 95728
+// Method Definition Index: 95744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_Height_m3CB61DE2E9E01B3EFC9D4C57EED7C058F00503EE (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13364,7 +13923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_Height_m3CB61
 		return L_0;
 	}
 }
-// Method Definition Index: 95729
+// Method Definition Index: 95745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventorySystem_get_PlacedItems_mBB6F9A0330C548BD63F07803EB0E23B9AA128A4B (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13373,7 +13932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventorySystem_get_Placed
 		return L_0;
 	}
 }
-// Method Definition Index: 95730
+// Method Definition Index: 95746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventorySystem_get_ActiveConnections_mA446C45BD3FF41399E90ADFE2989C0DAB033C3BA (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13382,7 +13941,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GridInventorySystem_get_Active
 		return L_0;
 	}
 }
-// Method Definition Index: 95731
+// Method Definition Index: 95747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_add_OnGridUpdated_mBFB8D01BBC921C907F73A4F18E431F3B201B133E (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13426,7 +13985,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95732
+// Method Definition Index: 95748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_remove_OnGridUpdated_mF837A1FE78BBA1746F2ECC8FD01C2E39B84EDBA0 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13470,7 +14029,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95733
+// Method Definition Index: 95749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_add_OnConnectionsChanged_m00AF777348244484EDE56898AC3D454AE637BE26 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_1_tFF0AB6C7248077AEE42A284633FFEAABD74B1AB7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13514,7 +14073,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95734
+// Method Definition Index: 95750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_remove_OnConnectionsChanged_m1C751ECE0BF91A9B8F828561D5A72A59CC61D68E (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_1_tFF0AB6C7248077AEE42A284633FFEAABD74B1AB7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13558,7 +14117,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95735
+// Method Definition Index: 95751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_add_OnItemMerged_m796D9983ACF6F036692E64BEE4C360D79006D2AE (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_1_t1123D8780C912D3DF9972E67D988A0CA4CA19D03* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13602,7 +14161,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95736
+// Method Definition Index: 95752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_remove_OnItemMerged_mDF33CD8FE068BBC51FA27ED6C6AA05BC573D855D (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_1_t1123D8780C912D3DF9972E67D988A0CA4CA19D03* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13646,7 +14205,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95737
+// Method Definition Index: 95753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_add_OnItemRemoved_m8E5832C1385F9DE7B6742455EFC678452D380713 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_2_t89103F084419C0E3B56E3E7C2FDD1DDE0BDEEB79* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13690,7 +14249,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95738
+// Method Definition Index: 95754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_remove_OnItemRemoved_m36F1809235CE09FD2691BE7AD069F8EA354BD64E (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, Action_2_t89103F084419C0E3B56E3E7C2FDD1DDE0BDEEB79* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13734,7 +14293,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 95739
+// Method Definition Index: 95755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem__ctor_mA3B1A1D4AA7941B3376F4E87FCD3B808C1B854B5 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, int32_t ___0_width, int32_t ___1_height, bool ___2_unlockAllByDefault, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13886,7 +14445,7 @@ IL_008c:
 		return;
 	}
 }
-// Method Definition Index: 95740
+// Method Definition Index: 95756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_ApplyStandardInitialLayout_mFBAC4FC5561E8E7B26EB909A4AF0FC08D5A39699 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -14061,7 +14620,7 @@ IL_0097:
 		return;
 	}
 }
-// Method Definition Index: 95741
+// Method Definition Index: 95757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_IsWithinBounds_m5717829A6F0763847A4D1498D38BB17076F70BDF (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -14100,7 +14659,7 @@ IL_001b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 95742
+// Method Definition Index: 95758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventorySystem_GetCellState_m95DC098CB0820ABBFA51EF39A643A6F11FF27689 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -14129,7 +14688,7 @@ IL_000c:
 		return L_6;
 	}
 }
-// Method Definition Index: 95743
+// Method Definition Index: 95759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_IsCellUnlocked_mDCC2F2617B0CDCB66E980FCD730680B6BC2AA345 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -14141,7 +14700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_IsCellUnlocked_mDCC2
 		return (bool)((((int32_t)L_2) == ((int32_t)2))? 1 : 0);
 	}
 }
-// Method Definition Index: 95744
+// Method Definition Index: 95760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_SetCellState_mD7C16F55A1174EFC34ADC1D31115A6C413637134 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, int32_t ___0_x, int32_t ___1_y, int32_t ___2_state, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B7_0 = NULL;
@@ -14226,7 +14785,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 95745
+// Method Definition Index: 95761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_SetCellUnlocked_m6C75CE335E7A4971ED24A8AA9ECB587338AD7D1E (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, int32_t ___0_x, int32_t ___1_y, bool ___2_unlocked, const RuntimeMethod* method) 
 {
 	int32_t G_B2_0 = 0;
@@ -14279,7 +14838,7 @@ IL_000a:
 		return;
 	}
 }
-// Method Definition Index: 95746
+// Method Definition Index: 95762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* GridInventorySystem_GetItemAt_m08431AD0F2A9DD87333B984911F2834ED11C4561 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -14308,7 +14867,7 @@ IL_000c:
 		return L_6;
 	}
 }
-// Method Definition Index: 95747
+// Method Definition Index: 95763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventorySystem_GetExpansionPlacementStatus_m559C43D6254E57B82EC1F4B4636AD44EB54D9810 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_expansionItem, int32_t ___1_originX, int32_t ___2_originY, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14600,7 +15159,7 @@ IL_00f7:
 		return (int32_t)(2);
 	}
 }
-// Method Definition Index: 95748
+// Method Definition Index: 95764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_CanExpand_m57CB651882D768F38A610F14FD739206E9815E5E (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_expansionItem, int32_t ___1_originX, int32_t ___2_originY, const RuntimeMethod* method) 
 {
 	{
@@ -14613,7 +15172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_CanExpand_m57CB65188
 		return (bool)((((int32_t)L_3) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 95749
+// Method Definition Index: 95765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_TryApplyExpansion_mEC48C4B52B96AB9EBF27E9AEB94E95E52C979265 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_expansionItem, int32_t ___1_originX, int32_t ___2_originY, bool ___3_allowOverlapUnlocked, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14756,7 +15315,7 @@ IL_006f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95750
+// Method Definition Index: 95766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_CanPlaceItem_m9ADDB715CCF4A4A7D2EA394DF419ED8FE87763F7 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, int32_t ___1_originX, int32_t ___2_originY, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___3_ignoredItem, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14915,7 +15474,7 @@ IL_0077:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95751
+// Method Definition Index: 95767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_TryPlaceItem_m5B3004DACF88DF842A40A8CDBBAF0E6D4782C7AF (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, int32_t ___1_originX, int32_t ___2_originY, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15082,7 +15641,7 @@ IL_007f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95752
+// Method Definition Index: 95768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_TryMoveItem_mDEF06B9650612AEBED7749731BC0B540292EE0F4 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, int32_t ___1_newOriginX, int32_t ___2_newOriginY, const RuntimeMethod* method) 
 {
 	{
@@ -15155,7 +15714,7 @@ IL_0024:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95753
+// Method Definition Index: 95769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_CanMergeAtAnchor_mBC667015D843DEA99985F0509135B74AFC71DD7E (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_dragged, int32_t ___1_anchorX, int32_t ___2_anchorY, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0** ___3_target, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15304,7 +15863,7 @@ IL_0062:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 95754
+// Method Definition Index: 95770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_TryMergeItem_m77A8E48FB6014F280493C2593273734C58986A99 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_source, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___1_target, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15429,7 +15988,7 @@ IL_0065:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95755
+// Method Definition Index: 95771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_UnplaceItem_mF0AB67F414A9C7DCA16AA1B4F1849C840254A0D9 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15496,7 +16055,7 @@ IL_000d:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 95756
+// Method Definition Index: 95772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GridInventorySystem_RemoveItem_m86A5AE9D01FB60FD545A774493A9FF6820650D48 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15599,7 +16158,7 @@ IL_005a:
 		return L_18;
 	}
 }
-// Method Definition Index: 95757
+// Method Definition Index: 95773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_IsWeaponActive_m79F1A36CDD7AE0512DDE47563C261F7C5FAC4FB9 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_weapon, const RuntimeMethod* method) 
 {
 	{
@@ -15637,7 +16196,7 @@ IL_000e:
 		return L_4;
 	}
 }
-// Method Definition Index: 95758
+// Method Definition Index: 95774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t712EBA08F172496615DF5E4FDD5210B49F88D509* GridInventorySystem_GetConnectionsForCharacter_m28299AFBEDE1969D0011B55F1187F85189E672E3 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_character, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15750,7 +16309,7 @@ IL_004b:
 		return L_11;
 	}
 }
-// Method Definition Index: 95759
+// Method Definition Index: 95775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t712EBA08F172496615DF5E4FDD5210B49F88D509* GridInventorySystem_GetConnectionsForWeapon_m1FB8E08033C3C1D9FECBF086A7D70CB89FDA2E5C (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_weapon, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15863,7 +16422,7 @@ IL_004b:
 		return L_11;
 	}
 }
-// Method Definition Index: 95760
+// Method Definition Index: 95776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GridInventorySystem_HasAnyUnlockedCell_m5B9016795AA7CFB4A322AC72192E7F9544347DF0 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -15940,7 +16499,7 @@ IL_002b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 95761
+// Method Definition Index: 95777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_WriteItemToCells_m0FE7EE6845C67F2E4E30823B1ACFD3E81566BD7E (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, int32_t ___1_originX, int32_t ___2_originY, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16024,7 +16583,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 95762
+// Method Definition Index: 95778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_ClearItemCells_mF48CB2CB25D46BC08B4DF0299B81A695A0079291 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16156,7 +16715,7 @@ IL_0070:
 		return;
 	}
 }
-// Method Definition Index: 95763
+// Method Definition Index: 95779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_RefreshStateAndNotify_m6AD907403D7E88870CC0256A885F379AC21C4291 (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
@@ -16211,7 +16770,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 95764
+// Method Definition Index: 95780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem_RecalculateConnections_m9DD31AEB8ED360BEEF7F0E5656D0A8469B84409C (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16534,7 +17093,7 @@ IL_015e:
 		return;
 	}
 }
-// Method Definition Index: 95765
+// Method Definition Index: 95781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem__cctor_mE164C4D5E5332444ABE6907A6698AAA656AD66EB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16602,7 +17161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridInventorySystem__cctor_mE164C4D5E533
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 95576
+// Method Definition Index: 95588
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagConnection_get_Character_m148AA5C8A5A349EEB7E04A1A3AE6ED98246E6360_inline (BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16611,7 +17170,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C0
 		return L_0;
 	}
 }
-// Method Definition Index: 95577
+// Method Definition Index: 95589
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagConnection_get_Weapon_mB70F5232658EA5070F70C7E2FE6496822826956E_inline (BagConnection_tC20E0793F92864E55D5B45C92B3B4E4182304573* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16687,7 +17246,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 95607
+// Method Definition Index: 95619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* BagPieceView_get_Instance_m3A8C980FAAC29B945E3354DA6F03387436C9278B_inline (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16750,7 +17309,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 95690
+// Method Definition Index: 95702
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* GridInventoryController_get_TrashZone_mA139D3416F149DCB1CAE6D5C2032581663E9775D_inline (GridInventoryController_tA75107936179998F6A7CC38E05E9C3BEE49CDB29* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16776,7 +17335,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 95593
+// Method Definition Index: 95605
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_OriginX_m51714960A7FD4553A9B47951D12801588C4D7830_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16785,7 +17344,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Origi
 		return L_0;
 	}
 }
-// Method Definition Index: 95595
+// Method Definition Index: 95607
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_OriginY_m9B23A56556A5BFDFC93FABE25CFBCE93ABC4A722_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16794,7 +17353,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Origi
 		return L_0;
 	}
 }
-// Method Definition Index: 95590
+// Method Definition Index: 95602
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* BagItemInstance_get_Data_m78848BD06324EEAA7681AFA90BAECA22F9C76886_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16803,7 +17362,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54
 		return L_0;
 	}
 }
-// Method Definition Index: 95592
+// Method Definition Index: 95604
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagItemInstance_set_Level_mC1C6598D297BDEFC404136A8589B413E869028B7_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16813,7 +17372,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagItemInstance_set_Level_mC
 		return;
 	}
 }
-// Method Definition Index: 95599
+// Method Definition Index: 95611
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagItemInstance_set_IsActive_mA7CEE88B52E5E631966438B585B84D1EBC0E818D_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16823,7 +17382,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagItemInstance_set_IsActive
 		return;
 	}
 }
-// Method Definition Index: 95591
+// Method Definition Index: 95603
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Level_m43E65D2915F121F3ABCCEABBB615D5486DD1FFB2_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16832,7 +17391,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BagItemInstance_get_Level
 		return L_0;
 	}
 }
-// Method Definition Index: 95608
+// Method Definition Index: 95620
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagPieceView_set_Instance_m7FD0C79D1175ED62A0ECC00B646C4FBAE44D7170_inline (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16843,7 +17402,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagPieceView_set_Instance_m7
 		return;
 	}
 }
-// Method Definition Index: 95598
+// Method Definition Index: 95610
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BagItemInstance_get_IsActive_mF8ABCD49F934CF408B8985A41A5E8196152ABA52_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16947,7 +17506,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m4845416
 		return L_0;
 	}
 }
-// Method Definition Index: 95625
+// Method Definition Index: 95637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BagItemDataSO_get_ItemId_mF866BE14FF1421383A86F23C67AEA0594D0E86CA_inline (BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16983,7 +17542,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 95727
+// Method Definition Index: 95743
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_Width_mC7A61A65AED336794DB84F84502F6EE193A4AC00_inline (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16992,7 +17551,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_W
 		return L_0;
 	}
 }
-// Method Definition Index: 95728
+// Method Definition Index: 95744
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_Height_m3CB61DE2E9E01B3EFC9D4C57EED7C058F00503EE_inline (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17001,7 +17560,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridInventorySystem_get_H
 		return L_0;
 	}
 }
-// Method Definition Index: 95729
+// Method Definition Index: 95745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GridInventorySystem_get_PlacedItems_mBB6F9A0330C548BD63F07803EB0E23B9AA128A4B_inline (GridInventorySystem_tD036CE44DF7D2C6E861FA8C6059AE3B806AD5C74* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17170,7 +17729,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 95671
+// Method Definition Index: 95683
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridX_m624469527AE7CB8F927404B5DB45C0B0FB555EC0_inline (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17179,7 +17738,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridX_m6
 		return L_0;
 	}
 }
-// Method Definition Index: 95672
+// Method Definition Index: 95684
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridY_m335598E8EDC992A0038D2A9F968B84F8CBA9AAD2_inline (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17188,7 +17747,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_GridY_m3
 		return L_0;
 	}
 }
-// Method Definition Index: 95649
+// Method Definition Index: 95661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* GridBoardConfigSO_get_UnlockedCellSprite_m5584568182A9E0DAD38C4E29D2EAD791D31CF6FB_inline (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17197,7 +17756,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F
 		return L_0;
 	}
 }
-// Method Definition Index: 95650
+// Method Definition Index: 95662
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* GridBoardConfigSO_get_UnlockableCellSprite_mE389DE5281C0E6F6F28F3D78048D3DFF4183561E_inline (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17206,7 +17765,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F
 		return L_0;
 	}
 }
-// Method Definition Index: 95673
+// Method Definition Index: 95685
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_InitialState_mF46081C73EA1BE51D4AD274EF453AB40059B4BDC_inline (GridCellSlot_tC74F1D45C6B9D63164609776C1F00C9E18CE2649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17215,7 +17774,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridCellSlot_get_InitialS
 		return L_0;
 	}
 }
-// Method Definition Index: 95654
+// Method Definition Index: 95666
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_InitialTrayPrefabs_m9E6E6411FDDDC3B9D483DB58369AF29F9E8A2F2B_inline (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17239,12 +17798,48 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 95655
+// Method Definition Index: 95667
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GridBoardConfigSO_get_SummonPoolPrefabs_m8FBA55CC25AD453AF5AEA30F0926AF61BDF0CC7D_inline (GridBoardConfigSO_tDE82EA4780299E32CE1E3DC6FF28957511E97AC8* __this, const RuntimeMethod* method) 
 {
 	{
 		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/Data/GridBoardConfigSO.cs:51>
 		List_1_tCAA11B2D733B3B185B854869D5592F735FAEB7FB* L_0 = __this->___summonPoolPrefabs;
+		return L_0;
+	}
+}
+// Method Definition Index: 98229
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* PlayerRoundDeal_get_CharacterIds_m9D19647D042BA38D0F6917CEA876747981B6C88F_inline (PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Core/RoundDealGenerator.cs:34>
+		RuntimeObject* L_0 = __this->___U3CCharacterIdsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 98230
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* PlayerRoundDeal_get_WeaponIds_m85E2B942A379096ACEFC543CBD63FDB8DCA9CD99_inline (PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Core/RoundDealGenerator.cs:35>
+		RuntimeObject* L_0 = __this->___U3CWeaponIdsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 98231
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* PlayerRoundDeal_get_ExpansionIds_mC8696903A5D1122563A09A00DF2B13F035A5A416_inline (PlayerRoundDeal_t84DD7D6BB2AFD9D78E4E0E0B6CDE4296F96A0B93* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Core/RoundDealGenerator.cs:36>
+		RuntimeObject* L_0 = __this->___U3CExpansionIdsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 95618
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606_inline (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/BagPieceView.cs:35>
+		BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* L_0 = __this->___itemData;
 		return L_0;
 	}
 }
@@ -17380,15 +17975,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 95606
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606_inline (BagPieceView_tDD2219C183F45DEFEA3D7E0A6089D35968E62841* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:C:/Users/johan/UnityProjects/DuckMafiaBag/Assets/Scripts/Inventory/BagPieceView.cs:35>
-		BagItemDataSO_t588DB329D5DB6A1C54500D6A5FCB50A9A573DD68* L_0 = __this->___itemData;
-		return L_0;
-	}
-}
 // Method Definition Index: 69290
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
@@ -17435,7 +18021,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 95594
+// Method Definition Index: 95606
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagItemInstance_set_OriginX_m9EC74ABA420CC6C42F4CEC500C0318C9E2359BB8_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17445,7 +18031,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagItemInstance_set_OriginX_
 		return;
 	}
 }
-// Method Definition Index: 95596
+// Method Definition Index: 95608
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BagItemInstance_set_OriginY_m98BCDC9F0A1C099644CBC563FE7C74EEABBB6DC0_inline (BagItemInstance_t3D3FBEADFE93A9C00ADE73643E37A9999498D5D0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{

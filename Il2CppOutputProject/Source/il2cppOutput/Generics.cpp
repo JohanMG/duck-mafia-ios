@@ -22710,7 +22710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DynamicMetaObject_tD1405F56818181F9ED29E520D4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95472
+// Method Definition Index: 95484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_0_1__ctor_mCE52FCC6CEBCB4C6FF408E3C921B7080DC29CA5E_gshared (U3CU3Ec__DisplayClass3_0_1_t6F6AE3979CF5AE37332D5FB7918C6088B4B67B67* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22719,7 +22719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_0_1__ctor_mCE52FC
 		return;
 	}
 }
-// Method Definition Index: 95473
+// Method Definition Index: 95485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_0_1_U3CQueryRegisterCallbackU3Eg__AddLifecycleEventsU7C0_mD97A3E5E95C21FF61D462BD1134D94A04DF54E31_gshared (U3CU3Ec__DisplayClass3_0_1_t6F6AE3979CF5AE37332D5FB7918C6088B4B67B67* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_element, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22865,7 +22865,7 @@ IL_0050:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95474
+// Method Definition Index: 95486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_1_1__ctor_mDA26B3EA5A56B87453A6FDB0DA9F731F915CF348_gshared (U3CU3Ec__DisplayClass3_1_1_tA97FA17D47E0EBA1A94FEAF3C57C414396A51C2F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22874,7 +22874,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_1_1__ctor_mDA26B3
 		return;
 	}
 }
-// Method Definition Index: 95475
+// Method Definition Index: 95487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_1_1_U3CQueryRegisterCallbackU3Eg__OnAttachU7C1_mA7D8E99669163EED203E5BDFEB10B7BC342A53EC_gshared (U3CU3Ec__DisplayClass3_1_1_tA97FA17D47E0EBA1A94FEAF3C57C414396A51C2F* __this, AttachToPanelEvent_t95C0BC3DD37F324A7816CB2574B56D976C932B28* ___0_evt, const RuntimeMethod* method) 
 {
 	{
@@ -22888,7 +22888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_1_1_U3CQueryRegis
 		return;
 	}
 }
-// Method Definition Index: 95476
+// Method Definition Index: 95488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass3_1_1_U3CQueryRegisterCallbackU3Eg__OnDetachU7C2_m497B982A8AB8369318670208A9A2C88660899868_gshared (U3CU3Ec__DisplayClass3_1_1_tA97FA17D47E0EBA1A94FEAF3C57C414396A51C2F* __this, DetachFromPanelEvent_t5E26427B0E6AF96F0C522D1FCEDDC078D755E496* ___0_evt, const RuntimeMethod* method) 
 {
 	{
@@ -36146,7 +36146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetEnumeratorU3Ed__12_Syste
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95332
+// Method Definition Index: 95344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14__ctor_m3427E8DDBF1B7D87AD12FCB3504AEE4738350BE7_gshared (U3CGetEnumeratorU3Ed__14_t658BB67D7D8DB25A93F80C2A81AA6BBE12D4D5D5* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -36157,7 +36157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14__ctor_m3427E8DD
 		return;
 	}
 }
-// Method Definition Index: 95333
+// Method Definition Index: 95345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14_System_IDisposable_Dispose_m626AA9E203C9DCBA7F12B9148A02733D6D6714F2_gshared (U3CGetEnumeratorU3Ed__14_t658BB67D7D8DB25A93F80C2A81AA6BBE12D4D5D5* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -36165,7 +36165,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14_System_IDisposa
 		return;
 	}
 }
-// Method Definition Index: 95334
+// Method Definition Index: 95346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CGetEnumeratorU3Ed__14_MoveNext_mEFCB63B8B09FC62B56488456826CD306818FAB35_gshared (U3CGetEnumeratorU3Ed__14_t658BB67D7D8DB25A93F80C2A81AA6BBE12D4D5D5* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TValue_t0ED210DCBDF99BC8DA2DDED98D67D64A9E80CE0E = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 5));
@@ -36254,7 +36254,7 @@ IL_006e:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 95335
+// Method Definition Index: 95347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14_System_Collections_Generic_IEnumeratorU3CSystem_Collections_Generic_KeyValuePairU3CTEnumU2CTValueU3EU3E_get_Current_m0E99526551CDBE71F3121CA42DA660E027024980_gshared (U3CGetEnumeratorU3Ed__14_t658BB67D7D8DB25A93F80C2A81AA6BBE12D4D5D5* __this, KeyValuePair_2_tFEACB2321EE884634B088FBF3286DD3AC85D567C* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_KeyValuePair_2_t17CAF748F6C66BC6A46284F2E075EB27967DFFF3 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6));
@@ -36266,7 +36266,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14_System_Collecti
 		return;
 	}
 }
-// Method Definition Index: 95336
+// Method Definition Index: 95348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14_System_Collections_IEnumerator_Reset_m3AE0A83AE7E8F43CD7FDFB41FB274C844F45659E_gshared (U3CGetEnumeratorU3Ed__14_t658BB67D7D8DB25A93F80C2A81AA6BBE12D4D5D5* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -36276,7 +36276,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__14_System_Collecti
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 95337
+// Method Definition Index: 95349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetEnumeratorU3Ed__14_System_Collections_IEnumerator_get_Current_m7F258B272EDAEB370E6F7F3464D0BD9C4880E84B_gshared (U3CGetEnumeratorU3Ed__14_t658BB67D7D8DB25A93F80C2A81AA6BBE12D4D5D5* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_KeyValuePair_2_t17CAF748F6C66BC6A46284F2E075EB27967DFFF3 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6));

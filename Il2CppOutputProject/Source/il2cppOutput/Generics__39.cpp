@@ -20130,7 +20130,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EnumEqualityComparer_1_GetHashCode_m5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95321
+// Method Definition Index: 95333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__cctor_mD1BF75582310C4DD0135B59F2A31EE243FD2A79E_gshared (const RuntimeMethod* method) 
 {
 	{
@@ -20142,7 +20142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__cctor_mD1BF75582310C4DD0135B5
 		return;
 	}
 }
-// Method Definition Index: 95322
+// Method Definition Index: 95334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__ctor_mA8E769AE115EE3792943EBD6E79E797D8F6F38BB_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20158,7 +20158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__ctor_mA8E769AE115EE3792943EBD
 		return;
 	}
 }
-// Method Definition Index: 95323
+// Method Definition Index: 95335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__ctor_m9311193FCD1F92A7D41C865A2D8D6037C7F5A818_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, Il2CppFullySharedGenericAny ___0_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TValue_tAE4FA5CD75400EC825FB71F4852EBF2A36FC9B1E = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6));
@@ -20174,7 +20174,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__ctor_m9311193FCD1F92A7D41C865
 		return;
 	}
 }
-// Method Definition Index: 95324
+// Method Definition Index: 95336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__ctor_m31930A027A240D6124675C5BFDE9E81E494DE897_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_values, const RuntimeMethod* method) 
 {
 	{
@@ -20188,7 +20188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2__ctor_m31930A027A240D6124675C5
 		return;
 	}
 }
-// Method Definition Index: 95325
+// Method Definition Index: 95337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2_get_Item_m0BB8080BB68588F729F0BDE81A4AC487E6748AC8_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, Il2CppFullySharedGenericStruct ___0_key, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TEnum_tFBDB558831FCF5AF6B3F3425E716AABF50565E96 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 8));
@@ -20208,7 +20208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2_get_Item_m0BB8080BB68588F729F0
 		return;
 	}
 }
-// Method Definition Index: 95326
+// Method Definition Index: 95338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2_set_Item_m1609893051876A99F96C63FEBB4905528E1604B3_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, Il2CppFullySharedGenericStruct ___0_key, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TEnum_tFBDB558831FCF5AF6B3F3425E716AABF50565E96 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 8));
@@ -20228,7 +20228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2_set_Item_m1609893051876A99F96C
 		return;
 	}
 }
-// Method Definition Index: 95327
+// Method Definition Index: 95339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EnumMap_2_get_Count_m5D28F1CD42FD023C06B75D3698BCD64594721F69_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20238,7 +20238,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EnumMap_2_get_Count_m5D28F1CD42FD023C
 		return L_0;
 	}
 }
-// Method Definition Index: 95328
+// Method Definition Index: 95340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* EnumMap_2_get_Values_mFED4A7EE22914847511756635FA200EC445BF644_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20247,7 +20247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 		return L_0;
 	}
 }
-// Method Definition Index: 95329
+// Method Definition Index: 95341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2_Add_m344A7DFA8CEEB30B6D6536B435041FD3ECEA0A41_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, Il2CppFullySharedGenericStruct ___0_key, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TEnum_tFBDB558831FCF5AF6B3F3425E716AABF50565E96 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 8));
@@ -20268,7 +20268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumMap_2_Add_m344A7DFA8CEEB30B6D6536B43
 		return;
 	}
 }
-// Method Definition Index: 95330
+// Method Definition Index: 95342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EnumMap_2_GetEnumerator_mBB912007B76D0046F3B471CDA4B086B187A84B7C_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20281,7 +20281,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EnumMap_2_GetEnumerator_mBB912
 		return (RuntimeObject*)L_1;
 	}
 }
-// Method Definition Index: 95331
+// Method Definition Index: 95343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EnumMap_2_System_Collections_IEnumerable_GetEnumerator_m2D60208E16956FA4D3F0F9C4835E4AC7B91D14B7_gshared (EnumMap_2_t209306C02DB9866730BA7F9AC3F5610946D8E5AB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20299,7 +20299,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EnumMap_2_System_Collections_I
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95451
+// Method Definition Index: 95463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumWithoutFlagsAttributeException_1__ctor_m442CA0C9C1AFDFAE465FD80EB396321D561C0BD2_gshared (EnumWithoutFlagsAttributeException_1_t9C89968C27D3B8F20146ADB5AC00F8D3AB8FC9E4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20326,7 +20326,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumWithoutFlagsAttributeException_1__ct
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95451
+// Method Definition Index: 95463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnumWithoutFlagsAttributeException_1__ctor_m68FBF7BC01A1ED143ED573B6CAFFC53ED28A7A6F_gshared (EnumWithoutFlagsAttributeException_1_tFD0B997658E67CCDBB09E0BC888167A2AF95B7AA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
