@@ -77,6 +77,7 @@ struct CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_StaticFields
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 96969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurrentPlayer_ReloadLatestTagsOnEnterPlaymode_mE780AB0F8B1693982575A991C87FB3689BDBDFCD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -86,8 +87,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurrentPlayer_ReloadLatestTagsOnEnterPla
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Multiplayer/Managed/MultiplayerPlayMode/Public/CurrentPlayer.cs:96>
 		((CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_StaticFields*)il2cpp_codegen_static_fields_for(CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_il2cpp_TypeInfo_var))->___s_CurrentPlayerApi = (CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_StaticFields*)il2cpp_codegen_static_fields_for(CurrentPlayer_tA38F5DE026D7800F8A64FB198765CD6F1D88EA68_il2cpp_TypeInfo_var))->___s_CurrentPlayerApi), (void*)(CurrentPlayerApi_tBA7E3D451058BF490343DD8582F0E1DA867DD63A*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Multiplayer/Managed/MultiplayerPlayMode/Public/CurrentPlayer.cs:97>
 		return;
 	}
 }

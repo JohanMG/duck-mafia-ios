@@ -351,6 +351,7 @@ struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
 struct AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30;
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
 struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
 struct AttachToPanelEvent_t95C0BC3DD37F324A7816CB2574B56D976C932B28;
 struct BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D;
 struct BaseFieldMouseDragger_t6BB06D66A91C4C7DF3B50011F54727FB8CE92ED7;
@@ -394,6 +395,7 @@ struct GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A;
 struct Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E;
 struct HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD;
 struct HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317;
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
 struct IBinding_t02FD99E9C9F2072B28E110F16C157666F5B2DBC7;
 struct ICollectionDragAndDropController_t30018C4F1C5ADA75B5E68B48A7BACE33E851168C;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
@@ -5894,6 +5896,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LayoutComputedData_t37CD62B9A6B59283679F1126A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m86ABACBFFABBE438BFA6C11336C004F9D4551F6F (UxmlFactory_t298BA2C512AC0D9AE1BE057D7054AE3EB1C38CF5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5902,6 +5905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m86ABACBFFABBE438BFA6C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_m1C5B23AD5412CC0FA7CC21AF82053D57194E380D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_m1C5B23AD5412CC0FA7CC21AF82053D57194E380D(__this, UxmlFactory_2__ctor_m1C5B23AD5412CC0FA7CC21AF82053D57194E380D_RuntimeMethod_var);
 		return;
@@ -5915,6 +5919,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m86ABACBFFABBE438BFA6C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mC566B3529A88D5D2635D427BA76C346386F4E3CB (UxmlTraits_t0E85D55B9F5BD022FDA6ACD0C7FFA1F6D578AEE0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5923,6 +5928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mC566B3529A88D5D2635D42
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextValueFieldTraits_2__ctor_mB5EA7B54375A43A4743D3FE63B73ECA624097AE2_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		TextValueFieldTraits_2__ctor_mB5EA7B54375A43A4743D3FE63B73ECA624097AE2(__this, TextValueFieldTraits_2__ctor_mB5EA7B54375A43A4743D3FE63B73ECA624097AE2_RuntimeMethod_var);
 		return;
@@ -5936,6 +5942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mC566B3529A88D5D2635D42
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34096CFD569* IntegerInput_get_parentIntegerField_mF63732FBA98C218364E9D04174F0D50C6F1F9F37 (IntegerInput_tBF7B2E84BF59820A66C6EC4F1EF10C23444A8F81* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5945,11 +5952,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:117>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0;
 		L_0 = VisualElement_get_parent_m80978E6D0A928AB4885EE4CD0E2295C72AA73000(__this, NULL);
 		return ((IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34096CFD569*)CastclassClass((RuntimeObject*)L_0, IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34096CFD569_il2cpp_TypeInfo_var));
 	}
 }
+// Method Definition Index: 14342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntegerInput__ctor_mBA339DE43597B37EE6D761CE483DCABF0D69691D (IntegerInput_tBF7B2E84BF59820A66C6EC4F1EF10C23444A8F81* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5961,13 +5970,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntegerInput__ctor_mBA339DE43597B37EE6D7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:119>
 		TextValueInput__ctor_mDAE47298F3125518A1976FCD1F0195260FA3D4C3(__this, TextValueInput__ctor_mDAE47298F3125518A1976FCD1F0195260FA3D4C3_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:121>
 		il2cpp_codegen_runtime_class_init_inline(UINumericFieldsUtils_tE693B423F92FCBB283A8D3547A86800F1F7A2860_il2cpp_TypeInfo_var);
 		String_t* L_0 = ((UINumericFieldsUtils_tE693B423F92FCBB283A8D3547A86800F1F7A2860_StaticFields*)il2cpp_codegen_static_fields_for(UINumericFieldsUtils_tE693B423F92FCBB283A8D3547A86800F1F7A2860_il2cpp_TypeInfo_var))->___k_IntFieldFormatString;
 		TextValueInput_set_formatString_mF07C9A3474A0992DDA0EDD61AC23731BC0651B21_inline(__this, L_0, TextValueInput_set_formatString_mF07C9A3474A0992DDA0EDD61AC23731BC0651B21_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:122>
 		return;
 	}
 }
+// Method Definition Index: 14343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IntegerInput_get_allowedCharacters_mBBABBB82FA8F764227A111DD07D96E83D50EC6FB (IntegerInput_tBF7B2E84BF59820A66C6EC4F1EF10C23444A8F81* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5979,6 +5992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IntegerInput_get_allowedCharacters_
 	}
 	String_t* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:124>
 		IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34096CFD569* L_0;
 		L_0 = IntegerInput_get_parentIntegerField_mF63732FBA98C218364E9D04174F0D50C6F1F9F37(__this, NULL);
 		NullCheck(L_0);
@@ -6008,6 +6022,7 @@ IL_0019:
 		return G_B3_0;
 	}
 }
+// Method Definition Index: 14344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntegerInput_ApplyInputDeviceDelta_m2AB151C62CA36B67CD7A28695A83DDEC3528FEC2 (IntegerInput_tBF7B2E84BF59820A66C6EC4F1EF10C23444A8F81* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_delta, int32_t ___1_speed, int32_t ___2_startValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6024,20 +6039,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntegerInput_ApplyInputDeviceDelta_m2AB1
 	int64_t V_2 = 0;
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:128>
 		int32_t L_0 = ___2_startValue;
 		int64_t L_1;
 		L_1 = NumericFieldDraggerUtility_CalculateIntDragSensitivity_m18783F2C97722F41968E8CB9F2D1A15ED347A6BA(((int64_t)L_0), NULL);
 		V_0 = ((double)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:129>
 		int32_t L_2 = ___1_speed;
 		int32_t L_3 = ___1_speed;
 		float L_4;
 		L_4 = NumericFieldDraggerUtility_Acceleration_m68C7F9D2F37BF3F5658F30022507A438C4CD7BE1((bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0), (bool)((((int32_t)L_3) == ((int32_t)2))? 1 : 0), NULL);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:130>
 		String_t* L_5;
 		L_5 = TextInputBase_get_text_m1EB1C218664EB2D8A79AD9C3B56715CA86B71C53(__this, TextInputBase_get_text_m1EB1C218664EB2D8A79AD9C3B56715CA86B71C53_RuntimeMethod_var);
 		int32_t L_6;
 		L_6 = VirtualFuncInvoker1< int32_t, String_t* >::Invoke(141, __this, L_5);
 		V_2 = ((int64_t)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:131>
 		int64_t L_7 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_delta;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
@@ -6050,6 +6069,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntegerInput_ApplyInputDeviceDelta_m2AB1
 		double L_13;
 		L_13 = bankers_round(((double)il2cpp_codegen_multiply(((double)L_11), L_12)));
 		V_2 = ((int64_t)il2cpp_codegen_add(L_7, il2cpp_codegen_cast_double_to_int<int64_t>(L_13)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:132>
 		IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34096CFD569* L_14;
 		L_14 = IntegerInput_get_parentIntegerField_mF63732FBA98C218364E9D04174F0D50C6F1F9F37(__this, NULL);
 		NullCheck(L_14);
@@ -6063,6 +6083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntegerInput_ApplyInputDeviceDelta_m2AB1
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:134>
 		int64_t L_17 = V_2;
 		int32_t L_18;
 		L_18 = Mathf_ClampToInt_mCFCFE5DEB4C6009EFF3CDDA8E934076588AA2C9E(L_17, NULL);
@@ -6074,6 +6095,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntegerInput_ApplyInputDeviceDelta_m2AB1
 
 IL_0064:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:138>
 		IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34096CFD569* L_20;
 		L_20 = IntegerInput_get_parentIntegerField_mF63732FBA98C218364E9D04174F0D50C6F1F9F37(__this, NULL);
 		int64_t L_21 = V_2;
@@ -6085,9 +6107,11 @@ IL_0064:
 
 IL_0078:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:140>
 		return;
 	}
 }
+// Method Definition Index: 14345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IntegerInput_ValueToString_mDA044C65FB03AA90297E68CCBEF3AE9F3B39B8B0 (IntegerInput_tBF7B2E84BF59820A66C6EC4F1EF10C23444A8F81* __this, int32_t ___0_v, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6098,6 +6122,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IntegerInput_ValueToString_mDA044C6
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:144>
 		String_t* L_0;
 		L_0 = TextValueInput_get_formatString_mAAF464D24542B83DA6495868DB0A7437D315C76D_inline(__this, TextValueInput_get_formatString_mAAF464D24542B83DA6495868DB0A7437D315C76D_RuntimeMethod_var);
 		String_t* L_1;
@@ -6108,14 +6133,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IntegerInput_ValueToString_mDA044C6
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:145>
 		String_t* L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 14346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntegerInput_StringToValue_m32E1FC38B08FF07D869C2A9D0D0660E9768E9802 (IntegerInput_tBF7B2E84BF59820A66C6EC4F1EF10C23444A8F81* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:149>
 		IntegerField_t3FE1B8D18B5FB3250D980B1CE46BA34096CFD569* L_0;
 		L_0 = IntegerInput_get_parentIntegerField_mF63732FBA98C218364E9D04174F0D50C6F1F9F37(__this, NULL);
 		String_t* L_1 = ___0_str;
@@ -6128,6 +6156,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntegerInput_StringToValue_m32E1FC38B
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/IntegerField.cs:150>
 		int32_t L_3 = V_0;
 		return L_3;
 	}
@@ -6140,14 +6169,18 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Label__ctor_mEC3F9EF41CBD508BAA966A8C6C75EABBED3CB365 (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Label.cs:41>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		Label__ctor_m83EBFB8426823A52FD005780264806926C731009(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Label.cs:41>
 		return;
 	}
 }
+// Method Definition Index: 14348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Label__ctor_m83EBFB8426823A52FD005780264806926C731009 (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6158,16 +6191,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Label__ctor_m83EBFB8426823A52FD005780264
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Label.cs:49>
 		il2cpp_codegen_runtime_class_init_inline(TextElement_tD56C5044CCC5552285DC8A9950CC60448C80FEE0_il2cpp_TypeInfo_var);
 		TextElement__ctor_mB52112242702EEDC8E13BF444AB19E97329B7CE5(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Label.cs:51>
 		il2cpp_codegen_runtime_class_init_inline(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
 		String_t* L_0 = ((Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_StaticFields*)il2cpp_codegen_static_fields_for(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Label.cs:53>
 		String_t* L_1 = ___0_text;
 		VirtualActionInvoker1< String_t* >::Invoke(208, __this, L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Label.cs:54>
 		return;
 	}
 }
+// Method Definition Index: 14349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Label__cctor_m55F55F50E6806B38D39F81598D42FF318A8E33B1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6178,6 +6216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Label__cctor_m55F55F50E6806B38D39F81598D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/Label.cs:32>
 		((Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_StaticFields*)il2cpp_codegen_static_fields_for(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var))->___ussClassName = _stringLiteral738E390EBE2C4658411DBC0BCFD1F8ECBB48C93E;
 		Il2CppCodeGenWriteBarrier((void**)(&((Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_StaticFields*)il2cpp_codegen_static_fields_for(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var))->___ussClassName), (void*)_stringLiteral738E390EBE2C4658411DBC0BCFD1F8ECBB48C93E);
 		return;
@@ -6191,6 +6230,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Label__cctor_m55F55F50E6806B38D39F81598D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mB92A40B6B4EBD59389168ED750B1FA502F7101E9 (UxmlFactory_t35B922ED9E1CA8C252387734E2B2CDA19938C6FE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6199,6 +6239,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mB92A40B6B4EBD59389168
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_m7754EB8910D63A40D8806E889754AA38D8C437A6_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_m7754EB8910D63A40D8806E889754AA38D8C437A6(__this, UxmlFactory_2__ctor_m7754EB8910D63A40D8806E889754AA38D8C437A6_RuntimeMethod_var);
 		return;
@@ -6212,8 +6253,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mB92A40B6B4EBD59389168
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m049286F2D0BB89F51C736776ECF689866E676497 (UxmlTraits_tCCB5EAF98F73A5AB4F52F76E93A89092AB2BD2DF* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		UxmlTraits__ctor_mE40F6FE41E1377B748D9B6D9937634BB44D7B387(__this, NULL);
 		return;
@@ -6227,13 +6270,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m049286F2D0BB89F51C7367
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* ListView_get_makeItem_mF8D7DDB7089A9720F2E15D9616E4D270F18B0359 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:158>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = __this->___m_MakeItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 14353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_makeItem_m55394AF899504022E7215C1A35B97792F8B4FED7 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6244,6 +6290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_makeItem_m55394AF899504022E
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:161>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = ___0_value;
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_1 = __this->___m_MakeItem;
 		bool L_2;
@@ -6256,26 +6303,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_makeItem_m55394AF899504022E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:163>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_4 = ___0_value;
 		__this->___m_MakeItem = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MakeItem), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:164>
 		BaseVerticalCollectionView_Rebuild_m2BE0ECE2DC7D003F2B87FFEA3252DFC473B8F9BE(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:165>
 		il2cpp_codegen_runtime_class_init_inline(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___makeItemProperty), NULL);
 	}
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:167>
 		return;
 	}
 }
+// Method Definition Index: 14354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* ListView_get_itemTemplate_m17DB6B6ED8EFE676652EF6635AE97F48A9D6ACC9 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:188>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_0 = __this->___m_ItemTemplate;
 		return L_0;
 	}
 }
+// Method Definition Index: 14355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_itemTemplate_mEE204F6DD0B92EB58392B88B5C5C80F35F5736DD (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6288,6 +6342,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_itemTemplate_mEE204F6DD0B92
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:191>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_0 = __this->___m_ItemTemplate;
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_1 = ___0_value;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -6301,14 +6356,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_itemTemplate_mEE204F6DD0B92
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:192>
 		goto IL_0051;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:194>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_4 = ___0_value;
 		__this->___m_ItemTemplate = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ItemTemplate), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:196>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_5 = __this->___m_TemplateMakeItem;
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_6;
 		L_6 = ListView_get_makeItem_mF8D7DDB7089A9720F2E15D9616E4D270F18B0359_inline(__this, NULL);
@@ -6322,6 +6380,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:197>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_9 = __this->___m_TemplateMakeItem;
 		ListView_set_makeItem_m55394AF899504022E7215C1A35B97792F8B4FED7(__this, L_9, NULL);
 		goto IL_0045;
@@ -6329,20 +6388,24 @@ IL_0013:
 
 IL_003e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:199>
 		BaseVerticalCollectionView_Rebuild_m2BE0ECE2DC7D003F2B87FFEA3252DFC473B8F9BE(__this, NULL);
 	}
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:200>
 		il2cpp_codegen_runtime_class_init_inline(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___itemTemplateProperty), NULL);
 	}
 
 IL_0051:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:201>
 		return;
 	}
 }
+// Method Definition Index: 14356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ListView_TemplateMakeItem_mDD68D8694C4642C4A10F9788B4A2B4D53050D33E (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6356,6 +6419,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 	bool V_0 = false;
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:206>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_0 = __this->___m_ItemTemplate;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -6368,6 +6432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:208>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_3 = __this->___m_ItemTemplate;
 		NullCheck(L_3);
 		TemplateContainer_tDF6DDDD82C75A6332F0194C2B39AF157F6342DA2* L_4;
@@ -6378,6 +6443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:211>
 		il2cpp_codegen_runtime_class_init_inline(BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE_il2cpp_TypeInfo_var);
 		String_t* L_5 = ((BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE_StaticFields*)il2cpp_codegen_static_fields_for(BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE_il2cpp_TypeInfo_var))->___k_InvalidTemplateError;
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_6 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
@@ -6388,17 +6454,21 @@ IL_0020:
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:212>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_7 = V_1;
 		return L_7;
 	}
 }
+// Method Definition Index: 14357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* ListView_get_bindItem_m673E95F8115AD45A8B5581532162B3E35441FE51 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:232>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = __this->___m_BindItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 14358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_bindItem_m2DA76D5A8271A6563AEA5C1F17F0920A51E6E097 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6409,6 +6479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_bindItem_m2DA76D5A8271A6563
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:235>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = ___0_value;
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_1 = __this->___m_BindItem;
 		bool L_2;
@@ -6421,26 +6492,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_bindItem_m2DA76D5A8271A6563
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:237>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_4 = ___0_value;
 		__this->___m_BindItem = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_BindItem), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:238>
 		BaseVerticalCollectionView_RefreshItems_m53943EBC70FFE5C66EE6A7FEF5ECA33DE80AC0D6(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:239>
 		il2cpp_codegen_runtime_class_init_inline(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___bindItemProperty), NULL);
 	}
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:241>
 		return;
 	}
 }
+// Method Definition Index: 14359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* ListView_get_unbindItem_mD3C10F256878B842FDEAD26BFBFB0DC2F1D2176D (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:263>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = __this->___m_UnbindItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 14360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_unbindItem_m37808EF402042104B474952C27B77FCA42445271 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6451,6 +6529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_unbindItem_m37808EF40204210
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:266>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = ___0_value;
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_1 = __this->___m_UnbindItem;
 		bool L_2;
@@ -6463,30 +6542,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_unbindItem_m37808EF40204210
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:267>
 		goto IL_0026;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:268>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_4 = ___0_value;
 		__this->___m_UnbindItem = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UnbindItem), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:269>
 		il2cpp_codegen_runtime_class_init_inline(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___unbindItemProperty), NULL);
 	}
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:270>
 		return;
 	}
 }
+// Method Definition Index: 14361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* ListView_get_destroyItem_m38C1E2A4F855221F34F2CFF3FB5B5A3AFB53D049 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:284>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_0 = __this->___m_DestroyItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 14362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_destroyItem_mBBE63FDC96DB3E74F506D29F9E3406D761294ABF (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6497,6 +6583,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_destroyItem_mBBE63FDC96DB3E
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:287>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_0 = ___0_value;
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_1 = __this->___m_DestroyItem;
 		bool L_2;
@@ -6509,29 +6596,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView_set_destroyItem_mBBE63FDC96DB3E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:288>
 		goto IL_0026;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:289>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_4 = ___0_value;
 		__this->___m_DestroyItem = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DestroyItem), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:290>
 		il2cpp_codegen_runtime_class_init_inline(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___destroyItemProperty), NULL);
 	}
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:291>
 		return;
 	}
 }
+// Method Definition Index: 14363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ListView_HasValidDataAndBindings_mFFE907E3464F62442DEF0B3BB79867E71DDDCEF0 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t G_B5_0 = 0;
 	int32_t G_B7_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:296>
 		bool L_0;
 		L_0 = BaseVerticalCollectionView_HasValidDataAndBindings_mC01F3E931D8CD108ED1DD6CA81F524DA81CBD3BC(__this, NULL);
 		if (!L_0)
@@ -6590,10 +6683,12 @@ IL_0033:
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:297>
 		bool L_5 = V_0;
 		return L_5;
 	}
 }
+// Method Definition Index: 14364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* ListView_CreateViewController_m3607792CEDB76B35143C825C7B883B1A2B4CFE0A (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6603,11 +6698,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:299>
 		ListViewController_tBA5CCE50487A9C56F6ADB910A2C3DAFD38904F1E* L_0 = (ListViewController_tBA5CCE50487A9C56F6ADB910A2C3DAFD38904F1E*)il2cpp_codegen_object_new(ListViewController_tBA5CCE50487A9C56F6ADB910A2C3DAFD38904F1E_il2cpp_TypeInfo_var);
 		ListViewController__ctor_m8C91175AF54442AE5F3C10BAC9761960DFF17108(L_0, NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 14365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__ctor_m08ADD99C1C6FBD6BA8F821AAD93374C3E8F8BED6 (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6619,17 +6716,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__ctor_m08ADD99C1C6FBD6BA8F821AA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:305>
 		il2cpp_codegen_runtime_class_init_inline(BaseListView_t325EC1CB0CDB163106851B43AB91FB9EF0A59926_il2cpp_TypeInfo_var);
 		BaseListView__ctor_m1EC0DCE6656D6456E651EC09AD178A45DEED86E3(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:307>
 		String_t* L_0 = ((BaseListView_t325EC1CB0CDB163106851B43AB91FB9EF0A59926_StaticFields*)il2cpp_codegen_static_fields_for(BaseListView_t325EC1CB0CDB163106851B43AB91FB9EF0A59926_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:308>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_1 = (Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2*)il2cpp_codegen_object_new(Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2_il2cpp_TypeInfo_var);
 		Func_1__ctor_mF6EF1F2D908EA8D26E877D4C5365D5777FBA75EB(L_1, __this, (intptr_t)((void*)ListView_TemplateMakeItem_mDD68D8694C4642C4A10F9788B4A2B4D53050D33E_RuntimeMethod_var), NULL);
 		__this->___m_TemplateMakeItem = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TemplateMakeItem), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:309>
 		return;
 	}
 }
+// Method Definition Index: 14366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__cctor_m1CD51F8426B8EAF6FACFAA7B1B56503B34F9A1DA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6645,6 +6747,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__cctor_m1CD51F8426B8EAF6FACFAA7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:71>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral951CC25C0425F0626B7BCC60446808EAC1C8C93D, NULL);
@@ -6677,6 +6780,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__cctor_m1CD51F8426B8EAF6FACFAA7
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___itemTemplateProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:72>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralC5D6C09EFBA0A4B4D4B3D025AC174F66CACEAC65, NULL);
 		((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___makeItemProperty = L_1;
@@ -6708,6 +6812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__cctor_m1CD51F8426B8EAF6FACFAA7
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___makeItemProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:73>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralF6F79F80B6E729E7C13B73420EE3507C3400A986, NULL);
 		((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___bindItemProperty = L_2;
@@ -6739,6 +6844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__cctor_m1CD51F8426B8EAF6FACFAA7
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___bindItemProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:74>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_3;
 		L_3 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral21AD8B5BC7EF4B88191236403ED93739D0D8D4A1, NULL);
 		((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___unbindItemProperty = L_3;
@@ -6770,6 +6876,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__cctor_m1CD51F8426B8EAF6FACFAA7
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___unbindItemProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:75>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_4;
 		L_4 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralBF3A8F74639135A187EE6716C1B2B4457D62D408, NULL);
 		((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_StaticFields*)il2cpp_codegen_static_fields_for(ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var))->___destroyItemProperty = L_4;
@@ -6812,6 +6919,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ListView__cctor_m1CD51F8426B8EAF6FACFAA7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mCE92E35495F330B74CF19C19F7379707AE5C66A8 (UxmlFactory_t5B18CCB54AC17AB3F253B91F1737463755292A0E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6820,6 +6928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mCE92E35495F330B74CF19
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_m7CD38A3C5A75DE926EB2B0414C0A4C288490908D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_m7CD38A3C5A75DE926EB2B0414C0A4C288490908D(__this, UxmlFactory_2__ctor_m7CD38A3C5A75DE926EB2B0414C0A4C288490908D_RuntimeMethod_var);
 		return;
@@ -6833,6 +6942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mCE92E35495F330B74CF19
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m17C2ABB0952FB9BF4D59F58580F94BD6800BA1E2 (UxmlTraits_t29EBB67D5DF1E7F1F407349FECD204183FA219EB* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, RuntimeObject* ___1_bag, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 ___2_cc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6846,12 +6956,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m17C2ABB0952FB9BF4D59F58
 	VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* V_1 = NULL;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:130>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		RuntimeObject* L_1 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_2 = ___2_cc;
 		UxmlTraits_Init_m326F6DB0576B65912DF1AB72F5545908D0AD4B72(__this, L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:131>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = ___0_ve;
 		V_0 = ((ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD*)IsInstClass((RuntimeObject*)L_3, ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:133>
 		UxmlAssetAttributeDescription_1_tD14ACB5D3E8CF351C1DC7704AB33B5FA965F21DF* L_4 = __this->___m_ItemTemplate;
 		RuntimeObject* L_5 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_6 = ___2_cc;
@@ -6866,6 +6979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m17C2ABB0952FB9BF4D59F58
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:135>
 		ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* L_9 = V_0;
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_10 = V_1;
 		NullCheck(L_9);
@@ -6874,9 +6988,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m17C2ABB0952FB9BF4D59F58
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:137>
 		return;
 	}
 }
+// Method Definition Index: 14369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m0F917054B72335BA5D05A3D35E6149D3F0949C90 (UxmlTraits_t29EBB67D5DF1E7F1F407349FECD204183FA219EB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6888,6 +7004,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m0F917054B72335BA5D05A3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:126>
 		UxmlAssetAttributeDescription_1_tD14ACB5D3E8CF351C1DC7704AB33B5FA965F21DF* L_0 = (UxmlAssetAttributeDescription_1_tD14ACB5D3E8CF351C1DC7704AB33B5FA965F21DF*)il2cpp_codegen_object_new(UxmlAssetAttributeDescription_1_tD14ACB5D3E8CF351C1DC7704AB33B5FA965F21DF_il2cpp_TypeInfo_var);
 		UxmlAssetAttributeDescription_1__ctor_m0C0823421535E51DD17827671D615588823B5221(L_0, UxmlAssetAttributeDescription_1__ctor_m0C0823421535E51DD17827671D615588823B5221_RuntimeMethod_var);
 		UxmlAssetAttributeDescription_1_tD14ACB5D3E8CF351C1DC7704AB33B5FA965F21DF* L_1 = L_0;
@@ -6907,6 +7024,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m0F917054B72335BA5D05A3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* LongField_get_longInput_m4CA076AB0E5676EDDD3D98493FAB4C624619115D (LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6917,11 +7035,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:16>
 		TextInputBase_t0021DA4B6B176547906F16FC084DC50E43716BD7* L_0;
 		L_0 = TextInputBaseField_1_get_textInputBase_m5363FB72FF2E5D0A3A0CFB3A8BC97295489269D0_inline(__this, TextInputBaseField_1_get_textInputBase_m5363FB72FF2E5D0A3A0CFB3A8BC97295489269D0_RuntimeMethod_var);
 		return ((LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE*)CastclassClass((RuntimeObject*)L_0, LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE_il2cpp_TypeInfo_var));
 	}
 }
+// Method Definition Index: 14371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongField_ValueToString_mDEF18037A1CFA78A0126A59863FC94AECFB21159 (LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* __this, int64_t ___0_v, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6933,6 +7053,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongField_ValueToString_mDEF18037A1
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:48>
 		String_t* L_0;
 		L_0 = TextValueField_1_get_formatString_m532E175F88A29A0554345BFF287EBF1A110BE157(__this, TextValueField_1_get_formatString_m532E175F88A29A0554345BFF287EBF1A110BE157_RuntimeMethod_var);
 		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
@@ -6949,10 +7070,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongField_ValueToString_mDEF18037A1
 
 IL_001b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:49>
 		String_t* L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 14372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongField_StringToValue_mDB9C508C19C8F7D26053E222D7FE17087786D1E2 (LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6972,6 +7095,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongField_StringToValue_mDB9C508C19C8
 	Action_1_tAE453A6458E1DAD68CAF44DC8FF62EC18FEAA930* G_B1_0 = NULL;
 	int64_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:58>
 		String_t* L_0 = ___0_str;
 		TextInputBase_t0021DA4B6B176547906F16FC084DC50E43716BD7* L_1;
 		L_1 = TextInputBaseField_1_get_textInputBase_m5363FB72FF2E5D0A3A0CFB3A8BC97295489269D0_inline(__this, TextInputBaseField_1_get_textInputBase_m5363FB72FF2E5D0A3A0CFB3A8BC97295489269D0_RuntimeMethod_var);
@@ -6982,6 +7106,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongField_StringToValue_mDB9C508C19C8
 		bool L_3;
 		L_3 = UINumericFieldsUtils_TryConvertStringToLong_m3BBC27998E58F710ED5451565A03191D4F137E91(L_0, L_2, (&V_1), (&V_2), NULL);
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:59>
 		Action_1_tAE453A6458E1DAD68CAF44DC8FF62EC18FEAA930* L_4 = ((BaseField_1_t1D211F1196D45DED55807E268A8B0E0D9F5D5088*)__this)->___expressionEvaluated;
 		Action_1_tAE453A6458E1DAD68CAF44DC8FF62EC18FEAA930* L_5 = L_4;
 		if (L_5)
@@ -7004,6 +7129,7 @@ IL_0023:
 
 IL_002a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:60>
 		bool L_7 = V_0;
 		if (L_7)
 		{
@@ -7031,17 +7157,22 @@ IL_0036:
 
 IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:61>
 		int64_t L_10 = V_3;
 		return L_10;
 	}
 }
+// Method Definition Index: 14373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField__ctor_m1BCE5A79E01F697BFDDF5B9B787710D191931E27 (LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:80>
 		LongField__ctor_m0066FEE6635A9B0164BD04E07B02F1FA077A2271(__this, (String_t*)NULL, ((int32_t)1000), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:80>
 		return;
 	}
 }
+// Method Definition Index: 14374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField__ctor_m0066FEE6635A9B0164BD04E07B02F1FA077A2271 (LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* __this, String_t* ___0_label, int32_t ___1_maxLength, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7057,42 +7188,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField__ctor_m0066FEE6635A9B0164BD04E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:94>
 		String_t* L_0 = ___0_label;
 		int32_t L_1 = ___1_maxLength;
 		LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* L_2 = (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE*)il2cpp_codegen_object_new(LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE_il2cpp_TypeInfo_var);
 		LongInput__ctor_mBF74018AF7867479A21B0B7DC53819C41DF365CA(L_2, NULL);
 		il2cpp_codegen_runtime_class_init_inline(TextValueField_1_tE271E455D914413AD41123CF9A1ABC76CC5551E2_il2cpp_TypeInfo_var);
 		TextValueField_1__ctor_m3105C344BF7C2E81E220322F7E53396108A42892(__this, L_0, L_1, L_2, TextValueField_1__ctor_m3105C344BF7C2E81E220322F7E53396108A42892_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:96>
 		il2cpp_codegen_runtime_class_init_inline(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var);
 		String_t* L_3 = ((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:97>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_4;
 		L_4 = BaseField_1_get_labelElement_m4928B60AAB4F9A0E683041C9DA800342E35C4DB8_inline(__this, BaseField_1_get_labelElement_m4928B60AAB4F9A0E683041C9DA800342E35C4DB8_RuntimeMethod_var);
 		String_t* L_5 = ((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___labelUssClassName;
 		NullCheck(L_4);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:98>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6;
 		L_6 = BaseField_1_get_visualInput_mE13637260B201DB959962399212D6A9986992FB3(__this, BaseField_1_get_visualInput_mE13637260B201DB959962399212D6A9986992FB3_RuntimeMethod_var);
 		String_t* L_7 = ((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___inputUssClassName;
 		NullCheck(L_6);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_6, L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:99>
 		TextValueField_1_AddLabelDragger_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m3E62FAB7E1B5DD1BC0C4AD6BD5F62841829AE59B(__this, TextValueField_1_AddLabelDragger_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m3E62FAB7E1B5DD1BC0C4AD6BD5F62841829AE59B_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:100>
 		return;
 	}
 }
+// Method Definition Index: 14375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LongField_CanTryParse_m4D2C0A729AE7BAD3748718D7D8337F03EA95C765 (LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* __this, String_t* ___0_textString, const RuntimeMethod* method) 
 {
 	int64_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:102>
 		String_t* L_0 = ___0_textString;
 		bool L_1;
 		L_1 = Int64_TryParse_m3FC0128C89CC2331239FC2A0A749BF33455F03D2(L_0, (&V_0), NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 14376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField_ApplyInputDeviceDelta_mA00C181570394FFE6A91977770E2318017248FA8 (LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_delta, int32_t ___1_speed, int64_t ___2_startValue, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:112>
 		LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* L_0;
 		L_0 = LongField_get_longInput_m4CA076AB0E5676EDDD3D98493FAB4C624619115D(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_delta;
@@ -7100,9 +7241,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField_ApplyInputDeviceDelta_mA00C181
 		int64_t L_3 = ___2_startValue;
 		NullCheck(L_0);
 		VirtualActionInvoker3< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, int32_t, int64_t >::Invoke(144, L_0, L_1, L_2, L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:113>
 		return;
 	}
 }
+// Method Definition Index: 14377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField__cctor_m00018E8673DE0BD4BD14BCE465A078180618A1A7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7115,13 +7258,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField__cctor_m00018E8673DE0BD4BD14BC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:66>
 		((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___ussClassName = _stringLiteral403C84EBE76E2783D0BB2BF443CAF49421E18151;
 		Il2CppCodeGenWriteBarrier((void**)(&((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___ussClassName), (void*)_stringLiteral403C84EBE76E2783D0BB2BF443CAF49421E18151);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:70>
 		String_t* L_0 = ((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_0, _stringLiteralB33F63A61DAA3D769F026D737C92DB30774A8A1B, NULL);
 		((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___labelUssClassName = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___labelUssClassName), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:74>
 		String_t* L_2 = ((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_StaticFields*)il2cpp_codegen_static_fields_for(LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_3;
 		L_3 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_2, _stringLiteralFA260FC853CB4AA8AF3AC7F64023DE48E0B01E64, NULL);
@@ -7138,6 +7284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongField__cctor_m00018E8673DE0BD4BD14BC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m684467EB5D73BB5222179965AF5A84AC43040FEE (UxmlFactory_t3E822CA98920A1196445FAC874C49F943D059B72* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7146,6 +7293,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m684467EB5D73BB5222179
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_m686D0FE38DEDEB39676D1D03678971DAE401331D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_m686D0FE38DEDEB39676D1D03678971DAE401331D(__this, UxmlFactory_2__ctor_m686D0FE38DEDEB39676D1D03678971DAE401331D_RuntimeMethod_var);
 		return;
@@ -7159,6 +7307,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m684467EB5D73BB5222179
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mF604AF0B458547014586A734ED74F76427D5261B (UxmlTraits_t50377662D983C461FBFA088C1B6C367F00D6A939* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7167,6 +7316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mF604AF0B458547014586A7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextValueFieldTraits_2__ctor_m4286D72DF514AD0A9C519FE2718C183E01EC668A_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		TextValueFieldTraits_2__ctor_m4286D72DF514AD0A9C519FE2718C183E01EC668A(__this, TextValueFieldTraits_2__ctor_m4286D72DF514AD0A9C519FE2718C183E01EC668A_RuntimeMethod_var);
 		return;
@@ -7180,6 +7330,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mF604AF0B458547014586A7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* LongInput_get_parentLongField_m898DDF31F0E3C8C30DC1324B38BE73AB5282EB2C (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7189,11 +7340,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LongField_t9DDFB53C5035C8DA148A02246944ED518F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:117>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0;
 		L_0 = VisualElement_get_parent_m80978E6D0A928AB4885EE4CD0E2295C72AA73000(__this, NULL);
 		return ((LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD*)CastclassClass((RuntimeObject*)L_0, LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD_il2cpp_TypeInfo_var));
 	}
 }
+// Method Definition Index: 14381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongInput__ctor_mBF74018AF7867479A21B0B7DC53819C41DF365CA (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7205,13 +7358,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongInput__ctor_mBF74018AF7867479A21B0B7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:119>
 		TextValueInput__ctor_m73DC3F53AFD1C98E0165532558C37B6FEDE42E52(__this, TextValueInput__ctor_m73DC3F53AFD1C98E0165532558C37B6FEDE42E52_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:121>
 		il2cpp_codegen_runtime_class_init_inline(UINumericFieldsUtils_tE693B423F92FCBB283A8D3547A86800F1F7A2860_il2cpp_TypeInfo_var);
 		String_t* L_0 = ((UINumericFieldsUtils_tE693B423F92FCBB283A8D3547A86800F1F7A2860_StaticFields*)il2cpp_codegen_static_fields_for(UINumericFieldsUtils_tE693B423F92FCBB283A8D3547A86800F1F7A2860_il2cpp_TypeInfo_var))->___k_IntFieldFormatString;
 		TextValueInput_set_formatString_m907CA43EEAB3B650FCAAF6ED6708127F868663C1_inline(__this, L_0, TextValueInput_set_formatString_m907CA43EEAB3B650FCAAF6ED6708127F868663C1_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:122>
 		return;
 	}
 }
+// Method Definition Index: 14382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongInput_get_allowedCharacters_mF4143E3EA5A3A7A435D8370C5E271B2940C51790 (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7223,6 +7380,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongInput_get_allowedCharacters_mF4
 	}
 	String_t* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:124>
 		LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* L_0;
 		L_0 = LongInput_get_parentLongField_m898DDF31F0E3C8C30DC1324B38BE73AB5282EB2C(__this, NULL);
 		NullCheck(L_0);
@@ -7252,6 +7410,7 @@ IL_0019:
 		return G_B3_0;
 	}
 }
+// Method Definition Index: 14383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongInput_ApplyInputDeviceDelta_m8022DDB1D98EC9BAC8FDB911B8E860EA37C51F22 (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_delta, int32_t ___1_speed, int64_t ___2_startValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7269,20 +7428,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongInput_ApplyInputDeviceDelta_m8022DDB
 	int64_t V_3 = 0;
 	bool V_4 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:128>
 		int64_t L_0 = ___2_startValue;
 		int64_t L_1;
 		L_1 = NumericFieldDraggerUtility_CalculateIntDragSensitivity_m18783F2C97722F41968E8CB9F2D1A15ED347A6BA(L_0, NULL);
 		V_0 = ((double)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:129>
 		int32_t L_2 = ___1_speed;
 		int32_t L_3 = ___1_speed;
 		float L_4;
 		L_4 = NumericFieldDraggerUtility_Acceleration_m68C7F9D2F37BF3F5658F30022507A438C4CD7BE1((bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0), (bool)((((int32_t)L_3) == ((int32_t)2))? 1 : 0), NULL);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:130>
 		String_t* L_5;
 		L_5 = TextInputBase_get_text_mB2440B1AEEE6A13C31B099C9DC1A19EC0151730C(__this, TextInputBase_get_text_mB2440B1AEEE6A13C31B099C9DC1A19EC0151730C_RuntimeMethod_var);
 		int64_t L_6;
 		L_6 = VirtualFuncInvoker1< int64_t, String_t* >::Invoke(141, __this, L_5);
 		V_2 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:131>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_delta;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
 		L_8 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_7, NULL);
@@ -7294,11 +7457,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongInput_ApplyInputDeviceDelta_m8022DDB
 		double L_12;
 		L_12 = bankers_round(((double)il2cpp_codegen_multiply(((double)L_10), L_11)));
 		V_3 = il2cpp_codegen_cast_double_to_int<int64_t>(L_12);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:133>
 		int64_t L_13 = V_3;
 		int64_t L_14 = V_2;
 		int64_t L_15;
 		L_15 = LongInput_ClampMinMaxLongValue_mBD1955CE33600E8CA92F6CC813C2B72A160CBA1F(__this, L_13, L_14, NULL);
 		V_2 = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:135>
 		LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* L_16;
 		L_16 = LongInput_get_parentLongField_m898DDF31F0E3C8C30DC1324B38BE73AB5282EB2C(__this, NULL);
 		NullCheck(L_16);
@@ -7312,6 +7477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongInput_ApplyInputDeviceDelta_m8022DDB
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:137>
 		int64_t L_19 = V_2;
 		String_t* L_20;
 		L_20 = VirtualFuncInvoker1< String_t*, int64_t >::Invoke(145, __this, L_19);
@@ -7321,6 +7487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LongInput_ApplyInputDeviceDelta_m8022DDB
 
 IL_0066:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:141>
 		LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* L_21;
 		L_21 = LongInput_get_parentLongField_m898DDF31F0E3C8C30DC1324B38BE73AB5282EB2C(__this, NULL);
 		int64_t L_22 = V_2;
@@ -7330,9 +7497,11 @@ IL_0066:
 
 IL_0075:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:143>
 		return;
 	}
 }
+// Method Definition Index: 14384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongInput_ClampMinMaxLongValue_mBD1955CE33600E8CA92F6CC813C2B72A160CBA1F (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* __this, int64_t ___0_niceDelta, int64_t ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7349,11 +7518,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongInput_ClampMinMaxLongValue_mBD195
 	int32_t G_B4_0 = 0;
 	int32_t G_B10_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:147>
 		int64_t L_0 = ___0_niceDelta;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		int64_t L_1;
 		L_1 = il2cpp_codegen_abs(L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:148>
 		int64_t L_2 = ___0_niceDelta;
 		V_1 = (bool)((((int64_t)L_2) > ((int64_t)((int64_t)0)))? 1 : 0);
 		bool L_3 = V_1;
@@ -7363,6 +7534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongInput_ClampMinMaxLongValue_mBD195
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:150>
 		int64_t L_4 = ___1_value;
 		if ((((int64_t)L_4) <= ((int64_t)((int64_t)0))))
 		{
@@ -7391,12 +7563,14 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:152>
 		V_3 = ((int64_t)(std::numeric_limits<int64_t>::max)());
 		goto IL_006e;
 	}
 
 IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:155>
 		int64_t L_8 = ___1_value;
 		int64_t L_9 = ___0_niceDelta;
 		V_3 = ((int64_t)il2cpp_codegen_add(L_8, L_9));
@@ -7405,6 +7579,7 @@ IL_0039:
 
 IL_003f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:158>
 		int64_t L_10 = ___1_value;
 		if ((((int64_t)L_10) >= ((int64_t)((int64_t)0))))
 		{
@@ -7433,12 +7608,14 @@ IL_0055:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:160>
 		V_3 = ((int64_t)(std::numeric_limits<int64_t>::min)());
 		goto IL_006e;
 	}
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:163>
 		int64_t L_14 = ___1_value;
 		int64_t L_15 = V_0;
 		V_3 = ((int64_t)il2cpp_codegen_subtract(L_14, L_15));
@@ -7447,10 +7624,12 @@ IL_0068:
 
 IL_006e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:164>
 		int64_t L_16 = V_3;
 		return L_16;
 	}
 }
+// Method Definition Index: 14385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongInput_ValueToString_m157414DE7C978EBC556A14A7D07931381AE36DD0 (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* __this, int64_t ___0_v, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7461,6 +7640,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongInput_ValueToString_m157414DE7C
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:168>
 		String_t* L_0;
 		L_0 = TextValueInput_get_formatString_m52AD493BBF62950A17DBFCF7953A57AAC32A4122_inline(__this, TextValueInput_get_formatString_m52AD493BBF62950A17DBFCF7953A57AAC32A4122_RuntimeMethod_var);
 		String_t* L_1;
@@ -7471,14 +7651,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LongInput_ValueToString_m157414DE7C
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:169>
 		String_t* L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 14386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongInput_StringToValue_m838C7778E2CBD5905F2F94621EF05952F87D0599 (LongInput_t0AC547E4BA34248B125D514BC26A5A5FC2F9CFEE* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
 	int64_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:173>
 		LongField_t9DDFB53C5035C8DA148A02246944ED518F9B99CD* L_0;
 		L_0 = LongInput_get_parentLongField_m898DDF31F0E3C8C30DC1324B38BE73AB5282EB2C(__this, NULL);
 		String_t* L_1 = ___0_str;
@@ -7491,6 +7674,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t LongInput_StringToValue_m838C7778E2CB
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/LongField.cs:174>
 		int64_t L_3 = V_0;
 		return L_3;
 	}
@@ -7503,74 +7687,92 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:148>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CdragElementU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_dragElement_mC77E4978405261AAA274B2DD596E1FB8DED6CF7B (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:148>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_value;
 		__this->___U3CdragElementU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdragElementU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:149>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CdragMinThumbU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_dragMinThumb_m897CB8CA807C4756DACB6606C298FCF54B0CE6D0 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:149>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_value;
 		__this->___U3CdragMinThumbU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdragMinThumbU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:150>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CdragMaxThumbU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_dragMaxThumb_m69F021E09522AB8C4ECD00EC32880E0143067984 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:150>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_value;
 		__this->___U3CdragMaxThumbU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdragMaxThumbU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:151>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_0 = __this->___U3CclampedDraggerU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_clampedDragger_m87253191753CBB4895B40E2F2BFCA81D0F424D69 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:151>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_0 = ___0_value;
 		__this->___U3CclampedDraggerU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CclampedDraggerU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_minValue_m99C4C242E62A46FAB74CDF67B5F1608239414F20 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:168>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
 		L_0 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_1 = L_0.___x;
@@ -7580,10 +7782,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_minValue_m99C4C242E62A
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:168>
 		float L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 14396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_minValue_mB68AEFF3E47C68CD6C46D6329D325A68C6340627 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7597,9 +7801,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_minValue_mB68AEFF3E47C6
 	float V_0 = 0.0f;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:171>
 		float L_0;
 		L_0 = MinMaxSlider_get_minValue_m99C4C242E62A46FAB74CDF67B5F1608239414F20(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:172>
 		float L_1 = ___0_value;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		L_2 = BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974(__this, BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974_RuntimeMethod_var);
@@ -7610,6 +7816,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_minValue_mB68AEFF3E47C6
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
 		L_5 = MinMaxSlider_ClampValues_m86382047C10DC7B30A46EE9FBD4AE6B831ABB343(__this, L_4, NULL);
 		BaseField_1_set_value_m954A1B414404FE14D9801FE7D7D0BF4DEE8E2C8E(__this, L_5, BaseField_1_set_value_m954A1B414404FE14D9801FE7D7D0BF4DEE8E2C8E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:174>
 		float L_6 = V_0;
 		float L_7;
 		L_7 = MinMaxSlider_get_minValue_m99C4C242E62A46FAB74CDF67B5F1608239414F20(__this, NULL);
@@ -7623,19 +7830,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_minValue_mB68AEFF3E47C6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:175>
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___minValueProperty), NULL);
 	}
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:176>
 		return;
 	}
 }
+// Method Definition Index: 14397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_maxValue_m6F341DD3CB3D84B6FBF719A92580A6741AEFBF33 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:186>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
 		L_0 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_1 = L_0.___y;
@@ -7645,10 +7856,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_maxValue_m6F341DD3CB3D
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:186>
 		float L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 14398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_maxValue_m27BCD55A460921A3B8951E13C66F0D6F3833AA30 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7662,9 +7875,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_maxValue_m27BCD55A46092
 	float V_0 = 0.0f;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:189>
 		float L_0;
 		L_0 = MinMaxSlider_get_maxValue_m6F341DD3CB3D84B6FBF719A92580A6741AEFBF33(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:190>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974(__this, BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974_RuntimeMethod_var);
 		float L_2 = L_1.___x;
@@ -7675,6 +7890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_maxValue_m27BCD55A46092
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
 		L_5 = MinMaxSlider_ClampValues_m86382047C10DC7B30A46EE9FBD4AE6B831ABB343(__this, L_4, NULL);
 		BaseField_1_set_value_m954A1B414404FE14D9801FE7D7D0BF4DEE8E2C8E(__this, L_5, BaseField_1_set_value_m954A1B414404FE14D9801FE7D7D0BF4DEE8E2C8E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:192>
 		float L_6 = V_0;
 		float L_7;
 		L_7 = MinMaxSlider_get_maxValue_m6F341DD3CB3D84B6FBF719A92580A6741AEFBF33(__this, NULL);
@@ -7688,15 +7904,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_maxValue_m27BCD55A46092
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:193>
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___maxValueProperty), NULL);
 	}
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:194>
 		return;
 	}
 }
+// Method Definition Index: 14399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 MinMaxSlider_get_value_m2D27B396ACF0DC7C93013A8B5CAAB36E3DD85ADC (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7708,6 +7927,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:203>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
 		L_0 = BaseField_1_get_value_m8A5466F8E0D85F234BB1CE43D865AFD437CA315C(__this, BaseField_1_get_value_m8A5466F8E0D85F234BB1CE43D865AFD437CA315C_RuntimeMethod_var);
 		V_0 = L_0;
@@ -7716,10 +7936,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:203>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_value_mF5BDC48E5EAB3A26E5FFB2C2B4A16A44459E968D (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7729,13 +7951,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_value_mF5BDC48E5EAB3A26
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:206>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = MinMaxSlider_ClampValues_m86382047C10DC7B30A46EE9FBD4AE6B831ABB343(__this, L_0, NULL);
 		BaseField_1_set_value_m954A1B414404FE14D9801FE7D7D0BF4DEE8E2C8E(__this, L_1, BaseField_1_set_value_m954A1B414404FE14D9801FE7D7D0BF4DEE8E2C8E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:207>
 		return;
 	}
 }
+// Method Definition Index: 14401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetValueWithoutNotify_m76A53E256246CEE3BEF373551F654EFAA852D449 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_newValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7745,14 +7970,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetValueWithoutNotify_m76A5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:212>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_newValue;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = MinMaxSlider_ClampValues_m86382047C10DC7B30A46EE9FBD4AE6B831ABB343(__this, L_0, NULL);
 		BaseField_1_SetValueWithoutNotify_m413CBDCC0D3B83197191A7CC4C56CAAB4177A1C8(__this, L_1, BaseField_1_SetValueWithoutNotify_m413CBDCC0D3B83197191A7CC4C56CAAB4177A1C8_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:213>
 		MinMaxSlider_UpdateDragElementPosition_m76F28F6F974E1B66489983FCE9CF6C471333AAB8(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:214>
 		return;
 	}
 }
+// Method Definition Index: 14402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_range_mC882B800FEEEFA3B6CE8AD56E6D22A6D7B1785FC (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7763,6 +7992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_range_mC882B800FEEEFA3
 	}
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:223>
 		float L_0;
 		L_0 = MinMaxSlider_get_highLimit_m0D22D65A34367371769FFED25140275E73298F38(__this, NULL);
 		float L_1;
@@ -7776,14 +8006,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_range_mC882B800FEEEFA3
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:223>
 		float L_3 = V_0;
 		return L_3;
 	}
 }
+// Method Definition Index: 14403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:236>
 		float L_0 = __this->___m_MinLimit;
 		V_0 = L_0;
 		goto IL_000a;
@@ -7791,10 +8024,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_lowLimit_m1D569C61A179
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:236>
 		float L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_lowLimit_m9204F1AF03143F64011EB7913247C073CAF62570 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7808,6 +8043,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_lowLimit_m9204F1AF03143
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:239>
 		float L_0 = __this->___m_MinLimit;
 		float L_1 = ___0_value;
 		bool L_2;
@@ -7820,6 +8056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_lowLimit_m9204F1AF03143
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:241>
 		float L_4 = ___0_value;
 		float L_5 = __this->___m_MaxLimit;
 		V_1 = (bool)((((float)L_4) > ((float)L_5))? 1 : 0);
@@ -7830,6 +8067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_lowLimit_m9204F1AF03143
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:243>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_7 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral006D1B09BB1CE15FF4EE9B5EC4F96901253DB03F)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MinMaxSlider_set_lowLimit_m9204F1AF03143F64011EB7913247C073CAF62570_RuntimeMethod_var)));
@@ -7837,12 +8075,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_lowLimit_m9204F1AF03143
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:246>
 		float L_8 = ___0_value;
 		__this->___m_MinLimit = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:247>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
 		L_9 = BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974(__this, BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974_RuntimeMethod_var);
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, __this, L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:248>
 		MinMaxSlider_UpdateDragElementPosition_m76F28F6F974E1B66489983FCE9CF6C471333AAB8(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:250>
 		String_t* L_10;
 		L_10 = VisualElement_get_viewDataKey_m1F990A70B7861D0071A4462C62477363C69223F5_inline(__this, NULL);
 		bool L_11;
@@ -7855,24 +8097,29 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:251>
 		VisualElement_SaveViewData_m6F18758E27148CBC3B9E4FCB1F33798AAB427CD6(__this, NULL);
 	}
 
 IL_0062:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:252>
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___lowLimitProperty), NULL);
 	}
 
 IL_006f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:254>
 		return;
 	}
 }
+// Method Definition Index: 14405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_highLimit_m0D22D65A34367371769FFED25140275E73298F38 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:264>
 		float L_0 = __this->___m_MaxLimit;
 		V_0 = L_0;
 		goto IL_000a;
@@ -7880,10 +8127,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_get_highLimit_m0D22D65A343
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:264>
 		float L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_highLimit_mC866BDEE3CB2D8C065A10589DED2E080DEF44AA8 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7897,6 +8146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_highLimit_mC866BDEE3CB2
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:267>
 		float L_0 = __this->___m_MaxLimit;
 		float L_1 = ___0_value;
 		bool L_2;
@@ -7909,6 +8159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_highLimit_mC866BDEE3CB2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:269>
 		float L_4 = ___0_value;
 		float L_5 = __this->___m_MinLimit;
 		V_1 = (bool)((((float)L_4) < ((float)L_5))? 1 : 0);
@@ -7919,6 +8170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_highLimit_mC866BDEE3CB2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:271>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_7 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral9EA4F352D2CA6B486F058D89F9AC716385A09AAB)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MinMaxSlider_set_highLimit_mC866BDEE3CB2D8C065A10589DED2E080DEF44AA8_RuntimeMethod_var)));
@@ -7926,12 +8178,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_set_highLimit_mC866BDEE3CB2
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:274>
 		float L_8 = ___0_value;
 		__this->___m_MaxLimit = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:275>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
 		L_9 = BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974(__this, BaseField_1_get_rawValue_m59104A4549AD53DD02D015718AB1D35899A6E974_RuntimeMethod_var);
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, __this, L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:276>
 		MinMaxSlider_UpdateDragElementPosition_m76F28F6F974E1B66489983FCE9CF6C471333AAB8(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:278>
 		String_t* L_10;
 		L_10 = VisualElement_get_viewDataKey_m1F990A70B7861D0071A4462C62477363C69223F5_inline(__this, NULL);
 		bool L_11;
@@ -7944,27 +8200,34 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:279>
 		VisualElement_SaveViewData_m6F18758E27148CBC3B9E4FCB1F33798AAB427CD6(__this, NULL);
 	}
 
 IL_0062:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:280>
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___highLimitProperty), NULL);
 	}
 
 IL_006f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:282>
 		return;
 	}
 }
+// Method Definition Index: 14407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__ctor_m34AD6DB34E8BED8AF0877CEC206AD6AE5F9E68E5 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:330>
 		MinMaxSlider__ctor_mA87604E809C2E5A824C004BE21EBCEA728F34EA1(__this, (String_t*)NULL, (0.0f), (10.0f), (-(std::numeric_limits<float>::max)()), ((std::numeric_limits<float>::max)()), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:330>
 		return;
 	}
 }
+// Method Definition Index: 14408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__ctor_mA87604E809C2E5A824C004BE21EBCEA728F34EA1 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, String_t* ___0_label, float ___1_minValue, float ___2_maxValue, float ___3_minLimit, float ___4_maxLimit, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8007,15 +8270,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__ctor_mA87604E809C2E5A824C0
 	memset((&V_0), 0, sizeof(V_0));
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:350>
 		String_t* L_0 = ___0_label;
 		il2cpp_codegen_runtime_class_init_inline(BaseField_1_t24288AF0F89D70409E802DB92E87D9CA0A822507_il2cpp_TypeInfo_var);
 		BaseField_1__ctor_m30F6DF5E940820B1A8FC53785FF945DC355BC826(__this, L_0, (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL, BaseField_1__ctor_m30F6DF5E940820B1A8FC53785FF945DC355BC826_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:352>
 		__this->___m_MinLimit = (-(std::numeric_limits<float>::max)());
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:353>
 		__this->___m_MaxLimit = ((std::numeric_limits<float>::max)());
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:355>
 		float L_1 = ___3_minLimit;
 		MinMaxSlider_set_lowLimit_m9204F1AF03143F64011EB7913247C073CAF62570(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:356>
 		float L_2 = ___4_maxLimit;
 		MinMaxSlider_set_highLimit_mC866BDEE3CB2D8C065A10589DED2E080DEF44AA8(__this, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:359>
 		float L_3 = ___1_minValue;
 		float L_4 = ___2_maxValue;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
@@ -8024,103 +8293,125 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__ctor_mA87604E809C2E5A824C0
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
 		L_6 = MinMaxSlider_ClampValues_m86382047C10DC7B30A46EE9FBD4AE6B831ABB343(__this, L_5, NULL);
 		V_0 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:360>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
 		float L_8 = L_7.___x;
 		MinMaxSlider_set_minValue_mB68AEFF3E47C68CD6C46D6329D325A68C6340627(__this, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:361>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
 		float L_10 = L_9.___y;
 		MinMaxSlider_set_maxValue_m27BCD55A460921A3B8951E13C66F0D6F3833AA30(__this, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:362>
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
 		String_t* L_11 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:363>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_12;
 		L_12 = BaseField_1_get_labelElement_m38806C5C5005D95F6B639B5F9D78C96401419543_inline(__this, BaseField_1_get_labelElement_m38806C5C5005D95F6B639B5F9D78C96401419543_RuntimeMethod_var);
 		String_t* L_13 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___labelUssClassName;
 		NullCheck(L_12);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:364>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_14;
 		L_14 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		String_t* L_15 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___inputUssClassName;
 		NullCheck(L_14);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_14, L_15, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:366>
 		VisualElement_set_pickingMode_m4B12358A0C59640E752A2BB5B3E6F5C76CB9ACD0(__this, 1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:368>
 		__this->___m_DragState = 3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:370>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_16;
 		L_16 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		NullCheck(L_16);
 		VisualElement_set_pickingMode_m4B12358A0C59640E752A2BB5B3E6F5C76CB9ACD0(L_16, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:371>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_17 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_17, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_18 = L_17;
 		NullCheck(L_18);
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_18, _stringLiteralF440B55C626342F03E6091DBABC34A57BF940545, NULL);
 		V_1 = L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:372>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_19 = V_1;
 		String_t* L_20 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___trackerUssClassName;
 		NullCheck(L_19);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_19, L_20, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:373>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_21;
 		L_21 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_22 = V_1;
 		NullCheck(L_21);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_21, L_22, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:375>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_23 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_23, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_24 = L_23;
 		NullCheck(L_24);
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_24, _stringLiteral5B8421D27B8A50D030CE56C4FE80F325BF15B06A, NULL);
 		MinMaxSlider_set_dragElement_mC77E4978405261AAA274B2DD596E1FB8DED6CF7B_inline(__this, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:376>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_25;
 		L_25 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		String_t* L_26 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___draggerUssClassName;
 		NullCheck(L_25);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_25, L_26, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:377>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_27;
 		L_27 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		EventCallback_1_t435839AFF4474F7EAE0AA8A59F737E798CEAFD30* L_28 = (EventCallback_1_t435839AFF4474F7EAE0AA8A59F737E798CEAFD30*)il2cpp_codegen_object_new(EventCallback_1_t435839AFF4474F7EAE0AA8A59F737E798CEAFD30_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_mF06BFBEB6C98B9A486C131579BD98388B38997F5(L_28, __this, (intptr_t)((void*)MinMaxSlider_UpdateDragElementPosition_mDB06EDD1CFF033594C8766717F35A2C1542FACE5_RuntimeMethod_var), NULL);
 		NullCheck(L_27);
 		CallbackEventHandler_RegisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m34764823E27F27068C7C0E4F34879B1C395A117F(L_27, L_28, 0, CallbackEventHandler_RegisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m34764823E27F27068C7C0E4F34879B1C395A117F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:378>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_29;
 		L_29 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_30;
 		L_30 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		NullCheck(L_29);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_29, L_30, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:381>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_31 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_31, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_32 = L_31;
 		NullCheck(L_32);
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_32, _stringLiteral71FB05A922053E39D8A3714482FFD983F3159D45, NULL);
 		MinMaxSlider_set_dragMinThumb_m897CB8CA807C4756DACB6606C298FCF54B0CE6D0_inline(__this, L_32, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:382>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_33 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_33, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_34 = L_33;
 		NullCheck(L_34);
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_34, _stringLiteralD954E0949D97DDF7387DBC8561A11A20F37DD260, NULL);
 		MinMaxSlider_set_dragMaxThumb_m69F021E09522AB8C4ECD00EC32880E0143067984_inline(__this, L_34, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:383>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_35;
 		L_35 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		String_t* L_36 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___minThumbUssClassName;
 		NullCheck(L_35);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_35, L_36, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:384>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_37;
 		L_37 = MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883_inline(__this, NULL);
 		String_t* L_38 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___maxThumbUssClassName;
 		NullCheck(L_37);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_37, L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:385>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_39;
 		L_39 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_40;
 		L_40 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		NullCheck(L_39);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_39, L_40, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:386>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_41;
 		L_41 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_42;
 		L_42 = MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883_inline(__this, NULL);
 		NullCheck(L_41);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_41, L_42, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:388>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_43 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_43, __this, (intptr_t)((void*)MinMaxSlider_SetSliderValueFromClick_mF9D57F90A44C59AAC865BC817B772A285864FA8E_RuntimeMethod_var), NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_44 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -8128,15 +8419,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__ctor_mA87604E809C2E5A824C0
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_45 = (ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3*)il2cpp_codegen_object_new(ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3_il2cpp_TypeInfo_var);
 		ClampedDragger_1__ctor_m63E75D205DBC0793EC7958E05CD905C93D08DEB9(L_45, (BaseSlider_1_t72796443D058B00401238104911BE7078A9FD0BA*)NULL, L_43, L_44, ClampedDragger_1__ctor_m63E75D205DBC0793EC7958E05CD905C93D08DEB9_RuntimeMethod_var);
 		MinMaxSlider_set_clampedDragger_m87253191753CBB4895B40E2F2BFCA81D0F424D69_inline(__this, L_45, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:389>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_46;
 		L_46 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_47;
 		L_47 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		VisualElementExtensions_AddManipulator_m3579CA75D8F76245DC3B7C9F5FCB9B769D69E27D(L_46, L_47, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:391>
 		float L_48 = ___3_minLimit;
 		__this->___m_MinLimit = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:392>
 		float L_49 = ___4_maxLimit;
 		__this->___m_MaxLimit = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:393>
 		float L_50 = ___1_minValue;
 		float L_51 = ___2_maxValue;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_52;
@@ -8145,22 +8440,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__ctor_mA87604E809C2E5A824C0
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_53;
 		L_53 = MinMaxSlider_ClampValues_m86382047C10DC7B30A46EE9FBD4AE6B831ABB343(__this, L_52, NULL);
 		BaseField_1_set_rawValue_m060DFBCFE636B2EA5EB4876E907262C2A2C5538B(__this, L_53, BaseField_1_set_rawValue_m060DFBCFE636B2EA5EB4876E907262C2A2C5538B_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:394>
 		MinMaxSlider_UpdateDragElementPosition_m76F28F6F974E1B66489983FCE9CF6C471333AAB8(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:396>
 		EventCallback_1_t927E299F0ACAE553E3F8976037FE92354F5BAE07* L_54 = (EventCallback_1_t927E299F0ACAE553E3F8976037FE92354F5BAE07*)il2cpp_codegen_object_new(EventCallback_1_t927E299F0ACAE553E3F8976037FE92354F5BAE07_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_m419A2A0D4A537D68FC86F3EBA2998FB37CA6F42E(L_54, __this, (intptr_t)((void*)MinMaxSlider_OnFocusIn_m37CC748084203FBB87D68B6C7C448ADB842A4FA0_RuntimeMethod_var), NULL);
 		CallbackEventHandler_RegisterCallback_TisFocusInEvent_tC1179D309FE58E4766E94687240513A96F08AFBE_m40BE00C566B603392A8CBE51E655BA0E4E1A34ED(__this, L_54, 0, CallbackEventHandler_RegisterCallback_TisFocusInEvent_tC1179D309FE58E4766E94687240513A96F08AFBE_m40BE00C566B603392A8CBE51E655BA0E4E1A34ED_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:397>
 		EventCallback_1_t7EEFFE1B802FEE901F702102FB226EDCCC5F92C9* L_55 = (EventCallback_1_t7EEFFE1B802FEE901F702102FB226EDCCC5F92C9*)il2cpp_codegen_object_new(EventCallback_1_t7EEFFE1B802FEE901F702102FB226EDCCC5F92C9_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_mEF94DB10A3D6378C9D6E81C478DE9B918C92CEF9(L_55, __this, (intptr_t)((void*)MinMaxSlider_OnBlur_m0F0BE5C44147CA32886090DE99FC740E0B48B664_RuntimeMethod_var), NULL);
 		CallbackEventHandler_RegisterCallback_TisBlurEvent_t449F3BC3C3E84C840C055BB57D809145B5701302_m3D1FF7EACB159A3EE4AB8B938F542823AC3F1566(__this, L_55, 0, CallbackEventHandler_RegisterCallback_TisBlurEvent_t449F3BC3C3E84C840C055BB57D809145B5701302_m3D1FF7EACB159A3EE4AB8B938F542823AC3F1566_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:398>
 		EventCallback_1_tDFA2360CDCE536A2DE7FA625C0295865A67D40B4* L_56 = (EventCallback_1_tDFA2360CDCE536A2DE7FA625C0295865A67D40B4*)il2cpp_codegen_object_new(EventCallback_1_tDFA2360CDCE536A2DE7FA625C0295865A67D40B4_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_m4E7961405589FC27108EC6DF77536A6F71787A8A(L_56, __this, (intptr_t)((void*)MinMaxSlider_OnNavigationSubmit_mF84F4425F2551043B4923CA645DF86B3E31DE956_RuntimeMethod_var), NULL);
 		CallbackEventHandler_RegisterCallback_TisNavigationSubmitEvent_t193DCBDB6CBC8FF9F0A545B48962188505665BB1_mE3AEBEE052ADD6289D44E50FBAB102AF11F8F443(__this, L_56, 0, CallbackEventHandler_RegisterCallback_TisNavigationSubmitEvent_t193DCBDB6CBC8FF9F0A545B48962188505665BB1_mE3AEBEE052ADD6289D44E50FBAB102AF11F8F443_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:399>
 		EventCallback_1_tF39C691B05308835A836D33741E4656809B44C3C* L_57 = (EventCallback_1_tF39C691B05308835A836D33741E4656809B44C3C*)il2cpp_codegen_object_new(EventCallback_1_tF39C691B05308835A836D33741E4656809B44C3C_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_m3614A719AC839708929B273F4E694C78B0825BF2(L_57, __this, (intptr_t)((void*)MinMaxSlider_OnNavigationMove_m08D2EBA1AA92409E243F0675D03DE678DDE05798_RuntimeMethod_var), NULL);
 		CallbackEventHandler_RegisterCallback_TisNavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF_m7E875C04D0CAF6D09162404E056A982D2361AA56(__this, L_57, 0, CallbackEventHandler_RegisterCallback_TisNavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF_m7E875C04D0CAF6D09162404E056A982D2361AA56_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:400>
 		return;
 	}
 }
+// Method Definition Index: 14409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 MinMaxSlider_ClampValues_m86382047C10DC7B30A46EE9FBD4AE6B831ABB343 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_valueToClamp, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -8170,6 +8472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:406>
 		float L_0 = __this->___m_MinLimit;
 		float L_1 = __this->___m_MaxLimit;
 		V_1 = (bool)((((float)L_0) > ((float)L_1))? 1 : 0);
@@ -8180,13 +8483,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:408>
 		float L_3 = __this->___m_MaxLimit;
 		__this->___m_MinLimit = L_3;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:411>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:414>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_valueToClamp;
 		float L_5 = L_4.___y;
 		float L_6 = __this->___m_MaxLimit;
@@ -8198,12 +8504,14 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:416>
 		float L_8 = __this->___m_MaxLimit;
 		(&___0_valueToClamp)->___y = L_8;
 	}
 
 IL_004a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:420>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = ___0_valueToClamp;
 		float L_10 = L_9.___x;
 		float L_11 = __this->___m_MinLimit;
@@ -8212,6 +8520,7 @@ IL_004a:
 		float L_14;
 		L_14 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_10, L_11, L_13, NULL);
 		(&V_0)->___x = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:421>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = ___0_valueToClamp;
 		float L_16 = L_15.___y;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17 = ___0_valueToClamp;
@@ -8220,6 +8529,7 @@ IL_004a:
 		float L_20;
 		L_20 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_16, L_18, L_19, NULL);
 		(&V_0)->___y = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:422>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21 = V_0;
 		V_3 = L_21;
 		goto IL_008a;
@@ -8227,10 +8537,12 @@ IL_004a:
 
 IL_008a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:423>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_22 = V_3;
 		return L_22;
 	}
 }
+// Method Definition Index: 14410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UpdateDragElementPosition_mDB06EDD1CFF033594C8766717F35A2C1542FACE5 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A* ___0_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8243,6 +8555,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UpdateDragElementPosition_m
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:428>
 		GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A* L_0 = ___0_evt;
 		NullCheck(L_0);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_1;
@@ -8268,19 +8581,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UpdateDragElementPosition_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:430>
 		goto IL_0030;
 	}
 
 IL_0029:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:433>
 		MinMaxSlider_UpdateDragElementPosition_m76F28F6F974E1B66489983FCE9CF6C471333AAB8(__this, NULL);
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:434>
 		return;
 	}
 }
+// Method Definition Index: 14411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UpdateDragElementPosition_m76F28F6F974E1B66489983FCE9CF6C471333AAB8 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8302,6 +8619,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UpdateDragElementPosition_m
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_7;
 	memset((&V_7), 0, sizeof(V_7));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:440>
 		RuntimeObject* L_0;
 		L_0 = VisualElement_get_panel_m44AEFA3041785E57641AA3F895D11215C841BED1(__this, NULL);
 		V_6 = (bool)((((RuntimeObject*)(RuntimeObject*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
@@ -8312,11 +8630,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UpdateDragElementPosition_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:441>
 		goto IL_01c0;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:444>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2;
 		L_2 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		NullCheck(L_2);
@@ -8334,6 +8654,7 @@ IL_0015:
 		float L_7;
 		L_7 = InterfaceFuncInvoker0< float >::Invoke(37, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_6);
 		V_0 = ((float)il2cpp_codegen_add(L_4, L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:445>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8;
 		L_8 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		NullCheck(L_8);
@@ -8351,9 +8672,11 @@ IL_0015:
 		float L_13;
 		L_13 = InterfaceFuncInvoker0< float >::Invoke(38, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_12);
 		V_1 = ((float)il2cpp_codegen_add(L_10, L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:446>
 		float L_14 = V_1;
 		float L_15 = V_0;
 		V_2 = ((float)il2cpp_codegen_add(L_14, L_15));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:448>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_16;
 		L_16 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		NullCheck(L_16);
@@ -8372,6 +8695,7 @@ IL_0015:
 		L_21 = InterfaceFuncInvoker0< float >::Invoke(81, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_20);
 		float L_22 = V_2;
 		V_3 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_18, L_21)), L_22));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:449>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_23;
 		L_23 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		NullCheck(L_23);
@@ -8411,6 +8735,7 @@ IL_0015:
 		float L_38;
 		L_38 = AlignmentUtils_RoundToPanelPixelSize_mE16B13369760ECA45F1338111354C3827FF20CA1(__this, L_37, NULL);
 		V_4 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:450>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_39;
 		L_39 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		NullCheck(L_39);
@@ -8449,6 +8774,7 @@ IL_0015:
 		float L_54;
 		L_54 = AlignmentUtils_RoundToPanelPixelSize_mE16B13369760ECA45F1338111354C3827FF20CA1(__this, L_53, NULL);
 		V_5 = L_54;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:452>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_55;
 		L_55 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		NullCheck(L_55);
@@ -8460,6 +8786,7 @@ IL_0015:
 		L_59 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019(((float)il2cpp_codegen_subtract(L_57, L_58)), NULL);
 		NullCheck(L_56);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(173, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_56, L_59);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:453>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_60;
 		L_60 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		NullCheck(L_60);
@@ -8470,6 +8797,7 @@ IL_0015:
 		L_63 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019(L_62, NULL);
 		NullCheck(L_61);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(71, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_61, L_63);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:454>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_64;
 		L_64 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		NullCheck(L_64);
@@ -8488,6 +8816,7 @@ IL_0015:
 		L_70 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019(((float)il2cpp_codegen_subtract(((-L_68)), L_69)), NULL);
 		NullCheck(L_65);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(71, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_65, L_70);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:455>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_71;
 		L_71 = MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883_inline(__this, NULL);
 		NullCheck(L_71);
@@ -8510,13 +8839,16 @@ IL_0015:
 
 IL_01c0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:456>
 		return;
 	}
 }
+// Method Definition Index: 14412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_SliderLerpUnclamped_mC4DE5A08F4D7B3597E69413F11B8DC5860935DE7 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_a, float ___1_b, float ___2_interpolant, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:460>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		float L_2 = ___2_interpolant;
@@ -8528,14 +8860,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_SliderLerpUnclamped_mC4DE5
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:461>
 		float L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 14413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_SliderNormalizeValue_mB2064B521CB50A4B9A396DD7B075AB464B8896BB (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_currentValue, float ___1_lowerValue, float ___2_higherValue, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:465>
 		float L_0 = ___0_currentValue;
 		float L_1 = ___1_lowerValue;
 		float L_2 = ___2_higherValue;
@@ -8546,10 +8881,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_SliderNormalizeValue_mB206
 
 IL_000b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:466>
 		float L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 14414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_ComputeValueFromPosition_m1AE4DA0F6D4D7DD90DFDF3129E7484EE86551ED9 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_positionToConvert, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8564,6 +8901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_ComputeValueFromPosition_m
 	memset((&V_1), 0, sizeof(V_1));
 	float V_2 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:470>
 		float L_0 = ___0_positionToConvert;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
 		L_1 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
@@ -8577,6 +8915,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_ComputeValueFromPosition_m
 		float L_4;
 		L_4 = MinMaxSlider_SliderNormalizeValue_mB2064B521CB50A4B9A396DD7B075AB464B8896BB(__this, L_0, (0.0f), L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:471>
 		float L_5;
 		L_5 = MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA(__this, NULL);
 		float L_6;
@@ -8590,10 +8929,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MinMaxSlider_ComputeValueFromPosition_m
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:472>
 		float L_9 = V_2;
 		return L_9;
 	}
 }
+// Method Definition Index: 14415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_HandleEventBubbleUp_m624E1DB4F6788CB557AB69691803013A76F975C8 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* ___0_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8608,8 +8949,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_HandleEventBubbleUp_m624E1D
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:477>
 		EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* L_0 = ___0_evt;
 		BaseField_1_HandleEventBubbleUp_mBFF734EBBF2B9B7CDEF84F94C97E42F58F1CA36B(__this, L_0, BaseField_1_HandleEventBubbleUp_mBFF734EBBF2B9B7CDEF84F94C97E42F58F1CA36B_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:479>
 		EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* L_1 = ___0_evt;
 		V_0 = (bool)((((RuntimeObject*)(EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C*)L_1) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_2 = V_0;
@@ -8619,11 +8962,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_HandleEventBubbleUp_m624E1D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:481>
 		goto IL_0034;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:484>
 		EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* L_3 = ___0_evt;
 		NullCheck(L_3);
 		int64_t L_4;
@@ -8639,15 +8984,18 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:486>
 		EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* L_7 = ___0_evt;
 		MinMaxSlider_UpdateDragElementPosition_mDB06EDD1CFF033594C8766717F35A2C1542FACE5(__this, ((GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A*)CastclassClass((RuntimeObject*)L_7, GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_il2cpp_TypeInfo_var)), NULL);
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:488>
 		return;
 	}
 }
+// Method Definition Index: 14416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MinMaxSlider_GetNavigationState_m27A03A31B7B153FF99A10A48D050B08E3C9E7A07 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8663,6 +9011,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MinMaxSlider_GetNavigationState_m27A0
 	bool V_4 = false;
 	int32_t G_B4_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:492>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0;
 		L_0 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
@@ -8671,6 +9020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MinMaxSlider_GetNavigationState_m27A0
 		bool L_2;
 		L_2 = VisualElement_ClassListContains_m202159CA74B09E919CBF4497AA5FAD6AD9B1666F(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:493>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3;
 		L_3 = MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883_inline(__this, NULL);
 		String_t* L_4 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___movableUssClassName;
@@ -8678,6 +9028,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MinMaxSlider_GetNavigationState_m27A0
 		bool L_5;
 		L_5 = VisualElement_ClassListContains_m202159CA74B09E919CBF4497AA5FAD6AD9B1666F(L_3, L_4, NULL);
 		V_1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:495>
 		bool L_6 = V_0;
 		V_2 = L_6;
 		bool L_7 = V_2;
@@ -8687,6 +9038,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MinMaxSlider_GetNavigationState_m27A0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:496>
 		bool L_8 = V_1;
 		if (L_8)
 		{
@@ -8711,6 +9063,7 @@ IL_002f:
 
 IL_0032:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:497>
 		bool L_9 = V_1;
 		V_4 = L_9;
 		bool L_10 = V_4;
@@ -8720,22 +9073,26 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:498>
 		V_3 = 1;
 		goto IL_0041;
 	}
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:499>
 		V_3 = 3;
 		goto IL_0041;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:500>
 		int32_t L_11 = V_3;
 		return L_11;
 	}
 }
+// Method Definition Index: 14417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetNavigationState_m2CC20FFE2D28659F56A284CEAB0B1086F16EAB98 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, int32_t ___0_newState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8759,6 +9116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetNavigationState_m2CC20FF
 	String_t* G_B6_1 = NULL;
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B6_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:504>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0;
 		L_0 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
@@ -8792,6 +9150,7 @@ IL_0016:
 	{
 		NullCheck(G_B3_2);
 		VisualElement_EnableInClassList_m8576D29AB2E6772EBAAA0E0EC2698244C8C87365(G_B3_2, G_B3_1, (bool)G_B3_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:505>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4;
 		L_4 = MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
@@ -8825,6 +9184,7 @@ IL_0032:
 	{
 		NullCheck(G_B6_2);
 		VisualElement_EnableInClassList_m8576D29AB2E6772EBAAA0E0EC2698244C8C87365(G_B6_2, G_B6_1, (bool)G_B6_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:506>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8;
 		L_8 = MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var);
@@ -8832,13 +9192,16 @@ IL_0032:
 		int32_t L_10 = ___0_newState;
 		NullCheck(L_8);
 		VisualElement_EnableInClassList_m8576D29AB2E6772EBAAA0E0EC2698244C8C87365(L_8, L_9, (bool)((((int32_t)L_10) == ((int32_t)2))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:507>
 		return;
 	}
 }
+// Method Definition Index: 14418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnFocusIn_m37CC748084203FBB87D68B6C7C448ADB842A4FA0 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, FocusInEvent_tC1179D309FE58E4766E94687240513A96F08AFBE* ___0_evt, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:513>
 		int32_t L_0;
 		L_0 = MinMaxSlider_GetNavigationState_m27A03A31B7B153FF99A10A48D050B08E3C9E7A07(__this, NULL);
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)3))? 1 : 0);
@@ -8849,29 +9212,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnFocusIn_m37CC748084203FBB
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:514>
 		MinMaxSlider_SetNavigationState_m2CC20FFE2D28659F56A284CEAB0B1086F16EAB98(__this, 0, NULL);
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:515>
 		return;
 	}
 }
+// Method Definition Index: 14419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnBlur_m0F0BE5C44147CA32886090DE99FC740E0B48B664 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, BlurEvent_t449F3BC3C3E84C840C055BB57D809145B5701302* ___0_evt, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:517>
 		MinMaxSlider_SetNavigationState_m2CC20FFE2D28659F56A284CEAB0B1086F16EAB98(__this, 3, NULL);
 		return;
 	}
 }
+// Method Definition Index: 14420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnNavigationSubmit_mF84F4425F2551043B4923CA645DF86B3E31DE956 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, NavigationSubmitEvent_t193DCBDB6CBC8FF9F0A545B48962188505665BB1* ___0_evt, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:521>
 		int32_t L_0;
 		L_0 = MinMaxSlider_GetNavigationState_m27A03A31B7B153FF99A10A48D050B08E3C9E7A07(__this, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_add((int32_t)L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:522>
 		int32_t L_1 = V_0;
 		V_1 = (bool)((((int32_t)L_1) > ((int32_t)3))? 1 : 0);
 		bool L_2 = V_1;
@@ -8881,16 +9251,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnNavigationSubmit_mF84F442
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:523>
 		V_0 = 0;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:524>
 		int32_t L_3 = V_0;
 		MinMaxSlider_SetNavigationState_m2CC20FFE2D28659F56A284CEAB0B1086F16EAB98(__this, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:525>
 		return;
 	}
 }
+// Method Definition Index: 14421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnNavigationMove_m08D2EBA1AA92409E243F0675D03DE678DDE05798 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, NavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF* ___0_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8906,9 +9280,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnNavigationMove_m08D2EBA1A
 	FocusController_t5D2E45F2CCBE3B7082DE4088EE03C2E8F736011A* G_B9_0 = NULL;
 	FocusController_t5D2E45F2CCBE3B7082DE4088EE03C2E8F736011A* G_B8_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:529>
 		int32_t L_0;
 		L_0 = MinMaxSlider_GetNavigationState_m27A03A31B7B153FF99A10A48D050B08E3C9E7A07(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:530>
 		int32_t L_1 = V_0;
 		V_1 = (bool)((((int32_t)L_1) == ((int32_t)3))? 1 : 0);
 		bool L_2 = V_1;
@@ -8918,11 +9294,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_OnNavigationMove_m08D2EBA1A
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:531>
 		goto IL_0061;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:533>
 		NavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF* L_3 = ___0_evt;
 		NullCheck(L_3);
 		int32_t L_4;
@@ -8956,11 +9334,13 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:534>
 		goto IL_0061;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:536>
 		NavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF* L_8 = ___0_evt;
 		NullCheck(L_8);
 		int32_t L_9;
@@ -8971,9 +9351,11 @@ IL_0030:
 		L_11 = NavigationEventBase_1_get_shiftKey_m0EB41E8F39376192C851BF0A0A09BD1B61B7C1AA(L_10, NavigationEventBase_1_get_shiftKey_m0EB41E8F39376192C851BF0A0A09BD1B61B7C1AA_RuntimeMethod_var);
 		int32_t L_12 = V_0;
 		MinMaxSlider_ComputeValueFromKey_m23B9C1BB6E493A31776EACAECAF2C20457E32EA8(__this, (bool)((((int32_t)L_9) == ((int32_t)1))? 1 : 0), L_11, L_12, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:537>
 		NavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF* L_13 = ___0_evt;
 		NullCheck(L_13);
 		EventBase_StopPropagation_mEFC7E5AB7164157065FF19064A6ADCBB0D8AF6FB(L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:538>
 		FocusController_t5D2E45F2CCBE3B7082DE4088EE03C2E8F736011A* L_14;
 		L_14 = VirtualFuncInvoker0< FocusController_t5D2E45F2CCBE3B7082DE4088EE03C2E8F736011A* >::Invoke(15, __this);
 		FocusController_t5D2E45F2CCBE3B7082DE4088EE03C2E8F736011A* L_15 = L_14;
@@ -8997,9 +9379,11 @@ IL_005a:
 
 IL_0061:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:539>
 		return;
 	}
 }
+// Method Definition Index: 14422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_ComputeValueFromKey_m23B9C1BB6E493A31776EACAECAF2C20457E32EA8 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, bool ___0_leftDirection, bool ___1_isShift, int32_t ___2_moveState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9023,6 +9407,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_ComputeValueFromKey_m23B9C1
 	float V_9 = 0.0f;
 	float V_10 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:545>
 		float L_0;
 		L_0 = MinMaxSlider_get_highLimit_m0D22D65A34367371769FFED25140275E73298F38(__this, NULL);
 		float L_1;
@@ -9033,6 +9418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_ComputeValueFromKey_m23B9C1
 		float L_3;
 		L_3 = BaseSlider_1_GetClosestPowerOfTen_m0CC67DCBCBC54C714614FB593230DB41BA91072B(L_2, BaseSlider_1_GetClosestPowerOfTen_m0CC67DCBCBC54C714614FB593230DB41BA91072B_RuntimeMethod_var);
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:546>
 		bool L_4 = ___1_isShift;
 		V_1 = L_4;
 		bool L_5 = V_1;
@@ -9042,12 +9428,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_ComputeValueFromKey_m23B9C1
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:547>
 		float L_6 = V_0;
 		V_0 = ((float)il2cpp_codegen_multiply(L_6, (10.0f)));
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:553>
 		bool L_7 = ___0_leftDirection;
 		V_2 = L_7;
 		bool L_8 = V_2;
@@ -9057,12 +9445,14 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:554>
 		float L_9 = V_0;
 		V_0 = ((-L_9));
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:557>
 		int32_t L_10 = ___2_moveState;
 		V_4 = L_10;
 		int32_t L_11 = V_4;
@@ -9090,6 +9480,7 @@ IL_0034:
 
 IL_0051:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:561>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13;
 		L_13 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_14 = L_13.___x;
@@ -9101,6 +9492,7 @@ IL_0051:
 		float L_18;
 		L_18 = BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE(((float)il2cpp_codegen_add(L_14, ((float)il2cpp_codegen_multiply(L_15, (0.500100017f))))), L_17, BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE_RuntimeMethod_var);
 		V_5 = L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:562>
 		float L_19 = V_5;
 		float L_20;
 		L_20 = MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA(__this, NULL);
@@ -9111,6 +9503,7 @@ IL_0051:
 		float L_23;
 		L_23 = Math_Clamp_m2D8871E051EC5CE8F3960882AE72E2AD5A1C410F_inline(L_19, L_20, L_22, NULL);
 		V_5 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:563>
 		float L_24 = V_5;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_25;
 		L_25 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
@@ -9119,11 +9512,13 @@ IL_0051:
 		memset((&L_27), 0, sizeof(L_27));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_27), L_24, L_26, NULL);
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, __this, L_27);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:564>
 		goto IL_01cd;
 	}
 
 IL_00aa:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:568>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28;
 		L_28 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_29 = L_28.___y;
@@ -9135,6 +9530,7 @@ IL_00aa:
 		float L_33;
 		L_33 = BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE(((float)il2cpp_codegen_add(L_29, ((float)il2cpp_codegen_multiply(L_30, (0.500100017f))))), L_32, BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE_RuntimeMethod_var);
 		V_6 = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:569>
 		float L_34 = V_6;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_35;
 		L_35 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
@@ -9145,6 +9541,7 @@ IL_00aa:
 		float L_38;
 		L_38 = Math_Clamp_m2D8871E051EC5CE8F3960882AE72E2AD5A1C410F_inline(L_34, L_36, L_37, NULL);
 		V_6 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:570>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_39;
 		L_39 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_40 = L_39.___x;
@@ -9153,11 +9550,13 @@ IL_00aa:
 		memset((&L_42), 0, sizeof(L_42));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_42), L_40, L_41, NULL);
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, __this, L_42);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:571>
 		goto IL_01cd;
 	}
 
 IL_0103:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:575>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_43;
 		L_43 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_44 = L_43.___y;
@@ -9165,6 +9564,7 @@ IL_0103:
 		L_45 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_46 = L_45.___x;
 		V_7 = ((float)il2cpp_codegen_subtract(L_44, L_46));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:576>
 		float L_47 = V_0;
 		V_8 = (bool)((((float)L_47) > ((float)(0.0f)))? 1 : 0);
 		bool L_48 = V_8;
@@ -9174,6 +9574,7 @@ IL_0103:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:578>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_49;
 		L_49 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_50 = L_49.___y;
@@ -9185,6 +9586,7 @@ IL_0103:
 		float L_54;
 		L_54 = BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE(((float)il2cpp_codegen_add(L_50, ((float)il2cpp_codegen_multiply(L_51, (0.500100017f))))), L_53, BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE_RuntimeMethod_var);
 		V_9 = L_54;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:579>
 		float L_55 = V_9;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_56;
 		L_56 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
@@ -9195,6 +9597,7 @@ IL_0103:
 		float L_59;
 		L_59 = Math_Clamp_m2D8871E051EC5CE8F3960882AE72E2AD5A1C410F_inline(L_55, L_57, L_58, NULL);
 		V_9 = L_59;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:580>
 		float L_60 = V_9;
 		float L_61 = V_7;
 		float L_62 = V_9;
@@ -9207,6 +9610,7 @@ IL_0103:
 
 IL_017c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:584>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_64;
 		L_64 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_65 = L_64.___x;
@@ -9218,6 +9622,7 @@ IL_017c:
 		float L_69;
 		L_69 = BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE(((float)il2cpp_codegen_add(L_65, ((float)il2cpp_codegen_multiply(L_66, (0.500100017f))))), L_68, BaseSlider_1_RoundToMultipleOf_mDBAF80B64A8029F5A4365C512E2BAF2BE914E1DE_RuntimeMethod_var);
 		V_10 = L_69;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:585>
 		float L_70 = V_10;
 		float L_71;
 		L_71 = MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA(__this, NULL);
@@ -9228,6 +9633,7 @@ IL_017c:
 		float L_74;
 		L_74 = Math_Clamp_m2D8871E051EC5CE8F3960882AE72E2AD5A1C410F_inline(L_70, L_71, L_73, NULL);
 		V_10 = L_74;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:586>
 		float L_75 = V_10;
 		float L_76 = V_10;
 		float L_77 = V_7;
@@ -9239,14 +9645,17 @@ IL_017c:
 
 IL_01cb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:589>
 		goto IL_01cd;
 	}
 
 IL_01cd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:592>
 		return;
 	}
 }
+// Method Definition Index: 14423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetSliderValueFromDrag_mD421F9F3F18595C77CF9B42951E02EB446E238D4 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9260,6 +9669,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetSliderValueFromDrag_mD42
 	float V_1 = 0.0f;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:597>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_0;
 		L_0 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		NullCheck(L_0);
@@ -9273,14 +9683,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetSliderValueFromDrag_mD42
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:598>
 		goto IL_0040;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:600>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_3 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_DragElementStartPos);
 		float L_4 = L_3->___x;
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:601>
 		float L_5 = V_0;
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_6;
 		L_6 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
@@ -9289,6 +9702,7 @@ IL_0018:
 		L_7 = ClampedDragger_1_get_delta_mB06DC86E163290E66A62C9D2FC96BDE5E08FA6AB(L_6, ClampedDragger_1_get_delta_mB06DC86E163290E66A62C9D2FC96BDE5E08FA6AB_RuntimeMethod_var);
 		float L_8 = L_7.___x;
 		V_1 = ((float)il2cpp_codegen_add(L_5, L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:602>
 		float L_9 = V_0;
 		float L_10 = V_1;
 		MinMaxSlider_ComputeValueFromDraggingThumb_mD4680CF5FE52233C2CCF779C0911E5390FA9BDD5(__this, L_9, L_10, NULL);
@@ -9296,9 +9710,11 @@ IL_0018:
 
 IL_0040:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:603>
 		return;
 	}
 }
+// Method Definition Index: 14424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetSliderValueFromClick_mF9D57F90A44C59AAC865BC817B772A285864FA8E (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9324,6 +9740,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetSliderValueFromClick_mF9
 	bool V_8 = false;
 	int32_t G_B9_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:608>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_0;
 		L_0 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		NullCheck(L_0);
@@ -9337,11 +9754,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_SetSliderValueFromClick_mF9
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:609>
 		goto IL_01b5;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:611>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3;
 		L_3 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_4;
@@ -9352,6 +9771,7 @@ IL_0018:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
 		L_6 = VisualElementExtensions_LocalToWorld_mDDE4378293C3CC8A99E8EA2AA0984BBF30C8FDCD(L_3, L_5, NULL);
 		V_0 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:614>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_7;
 		L_7 = MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline(__this, NULL);
 		NullCheck(L_7);
@@ -9370,12 +9790,14 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:616>
 		__this->___m_DragState = 0;
 		goto IL_00e1;
 	}
 
 IL_0055:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:618>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_12;
 		L_12 = MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883_inline(__this, NULL);
 		NullCheck(L_12);
@@ -9394,12 +9816,14 @@ IL_0055:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:620>
 		__this->___m_DragState = 1;
 		goto IL_00e1;
 	}
 
 IL_007a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:623>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_17;
 		L_17 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		NullCheck(L_17);
@@ -9455,17 +9879,20 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:625>
 		__this->___m_DragState = 2;
 		goto IL_00e1;
 	}
 
 IL_00d8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:629>
 		__this->___m_DragState = 3;
 	}
 
 IL_00e1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:633>
 		int32_t L_30 = __this->___m_DragState;
 		V_6 = (bool)((((int32_t)L_30) == ((int32_t)3))? 1 : 0);
 		bool L_31 = V_6;
@@ -9475,6 +9902,7 @@ IL_00e1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:635>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_32;
 		L_32 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		NullCheck(L_32);
@@ -9484,6 +9912,7 @@ IL_00e1:
 		float L_35;
 		L_35 = MinMaxSlider_ComputeValueFromPosition_m1AE4DA0F6D4D7DD90DFDF3129E7484EE86551ED9(__this, L_34, NULL);
 		V_7 = L_35;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:637>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_36;
 		L_36 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		NullCheck(L_36);
@@ -9507,7 +9936,9 @@ IL_00e1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:639>
 		__this->___m_DragState = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:640>
 		float L_43 = V_7;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_44;
 		L_44 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
@@ -9521,7 +9952,9 @@ IL_00e1:
 
 IL_015b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:644>
 		__this->___m_DragState = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:645>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_47;
 		L_47 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		float L_48 = L_47.___x;
@@ -9538,15 +9971,19 @@ IL_017d:
 
 IL_017e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:649>
 		int32_t L_51 = __this->___m_DragState;
 		MinMaxSlider_SetNavigationState_m2CC20FFE2D28659F56A284CEAB0B1086F16EAB98(__this, L_51, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:652>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_52;
 		L_52 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		__this->___m_ValueStartPos = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:653>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_53;
 		L_53 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		NullCheck(L_53);
 		ClampedDragger_1_set_dragDirection_mE4FA132E4B2303903B5C1B5F5C400224AFD862CE_inline(L_53, 4, ClampedDragger_1_set_dragDirection_mE4FA132E4B2303903B5C1B5F5C400224AFD862CE_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:654>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_54;
 		L_54 = MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline(__this, NULL);
 		NullCheck(L_54);
@@ -9557,9 +9994,11 @@ IL_017e:
 
 IL_01b5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:655>
 		return;
 	}
 }
+// Method Definition Index: 14425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_ComputeValueFromDraggingThumb_mD4680CF5FE52233C2CCF779C0911E5390FA9BDD5 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, float ___0_dragElementStartPos, float ___1_dragElementEndPos, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -9579,19 +10018,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_ComputeValueFromDraggingThu
 	bool V_13 = false;
 	bool V_14 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:659>
 		float L_0 = ___0_dragElementStartPos;
 		float L_1;
 		L_1 = MinMaxSlider_ComputeValueFromPosition_m1AE4DA0F6D4D7DD90DFDF3129E7484EE86551ED9(__this, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:660>
 		float L_2 = ___1_dragElementEndPos;
 		float L_3;
 		L_3 = MinMaxSlider_ComputeValueFromPosition_m1AE4DA0F6D4D7DD90DFDF3129E7484EE86551ED9(__this, L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:661>
 		float L_4 = V_1;
 		float L_5 = V_0;
 		V_2 = ((float)il2cpp_codegen_subtract(L_4, L_5));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:662>
 		int32_t L_6 = __this->___m_DragState;
 		MinMaxSlider_SetNavigationState_m2CC20FFE2D28659F56A284CEAB0B1086F16EAB98(__this, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:664>
 		int32_t L_7 = __this->___m_DragState;
 		V_4 = L_7;
 		int32_t L_8 = V_4;
@@ -9619,22 +10063,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_ComputeValueFromDraggingThu
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:668>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10;
 		L_10 = VirtualFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(148, __this);
 		V_5 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:669>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_11 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_ValueStartPos);
 		float L_12 = L_11->___x;
 		float L_13 = V_2;
 		(&V_5)->___x = ((float)il2cpp_codegen_add(L_12, L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:670>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_14 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_ValueStartPos);
 		float L_15 = L_14->___y;
 		float L_16 = V_2;
 		(&V_5)->___y = ((float)il2cpp_codegen_add(L_15, L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:671>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_17 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_ValueStartPos);
 		float L_18 = L_17->___y;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_19 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_ValueStartPos);
 		float L_20 = L_19->___x;
 		V_6 = ((float)il2cpp_codegen_subtract(L_18, L_20));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:673>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21 = V_5;
 		float L_22 = L_21.___x;
 		float L_23;
@@ -9647,9 +10096,11 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:675>
 		float L_25;
 		L_25 = MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA(__this, NULL);
 		(&V_5)->___x = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:676>
 		float L_26;
 		L_26 = MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA(__this, NULL);
 		float L_27 = V_6;
@@ -9659,6 +10110,7 @@ IL_0044:
 
 IL_00c4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:678>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28 = V_5;
 		float L_29 = L_28.___y;
 		float L_30;
@@ -9671,9 +10123,11 @@ IL_00c4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:680>
 		float L_32;
 		L_32 = MinMaxSlider_get_highLimit_m0D22D65A34367371769FFED25140275E73298F38(__this, NULL);
 		(&V_5)->___y = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:681>
 		float L_33;
 		L_33 = MinMaxSlider_get_highLimit_m0D22D65A34367371769FFED25140275E73298F38(__this, NULL);
 		float L_34 = V_6;
@@ -9682,17 +10136,21 @@ IL_00c4:
 
 IL_00f8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:684>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_35 = V_5;
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, __this, L_35);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:685>
 		goto IL_01be;
 	}
 
 IL_0106:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:689>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_36 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_ValueStartPos);
 		float L_37 = L_36->___x;
 		float L_38 = V_2;
 		V_9 = ((float)il2cpp_codegen_add(L_37, L_38));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:690>
 		float L_39 = V_9;
 		float L_40;
 		L_40 = MinMaxSlider_get_maxValue_m6F341DD3CB3D84B6FBF719A92580A6741AEFBF33(__this, NULL);
@@ -9704,6 +10162,7 @@ IL_0106:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:692>
 		float L_42;
 		L_42 = MinMaxSlider_get_maxValue_m6F341DD3CB3D84B6FBF719A92580A6741AEFBF33(__this, NULL);
 		V_9 = L_42;
@@ -9712,6 +10171,7 @@ IL_0106:
 
 IL_0132:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:694>
 		float L_43 = V_9;
 		float L_44;
 		L_44 = MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA(__this, NULL);
@@ -9723,6 +10183,7 @@ IL_0132:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:696>
 		float L_46;
 		L_46 = MinMaxSlider_get_lowLimit_m1D569C61A179FBC4A9BE8AABC5538508FEEF30DA(__this, NULL);
 		V_9 = L_46;
@@ -9730,6 +10191,7 @@ IL_0132:
 
 IL_014c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:699>
 		float L_47 = V_9;
 		float L_48;
 		L_48 = MinMaxSlider_get_maxValue_m6F341DD3CB3D84B6FBF719A92580A6741AEFBF33(__this, NULL);
@@ -9737,15 +10199,18 @@ IL_014c:
 		memset((&L_49), 0, sizeof(L_49));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_49), L_47, L_48, NULL);
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, __this, L_49);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:700>
 		goto IL_01be;
 	}
 
 IL_0162:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:704>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_50 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_ValueStartPos);
 		float L_51 = L_50->___y;
 		float L_52 = V_2;
 		V_12 = ((float)il2cpp_codegen_add(L_51, L_52));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:705>
 		float L_53 = V_12;
 		float L_54;
 		L_54 = MinMaxSlider_get_minValue_m99C4C242E62A46FAB74CDF67B5F1608239414F20(__this, NULL);
@@ -9757,6 +10222,7 @@ IL_0162:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:707>
 		float L_56;
 		L_56 = MinMaxSlider_get_minValue_m99C4C242E62A46FAB74CDF67B5F1608239414F20(__this, NULL);
 		V_12 = L_56;
@@ -9765,6 +10231,7 @@ IL_0162:
 
 IL_018e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:709>
 		float L_57 = V_12;
 		float L_58;
 		L_58 = MinMaxSlider_get_highLimit_m0D22D65A34367371769FFED25140275E73298F38(__this, NULL);
@@ -9776,6 +10243,7 @@ IL_018e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:711>
 		float L_60;
 		L_60 = MinMaxSlider_get_highLimit_m0D22D65A34367371769FFED25140275E73298F38(__this, NULL);
 		V_12 = L_60;
@@ -9783,6 +10251,7 @@ IL_018e:
 
 IL_01a8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:714>
 		float L_61;
 		L_61 = MinMaxSlider_get_minValue_m99C4C242E62A46FAB74CDF67B5F1608239414F20(__this, NULL);
 		float L_62 = V_12;
@@ -9790,20 +10259,25 @@ IL_01a8:
 		memset((&L_63), 0, sizeof(L_63));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_63), L_61, L_62, NULL);
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, __this, L_63);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:715>
 		goto IL_01be;
 	}
 
 IL_01be:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:718>
 		return;
 	}
 }
+// Method Definition Index: 14426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UpdateMixedValueContent_m6632C65C6FA69B28BDE1341455831250479E6A03 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:722>
 		return;
 	}
 }
+// Method Definition Index: 14427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_RegisterEditingCallbacks_m3591C0B1371E0FAD38BD731DCC23A97800D1A26A (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9819,21 +10293,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_RegisterEditingCallbacks_m3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:726>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0;
 		L_0 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		EventCallback_1_tBC1DA4FF1E26FC091E77AD11B6F780C5D237AF2C* L_1 = (EventCallback_1_tBC1DA4FF1E26FC091E77AD11B6F780C5D237AF2C*)il2cpp_codegen_object_new(EventCallback_1_tBC1DA4FF1E26FC091E77AD11B6F780C5D237AF2C_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_mCDF2316FE391D783EF33C433EB59E5DF474C5398(L_1, __this, (intptr_t)((void*)BaseField_1_StartEditing_m37FD773C4CDEDBA9E88D3F61724544823E858631_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		CallbackEventHandler_RegisterCallback_TisPointerDownEvent_tABAAD1BACBB98156D6BCCED51E11883EAFE03A51_mB50EABDE414D7C266411468DE2497738C902B820(L_0, L_1, 1, CallbackEventHandler_RegisterCallback_TisPointerDownEvent_tABAAD1BACBB98156D6BCCED51E11883EAFE03A51_mB50EABDE414D7C266411468DE2497738C902B820_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:727>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2;
 		L_2 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		EventCallback_1_tE2BCC4FFB156A2716749F7BDD0036A743B039913* L_3 = (EventCallback_1_tE2BCC4FFB156A2716749F7BDD0036A743B039913*)il2cpp_codegen_object_new(EventCallback_1_tE2BCC4FFB156A2716749F7BDD0036A743B039913_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_mE64B79996B25171AA5DCBD2AFBB71A1A8C38B6E5(L_3, __this, (intptr_t)((void*)BaseField_1_EndEditing_mA8CA831136FFB34CA5FB06AF4A415ADFAF19B9A9_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		CallbackEventHandler_RegisterCallback_TisPointerUpEvent_tCE779E8B94675B6A2758B82F6A84771CB26913D9_m3CB1C8964D34063EC97466FD36BAF24692213866(L_2, L_3, 0, CallbackEventHandler_RegisterCallback_TisPointerUpEvent_tCE779E8B94675B6A2758B82F6A84771CB26913D9_m3CB1C8964D34063EC97466FD36BAF24692213866_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:728>
 		return;
 	}
 }
+// Method Definition Index: 14428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UnregisterEditingCallbacks_m94D42308D5A6168A157F1C2BF4F41BA581A58920 (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9849,21 +10327,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider_UnregisterEditingCallbacks_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:732>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0;
 		L_0 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		EventCallback_1_tBC1DA4FF1E26FC091E77AD11B6F780C5D237AF2C* L_1 = (EventCallback_1_tBC1DA4FF1E26FC091E77AD11B6F780C5D237AF2C*)il2cpp_codegen_object_new(EventCallback_1_tBC1DA4FF1E26FC091E77AD11B6F780C5D237AF2C_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_mCDF2316FE391D783EF33C433EB59E5DF474C5398(L_1, __this, (intptr_t)((void*)BaseField_1_StartEditing_m37FD773C4CDEDBA9E88D3F61724544823E858631_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		CallbackEventHandler_UnregisterCallback_TisPointerDownEvent_tABAAD1BACBB98156D6BCCED51E11883EAFE03A51_m3289E47B906D6F66490543857408759250B0F509(L_0, L_1, 1, CallbackEventHandler_UnregisterCallback_TisPointerDownEvent_tABAAD1BACBB98156D6BCCED51E11883EAFE03A51_m3289E47B906D6F66490543857408759250B0F509_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:733>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2;
 		L_2 = BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF(__this, BaseField_1_get_visualInput_mB67A705CA11702E37CE3B69FCB2EDA51A7F9C5BF_RuntimeMethod_var);
 		EventCallback_1_tE2BCC4FFB156A2716749F7BDD0036A743B039913* L_3 = (EventCallback_1_tE2BCC4FFB156A2716749F7BDD0036A743B039913*)il2cpp_codegen_object_new(EventCallback_1_tE2BCC4FFB156A2716749F7BDD0036A743B039913_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_mE64B79996B25171AA5DCBD2AFBB71A1A8C38B6E5(L_3, __this, (intptr_t)((void*)BaseField_1_EndEditing_mA8CA831136FFB34CA5FB06AF4A415ADFAF19B9A9_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		CallbackEventHandler_UnregisterCallback_TisPointerUpEvent_tCE779E8B94675B6A2758B82F6A84771CB26913D9_m6260930D0C12A5DFCA80D6D299023CA1A157680A(L_2, L_3, 0, CallbackEventHandler_UnregisterCallback_TisPointerUpEvent_tCE779E8B94675B6A2758B82F6A84771CB26913D9_m6260930D0C12A5DFCA80D6D299023CA1A157680A_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:734>
 		return;
 	}
 }
+// Method Definition Index: 14429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779FB98DAE6EA02D1B5E424D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9887,6 +10369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:28>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral4704CAE46273C21C3FB00714C44803A3E89394C9, NULL);
@@ -9919,6 +10402,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___minValueProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:29>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral7A60CFA0A1FBA717E6335EC85345797D009B462C, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___maxValueProperty = L_1;
@@ -9950,6 +10434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___maxValueProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:30>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral4845015737DC41475709911228278216EE4DC3AF, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___rangeProperty = L_2;
@@ -9981,6 +10466,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___rangeProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:31>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_3;
 		L_3 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralD8F8AAE1BAFFCC374BA47306924A088FA9489EB4, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___lowLimitProperty = L_3;
@@ -10012,6 +10498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___lowLimitProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:32>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_4;
 		L_4 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralFB45876CE8F2F4C3330DA6FEEA7A664604A8519D, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___highLimitProperty = L_4;
@@ -10043,38 +10530,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___highLimitProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:290>
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName = _stringLiteral2CD6743FAC9857B1F2BD15CEF552F9AD3C6A5375;
 		Il2CppCodeGenWriteBarrier((void**)(&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName), (void*)_stringLiteral2CD6743FAC9857B1F2BD15CEF552F9AD3C6A5375);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:294>
 		String_t* L_5 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_6;
 		L_6 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_5, _stringLiteralB33F63A61DAA3D769F026D737C92DB30774A8A1B, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___labelUssClassName = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___labelUssClassName), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:298>
 		String_t* L_7 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_8;
 		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_7, _stringLiteralFA260FC853CB4AA8AF3AC7F64023DE48E0B01E64, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___inputUssClassName = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___inputUssClassName), (void*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:303>
 		String_t* L_9 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_10;
 		L_10 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_9, _stringLiteral27F0B183A4B05E6B0D04F56B53651A991EC2FA26, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___trackerUssClassName = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___trackerUssClassName), (void*)L_10);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:307>
 		String_t* L_11 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_12;
 		L_12 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_11, _stringLiteral0E3A06609284BAEC199593BC26815457DDC9D9D8, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___draggerUssClassName = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___draggerUssClassName), (void*)L_12);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:311>
 		String_t* L_13 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_14;
 		L_14 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_13, _stringLiteral37AFA66E7FCBA680630D5C7A9B0850E90C863FBE, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___minThumbUssClassName = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___minThumbUssClassName), (void*)L_14);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:315>
 		String_t* L_15 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_16;
 		L_16 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_15, _stringLiteralEC8B599381C49BEE01D149558CB04E3270AA7663, NULL);
 		((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___maxThumbUssClassName = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___maxThumbUssClassName), (void*)L_16);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:324>
 		String_t* L_17 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_StaticFields*)il2cpp_codegen_static_fields_for(MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_18;
 		L_18 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_17, _stringLiteral49662574646B07E3A6D53DC2FF11E3FD93D5CB53, NULL);
@@ -10091,6 +10586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MinMaxSlider__cctor_mB55BDA559C1F6B72779
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m44C17FD72FA331DC0CAE9B41FA176A9DEF05E591 (UxmlFactory_tD07321760237BDC33659E316F566C2C4A533EA30* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10099,6 +10595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m44C17FD72FA331DC0CAE9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_mBD12705400491B913719FDF24ECA8F3D917E40E8_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_mBD12705400491B913719FDF24ECA8F3D917E40E8(__this, UxmlFactory_2__ctor_mBD12705400491B913719FDF24ECA8F3D917E40E8_RuntimeMethod_var);
 		return;
@@ -10112,6 +10609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m44C17FD72FA331DC0CAE9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m7115CB2A933CE7D109831E9010D1B028BDFA17A5 (UxmlTraits_t08DC5DF23E20974D61F11ED9543B130C9C9A4471* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10128,6 +10626,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m7115CB2A933CE7D109831E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:107>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_0 = (UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB*)il2cpp_codegen_object_new(UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB_il2cpp_TypeInfo_var);
 		UxmlFloatAttributeDescription__ctor_mC065303B0E84820CB5EF79B9AD3E6CF42A031641(L_0, NULL);
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_1 = L_0;
@@ -10138,6 +10637,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m7115CB2A933CE7D109831E
 		TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_inline(L_2, (0.0f), TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_RuntimeMethod_var);
 		__this->___m_MinValue = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MinValue), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:108>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_3 = (UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB*)il2cpp_codegen_object_new(UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB_il2cpp_TypeInfo_var);
 		UxmlFloatAttributeDescription__ctor_mC065303B0E84820CB5EF79B9AD3E6CF42A031641(L_3, NULL);
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_4 = L_3;
@@ -10148,6 +10648,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m7115CB2A933CE7D109831E
 		TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_inline(L_5, (10.0f), TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_RuntimeMethod_var);
 		__this->___m_MaxValue = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MaxValue), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:109>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_6 = (UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB*)il2cpp_codegen_object_new(UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB_il2cpp_TypeInfo_var);
 		UxmlFloatAttributeDescription__ctor_mC065303B0E84820CB5EF79B9AD3E6CF42A031641(L_6, NULL);
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_7 = L_6;
@@ -10158,6 +10659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m7115CB2A933CE7D109831E
 		TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_inline(L_8, (-(std::numeric_limits<float>::max)()), TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_RuntimeMethod_var);
 		__this->___m_LowLimit = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LowLimit), (void*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:110>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_9 = (UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB*)il2cpp_codegen_object_new(UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB_il2cpp_TypeInfo_var);
 		UxmlFloatAttributeDescription__ctor_mC065303B0E84820CB5EF79B9AD3E6CF42A031641(L_9, NULL);
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_10 = L_9;
@@ -10168,13 +10670,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m7115CB2A933CE7D109831E
 		TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_inline(L_11, ((std::numeric_limits<float>::max)()), TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_RuntimeMethod_var);
 		__this->___m_HighLimit = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HighLimit), (void*)L_11);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:115>
 		UxmlTraits__ctor_m84B7D9A301F6A2BE66104E2F22F52F16012F564F(__this, UxmlTraits__ctor_m84B7D9A301F6A2BE66104E2F22F52F16012F564F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:117>
 		UxmlEnumAttributeDescription_1_tC4ABA6DF74F58C15F2597C1640A58CC16D9551B3* L_12 = ((UxmlTraits_t45D4AB9B0148A110826C5201495FF23814A12E4B*)__this)->___m_PickingMode;
 		NullCheck(L_12);
 		TypedUxmlAttributeDescription_1_set_defaultValue_mFBBEB4785DEBA7319838F7AC483EA73DDE39F44C_inline(L_12, 1, TypedUxmlAttributeDescription_1_set_defaultValue_mFBBEB4785DEBA7319838F7AC483EA73DDE39F44C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:118>
 		return;
 	}
 }
+// Method Definition Index: 14432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m2D0BD518E82AFE0E810D8350CDB3715F584FD11C (UxmlTraits_t08DC5DF23E20974D61F11ED9543B130C9C9A4471* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, RuntimeObject* ___1_bag, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 ___2_cc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10188,12 +10694,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m2D0BD518E82AFE0E810D835
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:128>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		RuntimeObject* L_1 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_2 = ___2_cc;
 		UxmlTraits_Init_mA1955369615AC904E62E5DB902F06ED9F3214A4B(__this, L_0, L_1, L_2, UxmlTraits_Init_mA1955369615AC904E62E5DB902F06ED9F3214A4B_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:130>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = ___0_ve;
 		V_0 = ((MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4*)CastclassClass((RuntimeObject*)L_3, MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:131>
 		MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* L_4 = V_0;
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_5 = __this->___m_LowLimit;
 		RuntimeObject* L_6 = ___1_bag;
@@ -10203,6 +10712,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m2D0BD518E82AFE0E810D835
 		L_8 = VirtualFuncInvoker2< float, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_5, L_6, L_7);
 		NullCheck(L_4);
 		MinMaxSlider_set_lowLimit_m9204F1AF03143F64011EB7913247C073CAF62570(L_4, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:132>
 		MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* L_9 = V_0;
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_10 = __this->___m_HighLimit;
 		RuntimeObject* L_11 = ___1_bag;
@@ -10212,6 +10722,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m2D0BD518E82AFE0E810D835
 		L_13 = VirtualFuncInvoker2< float, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_10, L_11, L_12);
 		NullCheck(L_9);
 		MinMaxSlider_set_highLimit_mC866BDEE3CB2D8C065A10589DED2E080DEF44AA8(L_9, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:134>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_14 = __this->___m_MinValue;
 		RuntimeObject* L_15 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_16 = ___2_cc;
@@ -10225,10 +10736,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m2D0BD518E82AFE0E810D835
 		float L_21;
 		L_21 = VirtualFuncInvoker2< float, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_18, L_19, L_20);
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), L_17, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:135>
 		MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* L_22 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23 = V_1;
 		NullCheck(L_22);
 		VirtualActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(149, L_22, L_23);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:136>
 		return;
 	}
 }
@@ -10256,6 +10769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m2D0BD518E82AFE0E810D835
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_add_propertyChanged_m0B0CC0C4442092CD02346A33F7932F71954586BB (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10264,6 +10778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_add_propertyChanged_m0B0CC0C44420
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_1 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_2 = NULL;
@@ -10298,6 +10813,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_remove_propertyChanged_m5757BC8FA25C1A2D6F234BBD78158393276896D8 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10306,6 +10822,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_remove_propertyChanged_m5757BC8FA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_1 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_2 = NULL;
@@ -10340,13 +10857,16 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Column_get_name_mE905E1F11D923A1364A7B6B93FC0145139DC86AE (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:362>
 		String_t* L_0 = __this->___m_Name;
 		return L_0;
 	}
 }
+// Method Definition Index: 14436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_name_m7FEDE4F77E22B2B75B861A03CAF40B763C9FC0F3 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10357,6 +10877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_name_m7FEDE4F77E22B2B75B861A0
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:365>
 		String_t* L_0 = __this->___m_Name;
 		String_t* L_1 = ___0_value;
 		bool L_2;
@@ -10369,31 +10890,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_name_m7FEDE4F77E22B2B75B861A0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:366>
 		goto IL_002e;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:367>
 		String_t* L_4 = ___0_value;
 		__this->___m_Name = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Name), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:368>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:369>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___nameProperty), NULL);
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:370>
 		return;
 	}
 }
+// Method Definition Index: 14437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Column_get_title_m85647B144FF5C4C1960A71EC33360BC688045310 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:379>
 		String_t* L_0 = __this->___m_Title;
 		return L_0;
 	}
 }
+// Method Definition Index: 14438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_title_mB03089072CC59D2D1E3D6DAC1BADF087C20A9A8F (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10404,6 +10933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_title_mB03089072CC59D2D1E3D6D
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:382>
 		String_t* L_0 = __this->___m_Title;
 		String_t* L_1 = ___0_value;
 		bool L_2;
@@ -10416,31 +10946,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_title_mB03089072CC59D2D1E3D6D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:383>
 		goto IL_002e;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:384>
 		String_t* L_4 = ___0_value;
 		__this->___m_Title = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Title), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:385>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:386>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___titleProperty), NULL);
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:387>
 		return;
 	}
 }
+// Method Definition Index: 14439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 Column_get_icon_mD3C1AB71C8E8F687B43CE75C0EBDEB2C0D8DEF8F (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:396>
 		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_0 = __this->___m_Icon;
 		return L_0;
 	}
 }
+// Method Definition Index: 14440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_icon_mA25685E218B6644AAA0FCDFFC2ADE5B71EF278F6 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10451,6 +10989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_icon_mA25685E218B6644AAA0FCDF
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:399>
 		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_0 = __this->___m_Icon;
 		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_1 = ___0_value;
 		bool L_2;
@@ -10463,11 +11002,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_icon_mA25685E218B6644AAA0FCDF
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:400>
 		goto IL_002e;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:401>
 		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_4 = ___0_value;
 		__this->___m_Icon = L_4;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_Icon))->___m_Texture), (void*)NULL);
@@ -10480,29 +11021,36 @@ IL_0013:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_Icon))->___m_VectorImage), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:402>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:403>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___iconProperty), NULL);
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:404>
 		return;
 	}
 }
+// Method Definition Index: 14441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89* Column_get_comparison_mC165E735908300718AFE937B6CE64CB79B7A6128 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:414>
 		Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89* L_0 = __this->___U3CcomparisonU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Column_get_index_mA0E7278EA0195D22146218F971BDABD07EDF6E88 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	Columns_t487EAF3B634F6D919D58F1927099A8883964831B* G_B2_0 = NULL;
 	Columns_t487EAF3B634F6D919D58F1927099A8883964831B* G_B1_0 = NULL;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:422>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0;
 		L_0 = Column_get_collection_mD981141D4B7BA0B21C5BF6CCF356D0C18A9D5749_inline(__this, NULL);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_1 = L_0;
@@ -10531,6 +11079,7 @@ IL_0013:
 		return G_B3_0;
 	}
 }
+// Method Definition Index: 14443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Column_get_displayIndex_m10454984433AC45CB195A542640C0CCE5E22321D (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10547,6 +11096,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Column_get_displayIndex_m10454984433A
 	List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* G_B4_0 = NULL;
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:431>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0;
 		L_0 = Column_get_collection_mD981141D4B7BA0B21C5BF6CCF356D0C18A9D5749_inline(__this, NULL);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_1 = L_0;
@@ -10598,6 +11148,7 @@ IL_0024:
 		return G_B6_0;
 	}
 }
+// Method Definition Index: 14444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Column_get_visibleIndex_m065B536C9FA1886ADA51DA963A474F4D882D7533 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10614,6 +11165,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Column_get_visibleIndex_m065B536C9FA1
 	List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* G_B4_0 = NULL;
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:440>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0;
 		L_0 = Column_get_collection_mD981141D4B7BA0B21C5BF6CCF356D0C18A9D5749_inline(__this, NULL);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_1 = L_0;
@@ -10665,13 +11217,16 @@ IL_0024:
 		return G_B6_0;
 	}
 }
+// Method Definition Index: 14445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Column_get_visible_m013450BB86A15EAD47F9AB5B46EED48E6E70F013 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:452>
 		bool L_0 = __this->___m_Visible;
 		return L_0;
 	}
 }
+// Method Definition Index: 14446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_visible_m8F5E15F058497DD87412218D3822CEC43B2D72F3 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10682,6 +11237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_visible_m8F5E15F058497DD87412
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:455>
 		bool L_0 = __this->___m_Visible;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -10692,30 +11248,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_visible_m8F5E15F058497DD87412
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:456>
 		goto IL_002b;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:457>
 		bool L_3 = ___0_value;
 		__this->___m_Visible = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:458>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:459>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___visibleProperty), NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:460>
 		return;
 	}
 }
+// Method Definition Index: 14447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 Column_get_width_m61BDC79AAEAE4458710DD35EA38B79EA55A4AEE6 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:472>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_Width;
 		return L_0;
 	}
 }
+// Method Definition Index: 14448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_width_mB25E3F1A461D55C327A4501FE9C4373C28689D05 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10726,6 +11290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_width_mB25E3F1A461D55C327A450
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:475>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_Width;
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_1 = ___0_value;
 		bool L_2;
@@ -10738,31 +11303,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_width_mB25E3F1A461D55C327A450
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:476>
 		goto IL_003a;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:477>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_4 = ___0_value;
 		__this->___m_Width = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:478>
 		Column_set_desiredWidth_m253489A78E9D33273E6E9C67DBE2812419D66CFE(__this, (std::numeric_limits<float>::quiet_NaN()), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:479>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:480>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___widthProperty), NULL);
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:481>
 		return;
 	}
 }
+// Method Definition Index: 14449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 Column_get_minWidth_m8852F098DD64AFD4D4D45E68A70F4BF846B1C0DD (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:493>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_MinWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_minWidth_m74FB2AB41A1F7AB87430A73E7D9DD5B577DA372C (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10773,6 +11347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_minWidth_m74FB2AB41A1F7AB8743
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:496>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_MinWidth;
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_1 = ___0_value;
 		bool L_2;
@@ -10785,30 +11360,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_minWidth_m74FB2AB41A1F7AB8743
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:497>
 		goto IL_002e;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:498>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_4 = ___0_value;
 		__this->___m_MinWidth = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:499>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:500>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___minWidthProperty), NULL);
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:501>
 		return;
 	}
 }
+// Method Definition Index: 14451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 Column_get_maxWidth_m88DC7670CE0CE1AAB0F99903717D99EF9BC5C690 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:510>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_MaxWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_maxWidth_m85AE5F99B8778C159748BC55665911A0899254B0 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10819,6 +11402,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_maxWidth_m85AE5F99B8778C15974
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:513>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_MaxWidth;
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_1 = ___0_value;
 		bool L_2;
@@ -10831,36 +11415,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_maxWidth_m85AE5F99B8778C15974
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:514>
 		goto IL_002e;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:515>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_4 = ___0_value;
 		__this->___m_MaxWidth = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:516>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:517>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___maxWidthProperty), NULL);
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:518>
 		return;
 	}
 }
+// Method Definition Index: 14453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Column_get_desiredWidth_m56C369D2EBD650019B930D0A9C4968C9994FBCFF (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:526>
 		float L_0 = __this->___m_DesiredWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_desiredWidth_m253489A78E9D33273E6E9C67DBE2812419D66CFE (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* G_B4_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:529>
 		float L_0 = __this->___m_DesiredWidth;
 		float L_1 = ___0_value;
 		V_0 = (bool)((((float)L_0) == ((float)L_1))? 1 : 0);
@@ -10871,13 +11464,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_desiredWidth_m253489A78E9D332
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:530>
 		goto IL_002a;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:531>
 		float L_3 = ___0_value;
 		__this->___m_DesiredWidth = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:532>
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_4 = __this->___resized;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_5 = L_4;
 		if (L_5)
@@ -10899,16 +11495,20 @@ IL_0023:
 
 IL_002a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:533>
 		return;
 	}
 }
+// Method Definition Index: 14455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Column_get_sortable_mF809CF985EE2203767B7CED062B6ED4C37CA5B3D (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:542>
 		bool L_0 = __this->___m_Sortable;
 		return L_0;
 	}
 }
+// Method Definition Index: 14456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_sortable_mF1B99EB1B2E9AD8EC0BA91DBA78BC9550F381586 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10919,6 +11519,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_sortable_mF1B99EB1B2E9AD8EC0B
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:545>
 		bool L_0 = __this->___m_Sortable;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -10929,30 +11530,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_sortable_mF1B99EB1B2E9AD8EC0B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:546>
 		goto IL_002b;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:547>
 		bool L_3 = ___0_value;
 		__this->___m_Sortable = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:548>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:549>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___sortableProperty), NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:550>
 		return;
 	}
 }
+// Method Definition Index: 14457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Column_get_stretchable_m8BFD705FDF5DB0C1E376D79DD625206C026CCF0D (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:559>
 		bool L_0 = __this->___m_Stretchable;
 		return L_0;
 	}
 }
+// Method Definition Index: 14458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_stretchable_m10BD8D007AA0AE6EDA2C1CA07FB0B6E484CC0598 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10963,6 +11572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_stretchable_m10BD8D007AA0AE6E
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:562>
 		bool L_0 = __this->___m_Stretchable;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -10973,30 +11583,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_stretchable_m10BD8D007AA0AE6E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:563>
 		goto IL_002b;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:564>
 		bool L_3 = ___0_value;
 		__this->___m_Stretchable = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:565>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, 7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:566>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___stretchableProperty), NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:567>
 		return;
 	}
 }
+// Method Definition Index: 14459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Column_get_optional_m52B6592078A22295AAFE6D0B5C37A08422020B47 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:576>
 		bool L_0 = __this->___m_Optional;
 		return L_0;
 	}
 }
+// Method Definition Index: 14460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_optional_m906314AA9DE52B753058DE51FF29663CACF6C63B (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11007,6 +11625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_optional_m906314AA9DE52B75305
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:579>
 		bool L_0 = __this->___m_Optional;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -11017,30 +11636,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_optional_m906314AA9DE52B75305
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:580>
 		goto IL_002c;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:581>
 		bool L_3 = ___0_value;
 		__this->___m_Optional = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:582>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, ((int32_t)9), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:583>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___optionalProperty), NULL);
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:584>
 		return;
 	}
 }
+// Method Definition Index: 14461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Column_get_resizable_m7D76F96C6E73B1E89009C0CF3DB09DC305DB2794 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:597>
 		bool L_0 = __this->___m_Resizable;
 		return L_0;
 	}
 }
+// Method Definition Index: 14462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_resizable_mE861C6557D650FF38AE958752726462EA6CC0CFC (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11051,6 +11678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_resizable_mE861C6557D650FF38A
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:600>
 		bool L_0 = __this->___m_Resizable;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -11061,39 +11689,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_resizable_mE861C6557D650FF38A
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:601>
 		goto IL_002c;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:602>
 		bool L_3 = ___0_value;
 		__this->___m_Resizable = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:603>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, ((int32_t)10), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:604>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___resizableProperty), NULL);
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:605>
 		return;
 	}
 }
+// Method Definition Index: 14463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_bindingPath_mBA0B43801ABD340A286409620E26661631CF6060 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:611>
 		String_t* L_0 = ___0_value;
 		__this->___U3CbindingPathU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CbindingPathU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* Column_get_headerTemplate_mC3C6785A1345AA57FEF166A4D3F0985C730587F9 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:619>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_0 = __this->___m_HeaderTemplate;
 		return L_0;
 	}
 }
+// Method Definition Index: 14465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_headerTemplate_m4813A37678B7F5877B20A81C825F2E07D87E696A (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11105,6 +11743,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_headerTemplate_m4813A37678B7F
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:622>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_0 = __this->___m_HeaderTemplate;
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_1 = ___0_value;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11118,31 +11757,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_headerTemplate_m4813A37678B7F
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:623>
 		goto IL_002f;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:624>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_4 = ___0_value;
 		__this->___m_HeaderTemplate = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HeaderTemplate), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:625>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, ((int32_t)11), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:626>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___headerTemplateProperty), NULL);
 	}
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:627>
 		return;
 	}
 }
+// Method Definition Index: 14466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* Column_get_cellTemplate_mDB466DE3F4D13F6DBC28AD101801B290BF79EA06 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:636>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_0 = __this->___m_CellTemplate;
 		return L_0;
 	}
 }
+// Method Definition Index: 14467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_cellTemplate_m8E25C67755EAB2CB3355FBC160A917AD90F75521 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11154,6 +11801,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_cellTemplate_m8E25C67755EAB2C
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:639>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_0 = __this->___m_CellTemplate;
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_1 = ___0_value;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11167,35 +11815,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_cellTemplate_m8E25C67755EAB2C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:640>
 		goto IL_002f;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:641>
 		VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* L_4 = ___0_value;
 		__this->___m_CellTemplate = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CellTemplate), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:642>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, ((int32_t)12), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:643>
 		il2cpp_codegen_runtime_class_init_inline(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var);
 		Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2(__this, (&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___cellTemplateProperty), NULL);
 	}
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:644>
 		return;
 	}
 }
+// Method Definition Index: 14468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* Column_get_makeHeader_m6035BCA86A4259DB69F8F2F3B757498424744900 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:652>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = __this->___m_MakeHeader;
 		return L_0;
 	}
 }
+// Method Definition Index: 14469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_makeHeader_m2261D45E8EC6BD95A748201F1F030A7D55A441D3 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:655>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = __this->___m_MakeHeader;
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_1 = ___0_value;
 		bool L_2;
@@ -11208,54 +11865,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_makeHeader_m2261D45E8EC6BD95A
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:656>
 		goto IL_0023;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:657>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_4 = ___0_value;
 		__this->___m_MakeHeader = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MakeHeader), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:658>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, ((int32_t)11), NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:659>
 		return;
 	}
 }
+// Method Definition Index: 14470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* Column_get_bindHeader_m6849178DCA72A5EBDE14D04ADB9866974B55625B (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:667>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_0 = __this->___m_BindHeader;
 		return L_0;
 	}
 }
+// Method Definition Index: 14471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* Column_get_unbindHeader_mB9D11DBF6A2BDB970C27DD890DB37BCD2A5D77A7 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:682>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_0 = __this->___m_UnbindHeader;
 		return L_0;
 	}
 }
+// Method Definition Index: 14472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* Column_get_destroyHeader_mAAA3B50E1A4BBC2E0C62C21A9E2A89387873215D (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:697>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_0 = __this->___m_DestroyHeader;
 		return L_0;
 	}
 }
+// Method Definition Index: 14473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* Column_get_makeCell_m41A3D42C2D0010F095C1F5EA37FF3DD6B7E6FCB2 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:712>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = __this->___m_MakeCell;
 		return L_0;
 	}
 }
+// Method Definition Index: 14474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_makeCell_mD51199EDB6BB563E11794303236E1347B145FAE4 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:715>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = __this->___m_MakeCell;
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_1 = ___0_value;
 		bool L_2;
@@ -11268,59 +11939,74 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_makeCell_mD51199EDB6BB563E117
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:716>
 		goto IL_0023;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:717>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_4 = ___0_value;
 		__this->___m_MakeCell = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MakeCell), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:718>
 		Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6(__this, ((int32_t)12), NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:719>
 		return;
 	}
 }
+// Method Definition Index: 14475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* Column_get_bindCell_m87B54CF94A95D41669E1B1E9F845C3E53B37C847 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:727>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = __this->___m_BindCell;
 		return L_0;
 	}
 }
+// Method Definition Index: 14476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* Column_get_unbindCell_mABCA9651F91CE7ABE4C99956A9FC01CC99EF0247 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:742>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = __this->___m_UnbindCellItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 14477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* Column_get_destroyCell_m092A9DABEC6CAF09F2B984741F2EA09370982BD3 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:755>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_0 = __this->___U3CdestroyCellU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* Column_get_collection_mD981141D4B7BA0B21C5BF6CCF356D0C18A9D5749 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:760>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___U3CcollectionU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_set_collection_m31993F10F47ABFEA9BA523CC9DB916DCA10893C6 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:760>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = ___0_value;
 		__this->___U3CcollectionU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CcollectionU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_add_changed_mC0056A7DF1F520FF319B7380BC4301F100C32703 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11329,6 +12015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_add_changed_mC0056A7DF1F520FF319B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_0 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_1 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_2 = NULL;
@@ -11363,6 +12050,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_remove_changed_m0982BCFB3E2A9CAE47AB88F8BB23458155F515CE (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11371,6 +12059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_remove_changed_m0982BCFB3E2A9CAE4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_0 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_1 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_2 = NULL;
@@ -11405,6 +12094,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_add_resized_mE3329124101B9C523CEF460CD32A13D649E450D5 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11413,6 +12103,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_add_resized_mE3329124101B9C523CEF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_1 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_2 = NULL;
@@ -11447,6 +12138,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_remove_resized_mDFE6F4F052077CCB1CFE04CB3046C9F5E7FBBB97 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11455,6 +12147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_remove_resized_mDFE6F4F052077CCB1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_1 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_2 = NULL;
@@ -11489,11 +12182,13 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_NotifyChange_mB998293B4FE32F91320A4D20A9A093626135BCA6 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* G_B2_0 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:778>
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_0 = __this->___changed;
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_1 = L_0;
 		if (L_1)
@@ -11516,14 +12211,17 @@ IL_000d:
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:779>
 		return;
 	}
 }
+// Method Definition Index: 14485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column_NotifyPropertyChanged_m9B34990298F5B5AA16B59CC57C996787174438C2 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E* ___0_property, const RuntimeMethod* method) 
 {
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* G_B2_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:783>
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_0 = __this->___propertyChanged;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_1 = L_0;
 		if (L_1)
@@ -11549,9 +12247,11 @@ IL_000d:
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:784>
 		return;
 	}
 }
+// Method Definition Index: 14486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Column_GetWidth_m73C163B06598F6C2309928060FC70DAB72480921 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, float ___0_layoutWidth, const RuntimeMethod* method) 
 {
 	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 V_0;
@@ -11559,6 +12259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Column_GetWidth_m73C163B06598F6C2309928
 	float V_1 = 0.0f;
 	float G_B3_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:788>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0;
 		L_0 = Column_get_width_m61BDC79AAEAE4458710DD35EA38B79EA55A4AEE6_inline(__this, NULL);
 		V_0 = L_0;
@@ -11598,10 +12299,12 @@ IL_0037:
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:789>
 		float L_7 = V_1;
 		return L_7;
 	}
 }
+// Method Definition Index: 14487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Column_GetMaxWidth_m208CB40D025503B5FEBC285C1279D4F6D76C0211 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, float ___0_layoutWidth, const RuntimeMethod* method) 
 {
 	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 V_0;
@@ -11609,6 +12312,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Column_GetMaxWidth_m208CB40D025503B5FEB
 	float V_1 = 0.0f;
 	float G_B3_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:793>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0;
 		L_0 = Column_get_maxWidth_m88DC7670CE0CE1AAB0F99903717D99EF9BC5C690_inline(__this, NULL);
 		V_0 = L_0;
@@ -11648,10 +12352,12 @@ IL_0037:
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:794>
 		float L_7 = V_1;
 		return L_7;
 	}
 }
+// Method Definition Index: 14488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Column_GetMinWidth_m6B27504E1031C8A4F2F1E09618B8D33C7B2FDDE6 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, float ___0_layoutWidth, const RuntimeMethod* method) 
 {
 	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 V_0;
@@ -11659,6 +12365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Column_GetMinWidth_m6B27504E1031C8A4F2F
 	float V_1 = 0.0f;
 	float G_B3_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:798>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0;
 		L_0 = Column_get_minWidth_m8852F098DD64AFD4D4D45E68A70F4BF846B1C0DD_inline(__this, NULL);
 		V_0 = L_0;
@@ -11698,31 +12405,42 @@ IL_0037:
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:799>
 		float L_7 = V_1;
 		return L_7;
 	}
 }
+// Method Definition Index: 14489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__ctor_mA22B4F6620C6FCF2FF9BD3A7EE71A34D0F049E35 (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:322>
 		__this->___m_Visible = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:325>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0;
 		L_0 = Length_op_Implicit_m29448D89D0F99CC4CFCEB9CD57853BA78A94EDA5((0.0f), NULL);
 		__this->___m_Width = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:326>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_1;
 		L_1 = Length_op_Implicit_m29448D89D0F99CC4CFCEB9CD57853BA78A94EDA5((35.0f), NULL);
 		__this->___m_MinWidth = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:327>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_2;
 		L_2 = Length_op_Implicit_m29448D89D0F99CC4CFCEB9CD57853BA78A94EDA5((8388608.0f), NULL);
 		__this->___m_MaxWidth = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:328>
 		__this->___m_DesiredWidth = (std::numeric_limits<float>::quiet_NaN());
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:332>
 		__this->___m_Sortable = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:335>
 		__this->___m_Optional = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:336>
 		__this->___m_Resizable = (bool)1;
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 14490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254D2A4E0224371B4B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11746,6 +12464,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:76>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralCE18B047107AA23D1AA9B2ED32D316148E02655F, NULL);
@@ -11778,6 +12497,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___nameProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:77>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralC7B4D926EF9532A71B25AEC040A33D52C926425F, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___titleProperty = L_1;
@@ -11809,6 +12529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___titleProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:78>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral008EACBC146F27A6900AA04F561A01A01BF6D20B, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___iconProperty = L_2;
@@ -11840,6 +12561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___iconProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:79>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_3;
 		L_3 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralB66710B8486B3526B1F8168C6B5624E10E729DE4, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___visibleProperty = L_3;
@@ -11871,6 +12593,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___visibleProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:80>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_4;
 		L_4 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralEBF5FE0CBF3EEA67902EEA700B7216E3DB0D8E84, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___widthProperty = L_4;
@@ -11902,6 +12625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___widthProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:81>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_5;
 		L_5 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral0B181AF1B98EBC90730DA8956A4246E230AF4448, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___minWidthProperty = L_5;
@@ -11933,6 +12657,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___minWidthProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:82>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_6;
 		L_6 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral0F344386803E6D45BB3B9AA50A91690B38936A82, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___maxWidthProperty = L_6;
@@ -11964,6 +12689,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___maxWidthProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:83>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_7;
 		L_7 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralB8C4212F5235D45898196E4BD6CD6BE84344870D, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___sortableProperty = L_7;
@@ -11995,6 +12721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___sortableProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:84>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_8;
 		L_8 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral9C5E4892C0D1FAD65366B8B16C817255311FACF4, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___stretchableProperty = L_8;
@@ -12026,6 +12753,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___stretchableProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:85>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_9;
 		L_9 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral03B77D8CA280F4C69A90ACF000DC6EE57813DCAB, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___optionalProperty = L_9;
@@ -12057,6 +12785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___optionalProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:86>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_10;
 		L_10 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral833226C3BE0ECF5A3D641F7980B5261067479FF1, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___resizableProperty = L_10;
@@ -12088,6 +12817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___resizableProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:87>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_11;
 		L_11 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralBF4C3A52A3F062A9D7AE4076F8738EF2A91B07DA, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___headerTemplateProperty = L_11;
@@ -12119,6 +12849,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___headerTemplateProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:88>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_12;
 		L_12 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral7DECD9701A72796F1AD5716649AEA886381E2C85, NULL);
 		((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_StaticFields*)il2cpp_codegen_static_fields_for(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var))->___cellTemplateProperty = L_12;
@@ -12161,6 +12892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Column__cctor_m7FEC01BF4007CCC5C1D8B9254
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m445BA9DF0CB755AE5DDA79352E1120BF5166F21E (UxmlObjectFactory_t3011675757E6675F36295F891CB8488F8657315A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12169,6 +12901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m445BA9DF0CB755A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlObjectFactory_1__ctor_mCDD660BA2364842D018EBCAB543C2E9210B7C9C4_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlObjectFactory_1__ctor_mCDD660BA2364842D018EBCAB543C2E9210B7C9C4(__this, UxmlObjectFactory_1__ctor_mCDD660BA2364842D018EBCAB543C2E9210B7C9C4_RuntimeMethod_var);
 		return;
@@ -12182,13 +12915,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m445BA9DF0CB755A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ColumnLayout_get_columns_mC8EB19CEEA96E15868ED9BBBBBD530C39328B656 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:40>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		return L_0;
 	}
 }
+// Method Definition Index: 14501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12206,6 +12942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_get_columnsWidth_m906546C2
 	bool V_3 = false;
 	float V_4 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:54>
 		bool L_0 = __this->___m_ColumnsWidthDirty;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -12215,7 +12952,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_get_columnsWidth_m906546C2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:56>
 		__this->___m_ColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:57>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_2 = __this->___m_Columns;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -12258,11 +12997,13 @@ IL_006c:
 
 IL_002b_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:57>
 				RuntimeObject* L_7 = V_1;
 				NullCheck(L_7);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_8;
 				L_8 = InterfaceFuncInvoker0< Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(0, IEnumerator_1_t6C561189597D7102947B2C2D0FCE829F1CFCE163_il2cpp_TypeInfo_var, L_7);
 				V_2 = L_8;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:59>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_9 = V_2;
 				NullCheck(L_9);
 				float L_10;
@@ -12277,11 +13018,13 @@ IL_002b_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:60>
 				goto IL_0058_1;
 			}
 
 IL_0044_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:62>
 				float L_13 = __this->___m_ColumnsWidth;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_14 = V_2;
 				NullCheck(L_14);
@@ -12292,6 +13035,7 @@ IL_0044_1:
 
 IL_0058_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:57>
 				RuntimeObject* L_16 = V_1;
 				NullCheck(L_16);
 				bool L_17;
@@ -12313,11 +13057,13 @@ IL_0058_1:
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:64>
 		__this->___m_ColumnsWidthDirty = (bool)0;
 	}
 
 IL_0075:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:66>
 		float L_18 = __this->___m_ColumnsWidth;
 		V_4 = L_18;
 		goto IL_007f;
@@ -12325,31 +13071,39 @@ IL_0075:
 
 IL_007f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:67>
 		float L_19 = V_4;
 		return L_19;
 	}
 }
+// Method Definition Index: 14502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_get_layoutWidth_m6EDB79AD62B0A0B7AA11EE9CDE4CED873D94788C (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:73>
 		float L_0 = __this->___m_LayoutWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_get_minColumnsWidth_m91711F9DCF95933A10E96B9128B46F7170862B50 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:78>
 		float L_0 = __this->___m_MinColumnsWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_get_maxColumnsWidth_mF6B5AF21E9A09033437A3F2446A27EEBCCD30518 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:83>
 		float L_0 = __this->___m_MaxColumnsWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColumnLayout_get_hasStretchableColumns_m982C917CB90863365A04B5B6A42FBF57BD663AC6 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12359,6 +13113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColumnLayout_get_hasStretchableColumns_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:88>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_StretchableColumns;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -12366,6 +13121,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColumnLayout_get_hasStretchableColumns_m
 		return (bool)((((int32_t)L_1) > ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 14506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColumnLayout_get_hasRelativeWidthColumns_m87F4427F77F3C95AB04182F86004A7E0FBA1A07D (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12376,6 +13132,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColumnLayout_get_hasRelativeWidthColumns
 	}
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:93>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_RelativeWidthColumns;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -12404,6 +13161,7 @@ IL_001f:
 		return (bool)G_B3_0;
 	}
 }
+// Method Definition Index: 14507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_add_layoutRequested_mE9458FC8D54840B1736A1D9EA6960994DA8CE92D (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12412,6 +13170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_add_layoutRequested_mE9458F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
@@ -12446,6 +13205,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_remove_layoutRequested_mAF20B108F79E8DB0EFA351CCD4C2F8F2BE8E153D (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12454,6 +13214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_remove_layoutRequested_mAF2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
@@ -12488,6 +13249,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout__ctor_mFFDC40700CADE77B39B6B379134EFAADB64542F9 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_columns, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12506,52 +13268,71 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout__ctor_mFFDC40700CADE77B39B6
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:13>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_0, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_StretchableColumns = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StretchableColumns), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:14>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_1 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_1, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_FixedColumns = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FixedColumns), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:15>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_2, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_RelativeWidthColumns = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RelativeWidthColumns), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:16>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_3 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_3, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_MixedWidthColumns = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MixedWidthColumns), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:18>
 		__this->___m_ColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:19>
 		__this->___m_ColumnsWidthDirty = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:20>
 		__this->___m_MaxColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:21>
 		__this->___m_MinColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:22>
 		__this->___m_IsDirty = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:23>
 		__this->___m_PreviousWidth = (std::numeric_limits<float>::quiet_NaN());
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:24>
 		__this->___m_LayoutWidth = (std::numeric_limits<float>::quiet_NaN());
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:28>
 		__this->___m_DragResizing = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:32>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_4 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_4, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_DragStretchableColumns = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DragStretchableColumns), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:33>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_5 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_5, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_DragRelativeColumns = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DragRelativeColumns), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:34>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_6 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_6, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_DragFixedColumns = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DragFixedColumns), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:104>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:106>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_7 = ___0_columns;
 		__this->___m_Columns = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Columns), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:107>
 		V_0 = 0;
 		goto IL_00bf;
 	}
 
 IL_00ac:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:108>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_8 = ___0_columns;
 		int32_t L_9 = V_0;
 		NullCheck(L_8);
@@ -12559,12 +13340,14 @@ IL_00ac:
 		L_10 = Columns_get_Item_mCDA0F23E75904095E77A95508DE852FC4AFB57A9(L_8, L_9, NULL);
 		int32_t L_11 = V_0;
 		ColumnLayout_OnColumnAdded_m0D7731F4823E6D1F84193E5184E46374154F8093(__this, L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:107>
 		int32_t L_12 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_00bf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:107>
 		int32_t L_13 = V_0;
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_14 = ___0_columns;
 		NullCheck(L_14);
@@ -12578,30 +13361,36 @@ IL_00bf:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:109>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_17 = ___0_columns;
 		Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* L_18 = (Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB*)il2cpp_codegen_object_new(Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB_il2cpp_TypeInfo_var);
 		Action_2__ctor_m002A8DD0BA5DA5D2680EC9AF53323C9EE95D12C5(L_18, __this, (intptr_t)((void*)ColumnLayout_OnColumnAdded_m0D7731F4823E6D1F84193E5184E46374154F8093_RuntimeMethod_var), NULL);
 		NullCheck(L_17);
 		Columns_add_columnAdded_m6DE7B688436E629D9595A3E7B3B2A2284B96A55E(L_17, L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:110>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_19 = ___0_columns;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_20 = (Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8*)il2cpp_codegen_object_new(Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_20, __this, (intptr_t)((void*)ColumnLayout_OnColumnRemoved_m3B7B6EE567FD7872EEEB32DD3B70EFFB7AED9CF0_RuntimeMethod_var), NULL);
 		NullCheck(L_19);
 		Columns_add_columnRemoved_mD8D8F6B7CCBE23F338E36A178F64D0D43A48ED6E(L_19, L_20, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:111>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_21 = ___0_columns;
 		Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* L_22 = (Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5*)il2cpp_codegen_object_new(Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5_il2cpp_TypeInfo_var);
 		Action_3__ctor_m5E79A50729A327E48B8F30E0005D3F50A47EB43B(L_22, __this, (intptr_t)((void*)ColumnLayout_OnColumnReordered_m2A802F59ED06DE5C1214EF23CD7E87A768AB3D24_RuntimeMethod_var), NULL);
 		NullCheck(L_21);
 		Columns_add_columnReordered_m8C5C69066AA1236F5F4075D987E04B8063A1399D(L_21, L_22, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:112>
 		return;
 	}
 }
+// Method Definition Index: 14510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_Dirty_m315D57F7FE4AD27360469E70BF3D15EE2FD64FB4 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:119>
 		bool L_0 = __this->___m_IsDirty;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -12611,13 +13400,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_Dirty_m315D57F7FE4AD2736046
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:120>
 		goto IL_002d;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:121>
 		__this->___m_IsDirty = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:122>
 		ColumnLayout_ClearCache_m9E5C273A0DC59CC16ED1C7BC354ABB20BF52D85D(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:123>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = __this->___layoutRequested;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = L_2;
 		if (L_3)
@@ -12639,9 +13432,11 @@ IL_0027:
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:124>
 		return;
 	}
 }
+// Method Definition Index: 14511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnAdded_m0D7731F4823E6D1F84193E5184E46374154F8093 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12654,20 +13449,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnAdded_m0D7731F4823E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:133>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_column;
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_1 = (Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346*)il2cpp_codegen_object_new(Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		Action_2__ctor_m76F3C2B34919F8C03E2EA99DFA9ADC2B87C3EE74(L_1, __this, (intptr_t)((void*)ColumnLayout_OnColumnChanged_m093199C838F9D8D2081D9E3A5FA8C06F6F655BDD_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		Column_add_changed_mC0056A7DF1F520FF319B7380BC4301F100C32703(L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:134>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_2 = ___0_column;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_3 = (Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8*)il2cpp_codegen_object_new(Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_3, __this, (intptr_t)((void*)ColumnLayout_OnColumnResized_m79F3159FF692926DC26E40F75EFD3BC34BF2C3DC_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		Column_add_resized_mE3329124101B9C523CEF460CD32A13D649E450D5(L_2, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:135>
 		ColumnLayout_Dirty_m315D57F7FE4AD27360469E70BF3D15EE2FD64FB4(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:136>
 		return;
 	}
 }
+// Method Definition Index: 14512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnRemoved_m3B7B6EE567FD7872EEEB32DD3B70EFFB7AED9CF0 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12680,33 +13480,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnRemoved_m3B7B6EE567
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:144>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_column;
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_1 = (Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346*)il2cpp_codegen_object_new(Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		Action_2__ctor_m76F3C2B34919F8C03E2EA99DFA9ADC2B87C3EE74(L_1, __this, (intptr_t)((void*)ColumnLayout_OnColumnChanged_m093199C838F9D8D2081D9E3A5FA8C06F6F655BDD_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		Column_remove_changed_m0982BCFB3E2A9CAE47AB88F8BB23458155F515CE(L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:145>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_2 = ___0_column;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_3 = (Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8*)il2cpp_codegen_object_new(Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_3, __this, (intptr_t)((void*)ColumnLayout_OnColumnResized_m79F3159FF692926DC26E40F75EFD3BC34BF2C3DC_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		Column_remove_resized_mDFE6F4F052077CCB1CFE04CB3046C9F5E7FBBB97(L_2, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:146>
 		ColumnLayout_Dirty_m315D57F7FE4AD27360469E70BF3D15EE2FD64FB4(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:147>
 		return;
 	}
 }
+// Method Definition Index: 14513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnReordered_m2A802F59ED06DE5C1214EF23CD7E87A768AB3D24 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, int32_t ___1_from, int32_t ___2_to, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:157>
 		ColumnLayout_Dirty_m315D57F7FE4AD27360469E70BF3D15EE2FD64FB4(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:158>
 		return;
 	}
 }
+// Method Definition Index: 14514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColumnLayout_RequiresLayoutUpdate_m6096F2B2943643D1C3E4621CD763204F95D294F9 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:162>
 		int32_t L_0 = ___0_type;
 		V_1 = L_0;
 		int32_t L_1 = V_1;
@@ -12735,22 +13544,26 @@ IL_000d:
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:171>
 		V_2 = (bool)1;
 		goto IL_001e;
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:173>
 		V_2 = (bool)0;
 		goto IL_001e;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:174>
 		bool L_4 = V_2;
 		return L_4;
 	}
 }
+// Method Definition Index: 14515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnChanged_m093199C838F9D8D2081D9E3A5FA8C06F6F655BDD (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, int32_t ___1_type, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -12773,6 +13586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnChanged_m093199C838
 	float G_B15_1 = 0.0f;
 	int32_t G_B22_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:184>
 		bool L_0 = __this->___m_DragResizing;
 		if (L_0)
 		{
@@ -12802,12 +13616,15 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:185>
 		goto IL_010f;
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:187>
 		ColumnLayout_Dirty_m315D57F7FE4AD27360469E70BF3D15EE2FD64FB4(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:192>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_4 = __this->___m_Columns;
 		NullCheck(L_4);
 		int32_t L_5;
@@ -12870,6 +13687,7 @@ IL_0061:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:196>
 		float L_15;
 		L_15 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = ___0_column;
@@ -12904,6 +13722,7 @@ IL_0083:
 IL_0089:
 	{
 		V_3 = ((float)il2cpp_codegen_subtract(G_B15_1, G_B15_0));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:199>
 		float L_21 = V_3;
 		float L_22;
 		L_22 = ColumnLayout_get_layoutWidth_m6EDB79AD62B0A0B7AA11EE9CDE4CED873D94788C_inline(__this, NULL);
@@ -12915,24 +13734,29 @@ IL_0089:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:200>
 		goto IL_010f;
 	}
 
 IL_009c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:202>
 		V_4 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:205>
 		V_6 = 0;
 		goto IL_00e4;
 	}
 
 IL_00a4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:207>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_24 = __this->___m_Columns;
 		int32_t L_25 = V_6;
 		NullCheck(L_24);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_26;
 		L_26 = Columns_get_Item_mCDA0F23E75904095E77A95508DE852FC4AFB57A9(L_24, L_25, NULL);
 		V_7 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:209>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_27 = V_7;
 		NullCheck(L_27);
 		bool L_28;
@@ -12974,18 +13798,22 @@ IL_00d1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:211>
 		V_4 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:212>
 		goto IL_00f9;
 	}
 
 IL_00dd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:205>
 		int32_t L_34 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_34, 1));
 	}
 
 IL_00e4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:205>
 		int32_t L_35 = V_6;
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_36 = __this->___m_Columns;
 		NullCheck(L_36);
@@ -13001,6 +13829,7 @@ IL_00e4:
 
 IL_00f9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:217>
 		bool L_39 = V_4;
 		V_10 = (bool)((((int32_t)L_39) == ((int32_t)0))? 1 : 0);
 		bool L_40 = V_10;
@@ -13010,20 +13839,24 @@ IL_00f9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:218>
 		goto IL_010f;
 	}
 
 IL_0106:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:220>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_41 = ___0_column;
 		ColumnLayout_MakeRoomForColumn_mF3E2BAAB84892FF8229443A49E359F24BA0C23A5(__this, L_41, NULL);
 	}
 
 IL_010f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:222>
 		return;
 	}
 }
+// Method Definition Index: 14516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_MakeRoomForColumn_mF3E2BAAB84892FF8229443A49E359F24BA0C23A5 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13056,24 +13889,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_MakeRoomForColumn_mF3E2BAAB
 	float G_B5_0 = 0.0f;
 	float G_B5_1 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:228>
 		ColumnLayout_UpdateCache_mA9D74D0DF18BC84456E90229D9C7CE23FDFF521B(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:230>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_column;
 		float L_1 = __this->___m_LayoutWidth;
 		NullCheck(L_0);
 		float L_2;
 		L_2 = Column_GetMinWidth_m6B27504E1031C8A4F2F1E09618B8D33C7B2FDDE6(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:231>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_3 = ___0_column;
 		float L_4 = __this->___m_LayoutWidth;
 		NullCheck(L_3);
 		float L_5;
 		L_5 = Column_GetMaxWidth_m208CB40D025503B5FEBC285C1279D4F6D76C0211(L_3, L_4, NULL);
 		V_1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:232>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6 = ___0_column;
 		NullCheck(L_6);
 		float L_7;
 		L_7 = Column_get_desiredWidth_m56C369D2EBD650019B930D0A9C4968C9994FBCFF_inline(L_6, NULL);
 		V_2 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:234>
 		float L_8 = V_2;
 		bool L_9;
 		L_9 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_8, NULL);
@@ -13085,6 +13923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_MakeRoomForColumn_mF3E2BAAB
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:235>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_11 = ___0_column;
 		float L_12 = __this->___m_LayoutWidth;
 		NullCheck(L_11);
@@ -13095,12 +13934,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_MakeRoomForColumn_mF3E2BAAB
 
 IL_0042:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:238>
 		float L_14 = V_2;
 		float L_15 = V_0;
 		float L_16 = V_1;
 		float L_17;
 		L_17 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_14, L_15, L_16, NULL);
 		V_2 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:241>
 		float L_18;
 		L_18 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_19 = ___0_column;
@@ -13135,12 +13976,15 @@ IL_0065:
 IL_006b:
 	{
 		V_3 = ((float)il2cpp_codegen_subtract(G_B5_1, G_B5_0));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:242>
 		float L_24 = __this->___m_LayoutWidth;
 		float L_25 = V_3;
 		V_4 = ((float)il2cpp_codegen_subtract(L_24, L_25));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:245>
 		float L_26 = V_2;
 		float L_27 = V_4;
 		V_5 = ((float)il2cpp_codegen_subtract(L_26, L_27));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:247>
 		float L_28 = V_5;
 		V_11 = (bool)((((float)L_28) < ((float)(0.0f)))? 1 : 0);
 		bool L_29 = V_11;
@@ -13150,11 +13994,13 @@ IL_006b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:248>
 		goto IL_00f4;
 	}
 
 IL_008e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:250>
 		il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 		PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_30;
 		L_30 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_7), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -13173,6 +14019,7 @@ FINALLY_00e5:
 		try
 		{
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:251>
 				il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 				PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_31;
 				L_31 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_9), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -13191,10 +14038,12 @@ FINALLY_00d6_1:
 				try
 				{
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:253>
 						List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_32 = V_7;
 						List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_33 = __this->___m_StretchableColumns;
 						NullCheck(L_32);
 						List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(L_32, L_33, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:256>
 						Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_34 = ___0_column;
 						NullCheck(L_34);
 						bool L_35;
@@ -13207,6 +14056,7 @@ FINALLY_00d6_1:
 						}
 					}
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:257>
 						List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_37 = V_7;
 						Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_38 = ___0_column;
 						NullCheck(L_37);
@@ -13216,10 +14066,12 @@ FINALLY_00d6_1:
 
 IL_00c3_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:259>
 						List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_40 = V_7;
 						List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_41 = V_9;
 						List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_42 = V_9;
 						ColumnLayout_StretchResizeColumns_m34AD733B7409A9BF57C27247721F0DB358CF50A0(__this, L_40, L_41, L_42, (&V_5), (bool)0, (bool)0, NULL);
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:260>
 						goto IL_00f4;
 					}
 				}
@@ -13237,21 +14089,27 @@ IL_00c3_2:
 
 IL_00f4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:260>
 		return;
 	}
 }
+// Method Definition Index: 14517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_OnColumnResized_m79F3159FF692926DC26E40F75EFD3BC34BF2C3DC (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:268>
 		__this->___m_ColumnsWidthDirty = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:269>
 		return;
 	}
 }
+// Method Definition Index: 14518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColumnLayout_IsClamped_m57280FFF5F57298ED9D6CD13263FFB8884C38155 (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:273>
 		float L_0 = ___0_value;
 		float L_1 = ___1_min;
 		if ((!(((float)L_0) >= ((float)L_1))))
@@ -13279,10 +14137,12 @@ IL_000f:
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:274>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 14519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DoLayout_mD67955686B7422C67D6F836C66372412F0B1568D (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, float ___0_width, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13372,8 +14232,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DoLayout_mD67955686B7422C67
 	int32_t G_B67_0 = 0;
 	int32_t G_B72_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:282>
 		float L_0 = ___0_width;
 		__this->___m_LayoutWidth = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:283>
 		bool L_1 = __this->___m_IsDirty;
 		V_6 = L_1;
 		bool L_2 = V_6;
@@ -13383,11 +14245,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DoLayout_mD67955686B7422C67
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:284>
 		ColumnLayout_UpdateCache_mA9D74D0DF18BC84456E90229D9C7CE23FDFF521B(__this, NULL);
 	}
 
 IL_001b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:286>
 		bool L_3;
 		L_3 = ColumnLayout_get_hasRelativeWidthColumns_m87F4427F77F3C95AB04182F86004A7E0FBA1A07D(__this, NULL);
 		V_7 = L_3;
@@ -13398,21 +14262,29 @@ IL_001b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:287>
 		ColumnLayout_UpdateMinAndMaxColumnsWidth_mE0BC7B3DB5AE32165799EC5F2463F86A974BCBBE(__this, NULL);
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:289>
 		V_0 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:290>
 		V_1 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:291>
 		V_2 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:292>
 		V_3 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:293>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_5 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_5, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		V_4 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:294>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_6 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_6, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		V_5 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:298>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_7 = __this->___m_Columns;
 		NullCheck(L_7);
 		RuntimeObject* L_8;
@@ -13452,11 +14324,13 @@ IL_0205:
 
 IL_0067_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:298>
 				RuntimeObject* L_11 = V_8;
 				NullCheck(L_11);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12;
 				L_12 = InterfaceFuncInvoker0< Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(0, IEnumerator_1_t6C561189597D7102947B2C2D0FCE829F1CFCE163_il2cpp_TypeInfo_var, L_11);
 				V_9 = L_12;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:300>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_13 = V_9;
 				NullCheck(L_13);
 				bool L_14;
@@ -13469,29 +14343,34 @@ IL_0067_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:301>
 				goto IL_01eb_1;
 			}
 
 IL_0086_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:303>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = V_9;
 				float L_17 = __this->___m_LayoutWidth;
 				NullCheck(L_16);
 				float L_18;
 				L_18 = Column_GetMinWidth_m6B27504E1031C8A4F2F1E09618B8D33C7B2FDDE6(L_16, L_17, NULL);
 				V_10 = L_18;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:304>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_19 = V_9;
 				float L_20 = __this->___m_LayoutWidth;
 				NullCheck(L_19);
 				float L_21;
 				L_21 = Column_GetMaxWidth_m208CB40D025503B5FEBC285C1279D4F6D76C0211(L_19, L_20, NULL);
 				V_11 = L_21;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:305>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_22 = V_9;
 				float L_23 = __this->___m_LayoutWidth;
 				NullCheck(L_22);
 				float L_24;
 				L_24 = Column_GetWidth_m73C163B06598F6C2309928060FC70DAB72480921(L_22, L_23, NULL);
 				V_12 = L_24;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:308>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_25 = V_9;
 				NullCheck(L_25);
 				float L_26;
@@ -13506,6 +14385,7 @@ IL_0086_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:311>
 				Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_29 = __this->___m_Columns;
 				NullCheck(L_29);
 				int32_t L_30;
@@ -13539,15 +14419,18 @@ IL_00de_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:313>
 				List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_34 = V_4;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_35 = V_9;
 				NullCheck(L_34);
 				List_1_Add_mF4CFC42285A6B0D6B14066E313E2DF25F42163FE_inline(L_34, L_35, List_1_Add_mF4CFC42285A6B0D6B14066E313E2DF25F42163FE_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:314>
 				goto IL_01eb_1;
 			}
 
 IL_00f4_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:317>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_36 = V_9;
 				float L_37 = V_12;
 				float L_38 = V_10;
@@ -13561,6 +14444,7 @@ IL_00f4_1:
 
 IL_010d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:322>
 				Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_41 = __this->___m_Columns;
 				NullCheck(L_41);
 				int32_t L_42;
@@ -13594,10 +14478,12 @@ IL_0126_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:324>
 				List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_46 = V_5;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_47 = V_9;
 				NullCheck(L_46);
 				List_1_Add_mF4CFC42285A6B0D6B14066E313E2DF25F42163FE_inline(L_46, L_47, List_1_Add_mF4CFC42285A6B0D6B14066E313E2DF25F42163FE_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:325>
 				float L_48 = V_3;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_49 = V_9;
 				float L_50;
@@ -13607,6 +14493,7 @@ IL_0126_1:
 
 IL_0143_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:329>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_51 = V_9;
 				NullCheck(L_51);
 				float L_52;
@@ -13623,6 +14510,7 @@ IL_0143_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:331>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_57 = V_9;
 				float L_58 = V_12;
 				float L_59 = V_10;
@@ -13635,6 +14523,7 @@ IL_0143_1:
 
 IL_0171_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:334>
 				Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_62;
 				L_62 = ColumnLayout_get_columns_mC8EB19CEEA96E15868ED9BBBBBD530C39328B656_inline(__this, NULL);
 				NullCheck(L_62);
@@ -13672,11 +14561,13 @@ IL_0194_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:336>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_68 = V_9;
 				NullCheck(L_68);
 				float L_69;
 				L_69 = Column_get_desiredWidth_m56C369D2EBD650019B930D0A9C4968C9994FBCFF_inline(L_68, NULL);
 				V_20 = L_69;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:337>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_70 = V_9;
 				float L_71 = V_12;
 				float L_72 = V_10;
@@ -13685,6 +14576,7 @@ IL_0194_1:
 				L_74 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_71, L_72, L_73, NULL);
 				NullCheck(L_70);
 				Column_set_desiredWidth_m253489A78E9D33273E6E9C67DBE2812419D66CFE(L_70, L_74, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:338>
 				float L_75 = V_2;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_76 = V_9;
 				NullCheck(L_76);
@@ -13700,6 +14592,7 @@ IL_01c5_1:
 
 IL_01c6_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:342>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_79 = V_9;
 				NullCheck(L_79);
 				bool L_80;
@@ -13712,6 +14605,7 @@ IL_01c6_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:343>
 				float L_82 = V_1;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_83 = V_9;
 				NullCheck(L_83);
@@ -13722,6 +14616,7 @@ IL_01c6_1:
 
 IL_01e0_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:344>
 				float L_85 = V_0;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_86 = V_9;
 				NullCheck(L_86);
@@ -13732,6 +14627,7 @@ IL_01e0_1:
 
 IL_01eb_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:298>
 				RuntimeObject* L_88 = V_8;
 				NullCheck(L_88);
 				bool L_89;
@@ -13753,6 +14649,7 @@ IL_01eb_1:
 
 IL_0206:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:348>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_90 = V_4;
 		NullCheck(L_90);
 		int32_t L_91;
@@ -13765,22 +14662,26 @@ IL_0206:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:350>
 		float L_93 = ___0_width;
 		float L_94 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		float L_95;
 		L_95 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), ((float)il2cpp_codegen_subtract(L_93, L_94)), NULL);
 		V_23 = L_95;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:351>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_96 = __this->___m_StretchableColumns;
 		NullCheck(L_96);
 		int32_t L_97;
 		L_97 = List_1_get_Count_m6A7647CE82A66913AF6A45A7476276857A2286D1_inline(L_96, List_1_get_Count_m6A7647CE82A66913AF6A45A7476276857A2286D1_RuntimeMethod_var);
 		V_24 = L_97;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:354>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_98 = V_4;
 		Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B* L_99 = (Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B*)il2cpp_codegen_object_new(Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B_il2cpp_TypeInfo_var);
 		Comparison_1__ctor_m13D61041A98001A2E8729A6DF074B028F1B3A017(L_99, __this, (intptr_t)((void*)ColumnLayout_U3CDoLayoutU3Eb__50_0_m12B22D59BC27131E898A4EE84A67E9D2A4F31100_RuntimeMethod_var), NULL);
 		NullCheck(L_98);
 		List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6(L_98, L_99, List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:356>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_100 = V_4;
 		NullCheck(L_100);
 		Enumerator_tE104AEA1322787AB262A39934C024672BB922BB9 L_101;
@@ -13805,12 +14706,15 @@ FINALLY_02b9:
 
 IL_0256_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:356>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_102;
 				L_102 = Enumerator_get_Current_m01D15CF448EF7EEE8B43A41489E4AB71C0E0B478_inline((&V_25), Enumerator_get_Current_m01D15CF448EF7EEE8B43A41489E4AB71C0E0B478_RuntimeMethod_var);
 				V_26 = L_102;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:358>
 				float L_103 = V_23;
 				int32_t L_104 = V_24;
 				V_27 = ((float)(L_103/((float)L_104)));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:360>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_105 = V_26;
 				float L_106 = V_27;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_107 = V_26;
@@ -13827,6 +14731,7 @@ IL_0256_1:
 				L_113 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_106, L_109, L_112, NULL);
 				NullCheck(L_105);
 				Column_set_desiredWidth_m253489A78E9D33273E6E9C67DBE2812419D66CFE(L_105, L_113, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:361>
 				float L_114 = V_23;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_115 = V_26;
 				NullCheck(L_115);
@@ -13836,12 +14741,14 @@ IL_0256_1:
 				float L_117;
 				L_117 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), ((float)il2cpp_codegen_subtract(L_114, L_116)), NULL);
 				V_23 = L_117;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:362>
 				int32_t L_118 = V_24;
 				V_24 = ((int32_t)il2cpp_codegen_subtract(L_118, 1));
 			}
 
 IL_02ae_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:356>
 				bool L_119;
 				L_119 = Enumerator_MoveNext_mCE8F207CBC24B366788B3DB41160B81742AF28C2((&V_25), Enumerator_MoveNext_mCE8F207CBC24B366788B3DB41160B81742AF28C2_RuntimeMethod_var);
 				if (L_119)
@@ -13861,11 +14768,13 @@ IL_02ae_1:
 
 IL_02c8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:366>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_120 = V_5;
 		Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B* L_121 = (Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B*)il2cpp_codegen_object_new(Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B_il2cpp_TypeInfo_var);
 		Comparison_1__ctor_m13D61041A98001A2E8729A6DF074B028F1B3A017(L_121, __this, (intptr_t)((void*)ColumnLayout_U3CDoLayoutU3Eb__50_1_m52A5D35DEF13639D67CF025732199C8AC286059A_RuntimeMethod_var), NULL);
 		NullCheck(L_120);
 		List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6(L_120, L_121, List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:369>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_122 = V_5;
 		NullCheck(L_122);
 		Enumerator_tE104AEA1322787AB262A39934C024672BB922BB9 L_123;
@@ -13890,19 +14799,24 @@ FINALLY_035f:
 
 IL_02e8_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:369>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_124;
 				L_124 = Enumerator_get_Current_m01D15CF448EF7EEE8B43A41489E4AB71C0E0B478_inline((&V_28), Enumerator_get_Current_m01D15CF448EF7EEE8B43A41489E4AB71C0E0B478_RuntimeMethod_var);
 				V_29 = L_124;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:371>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_125 = V_29;
 				float L_126;
 				L_126 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_125, NULL);
 				V_30 = L_126;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:372>
 				float L_127 = V_30;
 				float L_128 = V_3;
 				V_31 = ((float)(L_127/L_128));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:373>
 				float L_129 = V_23;
 				float L_130 = V_31;
 				V_32 = ((float)il2cpp_codegen_multiply(L_129, L_130));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:375>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_131 = V_29;
 				float L_132 = V_32;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_133 = V_29;
@@ -13919,6 +14833,7 @@ IL_02e8_1:
 				L_139 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_132, L_135, L_138, NULL);
 				NullCheck(L_131);
 				Column_set_desiredWidth_m253489A78E9D33273E6E9C67DBE2812419D66CFE(L_131, L_139, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:376>
 				float L_140 = V_23;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_141 = V_29;
 				NullCheck(L_141);
@@ -13928,15 +14843,18 @@ IL_02e8_1:
 				float L_143;
 				L_143 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), ((float)il2cpp_codegen_subtract(L_140, L_142)), NULL);
 				V_23 = L_143;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:377>
 				float L_144 = V_3;
 				float L_145 = V_30;
 				V_3 = ((float)il2cpp_codegen_subtract(L_144, L_145));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:378>
 				int32_t L_146 = V_24;
 				V_24 = ((int32_t)il2cpp_codegen_subtract(L_146, 1));
 			}
 
 IL_0354_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:369>
 				bool L_147;
 				L_147 = Enumerator_MoveNext_mCE8F207CBC24B366788B3DB41160B81742AF28C2((&V_28), Enumerator_MoveNext_mCE8F207CBC24B366788B3DB41160B81742AF28C2_RuntimeMethod_var);
 				if (L_147)
@@ -13960,6 +14878,7 @@ IL_036e:
 
 IL_036f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:382>
 		bool L_148;
 		L_148 = ColumnLayout_get_hasStretchableColumns_m982C917CB90863365A04B5B6A42FBF57BD663AC6(__this, NULL);
 		if (L_148)
@@ -14010,7 +14929,9 @@ IL_0393:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:385>
 		V_34 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:387>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_153 = __this->___m_Columns;
 		NullCheck(L_153);
 		int32_t L_154;
@@ -14023,6 +14944,7 @@ IL_0393:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:391>
 		float L_156 = __this->___m_PreviousWidth;
 		bool L_157;
 		L_157 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_156, NULL);
@@ -14034,6 +14956,7 @@ IL_0393:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:394>
 		float L_159 = __this->___m_PreviousWidth;
 		float L_160 = ___0_width;
 		V_37 = (bool)((((float)L_159) < ((float)L_160))? 1 : 0);
@@ -14044,6 +14967,7 @@ IL_0393:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:401>
 		float L_162 = ___0_width;
 		float L_163;
 		L_163 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
@@ -14055,6 +14979,7 @@ IL_0393:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:402>
 		float L_165 = __this->___m_PreviousWidth;
 		float L_166;
 		L_166 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
@@ -14069,6 +14994,7 @@ IL_0393:
 
 IL_040c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:405>
 		V_34 = (0.0f);
 	}
 
@@ -14079,6 +15005,7 @@ IL_0413:
 
 IL_0416:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:413>
 		float L_170 = ___0_width;
 		float L_171;
 		L_171 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
@@ -14110,12 +15037,14 @@ IL_043d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:414>
 		V_34 = (0.0f);
 		goto IL_0492;
 	}
 
 IL_044c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:420>
 		float L_175 = ___0_width;
 		float L_176;
 		L_176 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
@@ -14147,6 +15076,7 @@ IL_0472:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:421>
 		float L_180;
 		L_180 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
 		float L_181 = ___0_width;
@@ -14157,6 +15087,7 @@ IL_0472:
 
 IL_0486:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:424>
 		float L_183 = __this->___m_PreviousWidth;
 		float L_184 = ___0_width;
 		float L_185 = V_2;
@@ -14178,6 +15109,7 @@ IL_0494:
 
 IL_0497:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:429>
 		float L_186;
 		L_186 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
 		float L_187 = ___0_width;
@@ -14192,6 +15124,7 @@ IL_0497:
 
 IL_04b2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:431>
 		float L_191 = V_34;
 		V_41 = (bool)((((int32_t)((((float)L_191) == ((float)(0.0f)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_192 = V_41;
@@ -14201,6 +15134,7 @@ IL_04b2:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:435>
 		il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 		PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_193;
 		L_193 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_43), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -14219,6 +15153,7 @@ FINALLY_0542:
 		try
 		{
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:436>
 				il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 				PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_194;
 				L_194 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_45), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -14237,6 +15172,7 @@ FINALLY_0531_1:
 				try
 				{
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:437>
 						il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 						PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_195;
 						L_195 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_47), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -14254,18 +15190,22 @@ FINALLY_0520_2:
 						});
 						try
 						{
+							//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:439>
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_196 = V_43;
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_197 = __this->___m_StretchableColumns;
 							NullCheck(L_196);
 							List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(L_196, L_197, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+							//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:440>
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_198 = V_45;
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_199 = __this->___m_FixedColumns;
 							NullCheck(L_198);
 							List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(L_198, L_199, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+							//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:441>
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_200 = V_47;
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_201 = __this->___m_RelativeWidthColumns;
 							NullCheck(L_200);
 							List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(L_200, L_201, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+							//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:443>
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_202 = V_43;
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_203 = V_45;
 							List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_204 = V_47;
@@ -14310,12 +15250,16 @@ IL_0552:
 
 IL_0553:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:446>
 		float L_205 = ___0_width;
 		__this->___m_PreviousWidth = L_205;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:447>
 		__this->___m_IsDirty = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:448>
 		return;
 	}
 }
+// Method Definition Index: 14520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_StretchResizeColumns_m34AD733B7409A9BF57C27247721F0DB358CF50A0 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_stretchableColumns, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___1_fixedColumns, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___2_relativeWidthColumns, float* ___3_delta, bool ___4_resizeToFit, bool ___5_dragResize, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14328,6 +15272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_StretchResizeColumns_m34AD7
 	bool V_1 = false;
 	int32_t G_B4_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:459>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = ___0_stretchableColumns;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -14371,11 +15316,13 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:460>
 		goto IL_0057;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:462>
 		float* L_7 = ___3_delta;
 		float L_8 = *((float*)L_7);
 		V_1 = (bool)((((float)L_8) > ((float)(0.0f)))? 1 : 0);
@@ -14386,6 +15333,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:464>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_10 = ___0_stretchableColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_11 = ___1_fixedColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_12 = ___2_relativeWidthColumns;
@@ -14398,6 +15346,7 @@ IL_0023:
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:468>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_16 = ___0_stretchableColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_17 = ___1_fixedColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_18 = ___2_relativeWidthColumns;
@@ -14409,9 +15358,11 @@ IL_0045:
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:470>
 		return;
 	}
 }
+// Method Definition Index: 14521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DistributeOverflow_m40D252CBDC7713FF0060F9FCBEAFCF17921985D4 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_stretchableColumns, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___1_fixedColumns, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___2_relativeWidthColumns, float* ___3_delta, bool ___4_resizeToFit, bool ___5_dragResize, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14427,12 +15378,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DistributeOverflow_m40D252C
 	bool V_4 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:474>
 		float* L_0 = ___3_delta;
 		float L_1 = *((float*)L_0);
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		float L_2;
 		L_2 = fabsf(L_1);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:476>
 		bool L_3 = ___4_resizeToFit;
 		if (L_3)
 		{
@@ -14460,11 +15413,13 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:479>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_6 = ___1_fixedColumns;
 		float L_7 = V_0;
 		float L_8;
 		L_8 = ColumnLayout_RecomputeToDesiredWidth_mCF66FBF9330E6681480755BC7A04E4854113B514(__this, L_6, L_7, (bool)1, (bool)1, NULL);
 		V_0 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:482>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_9 = ___2_relativeWidthColumns;
 		float L_10 = V_0;
 		float L_11;
@@ -14474,6 +15429,7 @@ IL_0016:
 
 IL_0032:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:486>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_12 = ___0_stretchableColumns;
 		float L_13 = V_0;
 		bool L_14 = ___4_resizeToFit;
@@ -14481,6 +15437,7 @@ IL_0032:
 		float L_16;
 		L_16 = ColumnLayout_RecomputeToMinWidthProportionally_m89B504637AE2BDDDF2000BEA51B558BB59837390(__this, L_12, L_13, (bool)((((int32_t)((int32_t)((int32_t)L_14|(int32_t)L_15))) == ((int32_t)0))? 1 : 0), NULL);
 		V_0 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:488>
 		bool L_17 = ___4_resizeToFit;
 		V_2 = L_17;
 		bool L_18 = V_2;
@@ -14490,21 +15447,25 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:490>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_19 = ___2_relativeWidthColumns;
 		float L_20 = V_0;
 		float L_21;
 		L_21 = ColumnLayout_RecomputeToMinWidthProportionally_m89B504637AE2BDDDF2000BEA51B558BB59837390(__this, L_19, L_20, (bool)0, NULL);
 		V_0 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:491>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_22 = ___1_fixedColumns;
 		float L_23 = V_0;
 		float L_24;
 		L_24 = ColumnLayout_RecomputeToMinWidthProportionally_m89B504637AE2BDDDF2000BEA51B558BB59837390(__this, L_22, L_23, (bool)0, NULL);
 		V_0 = L_24;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:494>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_25 = ___2_relativeWidthColumns;
 		float L_26 = V_0;
 		float L_27;
 		L_27 = ColumnLayout_RecomputeToMinWidth_mD071F7F3F1969A735D8E642BE1472EEC34D5869E(__this, L_25, L_26, (bool)0, NULL);
 		V_0 = L_27;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:495>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_28 = ___1_fixedColumns;
 		float L_29 = V_0;
 		float L_30;
@@ -14515,6 +15476,7 @@ IL_0032:
 
 IL_0075:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:498>
 		bool L_31 = ___5_dragResize;
 		V_3 = L_31;
 		bool L_32 = V_3;
@@ -14524,11 +15486,13 @@ IL_0075:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:501>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_33 = ___2_relativeWidthColumns;
 		float L_34 = V_0;
 		float L_35;
 		L_35 = ColumnLayout_RecomputeToMinWidth_mD071F7F3F1969A735D8E642BE1472EEC34D5869E(__this, L_33, L_34, (bool)1, NULL);
 		V_0 = L_35;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:504>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_36 = ___1_fixedColumns;
 		float L_37 = V_0;
 		float L_38;
@@ -14539,6 +15503,7 @@ IL_0075:
 
 IL_0093:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:510>
 		float L_39 = V_0;
 		V_4 = (bool)((((float)L_39) > ((float)(0.0f)))? 1 : 0);
 		bool L_40 = V_4;
@@ -14548,11 +15513,13 @@ IL_0093:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:512>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_41 = ___2_relativeWidthColumns;
 		float L_42 = V_0;
 		float L_43;
 		L_43 = ColumnLayout_RecomputeToMinWidth_mD071F7F3F1969A735D8E642BE1472EEC34D5869E(__this, L_41, L_42, (bool)1, NULL);
 		V_0 = L_43;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:513>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_44 = ___1_fixedColumns;
 		float L_45 = V_0;
 		float L_46;
@@ -14566,6 +15533,7 @@ IL_00b8:
 
 IL_00b9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:518>
 		float* L_47 = ___3_delta;
 		float* L_48 = ___3_delta;
 		float L_49 = *((float*)L_48);
@@ -14574,9 +15542,11 @@ IL_00b9:
 		float L_51;
 		L_51 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), ((float)il2cpp_codegen_subtract(L_49, L_50)), NULL);
 		*((float*)L_47) = (float)L_51;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:519>
 		return;
 	}
 }
+// Method Definition Index: 14522
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DistributeExcess_m969F1C6B8E881C6D1C6A61A98046BC2C9410BDA8 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_stretchableColumns, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___1_fixedColumns, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___2_relativeWidthColumns, float* ___3_delta, bool ___4_resizeToFit, bool ___5_dragResize, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14591,12 +15561,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DistributeExcess_m969F1C6B8
 	bool V_3 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:523>
 		float* L_0 = ___3_delta;
 		float L_1 = *((float*)L_0);
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		float L_2;
 		L_2 = fabsf(L_1);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:525>
 		bool L_3 = ___4_resizeToFit;
 		if (L_3)
 		{
@@ -14624,11 +15596,13 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:528>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_6 = ___1_fixedColumns;
 		float L_7 = V_0;
 		float L_8;
 		L_8 = ColumnLayout_RecomputeToDesiredWidth_mCF66FBF9330E6681480755BC7A04E4854113B514(__this, L_6, L_7, (bool)1, (bool)0, NULL);
 		V_0 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:531>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_9 = ___2_relativeWidthColumns;
 		float L_10 = V_0;
 		float L_11;
@@ -14638,6 +15612,7 @@ IL_0016:
 
 IL_0032:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:534>
 		bool L_12 = ___5_dragResize;
 		V_2 = L_12;
 		bool L_13 = V_2;
@@ -14647,11 +15622,13 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:536>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_14 = ___1_fixedColumns;
 		float L_15 = V_0;
 		float L_16;
 		L_16 = ColumnLayout_RecomputeToDesiredWidth_mCF66FBF9330E6681480755BC7A04E4854113B514(__this, L_14, L_15, (bool)1, (bool)0, NULL);
 		V_0 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:537>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_17 = ___2_relativeWidthColumns;
 		float L_18 = V_0;
 		float L_19;
@@ -14661,6 +15638,7 @@ IL_0032:
 
 IL_0050:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:541>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_20 = ___0_stretchableColumns;
 		float L_21 = V_0;
 		bool L_22 = ___4_resizeToFit;
@@ -14668,6 +15646,7 @@ IL_0050:
 		float L_24;
 		L_24 = ColumnLayout_RecomputeToMaxWidthProportionally_m8849A31BC665F0B789255498EC0862EEC84E4AB5(__this, L_20, L_21, (bool)((((int32_t)((int32_t)((int32_t)L_22|(int32_t)L_23))) == ((int32_t)0))? 1 : 0), NULL);
 		V_0 = L_24;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:545>
 		bool L_25 = ___4_resizeToFit;
 		V_3 = L_25;
 		bool L_26 = V_3;
@@ -14677,21 +15656,25 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:547>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_27 = ___2_relativeWidthColumns;
 		float L_28 = V_0;
 		float L_29;
 		L_29 = ColumnLayout_RecomputeToMaxWidthProportionally_m8849A31BC665F0B789255498EC0862EEC84E4AB5(__this, L_27, L_28, (bool)0, NULL);
 		V_0 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:548>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_30 = ___1_fixedColumns;
 		float L_31 = V_0;
 		float L_32;
 		L_32 = ColumnLayout_RecomputeToMaxWidthProportionally_m8849A31BC665F0B789255498EC0862EEC84E4AB5(__this, L_30, L_31, (bool)0, NULL);
 		V_0 = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:551>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_33 = ___2_relativeWidthColumns;
 		float L_34 = V_0;
 		float L_35;
 		L_35 = ColumnLayout_RecomputeToMaxWidth_mA5996FD7631000F66619482681CF776CFB7FEE7D(__this, L_33, L_34, (bool)0, NULL);
 		V_0 = L_35;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:552>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_36 = ___1_fixedColumns;
 		float L_37 = V_0;
 		float L_38;
@@ -14701,14 +15684,17 @@ IL_0050:
 
 IL_0091:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:555>
 		float* L_39 = ___3_delta;
 		float* L_40 = ___3_delta;
 		float L_41 = *((float*)L_40);
 		float L_42 = V_0;
 		*((float*)L_39) = (float)((float)il2cpp_codegen_add(L_41, L_42));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:556>
 		return;
 	}
 }
+// Method Definition Index: 14523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMaxWidthProportionally_m8849A31BC665F0B789255498EC0862EEC84E4AB5 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_columns, float ___1_distributedDelta, bool ___2_setDesiredWidthOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14741,6 +15727,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMaxWidthProport
 	bool V_12 = false;
 	float V_13 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:560>
 		float L_0 = ___1_distributedDelta;
 		V_0 = (bool)((((float)L_0) > ((float)(0.0f)))? 1 : 0);
 		bool L_1 = V_0;
@@ -14757,36 +15744,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMaxWidthProport
 		NullCheck(L_3);
 		L_3->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___U3CU3E4__this), (void*)__this);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:563>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_4 = ___0_columns;
 		Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B* L_5 = (Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B*)il2cpp_codegen_object_new(Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B_il2cpp_TypeInfo_var);
 		Comparison_1__ctor_m13D61041A98001A2E8729A6DF074B028F1B3A017(L_5, __this, (intptr_t)((void*)ColumnLayout_U3CRecomputeToMaxWidthProportionallyU3Eb__54_0_m2205159D3277EC4B5E99B906DFA64349A6CFDA7D_RuntimeMethod_var), NULL);
 		NullCheck(L_4);
 		List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6(L_4, L_5, List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:565>
 		U3CU3Ec__DisplayClass54_0_t54B3D45F57675F15BE29DCC73BFC0253942BBE53* L_6 = V_1;
 		NullCheck(L_6);
 		L_6->___totalColumnWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:567>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_7 = ___0_columns;
 		U3CU3Ec__DisplayClass54_0_t54B3D45F57675F15BE29DCC73BFC0253942BBE53* L_8 = V_1;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_9 = (Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8*)il2cpp_codegen_object_new(Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_9, L_8, (intptr_t)((void*)U3CU3Ec__DisplayClass54_0_U3CRecomputeToMaxWidthProportionallyU3Eb__1_m94BD27C9BD61255E053457A92AB821CDD7AC28C6_RuntimeMethod_var), NULL);
 		NullCheck(L_7);
 		List_1_ForEach_m7B819D624FDA1894CAA23A9232EC0D8FDF3EEC14(L_7, L_9, List_1_ForEach_m7B819D624FDA1894CAA23A9232EC0D8FDF3EEC14_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:570>
 		V_2 = 0;
 		goto IL_0106;
 	}
 
 IL_0056:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:572>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_10 = ___0_columns;
 		int32_t L_11 = V_2;
 		NullCheck(L_10);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12;
 		L_12 = List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D(L_10, L_11, List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D_RuntimeMethod_var);
 		V_3 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:573>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_13 = V_3;
 		float L_14;
 		L_14 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_13, NULL);
 		V_4 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:574>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_15 = V_3;
 		float L_16;
 		L_16 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_15, NULL);
@@ -14794,16 +15788,20 @@ IL_0056:
 		NullCheck(L_17);
 		float L_18 = L_17->___totalColumnWidth;
 		V_5 = ((float)(L_16/L_18));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:575>
 		float L_19 = ___1_distributedDelta;
 		float L_20 = V_5;
 		V_6 = ((float)il2cpp_codegen_multiply(L_19, L_20));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:576>
 		V_7 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:577>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_21 = V_3;
 		float L_22 = __this->___m_LayoutWidth;
 		NullCheck(L_21);
 		float L_23;
 		L_23 = Column_GetMaxWidth_m208CB40D025503B5FEBC285C1279D4F6D76C0211(L_21, L_22, NULL);
 		V_8 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:579>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_24 = V_3;
 		float L_25;
 		L_25 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_24, NULL);
@@ -14816,6 +15814,7 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:580>
 		float L_28 = V_6;
 		float L_29 = V_8;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_30 = V_3;
@@ -14829,6 +15828,7 @@ IL_0056:
 
 IL_00b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:581>
 		float L_33 = V_7;
 		V_10 = (bool)((((float)L_33) > ((float)(0.0f)))? 1 : 0);
 		bool L_34 = V_10;
@@ -14838,6 +15838,7 @@ IL_00b7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:582>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_35 = V_3;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_36 = V_3;
 		float L_37;
@@ -14849,6 +15850,7 @@ IL_00b7:
 
 IL_00d9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:584>
 		U3CU3Ec__DisplayClass54_0_t54B3D45F57675F15BE29DCC73BFC0253942BBE53* L_40 = V_1;
 		U3CU3Ec__DisplayClass54_0_t54B3D45F57675F15BE29DCC73BFC0253942BBE53* L_41 = V_1;
 		NullCheck(L_41);
@@ -14856,9 +15858,11 @@ IL_00d9:
 		float L_43 = V_4;
 		NullCheck(L_40);
 		L_40->___totalColumnWidth = ((float)il2cpp_codegen_subtract(L_42, L_43));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:585>
 		float L_44 = ___1_distributedDelta;
 		float L_45 = V_7;
 		___1_distributedDelta = ((float)il2cpp_codegen_subtract(L_44, L_45));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:588>
 		float L_46 = ___1_distributedDelta;
 		V_11 = (bool)((((int32_t)((!(((float)L_46) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_47 = V_11;
@@ -14868,17 +15872,20 @@ IL_00d9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:589>
 		goto IL_0118;
 	}
 
 IL_0101:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:570>
 		int32_t L_48 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_48, 1));
 	}
 
 IL_0106:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:570>
 		int32_t L_49 = V_2;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_50 = ___0_columns;
 		NullCheck(L_50);
@@ -14898,6 +15905,7 @@ IL_0118:
 
 IL_0119:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:593>
 		float L_53 = ___1_distributedDelta;
 		V_13 = L_53;
 		goto IL_011e;
@@ -14905,10 +15913,12 @@ IL_0119:
 
 IL_011e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:594>
 		float L_54 = V_13;
 		return L_54;
 	}
 }
+// Method Definition Index: 14524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMinWidthProportionally_m89B504637AE2BDDDF2000BEA51B558BB59837390 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_columns, float ___1_distributedDelta, bool ___2_setDesiredWidthOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14940,6 +15950,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMinWidthProport
 	bool V_11 = false;
 	float V_12 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:598>
 		float L_0 = ___1_distributedDelta;
 		V_0 = (bool)((((float)L_0) > ((float)(0.0f)))? 1 : 0);
 		bool L_1 = V_0;
@@ -14956,36 +15967,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMinWidthProport
 		NullCheck(L_3);
 		L_3->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___U3CU3E4__this), (void*)__this);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:601>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_4 = ___0_columns;
 		Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B* L_5 = (Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B*)il2cpp_codegen_object_new(Comparison_1_t07A80739DA9E4683C95B350237876AE3C3ED393B_il2cpp_TypeInfo_var);
 		Comparison_1__ctor_m13D61041A98001A2E8729A6DF074B028F1B3A017(L_5, __this, (intptr_t)((void*)ColumnLayout_U3CRecomputeToMinWidthProportionallyU3Eb__55_0_m7BFAA4F32CAB10E0ACC6E2B7E2255E6012866F09_RuntimeMethod_var), NULL);
 		NullCheck(L_4);
 		List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6(L_4, L_5, List_1_Sort_m2EEB74B7D4ABF28481D677CAA6A3D69AA39E07F6_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:603>
 		U3CU3Ec__DisplayClass55_0_t4CC685104F321DFFE088F35C2BB5D3165591C0F3* L_6 = V_1;
 		NullCheck(L_6);
 		L_6->___totalColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:605>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_7 = ___0_columns;
 		U3CU3Ec__DisplayClass55_0_t4CC685104F321DFFE088F35C2BB5D3165591C0F3* L_8 = V_1;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_9 = (Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8*)il2cpp_codegen_object_new(Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_9, L_8, (intptr_t)((void*)U3CU3Ec__DisplayClass55_0_U3CRecomputeToMinWidthProportionallyU3Eb__1_mEEC0DC1CC1F0EF7EDBE37A457DF2AA9AB4E85B84_RuntimeMethod_var), NULL);
 		NullCheck(L_7);
 		List_1_ForEach_m7B819D624FDA1894CAA23A9232EC0D8FDF3EEC14(L_7, L_9, List_1_ForEach_m7B819D624FDA1894CAA23A9232EC0D8FDF3EEC14_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:607>
 		V_2 = 0;
 		goto IL_010c;
 	}
 
 IL_0056:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:609>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_10 = ___0_columns;
 		int32_t L_11 = V_2;
 		NullCheck(L_10);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12;
 		L_12 = List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D(L_10, L_11, List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D_RuntimeMethod_var);
 		V_3 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:610>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_13 = V_3;
 		float L_14;
 		L_14 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_13, NULL);
 		V_4 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:611>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_15 = V_3;
 		float L_16;
 		L_16 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_15, NULL);
@@ -14993,10 +16011,13 @@ IL_0056:
 		NullCheck(L_17);
 		float L_18 = L_17->___totalColumnsWidth;
 		V_5 = ((float)(L_16/L_18));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:612>
 		float L_19 = ___1_distributedDelta;
 		float L_20 = V_5;
 		V_6 = ((float)il2cpp_codegen_multiply(L_19, L_20));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:613>
 		V_7 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:615>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_21 = V_3;
 		float L_22;
 		L_22 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_21, NULL);
@@ -15013,6 +16034,7 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:616>
 		float L_27 = V_6;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_28 = V_3;
 		float L_29;
@@ -15030,6 +16052,7 @@ IL_0056:
 
 IL_00bd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:618>
 		float L_34 = V_7;
 		V_9 = (bool)((((float)L_34) > ((float)(0.0f)))? 1 : 0);
 		bool L_35 = V_9;
@@ -15039,6 +16062,7 @@ IL_00bd:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:619>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_36 = V_3;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_37 = V_3;
 		float L_38;
@@ -15050,6 +16074,7 @@ IL_00bd:
 
 IL_00df:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:621>
 		U3CU3Ec__DisplayClass55_0_t4CC685104F321DFFE088F35C2BB5D3165591C0F3* L_41 = V_1;
 		U3CU3Ec__DisplayClass55_0_t4CC685104F321DFFE088F35C2BB5D3165591C0F3* L_42 = V_1;
 		NullCheck(L_42);
@@ -15057,9 +16082,11 @@ IL_00df:
 		float L_44 = V_4;
 		NullCheck(L_41);
 		L_41->___totalColumnsWidth = ((float)il2cpp_codegen_subtract(L_43, L_44));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:622>
 		float L_45 = ___1_distributedDelta;
 		float L_46 = V_7;
 		___1_distributedDelta = ((float)il2cpp_codegen_subtract(L_45, L_46));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:625>
 		float L_47 = ___1_distributedDelta;
 		V_10 = (bool)((((int32_t)((!(((float)L_47) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_48 = V_10;
@@ -15069,17 +16096,20 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:626>
 		goto IL_011e;
 	}
 
 IL_0107:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:607>
 		int32_t L_49 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 	}
 
 IL_010c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:607>
 		int32_t L_50 = V_2;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_51 = ___0_columns;
 		NullCheck(L_51);
@@ -15099,6 +16129,7 @@ IL_011e:
 
 IL_011f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:630>
 		float L_54 = ___1_distributedDelta;
 		V_12 = L_54;
 		goto IL_0124;
@@ -15106,10 +16137,12 @@ IL_011f:
 
 IL_0124:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:631>
 		float L_55 = V_12;
 		return L_55;
 	}
 }
+// Method Definition Index: 14525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_mCF66FBF9330E6681480755BC7A04E4854113B514 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_columns, float ___1_distributedDelta, bool ___2_setDesiredWidthOnly, bool ___3_distributeOverflow, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15128,6 +16161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_mC
 	bool V_6 = false;
 	float V_7 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:635>
 		bool L_0 = ___3_distributeOverflow;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -15137,6 +16171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_mC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:637>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = ___0_columns;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -15147,6 +16182,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_mC
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:639>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_4 = ___0_columns;
 		int32_t L_5 = V_1;
 		NullCheck(L_4);
@@ -15157,6 +16193,7 @@ IL_0013:
 		float L_9;
 		L_9 = ColumnLayout_RecomputeToDesiredWidth_m76A9BCFA38C06F9FA969697859957FE81DA26482(__this, L_6, L_7, L_8, (bool)1, NULL);
 		___1_distributedDelta = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:642>
 		float L_10 = ___1_distributedDelta;
 		V_2 = (bool)((((int32_t)((!(((float)L_10) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_11 = V_2;
@@ -15166,17 +16203,20 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:643>
 		goto IL_0047;
 	}
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:637>
 		int32_t L_12 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_12, 1));
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:637>
 		int32_t L_13 = V_1;
 		V_3 = (bool)((((int32_t)((((int32_t)L_13) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_14 = V_3;
@@ -15193,12 +16233,14 @@ IL_0047:
 
 IL_004a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:648>
 		V_4 = 0;
 		goto IL_007e;
 	}
 
 IL_0050:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:650>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_15 = ___0_columns;
 		int32_t L_16 = V_4;
 		NullCheck(L_15);
@@ -15209,6 +16251,7 @@ IL_0050:
 		float L_20;
 		L_20 = ColumnLayout_RecomputeToDesiredWidth_m76A9BCFA38C06F9FA969697859957FE81DA26482(__this, L_17, L_18, L_19, (bool)0, NULL);
 		___1_distributedDelta = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:653>
 		float L_21 = ___1_distributedDelta;
 		V_5 = (bool)((((int32_t)((!(((float)L_21) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_22 = V_5;
@@ -15218,17 +16261,20 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:654>
 		goto IL_008e;
 	}
 
 IL_0077:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:648>
 		int32_t L_23 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_007e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:648>
 		int32_t L_24 = V_4;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_25 = ___0_columns;
 		NullCheck(L_25);
@@ -15248,6 +16294,7 @@ IL_008e:
 
 IL_008f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:658>
 		float L_28 = ___1_distributedDelta;
 		V_7 = L_28;
 		goto IL_0094;
@@ -15255,10 +16302,12 @@ IL_008f:
 
 IL_0094:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:659>
 		float L_29 = V_7;
 		return L_29;
 	}
 }
+// Method Definition Index: 14526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_m76A9BCFA38C06F9FA969697859957FE81DA26482 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, float ___1_distributedDelta, bool ___2_setDesiredWidthOnly, bool ___3_distributeOverflow, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15277,7 +16326,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_m7
 	int32_t G_B5_0 = 0;
 	float G_B10_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:663>
 		V_0 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:664>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_column;
 		float L_1 = __this->___m_LayoutWidth;
 		NullCheck(L_0);
@@ -15296,6 +16347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_m7
 		float L_9;
 		L_9 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_2, L_5, L_8, NULL);
 		V_1 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:666>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_10 = ___0_column;
 		float L_11;
 		L_11 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_10, NULL);
@@ -15309,6 +16361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_m7
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:667>
 		float L_15 = ___1_distributedDelta;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = ___0_column;
 		float L_17;
@@ -15324,6 +16377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToDesiredWidth_m7
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:669>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_21 = ___0_column;
 		float L_22;
 		L_22 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_21, NULL);
@@ -15354,6 +16408,7 @@ IL_0069:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:670>
 		float L_26 = ___1_distributedDelta;
 		float L_27 = V_1;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_28 = ___0_column;
@@ -15369,6 +16424,7 @@ IL_0069:
 
 IL_0084:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:672>
 		bool L_32 = ___3_distributeOverflow;
 		if (L_32)
 		{
@@ -15396,6 +16452,7 @@ IL_0093:
 IL_009c:
 	{
 		V_2 = G_B10_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:674>
 		float L_39 = V_0;
 		V_5 = (bool)((((float)L_39) > ((float)(0.0f)))? 1 : 0);
 		bool L_40 = V_5;
@@ -15405,6 +16462,7 @@ IL_009c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:675>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_41 = ___0_column;
 		float L_42 = V_2;
 		bool L_43 = ___2_setDesiredWidthOnly;
@@ -15413,9 +16471,11 @@ IL_009c:
 
 IL_00b5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:677>
 		float L_44 = ___1_distributedDelta;
 		float L_45 = V_0;
 		___1_distributedDelta = ((float)il2cpp_codegen_subtract(L_44, L_45));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:679>
 		float L_46 = ___1_distributedDelta;
 		V_6 = L_46;
 		goto IL_00bf;
@@ -15423,10 +16483,12 @@ IL_00b5:
 
 IL_00bf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:680>
 		float L_47 = V_6;
 		return L_47;
 	}
 }
+// Method Definition Index: 14527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMinWidth_mD071F7F3F1969A735D8E642BE1472EEC34D5869E (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_columns, float ___1_distributedDelta, bool ___2_setDesiredWidthOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15447,6 +16509,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMinWidth_mD071F
 	bool V_7 = false;
 	float V_8 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:684>
 		float L_0 = ___1_distributedDelta;
 		V_0 = (bool)((((float)L_0) > ((float)(0.0f)))? 1 : 0);
 		bool L_1 = V_0;
@@ -15456,6 +16519,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMinWidth_mD071F
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:686>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = ___0_columns;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -15466,13 +16530,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMinWidth_mD071F
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:688>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_4 = ___0_columns;
 		int32_t L_5 = V_1;
 		NullCheck(L_4);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6;
 		L_6 = List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D(L_4, L_5, List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D_RuntimeMethod_var);
 		V_2 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:689>
 		V_3 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:691>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_7 = V_2;
 		float L_8;
 		L_8 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_7, NULL);
@@ -15489,6 +16556,7 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:692>
 		float L_13 = ___1_distributedDelta;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_14 = V_2;
 		float L_15;
@@ -15506,6 +16574,7 @@ IL_001f:
 
 IL_0064:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:693>
 		float L_20 = V_3;
 		V_5 = (bool)((((float)L_20) > ((float)(0.0f)))? 1 : 0);
 		bool L_21 = V_5;
@@ -15515,6 +16584,7 @@ IL_0064:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:694>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_22 = V_2;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_23 = V_2;
 		float L_24;
@@ -15526,9 +16596,11 @@ IL_0064:
 
 IL_0084:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:696>
 		float L_27 = ___1_distributedDelta;
 		float L_28 = V_3;
 		___1_distributedDelta = ((float)il2cpp_codegen_subtract(L_27, L_28));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:699>
 		float L_29 = ___1_distributedDelta;
 		V_6 = (bool)((((int32_t)((!(((float)L_29) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_30 = V_6;
@@ -15538,17 +16610,20 @@ IL_0084:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:700>
 		goto IL_00b1;
 	}
 
 IL_009c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:686>
 		int32_t L_31 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_31, 1));
 	}
 
 IL_00a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:686>
 		int32_t L_32 = V_1;
 		V_7 = (bool)((((int32_t)((((int32_t)L_32) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_33 = V_7;
@@ -15564,6 +16639,7 @@ IL_00b1:
 
 IL_00b2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:704>
 		float L_34 = ___1_distributedDelta;
 		V_8 = L_34;
 		goto IL_00b7;
@@ -15571,10 +16647,12 @@ IL_00b2:
 
 IL_00b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:705>
 		float L_35 = V_8;
 		return L_35;
 	}
 }
+// Method Definition Index: 14528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMaxWidth_mA5996FD7631000F66619482681CF776CFB7FEE7D (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* ___0_columns, float ___1_distributedDelta, bool ___2_setDesiredWidthOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15595,6 +16673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMaxWidth_mA5996
 	bool V_7 = false;
 	float V_8 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:709>
 		float L_0 = ___1_distributedDelta;
 		V_0 = (bool)((((float)L_0) > ((float)(0.0f)))? 1 : 0);
 		bool L_1 = V_0;
@@ -15604,19 +16683,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_RecomputeToMaxWidth_mA5996
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:711>
 		V_1 = 0;
 		goto IL_009f;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:713>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = ___0_columns;
 		int32_t L_3 = V_1;
 		NullCheck(L_2);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_4;
 		L_4 = List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D(L_2, L_3, List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D_RuntimeMethod_var);
 		V_2 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:714>
 		V_3 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:716>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_5 = V_2;
 		float L_6;
 		L_6 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_5, NULL);
@@ -15633,6 +16716,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:717>
 		float L_11 = ___1_distributedDelta;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12 = V_2;
 		float L_13 = __this->___m_LayoutWidth;
@@ -15652,6 +16736,7 @@ IL_0018:
 
 IL_0062:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:719>
 		float L_19 = V_3;
 		V_5 = (bool)((((float)L_19) > ((float)(0.0f)))? 1 : 0);
 		bool L_20 = V_5;
@@ -15661,6 +16746,7 @@ IL_0062:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:720>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_21 = V_2;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_22 = V_2;
 		float L_23;
@@ -15672,9 +16758,11 @@ IL_0062:
 
 IL_0082:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:722>
 		float L_26 = ___1_distributedDelta;
 		float L_27 = V_3;
 		___1_distributedDelta = ((float)il2cpp_codegen_subtract(L_26, L_27));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:725>
 		float L_28 = ___1_distributedDelta;
 		V_6 = (bool)((((int32_t)((!(((float)L_28) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_29 = V_6;
@@ -15684,17 +16772,20 @@ IL_0082:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:726>
 		goto IL_00b1;
 	}
 
 IL_009a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:711>
 		int32_t L_30 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_30, 1));
 	}
 
 IL_009f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:711>
 		int32_t L_31 = V_1;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_32 = ___0_columns;
 		NullCheck(L_32);
@@ -15714,6 +16805,7 @@ IL_00b1:
 
 IL_00b2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:729>
 		float L_35 = ___1_distributedDelta;
 		V_8 = L_35;
 		goto IL_00b7;
@@ -15721,10 +16813,12 @@ IL_00b2:
 
 IL_00b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:730>
 		float L_36 = V_8;
 		return L_36;
 	}
 }
+// Method Definition Index: 14529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ResizeToFit_m3E29AB5D866E6542B75771A4B01861DD59E05892 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, float ___0_width, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15748,6 +16842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ResizeToFit_m3E29AB5D866E65
 	List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* V_6 = NULL;
 	bool V_7 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:738>
 		float L_0;
 		L_0 = ColumnLayout_get_columnsWidth_m906546C2A22FDBF401D83D93300384583BC34DB7(__this, NULL);
 		float L_1 = ___0_width;
@@ -15758,6 +16853,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ResizeToFit_m3E29AB5D866E65
 		float L_4;
 		L_4 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_1, L_2, L_3, NULL);
 		V_0 = ((float)il2cpp_codegen_subtract(L_0, L_4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:741>
 		il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 		PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_5;
 		L_5 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_2), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -15776,6 +16872,7 @@ FINALLY_00a0:
 		try
 		{
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:742>
 				il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 				PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_6;
 				L_6 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_4), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -15794,6 +16891,7 @@ FINALLY_0091_1:
 				try
 				{
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:743>
 						il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t25FFBFF0F00295234C536FB870C6A5D0EBA5E3CE_il2cpp_TypeInfo_var);
 						PooledObject_1_t5E715B5BF7E7D767C87611F8ECA4F08FAF8F8B4C L_7;
 						L_7 = CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8((&V_6), CollectionPool_2_Get_m8B5AF6D34146F035F96BE31577AC6E6457B69CB8_RuntimeMethod_var);
@@ -15812,22 +16910,27 @@ FINALLY_0082_2:
 						try
 						{
 							{
+								//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:745>
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_8 = V_2;
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_9 = __this->___m_StretchableColumns;
 								NullCheck(L_8);
 								List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(L_8, L_9, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+								//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:746>
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_10 = V_4;
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_11 = __this->___m_FixedColumns;
 								NullCheck(L_10);
 								List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(L_10, L_11, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+								//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:747>
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_12 = V_6;
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_13 = __this->___m_RelativeWidthColumns;
 								NullCheck(L_12);
 								List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(L_12, L_13, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+								//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:749>
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_14 = V_2;
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_15 = V_4;
 								List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_16 = V_6;
 								ColumnLayout_StretchResizeColumns_m34AD733B7409A9BF57C27247721F0DB358CF50A0(__this, L_14, L_15, L_16, (&V_0), (bool)1, (bool)0, NULL);
+								//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:751>
 								bool L_17 = __this->___m_IsDirty;
 								V_7 = L_17;
 								bool L_18 = V_7;
@@ -15837,11 +16940,13 @@ FINALLY_0082_2:
 								}
 							}
 							{
+								//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:752>
 								ColumnLayout_UpdateCache_mA9D74D0DF18BC84456E90229D9C7CE23FDFF521B(__this, NULL);
 							}
 
 IL_0080_3:
 							{
+								//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:753>
 								goto IL_00af;
 							}
 						}
@@ -15865,9 +16970,11 @@ IL_0080_3:
 
 IL_00af:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:753>
 		return;
 	}
 }
+// Method Definition Index: 14530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ResizeColumn_m731B032462EEDA462EEF41D9B388E483BB242E3A (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, float ___1_width, bool ___2_setDesiredWidthOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15888,10 +16995,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ResizeColumn_m731B032462EED
 	memset((&G_B6_0), 0, sizeof(G_B6_0));
 	Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* G_B6_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:763>
 		float L_0 = ___1_width;
 		float L_1;
 		L_1 = ColumnLayout_get_layoutWidth_m6EDB79AD62B0A0B7AA11EE9CDE4CED873D94788C_inline(__this, NULL);
 		Length__ctor_mFF11DAE709F70F30061EF7BDB3E7B4E18BB827CF((&V_0), ((float)il2cpp_codegen_multiply(((float)(L_0/L_1)), (100.0f))), 1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:765>
 		bool L_2 = __this->___m_DragResizeInPreviewMode;
 		V_1 = L_2;
 		bool L_3 = V_1;
@@ -15901,6 +17010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ResizeColumn_m731B032462EED
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:767>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_4 = __this->___m_PreviewDesiredWidths;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_5 = ___0_column;
 		float L_6 = ___1_width;
@@ -15911,6 +17021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ResizeColumn_m731B032462EED
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:771>
 		bool L_7 = ___2_setDesiredWidthOnly;
 		V_2 = (bool)((((int32_t)L_7) == ((int32_t)0))? 1 : 0);
 		bool L_8 = V_2;
@@ -15920,6 +17031,7 @@ IL_0033:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:773>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_9 = ___0_column;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_10 = ___0_column;
 		NullCheck(L_10);
@@ -15959,6 +17071,7 @@ IL_0058:
 
 IL_005f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:775>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = ___0_column;
 		float L_17 = ___1_width;
 		NullCheck(L_16);
@@ -15967,9 +17080,11 @@ IL_005f:
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:777>
 		return;
 	}
 }
+// Method Definition Index: 14531
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_BeginDragResize_mDB8B346745FCC03FFEF7ACE1F1CE3A092DBF7FFB (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, float ___1_pos, bool ___2_previewMode, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15998,6 +17113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_BeginDragResize_mDB8B346745
 	bool V_10 = false;
 	bool V_11 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:790>
 		bool L_0 = __this->___m_IsDirty;
 		V_1 = L_0;
 		bool L_1 = V_1;
@@ -16007,6 +17123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_BeginDragResize_mDB8B346745
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:791>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8C6875856CBE91F62B8D518B5DCA0CD26BE84C2E)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ColumnLayout_BeginDragResize_mDB8B346745FCC03FFEF7ACE1F1CE3A092DBF7FFB_RuntimeMethod_var)));
@@ -16014,32 +17131,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_BeginDragResize_mDB8B346745
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:792>
 		bool L_3 = ___2_previewMode;
 		__this->___m_DragResizeInPreviewMode = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:793>
 		__this->___m_DragResizing = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:794>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_4 = ___0_column;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = Column_get_visibleIndex_m065B536C9FA1886ADA51DA963A474F4D882D7533(L_4, NULL);
 		V_0 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:796>
 		float L_6 = ___1_pos;
 		__this->___m_DragStartPos = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:797>
 		float L_7 = ___1_pos;
 		__this->___m_DragLastPos = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:798>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_8 = ___0_column;
 		NullCheck(L_8);
 		float L_9;
 		L_9 = Column_get_desiredWidth_m56C369D2EBD650019B930D0A9C4968C9994FBCFF_inline(L_8, NULL);
 		__this->___m_DragInitialColumnWidth = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:799>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_10 = __this->___m_DragStretchableColumns;
 		NullCheck(L_10);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_10, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:800>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_11 = __this->___m_DragFixedColumns;
 		NullCheck(L_11);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_11, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:801>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_12 = __this->___m_DragRelativeColumns;
 		NullCheck(L_12);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_12, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:803>
 		bool L_13 = __this->___m_DragResizeInPreviewMode;
 		V_2 = L_13;
 		bool L_14 = V_2;
@@ -16049,6 +17176,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:805>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_15 = __this->___m_PreviewDesiredWidths;
 		V_3 = (bool)((((RuntimeObject*)(Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF*)L_15) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_16 = V_3;
@@ -16058,6 +17186,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:806>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_17 = (Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF*)il2cpp_codegen_object_new(Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mD86AF79FECA81A398867DF29305754DCF0A48CE2(L_17, Dictionary_2__ctor_mD86AF79FECA81A398867DF29305754DCF0A48CE2_RuntimeMethod_var);
 		__this->___m_PreviewDesiredWidths = L_17;
@@ -16066,6 +17195,7 @@ IL_0016:
 
 IL_008c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:807>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_18 = __this->___m_PreviewDesiredWidths;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_19 = ___0_column;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_20 = ___0_column;
@@ -16078,6 +17208,7 @@ IL_008c:
 
 IL_00a0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:810>
 		int32_t L_22 = V_0;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 		goto IL_0153;
@@ -16085,6 +17216,7 @@ IL_00a0:
 
 IL_00aa:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:812>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_23 = __this->___m_Columns;
 		NullCheck(L_23);
 		RuntimeObject* L_24;
@@ -16093,6 +17225,7 @@ IL_00aa:
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_26;
 		L_26 = Enumerable_ElementAt_TisColumn_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_m5573FF13C1F736850E49FF77E23E203B53B9C9E7(L_24, L_25, Enumerable_ElementAt_TisColumn_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_m5573FF13C1F736850E49FF77E23E203B53B9C9E7_RuntimeMethod_var);
 		V_5 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:814>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_27 = V_5;
 		NullCheck(L_27);
 		bool L_28;
@@ -16105,11 +17238,13 @@ IL_00aa:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:815>
 		goto IL_014d;
 	}
 
 IL_00d1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:816>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_30 = V_5;
 		NullCheck(L_30);
 		bool L_31;
@@ -16122,6 +17257,7 @@ IL_00d1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:818>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_33 = __this->___m_DragStretchableColumns;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_34 = V_5;
 		NullCheck(L_33);
@@ -16131,6 +17267,7 @@ IL_00d1:
 
 IL_00f0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:820>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_35 = V_5;
 		NullCheck(L_35);
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_36;
@@ -16146,6 +17283,7 @@ IL_00f0:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:822>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_39 = __this->___m_DragRelativeColumns;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_40 = V_5;
 		NullCheck(L_39);
@@ -16155,6 +17293,7 @@ IL_00f0:
 
 IL_011b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:826>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_41 = __this->___m_DragFixedColumns;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_42 = V_5;
 		NullCheck(L_41);
@@ -16163,6 +17302,7 @@ IL_011b:
 
 IL_012b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:828>
 		bool L_43 = __this->___m_DragResizeInPreviewMode;
 		V_10 = L_43;
 		bool L_44 = V_10;
@@ -16172,6 +17312,7 @@ IL_012b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:829>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_45 = __this->___m_PreviewDesiredWidths;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_46 = V_5;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_47 = V_5;
@@ -16188,12 +17329,14 @@ IL_014c:
 
 IL_014d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:810>
 		int32_t L_49 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 	}
 
 IL_0153:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:810>
 		int32_t L_50 = V_4;
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_51 = __this->___m_Columns;
 		NullCheck(L_51);
@@ -16209,9 +17352,11 @@ IL_0153:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:831>
 		return;
 	}
 }
+// Method Definition Index: 14532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_GetDesiredPosition_m8CFAE7B71E90A7F6A41A239EC53C4752AC66F04E (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16229,6 +17374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_GetDesiredPosition_m8CFAE7
 	bool V_6 = false;
 	bool V_7 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:835>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_column;
 		NullCheck(L_0);
 		bool L_1;
@@ -16241,19 +17387,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_GetDesiredPosition_m8CFAE7
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:836>
 		V_2 = (std::numeric_limits<float>::quiet_NaN());
 		goto IL_006a;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:838>
 		V_0 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:840>
 		V_3 = 0;
 		goto IL_0057;
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:842>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_3 = __this->___m_Columns;
 		NullCheck(L_3);
 		RuntimeObject* L_4;
@@ -16262,10 +17412,12 @@ IL_0020:
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6;
 		L_6 = Enumerable_ElementAt_TisColumn_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_m5573FF13C1F736850E49FF77E23E203B53B9C9E7(L_4, L_5, Enumerable_ElementAt_TisColumn_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_m5573FF13C1F736850E49FF77E23E203B53B9C9E7_RuntimeMethod_var);
 		V_4 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:843>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_7 = V_4;
 		float L_8;
 		L_8 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_7, NULL);
 		V_5 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:845>
 		float L_9 = V_5;
 		bool L_10;
 		L_10 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_9, NULL);
@@ -16277,11 +17429,13 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:846>
 		goto IL_0053;
 	}
 
 IL_004d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:847>
 		float L_12 = V_0;
 		float L_13 = V_5;
 		V_0 = ((float)il2cpp_codegen_add(L_12, L_13));
@@ -16289,12 +17443,14 @@ IL_004d:
 
 IL_0053:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:840>
 		int32_t L_14 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:840>
 		int32_t L_15 = V_3;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = ___0_column;
 		NullCheck(L_16);
@@ -16308,6 +17464,7 @@ IL_0057:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:849>
 		float L_19 = V_0;
 		V_2 = L_19;
 		goto IL_006a;
@@ -16315,10 +17472,12 @@ IL_0057:
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:850>
 		float L_20 = V_2;
 		return L_20;
 	}
 }
+// Method Definition Index: 14533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16332,6 +17491,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColumnLayout_GetDesiredWidth_mD41DA8DA3
 	float V_1 = 0.0f;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:854>
 		bool L_0 = __this->___m_DragResizeInPreviewMode;
 		if (!L_0)
 		{
@@ -16363,6 +17523,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:855>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_5 = __this->___m_PreviewDesiredWidths;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6 = ___0_c;
 		NullCheck(L_5);
@@ -16374,6 +17535,7 @@ IL_0018:
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:856>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_8 = ___0_c;
 		NullCheck(L_8);
 		float L_9;
@@ -16384,10 +17546,12 @@ IL_002b:
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:857>
 		float L_10 = V_1;
 		return L_10;
 	}
 }
+// Method Definition Index: 14534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DragResize_mDDD0E7955D09FA1F8A3B616A72C3BC4CE970F451 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, float ___1_pos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16411,18 +17575,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DragResize_mDDD0E7955D09FA1
 	int32_t G_B9_0 = 0;
 	float G_B13_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:866>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_column;
 		float L_1 = __this->___m_LayoutWidth;
 		NullCheck(L_0);
 		float L_2;
 		L_2 = Column_GetMinWidth_m6B27504E1031C8A4F2F1E09618B8D33C7B2FDDE6(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:867>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_3 = ___0_column;
 		float L_4 = __this->___m_LayoutWidth;
 		NullCheck(L_3);
 		float L_5;
 		L_5 = Column_GetMaxWidth_m208CB40D025503B5FEBC285C1279D4F6D76C0211(L_3, L_4, NULL);
 		V_1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:870>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_6 = __this->___m_Columns;
 		NullCheck(L_6);
 		int32_t L_7;
@@ -16435,9 +17602,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DragResize_mDDD0E7955D09FA1
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:872>
 		float L_9 = ___1_pos;
 		float L_10 = __this->___m_DragLastPos;
 		V_3 = ((float)il2cpp_codegen_subtract(L_9, L_10));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:874>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_11 = ___0_column;
 		float L_12;
 		L_12 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_11, NULL);
@@ -16447,11 +17616,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_DragResize_mDDD0E7955D09FA1
 		float L_16;
 		L_16 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)il2cpp_codegen_add(L_12, L_13)), L_14, L_15, NULL);
 		V_4 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:877>
 		float L_17 = V_4;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_18 = ___0_column;
 		float L_19;
 		L_19 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_18, NULL);
 		V_3 = ((float)il2cpp_codegen_subtract(L_17, L_19));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:880>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_20 = __this->___m_DragStretchableColumns;
 		NullCheck(L_20);
 		int32_t L_21;
@@ -16482,10 +17653,12 @@ IL_006f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:882>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_24 = __this->___m_DragStretchableColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_25 = __this->___m_DragFixedColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_26 = __this->___m_DragRelativeColumns;
 		ColumnLayout_StretchResizeColumns_m34AD733B7409A9BF57C27247721F0DB358CF50A0(__this, L_24, L_25, L_26, (&V_3), (bool)0, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:885>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_27 = ___0_column;
 		float L_28;
 		L_28 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_27, NULL);
@@ -16503,6 +17676,7 @@ IL_006f:
 
 IL_00b4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:890>
 		float L_35 = V_3;
 		if ((!(((float)L_35) > ((float)(0.0f)))))
 		{
@@ -16533,6 +17707,7 @@ IL_00d0:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:892>
 		float L_40 = V_3;
 		float L_41 = __this->___m_LayoutWidth;
 		float L_42;
@@ -16559,10 +17734,12 @@ IL_00f8:
 IL_00fd:
 	{
 		V_7 = G_B13_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:894>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_46 = __this->___m_DragStretchableColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_47 = __this->___m_DragFixedColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_48 = __this->___m_DragRelativeColumns;
 		ColumnLayout_StretchResizeColumns_m34AD733B7409A9BF57C27247721F0DB358CF50A0(__this, L_46, L_47, L_48, (&V_7), (bool)0, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:897>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_49 = ___0_column;
 		float L_50;
 		L_50 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_49, NULL);
@@ -16578,10 +17755,12 @@ IL_00fd:
 
 IL_0134:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:901>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_56 = __this->___m_DragStretchableColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_57 = __this->___m_DragFixedColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_58 = __this->___m_DragRelativeColumns;
 		ColumnLayout_StretchResizeColumns_m34AD733B7409A9BF57C27247721F0DB358CF50A0(__this, L_56, L_57, L_58, (&V_3), (bool)0, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:904>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_59 = ___0_column;
 		float L_60;
 		L_60 = ColumnLayout_GetDesiredWidth_mD41DA8DA385099E0F20B060F72FAE1C3937D94BD(__this, L_59, NULL);
@@ -16599,6 +17778,7 @@ IL_0165:
 
 IL_0166:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:908>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_65 = ___0_column;
 		float L_66 = V_4;
 		ColumnLayout_ResizeColumn_m731B032462EEDA462EEF41D9B388E483BB242E3A(__this, L_65, L_66, (bool)0, NULL);
@@ -16607,9 +17787,11 @@ IL_0166:
 
 IL_0174:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:912>
 		float L_67 = ___1_pos;
 		float L_68 = __this->___m_DragStartPos;
 		V_8 = ((float)il2cpp_codegen_subtract(L_67, L_68));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:913>
 		float L_69 = V_0;
 		float L_70 = V_1;
 		float L_71 = __this->___m_DragInitialColumnWidth;
@@ -16620,6 +17802,7 @@ IL_0174:
 		float L_74;
 		L_74 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA(L_69, L_73, NULL);
 		V_9 = L_74;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:915>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_75 = ___0_column;
 		float L_76 = V_9;
 		ColumnLayout_ResizeColumn_m731B032462EEDA462EEF41D9B388E483BB242E3A(__this, L_75, L_76, (bool)0, NULL);
@@ -16627,11 +17810,14 @@ IL_0174:
 
 IL_01a2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:917>
 		float L_77 = ___1_pos;
 		__this->___m_DragLastPos = L_77;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:918>
 		return;
 	}
 }
+// Method Definition Index: 14535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_EndDragResize_m62793C95F41B91AA0CBDC5F090B254F260A5DEB1 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, bool ___1_cancelled, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16654,6 +17840,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_EndDragResize_m62793C95F41B
 	KeyValuePair_2_tD24A67E330224BC2D74CDC944AB5C071726B12B8 V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:927>
 		bool L_0 = __this->___m_DragResizeInPreviewMode;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -16663,7 +17850,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_EndDragResize_m62793C95F41B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:929>
 		__this->___m_DragResizeInPreviewMode = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:931>
 		bool L_2 = ___1_cancelled;
 		V_1 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 		bool L_3 = V_1;
@@ -16673,6 +17862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_EndDragResize_m62793C95F41B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:933>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_4 = __this->___m_PreviewDesiredWidths;
 		NullCheck(L_4);
 		Enumerator_tF64A82F282FD82D8F5AE58DAE2A8C6C48C52AD5E L_5;
@@ -16697,9 +17887,11 @@ FINALLY_0062:
 
 IL_002b_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:933>
 				KeyValuePair_2_tD24A67E330224BC2D74CDC944AB5C071726B12B8 L_6;
 				L_6 = Enumerator_get_Current_m40FF2524271E022F66AE4B147A0667821B3495B5_inline((&V_2), Enumerator_get_Current_m40FF2524271E022F66AE4B147A0667821B3495B5_RuntimeMethod_var);
 				V_3 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:935>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_7;
 				L_7 = KeyValuePair_2_get_Key_m8283C5EAA335EE63DDEF8FB269B3E21E291A5FFC_inline((&V_3), KeyValuePair_2_get_Key_m8283C5EAA335EE63DDEF8FB269B3E21E291A5FFC_RuntimeMethod_var);
 				float L_8;
@@ -16712,6 +17904,7 @@ IL_002b_1:
 
 IL_0057_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:933>
 				bool L_11;
 				L_11 = Enumerator_MoveNext_m1AFB4A0F6FC45EABC42AE1907FD0ED369287A6F9((&V_2), Enumerator_MoveNext_m1AFB4A0F6FC45EABC42AE1907FD0ED369287A6F9_RuntimeMethod_var);
 				if (L_11)
@@ -16735,6 +17928,7 @@ IL_0071:
 
 IL_0072:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:938>
 		Dictionary_2_t48322284CA591AB43E05451412BA2E60170EE0FF* L_12 = __this->___m_PreviewDesiredWidths;
 		NullCheck(L_12);
 		Dictionary_2_Clear_m2ED3CFB765299D467E0C41CB519B47AF419A5FB0(L_12, Dictionary_2_Clear_m2ED3CFB765299D467E0C41CB519B47AF419A5FB0_RuntimeMethod_var);
@@ -16742,19 +17936,25 @@ IL_0072:
 
 IL_007f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:940>
 		__this->___m_DragResizing = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:941>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_13 = __this->___m_DragStretchableColumns;
 		NullCheck(L_13);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_13, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:942>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_14 = __this->___m_DragFixedColumns;
 		NullCheck(L_14);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_14, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:943>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_15 = __this->___m_DragRelativeColumns;
 		NullCheck(L_15);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_15, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:944>
 		return;
 	}
 }
+// Method Definition Index: 14536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_UpdateCache_mA9D74D0DF18BC84456E90229D9C7CE23FDFF521B (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16778,7 +17978,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_UpdateCache_mA9D74D0DF18BC8
 	int32_t G_B12_0 = 0;
 	int32_t G_B14_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:951>
 		ColumnLayout_ClearCache_m9E5C273A0DC59CC16ED1C7BC354ABB20BF52D85D(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:952>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -16821,11 +18023,13 @@ IL_0120:
 
 IL_001f_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:952>
 				RuntimeObject* L_5 = V_0;
 				NullCheck(L_5);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6;
 				L_6 = InterfaceFuncInvoker0< Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(0, IEnumerator_1_t6C561189597D7102947B2C2D0FCE829F1CFCE163_il2cpp_TypeInfo_var, L_5);
 				V_1 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:954>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_7 = V_1;
 				NullCheck(L_7);
 				bool L_8;
@@ -16838,6 +18042,7 @@ IL_001f_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:955>
 				List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_10 = __this->___m_StretchableColumns;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_11 = V_1;
 				NullCheck(L_10);
@@ -16847,6 +18052,7 @@ IL_001f_1:
 
 IL_0040_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:956>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12 = V_1;
 				NullCheck(L_12);
 				Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_13;
@@ -16862,6 +18068,7 @@ IL_0040_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:957>
 				List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_16 = __this->___m_FixedColumns;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_17 = V_1;
 				NullCheck(L_16);
@@ -16870,6 +18077,7 @@ IL_0040_1:
 
 IL_0063_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:959>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_18 = V_1;
 				NullCheck(L_18);
 				Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_19;
@@ -16885,6 +18093,7 @@ IL_0063_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:960>
 				List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_22 = __this->___m_RelativeWidthColumns;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_23 = V_1;
 				NullCheck(L_22);
@@ -16893,6 +18102,7 @@ IL_0063_1:
 
 IL_0088_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:962>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_24 = V_1;
 				NullCheck(L_24);
 				Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_25;
@@ -16956,6 +18166,7 @@ IL_00c3_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:963>
 				List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_34 = __this->___m_MixedWidthColumns;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_35 = V_1;
 				NullCheck(L_34);
@@ -16964,6 +18175,7 @@ IL_00c3_1:
 
 IL_00d6_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:965>
 				float L_36 = __this->___m_MaxColumnsWidth;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_37 = V_1;
 				float L_38 = __this->___m_LayoutWidth;
@@ -16971,6 +18183,7 @@ IL_00d6_1:
 				float L_39;
 				L_39 = Column_GetMaxWidth_m208CB40D025503B5FEBC285C1279D4F6D76C0211(L_37, L_38, NULL);
 				__this->___m_MaxColumnsWidth = ((float)il2cpp_codegen_add(L_36, L_39));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:966>
 				float L_40 = __this->___m_MinColumnsWidth;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_41 = V_1;
 				float L_42 = __this->___m_LayoutWidth;
@@ -16982,6 +18195,7 @@ IL_00d6_1:
 
 IL_0109_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:952>
 				RuntimeObject* L_44 = V_0;
 				NullCheck(L_44);
 				bool L_45;
@@ -17003,9 +18217,11 @@ IL_0109_1:
 
 IL_0121:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:968>
 		return;
 	}
 }
+// Method Definition Index: 14537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_UpdateMinAndMaxColumnsWidth_mE0BC7B3DB5AE32165799EC5F2463F86A974BCBBE (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17020,8 +18236,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_UpdateMinAndMaxColumnsWidth
 	RuntimeObject* V_0 = NULL;
 	Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:972>
 		__this->___m_MaxColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:973>
 		__this->___m_MinColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:974>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -17064,11 +18283,13 @@ IL_007a:
 
 IL_002b_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:974>
 				RuntimeObject* L_5 = V_0;
 				NullCheck(L_5);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6;
 				L_6 = InterfaceFuncInvoker0< Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(0, IEnumerator_1_t6C561189597D7102947B2C2D0FCE829F1CFCE163_il2cpp_TypeInfo_var, L_5);
 				V_1 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:976>
 				float L_7 = __this->___m_MaxColumnsWidth;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_8 = V_1;
 				float L_9 = __this->___m_LayoutWidth;
@@ -17076,6 +18297,7 @@ IL_002b_1:
 				float L_10;
 				L_10 = Column_GetMaxWidth_m208CB40D025503B5FEBC285C1279D4F6D76C0211(L_8, L_9, NULL);
 				__this->___m_MaxColumnsWidth = ((float)il2cpp_codegen_add(L_7, L_10));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:977>
 				float L_11 = __this->___m_MinColumnsWidth;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12 = V_1;
 				float L_13 = __this->___m_LayoutWidth;
@@ -17087,6 +18309,7 @@ IL_002b_1:
 
 IL_0066_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:974>
 				RuntimeObject* L_15 = V_0;
 				NullCheck(L_15);
 				bool L_16;
@@ -17108,9 +18331,11 @@ IL_0066_1:
 
 IL_007b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:979>
 		return;
 	}
 }
+// Method Definition Index: 14538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ClearCache_m9E5C273A0DC59CC16ED1C7BC354ABB20BF52D85D (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17120,25 +18345,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColumnLayout_ClearCache_m9E5C273A0DC59CC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:986>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_StretchableColumns;
 		NullCheck(L_0);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_0, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:987>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_1 = __this->___m_RelativeWidthColumns;
 		NullCheck(L_1);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_1, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:988>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = __this->___m_FixedColumns;
 		NullCheck(L_2);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_2, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:989>
 		__this->___m_MaxColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:990>
 		__this->___m_MinColumnsWidth = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:991>
 		__this->___m_ColumnsWidthDirty = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:992>
 		return;
 	}
 }
+// Method Definition Index: 14539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CDoLayoutU3Eb__50_0_m12B22D59BC27131E898A4EE84A67E9D2A4F31100 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c1, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_c2, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:354>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_c1;
 		float L_1 = __this->___m_LayoutWidth;
 		NullCheck(L_0);
@@ -17155,10 +18389,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CDoLayoutU3Eb__50_0_m1
 		return L_6;
 	}
 }
+// Method Definition Index: 14540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CDoLayoutU3Eb__50_1_m52A5D35DEF13639D67CF025732199C8AC286059A (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c1, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_c2, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:366>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_c1;
 		float L_1 = __this->___m_LayoutWidth;
 		NullCheck(L_0);
@@ -17175,10 +18411,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CDoLayoutU3Eb__50_1_m5
 		return L_6;
 	}
 }
+// Method Definition Index: 14541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CRecomputeToMaxWidthProportionallyU3Eb__54_0_m2205159D3277EC4B5E99B906DFA64349A6CFDA7D (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c1, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_c2, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:563>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_c1;
 		float L_1 = __this->___m_LayoutWidth;
 		NullCheck(L_0);
@@ -17195,10 +18433,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CRecomputeToMaxWidthPr
 		return L_6;
 	}
 }
+// Method Definition Index: 14542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CRecomputeToMinWidthProportionallyU3Eb__55_0_m7BFAA4F32CAB10E0ACC6E2B7E2255E6012866F09 (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c1, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_c2, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:601>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___1_c2;
 		float L_1 = __this->___m_LayoutWidth;
 		NullCheck(L_0);
@@ -17223,16 +18463,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ColumnLayout_U3CRecomputeToMinWidthPr
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass54_0__ctor_mF0396A46D227D4E441FE24737500F393D703C06C (U3CU3Ec__DisplayClass54_0_t54B3D45F57675F15BE29DCC73BFC0253942BBE53* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 14544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass54_0_U3CRecomputeToMaxWidthProportionallyU3Eb__1_m94BD27C9BD61255E053457A92AB821CDD7AC28C6 (U3CU3Ec__DisplayClass54_0_t54B3D45F57675F15BE29DCC73BFC0253942BBE53* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:567>
 		float L_0 = __this->___totalColumnWidth;
 		ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* L_1 = __this->___U3CU3E4__this;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_2 = ___0_c;
@@ -17251,16 +18495,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass54_0_U3CRecomputeTo
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass55_0__ctor_mA4664BE679D837A2B614BC7E18AD9C6E5070CAFE (U3CU3Ec__DisplayClass55_0_t4CC685104F321DFFE088F35C2BB5D3165591C0F3* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 14546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass55_0_U3CRecomputeToMinWidthProportionallyU3Eb__1_mEEC0DC1CC1F0EF7EDBE37A457DF2AA9AB4E85B84 (U3CU3Ec__DisplayClass55_0_t4CC685104F321DFFE088F35C2BB5D3165591C0F3* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:605>
 		float L_0 = __this->___totalColumnsWidth;
 		ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* L_1 = __this->___U3CU3E4__this;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_2 = ___0_c;
@@ -17287,6 +18535,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass55_0_U3CRecomputeTo
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_propertyChanged_mA5290BC5DC34C047B947930A4A500E3DD98EDE96 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17295,6 +18544,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_propertyChanged_mA5290BC5DC3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_1 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_2 = NULL;
@@ -17329,6 +18579,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_propertyChanged_m5EDFFF59FC0F335D98E048D18B07B7500190553F (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17337,6 +18588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_propertyChanged_m5EDFFF59
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_1 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_2 = NULL;
@@ -17371,13 +18623,16 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Columns_get_primaryColumnName_m7BDA72F8E945CCE6EDE7B507AA0CD27103934F07 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:200>
 		String_t* L_0 = __this->___m_PrimaryColumnName;
 		return L_0;
 	}
 }
+// Method Definition Index: 14550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_primaryColumnName_mCCCCE9FAFAD03BD7909FAEF00ECC51A36354FF76 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17388,6 +18643,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_primaryColumnName_mCCCCE9FAF
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:203>
 		String_t* L_0 = __this->___m_PrimaryColumnName;
 		String_t* L_1 = ___0_value;
 		bool L_2;
@@ -17400,31 +18656,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_primaryColumnName_mCCCCE9FAF
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:204>
 		goto IL_002e;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:206>
 		String_t* L_4 = ___0_value;
 		__this->___m_PrimaryColumnName = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PrimaryColumnName), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:207>
 		Columns_NotifyChange_m3AB3847E0497AB3E33F2BD2BC8E882E569D2B096(__this, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:208>
 		il2cpp_codegen_runtime_class_init_inline(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var);
 		Columns_NotifyPropertyChanged_m2924E2AC20F8978CEE0FFA019F398C3650C9DD96(__this, (&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___primaryColumnNameProperty), NULL);
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:209>
 		return;
 	}
 }
+// Method Definition Index: 14551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_get_reorderable_m1C3C2F71BB8F01246410278305BDC37AC9C21231 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:221>
 		bool L_0 = __this->___m_Reorderable;
 		return L_0;
 	}
 }
+// Method Definition Index: 14552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_reorderable_mF4BE2D8ACB3979DBCF0552482B999332BD85CA49 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17435,6 +18699,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_reorderable_mF4BE2D8ACB3979D
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:224>
 		bool L_0 = __this->___m_Reorderable;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -17445,30 +18710,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_reorderable_mF4BE2D8ACB3979D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:225>
 		goto IL_002b;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:226>
 		bool L_3 = ___0_value;
 		__this->___m_Reorderable = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:227>
 		Columns_NotifyChange_m3AB3847E0497AB3E33F2BD2BC8E882E569D2B096(__this, 2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:228>
 		il2cpp_codegen_runtime_class_init_inline(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var);
 		Columns_NotifyPropertyChanged_m2924E2AC20F8978CEE0FFA019F398C3650C9DD96(__this, (&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___reorderableProperty), NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:229>
 		return;
 	}
 }
+// Method Definition Index: 14553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_get_resizable_mF56C502D030B8B221DBDE2AB53A0E072C76626A4 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:242>
 		bool L_0 = __this->___m_Resizable;
 		return L_0;
 	}
 }
+// Method Definition Index: 14554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_resizable_mE80CA8AAA5B0C28D7A5FF07A09B7D8E9C80DE0FD (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17479,6 +18752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_resizable_mE80CA8AAA5B0C28D7
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:245>
 		bool L_0 = __this->___m_Resizable;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -17489,30 +18763,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_resizable_mE80CA8AAA5B0C28D7
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:246>
 		goto IL_002b;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:247>
 		bool L_3 = ___0_value;
 		__this->___m_Resizable = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:248>
 		Columns_NotifyChange_m3AB3847E0497AB3E33F2BD2BC8E882E569D2B096(__this, 3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:249>
 		il2cpp_codegen_runtime_class_init_inline(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var);
 		Columns_NotifyPropertyChanged_m2924E2AC20F8978CEE0FFA019F398C3650C9DD96(__this, (&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___resizableProperty), NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:250>
 		return;
 	}
 }
+// Method Definition Index: 14555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_get_resizePreview_mA232CE6F42EADD69CF172771FCF894CEE91E9535 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:262>
 		bool L_0 = __this->___m_ResizePreview;
 		return L_0;
 	}
 }
+// Method Definition Index: 14556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_resizePreview_mA278ED802C8EAA240E034CDD1CAC54869C09220E (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17523,6 +18805,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_resizePreview_mA278ED802C8EA
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:265>
 		bool L_0 = __this->___m_ResizePreview;
 		bool L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -17533,28 +18816,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_resizePreview_mA278ED802C8EA
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:266>
 		goto IL_002b;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:267>
 		bool L_3 = ___0_value;
 		__this->___m_ResizePreview = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:268>
 		Columns_NotifyChange_m3AB3847E0497AB3E33F2BD2BC8E882E569D2B096(__this, 4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:269>
 		il2cpp_codegen_runtime_class_init_inline(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var);
 		Columns_NotifyPropertyChanged_m2924E2AC20F8978CEE0FFA019F398C3650C9DD96(__this, (&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___resizePreviewProperty), NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:270>
 		return;
 	}
 }
+// Method Definition Index: 14557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_get_displayList_m4E38042E22F33B4CF517C6F107F34449818ADB9A (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:280>
 		Columns_InitOrderColumns_mF752F6FF0D9436D2396DF57AB5DCB4E6FEF7DA64(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:281>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_DisplayColumns;
 		V_0 = L_0;
 		goto IL_0011;
@@ -17562,15 +18853,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_get_displayList_m4E380
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:282>
 		RuntimeObject* L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_get_visibleList_m4E86EF55B73DA013C449A7C1D9777002AF1496AC (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:292>
 		Columns_UpdateVisibleColumns_mBB7D9B59473BA1CFEECA37F94D39F07804D4EDC1(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:293>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_VisibleColumns;
 		V_0 = L_0;
 		goto IL_0011;
@@ -17578,10 +18873,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_get_visibleList_m4E86E
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:294>
 		RuntimeObject* L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_changed_m9B9C184260A072A66214F35F6BFCB8B1EAC88BF0 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17590,6 +18887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_changed_m9B9C184260A072A6621
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* V_0 = NULL;
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* V_1 = NULL;
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* V_2 = NULL;
@@ -17624,6 +18922,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_changed_mE228055C8C3A67930BF6815FB7E54F5DED7B4E31 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17632,6 +18931,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_changed_mE228055C8C3A6793
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* V_0 = NULL;
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* V_1 = NULL;
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* V_2 = NULL;
@@ -17666,13 +18966,16 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Columns_get_stretchMode_mF67A0D74F035ECADF827F808457A2954C0B73E4B (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:309>
 		int32_t L_0 = __this->___m_StretchMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 14562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_stretchMode_mF041BAD8EBFE86A22D9AC51811205879153C7ABE (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17683,6 +18986,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_stretchMode_mF041BAD8EBFE86A
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:312>
 		int32_t L_0 = __this->___m_StretchMode;
 		int32_t L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -17693,23 +18997,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_set_stretchMode_mF041BAD8EBFE86A
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:313>
 		goto IL_002b;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:314>
 		int32_t L_3 = ___0_value;
 		__this->___m_StretchMode = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:315>
 		Columns_NotifyChange_m3AB3847E0497AB3E33F2BD2BC8E882E569D2B096(__this, 1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:316>
 		il2cpp_codegen_runtime_class_init_inline(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var);
 		Columns_NotifyPropertyChanged_m2924E2AC20F8978CEE0FFA019F398C3650C9DD96(__this, (&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___stretchModeProperty), NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:317>
 		return;
 	}
 }
+// Method Definition Index: 14563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnAdded_m6DE7B688436E629D9595A3E7B3B2A2284B96A55E (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17718,6 +19028,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnAdded_m6DE7B688436E629
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* V_0 = NULL;
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* V_1 = NULL;
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* V_2 = NULL;
@@ -17752,6 +19063,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnAdded_mC05217F3C8C8DB4EB8B87C8D4F841B7E6751E2D4 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17760,6 +19072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnAdded_mC05217F3C8C8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* V_0 = NULL;
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* V_1 = NULL;
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* V_2 = NULL;
@@ -17794,6 +19107,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnRemoved_mD8D8F6B7CCBE23F338E36A178F64D0D43A48ED6E (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17802,6 +19116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnRemoved_mD8D8F6B7CCBE2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_1 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_2 = NULL;
@@ -17836,6 +19151,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnRemoved_m5F64EB1B584BE4290BA4D9F86B4479C95AAE3E2C (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17844,6 +19160,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnRemoved_m5F64EB1B58
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_1 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_2 = NULL;
@@ -17878,6 +19195,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnChanged_mF2493C9FAF9CFC4ADF7025E3E29DAF501E7FF1F0 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17886,6 +19204,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnChanged_mF2493C9FAF9CF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_0 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_1 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_2 = NULL;
@@ -17920,6 +19239,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnChanged_mAE162F03BF201C04990963A963844DC1E6243AD8 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17928,6 +19248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnChanged_mAE162F03BF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_0 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_1 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* V_2 = NULL;
@@ -17962,6 +19283,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnResized_m9DDB5457644DC3A2FF529076B880C360CF320647 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17970,6 +19292,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnResized_m9DDB5457644DC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_1 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_2 = NULL;
@@ -18004,6 +19327,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnResized_m27AA742AA94413F603B4CB2820C4553E21C9A3CA (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18012,6 +19336,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnResized_m27AA742AA9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_1 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* V_2 = NULL;
@@ -18046,6 +19371,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnReordered_m8C5C69066AA1236F5F4075D987E04B8063A1399D (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18054,6 +19380,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_add_columnReordered_m8C5C69066AA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* V_0 = NULL;
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* V_1 = NULL;
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* V_2 = NULL;
@@ -18088,6 +19415,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnReordered_m49D026E037DF08832118CA4D792B94D2A39426CB (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18096,6 +19424,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_remove_columnReordered_m49D026E0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* V_0 = NULL;
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* V_1 = NULL;
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* V_2 = NULL;
@@ -18130,12 +19459,14 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_IsPrimary_mD3C89EBDBA39EF08807CB7FF31D934373D45B3B9 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t G_B4_0 = 0;
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:352>
 		String_t* L_0;
 		L_0 = Columns_get_primaryColumnName_m7BDA72F8E945CCE6EDE7B507AA0CD27103934F07_inline(__this, NULL);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_1 = ___0_column;
@@ -18192,10 +19523,12 @@ IL_0030:
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:353>
 		bool L_8 = V_0;
 		return L_8;
 	}
 }
+// Method Definition Index: 14574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_GetEnumerator_m94C8526B063FAB531517689CBDF2950025249996 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18206,6 +19539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_GetEnumerator_m94C8526
 	}
 	RuntimeObject* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:361>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -18216,14 +19550,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_GetEnumerator_m94C8526
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:362>
 		RuntimeObject* L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 14575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_System_Collections_IEnumerable_GetEnumerator_mA1B4474C781310F80007854BD708AC134AC68161 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:370>
 		RuntimeObject* L_0;
 		L_0 = Columns_GetEnumerator_m94C8526B063FAB531517689CBDF2950025249996(__this, NULL);
 		V_0 = L_0;
@@ -18232,10 +19569,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Columns_System_Collections_IEn
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:371>
 		RuntimeObject* L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Add_m8AA303239392CC033698DA04D3487A2BDBF0D505 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18245,15 +19584,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Add_m8AA303239392CC033698DA04D34
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:379>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0, ICollection_1_t5555D202C58A8B7E9291A7427030DD912CAEB587_il2cpp_TypeInfo_var, L_0);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_2 = ___0_item;
 		Columns_Insert_mD597BC6C9D9DF71DBDDFC559C5972AC87AF3A103(__this, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:380>
 		return;
 	}
 }
+// Method Definition Index: 14577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Clear_mF2C881F5F4F26E2DE1E28E2315C7CB4BA6C2178C (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18270,6 +19612,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Clear_mF2C881F5F4F26E2DE1E28E231
 
 IL_0003:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:389>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		RuntimeObject* L_1 = __this->___m_Columns;
 		NullCheck(L_1);
@@ -18284,6 +19627,7 @@ IL_0003:
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:387>
 		RuntimeObject* L_5 = __this->___m_Columns;
 		NullCheck(L_5);
 		int32_t L_6;
@@ -18296,9 +19640,11 @@ IL_0024:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:391>
 		return;
 	}
 }
+// Method Definition Index: 14578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Contains_m82F33522F075CE8E53E2B305F9113B0E3AC008DA (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18309,6 +19655,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Contains_m82F33522F075CE8E53E2B3
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:396>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_1 = ___0_item;
 		NullCheck(L_0);
@@ -18320,10 +19667,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Contains_m82F33522F075CE8E53E2B3
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:397>
 		bool L_3 = V_0;
 		return L_3;
 	}
 }
+// Method Definition Index: 14579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Contains_m0F36608594A7E688DE78AE170F99CAF8FFC1B9AB (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18340,6 +19689,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Contains_m0F36608594A7E688DE78AE
 	bool V_2 = false;
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:406>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -18379,11 +19729,13 @@ IL_0041:
 
 IL_0010_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:406>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_5;
 				L_5 = InterfaceFuncInvoker0< Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(0, IEnumerator_1_t6C561189597D7102947B2C2D0FCE829F1CFCE163_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:408>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6 = V_1;
 				NullCheck(L_6);
 				String_t* L_7;
@@ -18399,6 +19751,7 @@ IL_0010_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:409>
 				V_3 = (bool)1;
 				goto IL_0046;
 			}
@@ -18409,6 +19762,7 @@ IL_002c_1:
 
 IL_002d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:406>
 				RuntimeObject* L_11 = V_0;
 				NullCheck(L_11);
 				bool L_12;
@@ -18430,16 +19784,19 @@ IL_002d_1:
 
 IL_0042:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:411>
 		V_3 = (bool)0;
 		goto IL_0046;
 	}
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:412>
 		bool L_13 = V_3;
 		return L_13;
 	}
 }
+// Method Definition Index: 14580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_CopyTo_m937030AEA067E4BD8B02AB44E244EB2D16D91060 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, ColumnU5BU5D_t2B6D1BBF0B7B06944EE565396D85B3FFD374B96E* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18449,14 +19806,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_CopyTo_m937030AEA067E4BD8B02AB44
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:421>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		ColumnU5BU5D_t2B6D1BBF0B7B06944EE565396D85B3FFD374B96E* L_1 = ___0_array;
 		int32_t L_2 = ___1_arrayIndex;
 		NullCheck(L_0);
 		InterfaceActionInvoker2< ColumnU5BU5D_t2B6D1BBF0B7B06944EE565396D85B3FFD374B96E*, int32_t >::Invoke(5, ICollection_1_t5555D202C58A8B7E9291A7427030DD912CAEB587_il2cpp_TypeInfo_var, L_0, L_1, L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:422>
 		return;
 	}
 }
+// Method Definition Index: 14581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Remove_mA3F27CA9BA9A22B59D27D94C87148007CD990082 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18482,6 +19842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Remove_mA3F27CA9BA9A22B59D27D94C
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* G_B11_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* G_B10_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:431>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_column;
 		V_0 = (bool)((((RuntimeObject*)(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -18491,6 +19852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Remove_mA3F27CA9BA9A22B59D27D94C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:432>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral998225DCF40C855344AEDD374944D9D6FA025833)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Columns_Remove_mA3F27CA9BA9A22B59D27D94C87148007CD990082_RuntimeMethod_var)));
@@ -18498,6 +19860,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_Remove_mA3F27CA9BA9A22B59D27D94C
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:434>
 		RuntimeObject* L_3 = __this->___m_Columns;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_4 = ___0_column;
 		NullCheck(L_3);
@@ -18511,6 +19874,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:436>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_7 = __this->___m_DisplayColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_8 = L_7;
 		if (L_8)
@@ -18534,6 +19898,7 @@ IL_0031:
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:437>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_11 = __this->___m_VisibleColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_12 = L_11;
 		if (L_12)
@@ -18557,24 +19922,29 @@ IL_0044:
 
 IL_004b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:439>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_15 = ___0_column;
 		NullCheck(L_15);
 		Column_set_collection_m31993F10F47ABFEA9BA523CC9DB916DCA10893C6_inline(L_15, (Columns_t487EAF3B634F6D919D58F1927099A8883964831B*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:440>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = ___0_column;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_17 = (EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69*)il2cpp_codegen_object_new(EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mE04B29848A80E008827E634B6FB14A22D1B85175(L_17, __this, (intptr_t)((void*)Columns_OnColumnsPropertyChanged_m1E638CEA49DC181ACBDE48BF98EEEC3CCE471E72_RuntimeMethod_var), NULL);
 		NullCheck(L_16);
 		Column_remove_propertyChanged_m5757BC8FA25C1A2D6F234BBD78158393276896D8(L_16, L_17, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:441>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_18 = ___0_column;
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_19 = (Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346*)il2cpp_codegen_object_new(Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		Action_2__ctor_m76F3C2B34919F8C03E2EA99DFA9ADC2B87C3EE74(L_19, __this, (intptr_t)((void*)Columns_OnColumnChanged_m36D447F6D7178D2B7809ADC9C1D552DE8A91E9E1_RuntimeMethod_var), NULL);
 		NullCheck(L_18);
 		Column_remove_changed_m0982BCFB3E2A9CAE47AB88F8BB23458155F515CE(L_18, L_19, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:442>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_20 = ___0_column;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_21 = (Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8*)il2cpp_codegen_object_new(Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_21, __this, (intptr_t)((void*)Columns_OnColumnResized_m4B0B2D283D85172AA2CBBE0E15928DAAB9DE094D_RuntimeMethod_var), NULL);
 		NullCheck(L_20);
 		Column_remove_resized_mDFE6F4F052077CCB1CFE04CB3046C9F5E7FBBB97(L_20, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:443>
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_22 = __this->___columnRemoved;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_23 = L_22;
 		if (L_23)
@@ -18597,22 +19967,26 @@ IL_0098:
 
 IL_009f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:444>
 		V_2 = (bool)1;
 		goto IL_00a7;
 	}
 
 IL_00a3:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:446>
 		V_2 = (bool)0;
 		goto IL_00a7;
 	}
 
 IL_00a7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:447>
 		bool L_25 = V_2;
 		return L_25;
 	}
 }
+// Method Definition Index: 14582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnsPropertyChanged_m1E638CEA49DC181ACBDE48BF98EEEC3CCE471E72 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, RuntimeObject* ___0_sender, BindablePropertyChangedEventArgs_tE40C7BBF5E93423192E64F4A712177E3949E8C32 ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18631,14 +20005,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnsPropertyChanged_m1E638C
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:451>
 		RuntimeObject* L_0 = ___0_sender;
 		V_0 = ((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)CastclassClass((RuntimeObject*)L_0, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:452>
 		RuntimeObject* L_1 = __this->___m_Columns;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_2 = V_0;
 		NullCheck(L_1);
 		int32_t L_3;
 		L_3 = InterfaceFuncInvoker1< int32_t, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(2, IList_1_tF939437DA6A736B0D418E652C678C909E9D54240_il2cpp_TypeInfo_var, L_1, L_2);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:453>
 		int32_t L_4 = V_1;
 		V_2 = (bool)((((int32_t)L_4) > ((int32_t)0))? 1 : 0);
 		bool L_5 = V_2;
@@ -18648,6 +20025,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnsPropertyChanged_m1E638C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:455>
 		int32_t L_6 = V_1;
 		int32_t L_7 = L_6;
 		RuntimeObject* L_8 = Box(il2cpp_defaults.int32_class, &L_7);
@@ -18658,6 +20036,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnsPropertyChanged_m1E638C
 		String_t* L_12;
 		L_12 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral1B01D8AA0555E4A56A34ADA78955C5D5573A0780, L_8, L_11, NULL);
 		V_3 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:456>
 		String_t* L_13 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_14;
@@ -18668,15 +20047,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnsPropertyChanged_m1E638C
 
 IL_004d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:458>
 		return;
 	}
 }
+// Method Definition Index: 14583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnChanged_m36D447F6D7178D2B7809ADC9C1D552DE8A91E9E1 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, int32_t ___1_type, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* G_B4_0 = NULL;
 	Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:462>
 		int32_t L_0 = ___1_type;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)3))? 1 : 0);
 		bool L_1 = V_0;
@@ -18686,11 +20068,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnChanged_m36D447F6D7178D2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:463>
 		Columns_DirtyVisibleColumns_m9C3CA8280B16B1D54A0E7469BFE156EDB0F0E839(__this, NULL);
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:464>
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_2 = __this->___columnChanged;
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_3 = L_2;
 		if (L_3)
@@ -18714,14 +20098,17 @@ IL_001c:
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:465>
 		return;
 	}
 }
+// Method Definition Index: 14584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_OnColumnResized_m4B0B2D283D85172AA2CBBE0E15928DAAB9DE094D (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* G_B2_0 = NULL;
 	Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:469>
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_0 = __this->___columnResized;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_1 = L_0;
 		if (L_1)
@@ -18744,9 +20131,11 @@ IL_000d:
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:470>
 		return;
 	}
 }
+// Method Definition Index: 14585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Columns_get_Count_mC1F16EADC6B181559293DB29021AC8849559BEF6 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18756,6 +20145,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Columns_get_Count_mC1F16EADC6B1815592
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:475>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -18763,6 +20153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Columns_get_Count_mC1F16EADC6B1815592
 		return L_1;
 	}
 }
+// Method Definition Index: 14586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_get_IsReadOnly_m4714D36B4BEB34E370E27CD4E59DDA43CC1ADBBE (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18772,6 +20163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_get_IsReadOnly_m4714D36B4BEB34E3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:480>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		bool L_1;
@@ -18779,6 +20171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Columns_get_IsReadOnly_m4714D36B4BEB34E3
 		return L_1;
 	}
 }
+// Method Definition Index: 14587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Columns_IndexOf_mC6359875F8A3C8C92DFE6D573254BA56BFC4DC6E (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18789,6 +20182,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Columns_IndexOf_mC6359875F8A3C8C92DFE
 	}
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:489>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_1 = ___0_column;
 		NullCheck(L_0);
@@ -18800,10 +20194,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Columns_IndexOf_mC6359875F8A3C8C92DFE
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:490>
 		int32_t L_3 = V_0;
 		return L_3;
 	}
 }
+// Method Definition Index: 14588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Insert_mD597BC6C9D9DF71DBDDFC559C5972AC87AF3A103 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, int32_t ___0_index, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_column, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18826,6 +20222,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Insert_mD597BC6C9D9DF71DBDDFC559
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* G_B10_0 = NULL;
 	Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* G_B9_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:499>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___1_column;
 		V_0 = (bool)((((RuntimeObject*)(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -18835,6 +20232,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Insert_mD597BC6C9D9DF71DBDDFC559
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:500>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralEC3ECAACA967625F71F3A9AC77CC2F62D48AAEF2)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Columns_Insert_mD597BC6C9D9DF71DBDDFC559C5972AC87AF3A103_RuntimeMethod_var)));
@@ -18842,6 +20240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_Insert_mD597BC6C9D9DF71DBDDFC559
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:502>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_3 = ___1_column;
 		NullCheck(L_3);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_4;
@@ -18854,6 +20253,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:503>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_6 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_6, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralD41DF598D019FF1EF003D13B46F42B7BD5518BEE)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Columns_Insert_mD597BC6C9D9DF71DBDDFC559C5972AC87AF3A103_RuntimeMethod_var)));
@@ -18861,6 +20261,7 @@ IL_0014:
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:506>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_7 = ___1_column;
 		NullCheck(L_7);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_8;
@@ -18873,6 +20274,7 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:507>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_10 = ___1_column;
 		NullCheck(L_10);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_11;
@@ -18885,11 +20287,13 @@ IL_002c:
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:509>
 		RuntimeObject* L_14 = __this->___m_Columns;
 		int32_t L_15 = ___0_index;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = ___1_column;
 		NullCheck(L_14);
 		InterfaceActionInvoker2< int32_t, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(3, IList_1_tF939437DA6A736B0D418E652C678C909E9D54240_il2cpp_TypeInfo_var, L_14, L_15, L_16);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:510>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_17 = __this->___m_DisplayColumns;
 		V_3 = (bool)((!(((RuntimeObject*)(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)L_17) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_18 = V_3;
@@ -18899,34 +20303,41 @@ IL_0046:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:512>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_19 = __this->___m_DisplayColumns;
 		int32_t L_20 = ___0_index;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_21 = ___1_column;
 		NullCheck(L_19);
 		List_1_Insert_mBFD03080C07C43661E1BC0655F8CDE6FEF8D50A0(L_19, L_20, L_21, List_1_Insert_mBFD03080C07C43661E1BC0655F8CDE6FEF8D50A0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:513>
 		Columns_DirtyVisibleColumns_m9C3CA8280B16B1D54A0E7469BFE156EDB0F0E839(__this, NULL);
 	}
 
 IL_0078:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:515>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_22 = ___1_column;
 		NullCheck(L_22);
 		Column_set_collection_m31993F10F47ABFEA9BA523CC9DB916DCA10893C6_inline(L_22, __this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:516>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_23 = ___1_column;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_24 = (EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69*)il2cpp_codegen_object_new(EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mE04B29848A80E008827E634B6FB14A22D1B85175(L_24, __this, (intptr_t)((void*)Columns_OnColumnsPropertyChanged_m1E638CEA49DC181ACBDE48BF98EEEC3CCE471E72_RuntimeMethod_var), NULL);
 		NullCheck(L_23);
 		Column_add_propertyChanged_m0B0CC0C4442092CD02346A33F7932F71954586BB(L_23, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:517>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_25 = ___1_column;
 		Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346* L_26 = (Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346*)il2cpp_codegen_object_new(Action_2_t240BAEB1DC7A6558995FFCB7E0186F2ABB2CE346_il2cpp_TypeInfo_var);
 		Action_2__ctor_m76F3C2B34919F8C03E2EA99DFA9ADC2B87C3EE74(L_26, __this, (intptr_t)((void*)Columns_OnColumnChanged_m36D447F6D7178D2B7809ADC9C1D552DE8A91E9E1_RuntimeMethod_var), NULL);
 		NullCheck(L_25);
 		Column_add_changed_mC0056A7DF1F520FF319B7380BC4301F100C32703(L_25, L_26, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:518>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_27 = ___1_column;
 		Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8* L_28 = (Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8*)il2cpp_codegen_object_new(Action_1_t1EA00726877CBFFB94EE52CCD9672A96472984B8_il2cpp_TypeInfo_var);
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_28, __this, (intptr_t)((void*)Columns_OnColumnResized_m4B0B2D283D85172AA2CBBE0E15928DAAB9DE094D_RuntimeMethod_var), NULL);
 		NullCheck(L_27);
 		Column_add_resized_mE3329124101B9C523CEF460CD32A13D649E450D5(L_27, L_28, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:519>
 		Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* L_29 = __this->___columnAdded;
 		Action_2_t5F23CC3B7A8A73A4EA03ECC4C0C36453937843DB* L_30 = L_29;
 		if (L_30)
@@ -18950,9 +20361,11 @@ IL_00c5:
 
 IL_00cd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:520>
 		return;
 	}
 }
+// Method Definition Index: 14589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* Columns_get_Item_mCDA0F23E75904095E77A95508DE852FC4AFB57A9 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18963,6 +20376,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Column_tD686764EBBB4AFE8473E2464D0039885E3A2E
 	}
 	Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:538>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		int32_t L_1 = ___0_index;
 		NullCheck(L_0);
@@ -18974,10 +20388,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Column_tD686764EBBB4AFE8473E2464D0039885E3A2E
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:538>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_3 = V_0;
 		return L_3;
 	}
 }
+// Method Definition Index: 14590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* Columns_get_Item_mD49A26D6308E8CA3A275E0BC9CDF87C971714E25 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18994,6 +20410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Column_tD686764EBBB4AFE8473E2464D0039885E3A2E
 	bool V_2 = false;
 	Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* V_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:553>
 		RuntimeObject* L_0 = __this->___m_Columns;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -19033,11 +20450,13 @@ IL_0041:
 
 IL_0010_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:553>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_5;
 				L_5 = InterfaceFuncInvoker0< Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(0, IEnumerator_1_t6C561189597D7102947B2C2D0FCE829F1CFCE163_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:555>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_6 = V_1;
 				NullCheck(L_6);
 				String_t* L_7;
@@ -19053,6 +20472,7 @@ IL_0010_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:556>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_11 = V_1;
 				V_3 = L_11;
 				goto IL_0046;
@@ -19064,6 +20484,7 @@ IL_002c_1:
 
 IL_002d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:553>
 				RuntimeObject* L_12 = V_0;
 				NullCheck(L_12);
 				bool L_13;
@@ -19085,16 +20506,19 @@ IL_002d_1:
 
 IL_0042:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:558>
 		V_3 = (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)NULL;
 		goto IL_0046;
 	}
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:559>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_14 = V_3;
 		return L_14;
 	}
 }
+// Method Definition Index: 14591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_ReorderDisplay_m0DB16BB48FAD687B9C59869FC476AE28F2E8DD1E (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, int32_t ___0_from, int32_t ___1_to, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19109,23 +20533,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_ReorderDisplay_m0DB16BB48FAD687B
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* G_B2_0 = NULL;
 	Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:571>
 		Columns_InitOrderColumns_mF752F6FF0D9436D2396DF57AB5DCB4E6FEF7DA64(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:573>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_DisplayColumns;
 		int32_t L_1 = ___0_from;
 		NullCheck(L_0);
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_2;
 		L_2 = List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D(L_0, L_1, List_1_get_Item_m453B8162B3D22526457B50E18F3370E802B7F20D_RuntimeMethod_var);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:575>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_3 = __this->___m_DisplayColumns;
 		int32_t L_4 = ___0_from;
 		NullCheck(L_3);
 		List_1_RemoveAt_m22E0C8D2F98EB6DA16392FFD3B4D9FE1374B19B3(L_3, L_4, List_1_RemoveAt_m22E0C8D2F98EB6DA16392FFD3B4D9FE1374B19B3_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:576>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_5 = __this->___m_DisplayColumns;
 		int32_t L_6 = ___1_to;
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_7 = V_0;
 		NullCheck(L_5);
 		List_1_Insert_mBFD03080C07C43661E1BC0655F8CDE6FEF8D50A0(L_5, L_6, L_7, List_1_Insert_mBFD03080C07C43661E1BC0655F8CDE6FEF8D50A0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:577>
 		Columns_DirtyVisibleColumns_m9C3CA8280B16B1D54A0E7469BFE156EDB0F0E839(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:578>
 		Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* L_8 = __this->___columnReordered;
 		Action_3_tD4FEFC6A317A295868086BEB12578A006464E2D5* L_9 = L_8;
 		if (L_9)
@@ -19150,9 +20580,11 @@ IL_0043:
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:579>
 		return;
 	}
 }
+// Method Definition Index: 14592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_InitOrderColumns_mF752F6FF0D9436D2396DF57AB5DCB4E6FEF7DA64 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19164,6 +20596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_InitOrderColumns_mF752F6FF0D9436
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:583>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_DisplayColumns;
 		V_0 = (bool)((((RuntimeObject*)(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -19173,6 +20606,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_InitOrderColumns_mF752F6FF0D9436
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:585>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_m6F3F906165924F1770FEF747187EA98F2D0DF74E(L_2, __this, List_1__ctor_m6F3F906165924F1770FEF747187EA98F2D0DF74E_RuntimeMethod_var);
 		__this->___m_DisplayColumns = L_2;
@@ -19181,9 +20615,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_InitOrderColumns_mF752F6FF0D9436
 
 IL_001c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:587>
 		return;
 	}
 }
+// Method Definition Index: 14593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_DirtyVisibleColumns_m9C3CA8280B16B1D54A0E7469BFE156EDB0F0E839 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19194,7 +20630,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_DirtyVisibleColumns_m9C3CA8280B1
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:591>
 		__this->___m_VisibleColumnsDirty = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:593>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = __this->___m_VisibleColumns;
 		V_0 = (bool)((!(((RuntimeObject*)(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_1 = V_0;
@@ -19204,6 +20642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_DirtyVisibleColumns_m9C3CA8280B1
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:594>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = __this->___m_VisibleColumns;
 		NullCheck(L_2);
 		List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_inline(L_2, List_1_Clear_m6DF5D693BAB186237F9C35AB8345E16FCE7F232C_RuntimeMethod_var);
@@ -19211,9 +20650,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_DirtyVisibleColumns_m9C3CA8280B1
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:595>
 		return;
 	}
 }
+// Method Definition Index: 14594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_UpdateVisibleColumns_mBB7D9B59473BA1CFEECA37F94D39F07804D4EDC1 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19238,6 +20679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_UpdateVisibleColumns_mBB7D9B5947
 	List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* G_B5_1 = NULL;
 	List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* G_B5_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:599>
 		bool L_0 = __this->___m_VisibleColumnsDirty;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 		bool L_1 = V_0;
@@ -19247,12 +20689,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_UpdateVisibleColumns_mBB7D9B5947
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:600>
 		goto IL_0079;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:602>
 		Columns_InitOrderColumns_mF752F6FF0D9436D2396DF57AB5DCB4E6FEF7DA64(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:604>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_2 = __this->___m_VisibleColumns;
 		V_1 = (bool)((((RuntimeObject*)(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_3 = V_1;
@@ -19262,6 +20707,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:606>
 		RuntimeObject* L_4 = __this->___m_Columns;
 		NullCheck(L_4);
 		int32_t L_5;
@@ -19274,6 +20720,7 @@ IL_0010:
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:608>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_7 = __this->___m_VisibleColumns;
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_8 = __this->___m_DisplayColumns;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t173F24214AA0EC31CD068E3F77FC5242112A19DB_il2cpp_TypeInfo_var);
@@ -19310,19 +20757,23 @@ IL_0067:
 		L_14 = List_1_FindAll_mE69DE2C3E88D8406D49BFAB5C8C50FF9A306F771(G_B6_1, G_B6_0, List_1_FindAll_mE69DE2C3E88D8406D49BFAB5C8C50FF9A306F771_RuntimeMethod_var);
 		NullCheck(G_B6_2);
 		List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7(G_B6_2, L_14, List_1_AddRange_m33B47B23BC019E0435101AED01538A0B951448C7_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:609>
 		__this->___m_VisibleColumnsDirty = (bool)0;
 	}
 
 IL_0079:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:610>
 		return;
 	}
 }
+// Method Definition Index: 14595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_NotifyChange_m3AB3847E0497AB3E33F2BD2BC8E882E569D2B096 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* G_B2_0 = NULL;
 	Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:614>
 		Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* L_0 = __this->___changed;
 		Action_1_tC7DA3F3177E0ABC8E0B6FB2D4D2F72C303E1A04F* L_1 = L_0;
 		if (L_1)
@@ -19345,14 +20796,17 @@ IL_000d:
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:615>
 		return;
 	}
 }
+// Method Definition Index: 14596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns_NotifyPropertyChanged_m2924E2AC20F8978CEE0FFA019F398C3650C9DD96 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E* ___0_property, const RuntimeMethod* method) 
 {
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* G_B2_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:619>
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_0 = __this->___propertyChanged;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_1 = L_0;
 		if (L_1)
@@ -19378,9 +20832,11 @@ IL_000d:
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:620>
 		return;
 	}
 }
+// Method Definition Index: 14597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__ctor_mE41E3859EBB487EB15E5E19A7A6AE69034367BA8 (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19391,18 +20847,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__ctor_mE41E3859EBB487EB15E5E19A7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:172>
 		List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4* L_0 = (List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4*)il2cpp_codegen_object_new(List_1_tD1A1A4E269D550491A33C35C61E549EBA163D6F4_il2cpp_TypeInfo_var);
 		List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52(L_0, List_1__ctor_mC12FD03E8FBB2F27B51524C7D291AF3898F3BD52_RuntimeMethod_var);
 		__this->___m_Columns = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Columns), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:175>
 		__this->___m_VisibleColumnsDirty = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:177>
 		__this->___m_StretchMode = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:178>
 		__this->___m_Reorderable = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:179>
 		__this->___m_Resizable = (bool)1;
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 14598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__cctor_m329A5DCD8A3F147ACF73FD3287DE4062B44D9B68 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19418,6 +20880,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__cctor_m329A5DCD8A3F147ACF73FD32
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:43>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral55A9E9C7D4710B44B4BBD64F214B3FEF4FC11315, NULL);
@@ -19450,6 +20913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__cctor_m329A5DCD8A3F147ACF73FD32
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___primaryColumnNameProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:44>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralC4A2D3E595B5B1DC4A69C06D1BB7388A1DB10EAF, NULL);
 		((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___reorderableProperty = L_1;
@@ -19481,6 +20945,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__cctor_m329A5DCD8A3F147ACF73FD32
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___reorderableProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:45>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral833226C3BE0ECF5A3D641F7980B5261067479FF1, NULL);
 		((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___resizableProperty = L_2;
@@ -19512,6 +20977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__cctor_m329A5DCD8A3F147ACF73FD32
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___resizableProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:46>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_3;
 		L_3 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralDC37B6B6ED6CBF76DF6DEA6220EB28D10F0BF084, NULL);
 		((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___resizePreviewProperty = L_3;
@@ -19543,6 +21009,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__cctor_m329A5DCD8A3F147ACF73FD32
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___resizePreviewProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:47>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_4;
 		L_4 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralAEE166D2C02E38D09B0873FC664743001431210C, NULL);
 		((Columns_t487EAF3B634F6D919D58F1927099A8883964831B_StaticFields*)il2cpp_codegen_static_fields_for(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var))->___stretchModeProperty = L_4;
@@ -19593,6 +21060,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Columns__cctor_m329A5DCD8A3F147ACF73FD32
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m2EF6BEB50986D8F7E578AE3813FCE0191C4F64A2 (UxmlObjectFactory_t55FDBB047E81DE416728BB735362108A2D846069* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19601,6 +21069,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m2EF6BEB50986D8F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlObjectFactory_1__ctor_m523BF87C986098716AC08E63DBBD12CFEF608388_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlObjectFactory_1__ctor_m523BF87C986098716AC08E63DBBD12CFEF608388(__this, UxmlObjectFactory_1__ctor_m523BF87C986098716AC08E63DBBD12CFEF608388_RuntimeMethod_var);
 		return;
@@ -19614,6 +21083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m2EF6BEB50986D8F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mD486EB20183A757D8FD1062BC7C5A3F6E24501DC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19622,6 +21092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mD486EB20183A757D8FD1062B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t173F24214AA0EC31CD068E3F77FC5242112A19DB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		U3CU3Ec_t173F24214AA0EC31CD068E3F77FC5242112A19DB* L_0 = (U3CU3Ec_t173F24214AA0EC31CD068E3F77FC5242112A19DB*)il2cpp_codegen_object_new(U3CU3Ec_t173F24214AA0EC31CD068E3F77FC5242112A19DB_il2cpp_TypeInfo_var);
 		U3CU3Ec__ctor_m16632BD95B26545AAF2E51BA592EDF5A957C7D27(L_0, NULL);
@@ -19630,16 +21101,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mD486EB20183A757D8FD1062B
 		return;
 	}
 }
+// Method Definition Index: 14604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m16632BD95B26545AAF2E51BA592EDF5A957C7D27 (U3CU3Ec_t173F24214AA0EC31CD068E3F77FC5242112A19DB* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 14605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CUpdateVisibleColumnsU3Eb__87_0_m2FD1C7AE9A6C1E9B5446803FC4DE6FC19B32492B (U3CU3Ec_t173F24214AA0EC31CD068E3F77FC5242112A19DB* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_c, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:608>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_c;
 		NullCheck(L_0);
 		bool L_1;
@@ -19663,6 +21138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CUpdateVisibleColumnsU3Eb__87_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_add_columnSortingChanged_m0644BFFA36968A3EB36BB78D8EA69135CD4D2261 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19671,6 +21147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_add_columnSortingC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
@@ -19705,6 +21182,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_remove_columnSortingChanged_mA05F7E6E6E4539F12F85D2E0C7DD7EC29A15BD07 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19713,6 +21191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_remove_columnSorti
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
@@ -19747,6 +21226,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_add_headerContextMenuPopulateEvent_mE122EA9E21AA7D45137396E9BBB5434DDF4FB6B1 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19755,6 +21235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_add_headerContextM
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t723CF5545926725AE4B055BB8E304D27E617A846_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* V_0 = NULL;
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* V_1 = NULL;
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* V_2 = NULL;
@@ -19789,6 +21270,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_remove_headerContextMenuPopulateEvent_mAAF3FBB6EE3E77D41451A4469A942D65D447D066 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19797,6 +21279,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_remove_headerConte
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t723CF5545926725AE4B055BB8E304D27E617A846_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* V_0 = NULL;
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* V_1 = NULL;
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* V_2 = NULL;
@@ -19831,33 +21314,42 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* MultiColumnController_get_header_mDF5017D7AEE2E66EA19CB9337D1D2BD4DAF002F2 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:75>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		return L_0;
 	}
 }
+// Method Definition Index: 14611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_get_sortingMode_m0934133F1EDCC1F830B432C4076DA6B76F4011F0 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:79>
 		int32_t L_0 = __this->___m_SortingMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 14612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_set_sortingMode_mD96281C47051686E56FC8A46CF0470B962B0556D (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:82>
 		int32_t L_0 = ___0_value;
 		__this->___m_SortingMode = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:83>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_1;
 		L_1 = MultiColumnController_get_header_mDF5017D7AEE2E66EA19CB9337D1D2BD4DAF002F2_inline(__this, NULL);
 		int32_t L_2 = __this->___m_SortingMode;
 		NullCheck(L_1);
 		MultiColumnCollectionHeader_set_sortingEnabled_m645D08AED802A4528905A1E1EBE1C5E05570CC54(L_1, (bool)((!(((uint32_t)L_2) <= ((uint32_t)0)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:84>
 		return;
 	}
 }
+// Method Definition Index: 14613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03DCAACC53A4B5D86DF9E752EE0968DB (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_columns, SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* ___1_sortDescriptions, List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F* ___2_sortedColumns, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19885,7 +21377,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:94>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:96>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = ___0_columns;
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_1 = ___1_sortDescriptions;
 		List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F* L_2 = ___2_sortedColumns;
@@ -19898,26 +21392,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03D
 		VisualElement_set_viewDataKey_m6318C0A701350678B0DBF34939C3BC392134B092(L_4, L_5, NULL);
 		__this->___m_MultiColumnHeader = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MultiColumnHeader), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:97>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_6 = __this->___m_MultiColumnHeader;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_7, __this, (intptr_t)((void*)MultiColumnController_OnColumnSortingChanged_mAC35389FEFE61263CE022FBDDD9768A7B93E72BF_RuntimeMethod_var), NULL);
 		NullCheck(L_6);
 		MultiColumnCollectionHeader_add_columnSortingChanged_m43BAF67355CFCB66D6465229043049559E7EA896(L_6, L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:98>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_8 = __this->___m_MultiColumnHeader;
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_9 = (Action_2_t723CF5545926725AE4B055BB8E304D27E617A846*)il2cpp_codegen_object_new(Action_2_t723CF5545926725AE4B055BB8E304D27E617A846_il2cpp_TypeInfo_var);
 		Action_2__ctor_mE14728BD9617D501CA053AA71FB33165B1A10592(L_9, __this, (intptr_t)((void*)MultiColumnController_OnContextMenuPopulateEvent_mFC8F40C80E44DFE9FBB33E073337C63E65E88A85_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		MultiColumnCollectionHeader_add_contextMenuPopulateEvent_m15718C59580FF0A5FF191609DD3789680BDFFA3A(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:99>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_10 = __this->___m_MultiColumnHeader;
 		Action_2_t28390B369564138BA256B9D0831BFEC2F9FF1006* L_11 = (Action_2_t28390B369564138BA256B9D0831BFEC2F9FF1006*)il2cpp_codegen_object_new(Action_2_t28390B369564138BA256B9D0831BFEC2F9FF1006_il2cpp_TypeInfo_var);
 		Action_2__ctor_m13A0AC696581FC3294FE28C19956A313B4D1B0F1(L_11, __this, (intptr_t)((void*)MultiColumnController_OnColumnResized_m9D5FF4C787926A7AA8435F84BF2DE206000DC44E_RuntimeMethod_var), NULL);
 		NullCheck(L_10);
 		MultiColumnCollectionHeader_add_columnResized_m3F1F30C04195CBC0CDB782C289A538A144577E5E(L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:100>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_12 = __this->___m_MultiColumnHeader;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_13 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_13, __this, (intptr_t)((void*)MultiColumnController_OnViewDataRestored_m6BBC79449C01FDF8D3FDC610BF4FF0EF000DFD30_RuntimeMethod_var), NULL);
 		NullCheck(L_12);
 		MultiColumnCollectionHeader_add_viewDataRestored_m6879F3873E4BD5D506CB37B66BD3538B8B640629(L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:102>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_14 = __this->___m_MultiColumnHeader;
 		NullCheck(L_14);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_15;
@@ -19926,6 +21425,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03D
 		Action_2__ctor_m002A8DD0BA5DA5D2680EC9AF53323C9EE95D12C5(L_16, __this, (intptr_t)((void*)MultiColumnController_OnColumnAdded_mA6C7E7C253115B832E9AEF10D797CBE651B76E21_RuntimeMethod_var), NULL);
 		NullCheck(L_15);
 		Columns_add_columnAdded_m6DE7B688436E629D9595A3E7B3B2A2284B96A55E(L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:103>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_17 = __this->___m_MultiColumnHeader;
 		NullCheck(L_17);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_18;
@@ -19934,6 +21434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03D
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_19, __this, (intptr_t)((void*)MultiColumnController_OnColumnRemoved_m1584DF8CC43CFA714D5CFA002F1337F86CC4445C_RuntimeMethod_var), NULL);
 		NullCheck(L_18);
 		Columns_add_columnRemoved_mD8D8F6B7CCBE23F338E36A178F64D0D43A48ED6E(L_18, L_19, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:104>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_20 = __this->___m_MultiColumnHeader;
 		NullCheck(L_20);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_21;
@@ -19942,6 +21443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03D
 		Action_3__ctor_m5E79A50729A327E48B8F30E0005D3F50A47EB43B(L_22, __this, (intptr_t)((void*)MultiColumnController_OnColumnReordered_m28187DEFDFA9DCD9B289DBCEF5BCC186612DD3AC_RuntimeMethod_var), NULL);
 		NullCheck(L_21);
 		Columns_add_columnReordered_m8C5C69066AA1236F5F4075D987E04B8063A1399D(L_21, L_22, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:106>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_23 = __this->___m_MultiColumnHeader;
 		NullCheck(L_23);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_24;
@@ -19950,6 +21452,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03D
 		Action_2__ctor_m76F3C2B34919F8C03E2EA99DFA9ADC2B87C3EE74(L_25, __this, (intptr_t)((void*)MultiColumnController_OnColumnsChanged_m1CAAAF20A35734D855FD511F75BF5DD8E13DECF7_RuntimeMethod_var), NULL);
 		NullCheck(L_24);
 		Columns_add_columnChanged_mF2493C9FAF9CFC4ADF7025E3E29DAF501E7FF1F0(L_24, L_25, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:107>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_26 = __this->___m_MultiColumnHeader;
 		NullCheck(L_26);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_27;
@@ -19958,14 +21461,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__ctor_m5ADA6B6D03D
 		Action_1__ctor_m6EF8E493A3DB844C77A21EFE7F4DA5C2CD06A522(L_28, __this, (intptr_t)((void*)MultiColumnController_OnColumnChanged_m11B31093BE5AC92256DB1D3D9202154849001720_RuntimeMethod_var), NULL);
 		NullCheck(L_27);
 		Columns_add_changed_m9B9C184260A072A66214F35F6BFCB8B1EAC88BF0(L_27, L_28, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:108>
 		return;
 	}
 }
+// Method Definition Index: 14615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UnbindCellItem_m94DF208752A2F724C03DBBAB8188AAAF69A543B2 (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, int32_t ___1_rowIndex, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___2_column, const RuntimeMethod* method) 
 {
 	Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* G_B2_0 = NULL;
 	Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:124>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___2_column;
 		NullCheck(L_0);
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_1;
@@ -19992,9 +21498,11 @@ IL_000d:
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:125>
 		return;
 	}
 }
+// Method Definition Index: 14616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MultiColumnController_DefaultMakeCellItem_m5435A19A04AF917C0339006C58A2B2823AF7A580 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20007,14 +21515,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 	Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* V_0 = NULL;
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:129>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_0 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
 		Label__ctor_mEC3F9EF41CBD508BAA966A8C6C75EABBED3CB365(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:130>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_1 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 		String_t* L_2 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___cellLabelUssClassName;
 		NullCheck(L_1);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:131>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_3 = V_0;
 		V_1 = L_3;
 		goto IL_0017;
@@ -20022,10 +21533,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:132>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = V_1;
 		return L_4;
 	}
 }
+// Method Definition Index: 14618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MultiColumnController_MakeItem_mB641F8FEE2FD8A023CBF280DC2A13EE03D3F5002 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20051,6 +21564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B7_0 = NULL;
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B6_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:149>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_0, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = L_0;
@@ -20059,10 +21573,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 		NullCheck(L_1);
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_1, L_2, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:150>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = V_0;
 		String_t* L_4 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___rowContainerUssClassName;
 		NullCheck(L_3);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:152>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_5 = __this->___m_MultiColumnHeader;
 		NullCheck(L_5);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_6;
@@ -20108,19 +21624,23 @@ IL_00a3:
 
 IL_0038_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:152>
 				RuntimeObject* L_11 = V_1;
 				NullCheck(L_11);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12;
 				L_12 = InterfaceFuncInvoker0< Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* >::Invoke(0, IEnumerator_1_t6C561189597D7102947B2C2D0FCE829F1CFCE163_il2cpp_TypeInfo_var, L_11);
 				V_2 = L_12;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:154>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_13 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 				VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_13, NULL);
 				V_3 = L_13;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:155>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_14 = V_3;
 				il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 				String_t* L_15 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___cellUssClassName;
 				NullCheck(L_14);
 				VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_14, L_15, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:157>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_16 = V_2;
 				NullCheck(L_16);
 				Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_17;
@@ -20166,16 +21686,19 @@ IL_0064_1:
 IL_006d_1:
 			{
 				V_4 = G_B7_0;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:158>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_22 = V_3;
 				il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 				PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_23 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___bindableElementPropertyName;
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_24 = V_4;
 				NullCheck(L_22);
 				VisualElement_SetProperty_m2EB182A4E57AD33CACC3DC0209DCDB5D8773F7E6(L_22, L_23, L_24, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:160>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_25 = V_3;
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_26 = V_4;
 				NullCheck(L_25);
 				VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_25, L_26, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:161>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_27 = V_0;
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_28 = V_3;
 				NullCheck(L_27);
@@ -20184,6 +21707,7 @@ IL_006d_1:
 
 IL_008f_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:152>
 				RuntimeObject* L_29 = V_1;
 				NullCheck(L_29);
 				bool L_30;
@@ -20205,6 +21729,7 @@ IL_008f_1:
 
 IL_00a4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:164>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_31 = V_0;
 		V_5 = L_31;
 		goto IL_00a9;
@@ -20212,10 +21737,12 @@ IL_00a4:
 
 IL_00a9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:165>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_32 = V_5;
 		return L_32;
 	}
 }
+// Method Definition Index: 14620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UnbindItem_m5A9033D25E1E9DCDFFFF33B93255C81FACE362BA (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_element, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20236,10 +21763,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UnbindItem_m5A9033
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_3 = NULL;
 	bool V_4 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:196>
 		int32_t L_0 = ___1_index;
 		int32_t L_1;
 		L_1 = MultiColumnController_GetSourceIndex_m4167D0B151DA794691030E0DF1A457B1BBCD7FC5(__this, L_0, NULL);
 		___1_index = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:197>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = ___0_element;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -20282,11 +21811,13 @@ IL_006d:
 
 IL_0019_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:197>
 				RuntimeObject* L_7 = V_0;
 				NullCheck(L_7);
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8;
 				L_8 = InterfaceFuncInvoker0< VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* >::Invoke(0, IEnumerator_1_t78324F87C56E8CB9AD12B3C935CD06A25DF87479_il2cpp_TypeInfo_var, L_7);
 				V_1 = L_8;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:199>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_9 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 				PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_10 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_BoundColumnVePropertyName;
@@ -20294,6 +21825,7 @@ IL_0019_1:
 				RuntimeObject* L_11;
 				L_11 = VisualElement_GetProperty_m55B38972BE5AC52737BE671560381BDC2C8EAAD2(L_9, L_10, NULL);
 				V_2 = ((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)IsInstClass((RuntimeObject*)L_11, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:200>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_12 = V_2;
 				V_4 = (bool)((((RuntimeObject*)(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)L_12) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 				bool L_13 = V_4;
@@ -20303,11 +21835,13 @@ IL_0019_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:201>
 				goto IL_0059_1;
 			}
 
 IL_003e_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:203>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_14 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 				PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_15 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___bindableElementPropertyName;
@@ -20315,6 +21849,7 @@ IL_003e_1:
 				RuntimeObject* L_16;
 				L_16 = VisualElement_GetProperty_m55B38972BE5AC52737BE671560381BDC2C8EAAD2(L_14, L_15, NULL);
 				V_3 = ((VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)IsInstClass((RuntimeObject*)L_16, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:204>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_17 = V_3;
 				int32_t L_18 = ___1_index;
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_19 = V_2;
@@ -20323,6 +21858,7 @@ IL_003e_1:
 
 IL_0059_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:197>
 				RuntimeObject* L_20 = V_0;
 				NullCheck(L_20);
 				bool L_21;
@@ -20344,9 +21880,11 @@ IL_0059_1:
 
 IL_006e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:206>
 		return;
 	}
 }
+// Method Definition Index: 14621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_DestroyItem_mA8FC60E9009106CC46BBAFEEA382EC223F4B6FC3 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_element, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20369,6 +21907,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_DestroyItem_mA8FC6
 	Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* G_B6_0 = NULL;
 	Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* G_B5_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:214>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_element;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -20411,11 +21950,13 @@ IL_007a:
 
 IL_0010_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:214>
 				RuntimeObject* L_5 = V_0;
 				NullCheck(L_5);
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6;
 				L_6 = InterfaceFuncInvoker0< VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* >::Invoke(0, IEnumerator_1_t78324F87C56E8CB9AD12B3C935CD06A25DF87479_il2cpp_TypeInfo_var, L_5);
 				V_1 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:216>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_7 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 				PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_8 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_BoundColumnVePropertyName;
@@ -20423,6 +21964,7 @@ IL_0010_1:
 				RuntimeObject* L_9;
 				L_9 = VisualElement_GetProperty_m55B38972BE5AC52737BE671560381BDC2C8EAAD2(L_7, L_8, NULL);
 				V_2 = ((Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)IsInstClass((RuntimeObject*)L_9, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A_il2cpp_TypeInfo_var));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:217>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_10 = V_2;
 				V_4 = (bool)((((RuntimeObject*)(Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)L_10) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 				bool L_11 = V_4;
@@ -20432,11 +21974,13 @@ IL_0010_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:218>
 				goto IL_0066_1;
 			}
 
 IL_0035_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:220>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_12 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 				PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_13 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___bindableElementPropertyName;
@@ -20444,6 +21988,7 @@ IL_0035_1:
 				RuntimeObject* L_14;
 				L_14 = VisualElement_GetProperty_m55B38972BE5AC52737BE671560381BDC2C8EAAD2(L_12, L_13, NULL);
 				V_3 = ((VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)IsInstClass((RuntimeObject*)L_14, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:221>
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_15 = V_2;
 				NullCheck(L_15);
 				Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_16;
@@ -20469,6 +22014,7 @@ IL_0052_1:
 
 IL_0059_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:222>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_19 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
 				PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_20 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_BoundColumnVePropertyName;
@@ -20479,6 +22025,7 @@ IL_0059_1:
 
 IL_0066_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:214>
 				RuntimeObject* L_22 = V_0;
 				NullCheck(L_22);
 				bool L_23;
@@ -20500,9 +22047,11 @@ IL_0066_1:
 
 IL_007b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:224>
 		return;
 	}
 }
+// Method Definition Index: 14622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_PrepareView_mE1911CAC67E0E11D277F8AC9958835C9AA1A707B (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* ___0_collectionView, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20524,6 +22073,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_PrepareView_mE1911
 	Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:233>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		V_0 = (bool)((!(((RuntimeObject*)(BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_1 = V_0;
@@ -20533,16 +22083,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_PrepareView_mE1911
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:235>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral94042AEE17DC8D42AAEA404540B3CF173877EB0F, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:236>
 		goto IL_00ef;
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:239>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_2 = ___0_collectionView;
 		__this->___m_View = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_View), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:242>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_3, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = L_3;
@@ -20552,14 +22106,17 @@ IL_001f:
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_4, L_5, NULL);
 		__this->___m_HeaderContainer = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HeaderContainer), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:243>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6 = __this->___m_HeaderContainer;
 		String_t* L_7 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___headerContainerUssClassName;
 		NullCheck(L_6);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_6, L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:244>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8 = __this->___m_HeaderContainer;
 		String_t* L_9 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_HeaderContainerViewDataKey;
 		NullCheck(L_8);
 		VisualElement_set_viewDataKey_m6318C0A701350678B0DBF34939C3BC392134B092(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:245>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_10 = ___0_collectionView;
 		NullCheck(L_10);
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_11;
@@ -20570,10 +22127,12 @@ IL_001f:
 		V_1 = L_12;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_13 = __this->___m_HeaderContainer;
 		Hierarchy_Insert_m99CF61B5910EEE72983EC04C0FF49102DC63E32D((&V_1), 0, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:246>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_14 = __this->___m_HeaderContainer;
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_15 = __this->___m_MultiColumnHeader;
 		NullCheck(L_14);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_14, L_15, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:249>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_16 = __this->___m_View;
 		NullCheck(L_16);
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_17;
@@ -20585,6 +22144,7 @@ IL_001f:
 		Action_1__ctor_m770CD2F8BB65F2EDA5128CA2F96D71C35B23E859(L_19, __this, (intptr_t)((void*)MultiColumnController_OnHorizontalScrollerValueChanged_mFF5989505D13875F4F2A39ED0E6E00EBF5D72669_RuntimeMethod_var), NULL);
 		NullCheck(L_18);
 		Scroller_add_valueChanged_mEBE3F410DB7D57597D8A7748805CB4CE4371D42B(L_18, L_19, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:250>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_20 = __this->___m_View;
 		NullCheck(L_20);
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_21;
@@ -20596,6 +22156,7 @@ IL_001f:
 		EventCallback_1__ctor_mF06BFBEB6C98B9A486C131579BD98388B38997F5(L_23, __this, (intptr_t)((void*)MultiColumnController_OnViewportGeometryChanged_mBC1D63E66EFA5E6E71E04CD5CCFD6C982FE938D8_RuntimeMethod_var), NULL);
 		NullCheck(L_22);
 		CallbackEventHandler_RegisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m34764823E27F27068C7C0E4F34879B1C395A117F(L_22, L_23, 0, CallbackEventHandler_RegisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m34764823E27F27068C7C0E4F34879B1C395A117F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:251>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_24 = __this->___m_MultiColumnHeader;
 		NullCheck(L_24);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_25;
@@ -20608,9 +22169,11 @@ IL_001f:
 
 IL_00ef:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:252>
 		return;
 	}
 }
+// Method Definition Index: 14623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_Dispose_m55475D3E022798C0E46A33CEEE489AF2A024C49B (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20643,6 +22206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_Dispose_m55475D3E0
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:259>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		V_0 = (bool)((!(((RuntimeObject*)(BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_1 = V_0;
@@ -20652,6 +22216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_Dispose_m55475D3E0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:261>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_2 = __this->___m_View;
 		NullCheck(L_2);
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_3;
@@ -20663,6 +22228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_Dispose_m55475D3E0
 		Action_1__ctor_m770CD2F8BB65F2EDA5128CA2F96D71C35B23E859(L_5, __this, (intptr_t)((void*)MultiColumnController_OnHorizontalScrollerValueChanged_mFF5989505D13875F4F2A39ED0E6E00EBF5D72669_RuntimeMethod_var), NULL);
 		NullCheck(L_4);
 		Scroller_remove_valueChanged_mB7708F8273719325F9CD3C3B568451D91A603A94(L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:262>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_6 = __this->___m_View;
 		NullCheck(L_6);
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_7;
@@ -20674,12 +22240,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_Dispose_m55475D3E0
 		EventCallback_1__ctor_mF06BFBEB6C98B9A486C131579BD98388B38997F5(L_9, __this, (intptr_t)((void*)MultiColumnController_OnViewportGeometryChanged_mBC1D63E66EFA5E6E71E04CD5CCFD6C982FE938D8_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		CallbackEventHandler_UnregisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m7E6F5C986914E13F679AC4D1E8F0131F9C2A06E2(L_8, L_9, 0, CallbackEventHandler_UnregisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m7E6F5C986914E13F679AC4D1E8F0131F9C2A06E2_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:263>
 		__this->___m_View = (BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_View), (void*)(BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE*)NULL);
 	}
 
 IL_005c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:266>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_10 = __this->___m_MultiColumnHeader;
 		NullCheck(L_10);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_11;
@@ -20688,26 +22256,31 @@ IL_005c:
 		EventCallback_1__ctor_mF06BFBEB6C98B9A486C131579BD98388B38997F5(L_12, __this, (intptr_t)((void*)MultiColumnController_OnColumnContainerGeometryChanged_mA1947A515F6D232DCCC9C15BB1DC7F33AD78DF3F_RuntimeMethod_var), NULL);
 		NullCheck(L_11);
 		CallbackEventHandler_UnregisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m7E6F5C986914E13F679AC4D1E8F0131F9C2A06E2(L_11, L_12, 0, CallbackEventHandler_UnregisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m7E6F5C986914E13F679AC4D1E8F0131F9C2A06E2_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:267>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_13 = __this->___m_MultiColumnHeader;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_14 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_14, __this, (intptr_t)((void*)MultiColumnController_OnColumnSortingChanged_mAC35389FEFE61263CE022FBDDD9768A7B93E72BF_RuntimeMethod_var), NULL);
 		NullCheck(L_13);
 		MultiColumnCollectionHeader_remove_columnSortingChanged_mE0DA66039E88D4A120CC4031F62CA11FA18C04BF(L_13, L_14, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:268>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_15 = __this->___m_MultiColumnHeader;
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_16 = (Action_2_t723CF5545926725AE4B055BB8E304D27E617A846*)il2cpp_codegen_object_new(Action_2_t723CF5545926725AE4B055BB8E304D27E617A846_il2cpp_TypeInfo_var);
 		Action_2__ctor_mE14728BD9617D501CA053AA71FB33165B1A10592(L_16, __this, (intptr_t)((void*)MultiColumnController_OnContextMenuPopulateEvent_mFC8F40C80E44DFE9FBB33E073337C63E65E88A85_RuntimeMethod_var), NULL);
 		NullCheck(L_15);
 		MultiColumnCollectionHeader_remove_contextMenuPopulateEvent_mD059D7EB536AA4045CB251AE9B0D55AB43B1D89F(L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:269>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_17 = __this->___m_MultiColumnHeader;
 		Action_2_t28390B369564138BA256B9D0831BFEC2F9FF1006* L_18 = (Action_2_t28390B369564138BA256B9D0831BFEC2F9FF1006*)il2cpp_codegen_object_new(Action_2_t28390B369564138BA256B9D0831BFEC2F9FF1006_il2cpp_TypeInfo_var);
 		Action_2__ctor_m13A0AC696581FC3294FE28C19956A313B4D1B0F1(L_18, __this, (intptr_t)((void*)MultiColumnController_OnColumnResized_m9D5FF4C787926A7AA8435F84BF2DE206000DC44E_RuntimeMethod_var), NULL);
 		NullCheck(L_17);
 		MultiColumnCollectionHeader_remove_columnResized_mB1FF9EF20F8E3DF0759FAE65AD85166FBB5048F3(L_17, L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:270>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_19 = __this->___m_MultiColumnHeader;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_20 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_20, __this, (intptr_t)((void*)MultiColumnController_OnViewDataRestored_m6BBC79449C01FDF8D3FDC610BF4FF0EF000DFD30_RuntimeMethod_var), NULL);
 		NullCheck(L_19);
 		MultiColumnCollectionHeader_remove_viewDataRestored_m74B9D74E48AF1D920B2144D3462A8A18D49C7DA5(L_19, L_20, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:271>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_21 = __this->___m_MultiColumnHeader;
 		NullCheck(L_21);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_22;
@@ -20716,6 +22289,7 @@ IL_005c:
 		Action_2__ctor_m002A8DD0BA5DA5D2680EC9AF53323C9EE95D12C5(L_23, __this, (intptr_t)((void*)MultiColumnController_OnColumnAdded_mA6C7E7C253115B832E9AEF10D797CBE651B76E21_RuntimeMethod_var), NULL);
 		NullCheck(L_22);
 		Columns_remove_columnAdded_mC05217F3C8C8DB4EB8B87C8D4F841B7E6751E2D4(L_22, L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:272>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_24 = __this->___m_MultiColumnHeader;
 		NullCheck(L_24);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_25;
@@ -20724,6 +22298,7 @@ IL_005c:
 		Action_1__ctor_mABC0A74E2D09A84EE658DC70DB5EF1DAB87D8CC6(L_26, __this, (intptr_t)((void*)MultiColumnController_OnColumnRemoved_m1584DF8CC43CFA714D5CFA002F1337F86CC4445C_RuntimeMethod_var), NULL);
 		NullCheck(L_25);
 		Columns_remove_columnRemoved_m5F64EB1B584BE4290BA4D9F86B4479C95AAE3E2C(L_25, L_26, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:273>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_27 = __this->___m_MultiColumnHeader;
 		NullCheck(L_27);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_28;
@@ -20732,6 +22307,7 @@ IL_005c:
 		Action_3__ctor_m5E79A50729A327E48B8F30E0005D3F50A47EB43B(L_29, __this, (intptr_t)((void*)MultiColumnController_OnColumnReordered_m28187DEFDFA9DCD9B289DBCEF5BCC186612DD3AC_RuntimeMethod_var), NULL);
 		NullCheck(L_28);
 		Columns_remove_columnReordered_m49D026E037DF08832118CA4D792B94D2A39426CB(L_28, L_29, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:274>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_30 = __this->___m_MultiColumnHeader;
 		NullCheck(L_30);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_31;
@@ -20740,6 +22316,7 @@ IL_005c:
 		Action_2__ctor_m76F3C2B34919F8C03E2EA99DFA9ADC2B87C3EE74(L_32, __this, (intptr_t)((void*)MultiColumnController_OnColumnsChanged_m1CAAAF20A35734D855FD511F75BF5DD8E13DECF7_RuntimeMethod_var), NULL);
 		NullCheck(L_31);
 		Columns_remove_columnChanged_mAE162F03BF201C04990963A963844DC1E6243AD8(L_31, L_32, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:275>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_33 = __this->___m_MultiColumnHeader;
 		NullCheck(L_33);
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_34;
@@ -20748,32 +22325,42 @@ IL_005c:
 		Action_1__ctor_m6EF8E493A3DB844C77A21EFE7F4DA5C2CD06A522(L_35, __this, (intptr_t)((void*)MultiColumnController_OnColumnChanged_m11B31093BE5AC92256DB1D3D9202154849001720_RuntimeMethod_var), NULL);
 		NullCheck(L_34);
 		Columns_remove_changed_mE228055C8C3A67930BF6815FB7E54F5DED7B4E31(L_34, L_35, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:276>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_36 = __this->___m_MultiColumnHeader;
 		NullCheck(L_36);
 		VisualElement_RemoveFromHierarchy_m5F43EA9B8CBA47EA2AEC2D75180713395AEECF64(L_36, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:277>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_37 = __this->___m_MultiColumnHeader;
 		NullCheck(L_37);
 		MultiColumnCollectionHeader_Dispose_m3AFE08A6A2AA666A8E3FB394667AA37A0C4E41D0(L_37, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:278>
 		__this->___m_MultiColumnHeader = (MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MultiColumnHeader), (void*)(MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:280>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_38 = __this->___m_HeaderContainer;
 		NullCheck(L_38);
 		VisualElement_RemoveFromHierarchy_m5F43EA9B8CBA47EA2AEC2D75180713395AEECF64(L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:281>
 		__this->___m_HeaderContainer = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HeaderContainer), (void*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:282>
 		return;
 	}
 }
+// Method Definition Index: 14624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnHorizontalScrollerValueChanged_mFF5989505D13875F4F2A39ED0E6E00EBF5D72669 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, float ___0_v, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:286>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		float L_1 = ___0_v;
 		NullCheck(L_0);
 		MultiColumnCollectionHeader_ScrollHorizontally_mF437DF1A10D576CC1037A06AB9D17EBFA9274C75(L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:287>
 		return;
 	}
 }
+// Method Definition Index: 14625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnViewportGeometryChanged_mBC1D63E66EFA5E6E71E04CD5CCFD6C982FE938D8 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A* ___0_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20788,6 +22375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnViewportGeometry
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:291>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -20803,6 +22391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnViewportGeometry
 		float L_5;
 		L_5 = InterfaceFuncInvoker0< float >::Invoke(47, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_4);
 		V_0 = ((float)il2cpp_codegen_add(L_2, L_5));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:292>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_6 = __this->___m_MultiColumnHeader;
 		NullCheck(L_6);
 		RuntimeObject* L_7;
@@ -20820,6 +22409,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnViewportGeometry
 		L_12 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019(((float)il2cpp_codegen_subtract(L_10, L_11)), NULL);
 		NullCheck(L_7);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(85, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_7, L_12);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:293>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_13 = __this->___m_MultiColumnHeader;
 		NullCheck(L_13);
 		RuntimeObject* L_14;
@@ -20836,19 +22426,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnViewportGeometry
 		L_19 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019(((float)il2cpp_codegen_subtract(L_17, L_18)), NULL);
 		NullCheck(L_14);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(85, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_14, L_19);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:295>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_20 = __this->___m_View;
 		MultiColumnController_UpdateContentContainer_m5325279F76F44EFFC65CFF175D434C0CEA088CAA(__this, L_20, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:296>
 		return;
 	}
 }
+// Method Definition Index: 14626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnContainerGeometryChanged_mA1947A515F6D232DCCC9C15BB1DC7F33AD78DF3F (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A* ___0_evt, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:300>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		MultiColumnController_UpdateContentContainer_m5325279F76F44EFFC65CFF175D434C0CEA088CAA(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:301>
 		return;
 	}
 }
+// Method Definition Index: 14627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateContentContainer_m5325279F76F44EFFC65CFF175D434C0CEA088CAA (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* ___0_collectionView, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20861,6 +22457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateContentConta
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:305>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
@@ -20870,6 +22467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateContentConta
 		L_2 = VisualElement_get_layoutSize_m9BD5E3873E98B8D66582571A7F62F890FE970F70_inline(L_1, NULL);
 		float L_3 = L_2.___x;
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:306>
 		float L_4 = V_0;
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_5 = ___0_collectionView;
 		NullCheck(L_5);
@@ -20887,6 +22485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateContentConta
 		float L_10;
 		L_10 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_4, L_9, NULL);
 		V_1 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:307>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_11 = ___0_collectionView;
 		NullCheck(L_11);
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_12;
@@ -20902,16 +22501,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateContentConta
 		L_16 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019(L_15, NULL);
 		NullCheck(L_14);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(173, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_14, L_16);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:308>
 		return;
 	}
 }
+// Method Definition Index: 14628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnSortingChanged_mAC35389FEFE61263CE022FBDDD9768A7B93E72BF (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:312>
 		MultiColumnController_UpdateDragger_mAC06E5507E511971AB53C8F9257A460A1E1BF419(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:314>
 		int32_t L_0;
 		L_0 = MultiColumnController_get_sortingMode_m0934133F1EDCC1F830B432C4076DA6B76F4011F0_inline(__this, NULL);
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)1))? 1 : 0);
@@ -20922,6 +22525,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnSortingCha
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:316>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_2 = __this->___m_View;
 		NullCheck(L_2);
 		BaseVerticalCollectionView_RefreshItems_m53943EBC70FFE5C66EE6A7FEF5ECA33DE80AC0D6(L_2, NULL);
@@ -20929,6 +22533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnSortingCha
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:319>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = __this->___columnSortingChanged;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_4 = L_3;
 		if (L_4)
@@ -20950,9 +22555,11 @@ IL_002f:
 
 IL_0035:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:320>
 		return;
 	}
 }
+// Method Definition Index: 14629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateDragger_mAC06E5507E511971AB53C8F9257A460A1E1BF419 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20963,6 +22570,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateDragger_mAC0
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:324>
 		int32_t L_0;
 		L_0 = MultiColumnController_get_sortingMode_m0934133F1EDCC1F830B432C4076DA6B76F4011F0_inline(__this, NULL);
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
@@ -20973,17 +22581,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_UpdateDragger_mAC0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:326>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_2 = __this->___m_View;
 		NullCheck(L_2);
 		ListViewDragger_t692E8911568C27949D7B443C4B82CB7925111BBD* L_3;
 		L_3 = BaseVerticalCollectionView_get_dragger_m561975581D087B9C51C90CDFC1D68EE6CECD9446_inline(L_2, NULL);
 		NullCheck(L_3);
 		ListViewDragger_set_enabled_mC378770D6F875B79B2D3E88B1C0801711A9A8934(L_3, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:327>
 		goto IL_0047;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:330>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_4 = __this->___m_View;
 		NullCheck(L_4);
 		ListViewDragger_t692E8911568C27949D7B443C4B82CB7925111BBD* L_5;
@@ -21002,9 +22613,11 @@ IL_0023:
 
 IL_0047:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:331>
 		return;
 	}
 }
+// Method Definition Index: 14630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_SortIfNeeded_m410E4F8A1F3786A52D104E2547B4C93C60B4D376 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21062,7 +22675,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_SortIfNeeded_m410E
 	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* G_B11_0 = NULL;
 	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* G_B10_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:335>
 		MultiColumnController_UpdateDragger_mAC06E5507E511971AB53C8F9257A460A1E1BF419(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:337>
 		int32_t L_0;
 		L_0 = MultiColumnController_get_sortingMode_m0934133F1EDCC1F830B432C4076DA6B76F4011F0_inline(__this, NULL);
 		if (!L_0)
@@ -21102,17 +22717,20 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:339>
 		goto IL_023d;
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:344>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_5 = __this->___m_View;
 		NullCheck(L_5);
 		CollectionVirtualizationController_t55D4B8A3B70A7C50AC8BEF90F18EF888017E7801* L_6;
 		L_6 = BaseVerticalCollectionView_get_virtualizationController_m9F693DB4D2F1F22F4EA3389ACFAB6A7D9B3EDB81(L_5, NULL);
 		NullCheck(L_6);
 		VirtualActionInvoker0::Invoke(20, L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:346>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_7 = __this->___m_SortedToSourceIndex;
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_8 = L_7;
 		if (L_8)
@@ -21134,6 +22752,7 @@ IL_0051:
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:347>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_9 = __this->___m_SourceToSortedIndex;
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_10 = L_9;
 		if (L_10)
@@ -21155,6 +22774,7 @@ IL_0063:
 
 IL_0069:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:349>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_11;
 		L_11 = MultiColumnController_get_header_mDF5017D7AEE2E66EA19CB9337D1D2BD4DAF002F2_inline(__this, NULL);
 		NullCheck(L_11);
@@ -21171,11 +22791,13 @@ IL_0069:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:351>
 		goto IL_023d;
 	}
 
 IL_0086:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:354>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_15 = __this->___m_View;
 		NullCheck(L_15);
 		RuntimeObject* L_16;
@@ -21184,6 +22806,7 @@ IL_0086:
 		int32_t L_17;
 		L_17 = InterfaceFuncInvoker0< int32_t >::Invoke(1, ICollection_t37E7B9DC5B4EF41D190D607F92835BF1171C0E8E_il2cpp_TypeInfo_var, L_16);
 		V_0 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:355>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_18 = __this->___m_SortedToSourceIndex;
 		if (L_18)
 		{
@@ -21200,6 +22823,7 @@ IL_0086:
 
 IL_00ab:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:356>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_21 = __this->___m_SourceToSortedIndex;
 		if (L_21)
 		{
@@ -21216,6 +22840,7 @@ IL_00ab:
 
 IL_00bf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:358>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_24 = __this->___m_View;
 		NullCheck(L_24);
 		CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* L_25;
@@ -21230,6 +22855,7 @@ IL_00bf:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:361>
 		il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_t5B361942F59C43867F72F5B0D244C2D537EC0694_il2cpp_TypeInfo_var);
 		PooledObject_1_t9CB3B8254592D2A8A28461F56F28442CBB5BE8DE L_28;
 		L_28 = CollectionPool_2_Get_mAC90788170550C49BE7E07E08DC24C6F4B1F282B((&V_6), CollectionPool_2_Get_mAC90788170550C49BE7E07E08DC24C6F4B1F282B_RuntimeMethod_var);
@@ -21248,6 +22874,7 @@ FINALLY_0189:
 		try
 		{
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:362>
 				il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_tA85818CDCAF07FA88B2D6086B534E854F586B3CD_il2cpp_TypeInfo_var);
 				PooledObject_1_tC6A8A6DF6A4185A13011596876191D066C091921 L_29;
 				L_29 = CollectionPool_2_Get_mE8D84C58E009EAED96FEC26BBC10183835CD857E((&V_8), CollectionPool_2_Get_mE8D84C58E009EAED96FEC26BBC10183835CD857E_RuntimeMethod_var);
@@ -21266,33 +22893,39 @@ FINALLY_0178_1:
 				try
 				{
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:365>
 						V_9 = 0;
 						goto IL_011d_2;
 					}
 
 IL_00f5_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:367>
 						BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_30 = V_1;
 						int32_t L_31 = V_9;
 						NullCheck(L_30);
 						int32_t L_32;
 						L_32 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(12, L_30, L_31);
 						V_10 = L_32;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:368>
 						Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_33 = V_8;
 						int32_t L_34 = V_10;
 						int32_t L_35 = V_9;
 						NullCheck(L_33);
 						Dictionary_2_set_Item_m420CFC153320557E6823B06767710D1E636E5BDF(L_33, L_34, L_35, Dictionary_2_set_Item_m420CFC153320557E6823B06767710D1E636E5BDF_RuntimeMethod_var);
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:369>
 						List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_36 = V_6;
 						int32_t L_37 = V_10;
 						NullCheck(L_36);
 						List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_36, L_37, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:365>
 						int32_t L_38 = V_9;
 						V_9 = ((int32_t)il2cpp_codegen_add(L_38, 1));
 					}
 
 IL_011d_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:365>
 						int32_t L_39 = V_9;
 						int32_t L_40 = V_0;
 						V_11 = (bool)((((int32_t)L_39) < ((int32_t)L_40))? 1 : 0);
@@ -21303,17 +22936,20 @@ IL_011d_2:
 						}
 					}
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:372>
 						List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_42 = V_6;
 						Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89* L_43 = (Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89*)il2cpp_codegen_object_new(Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89_il2cpp_TypeInfo_var);
 						Comparison_1__ctor_m7E05FE21370A028EA8A2792D028FFDAD83F24F6C(L_43, __this, (intptr_t)((void*)MultiColumnController_CombinedComparisonById_mE6BD82DF0816C960CC378A9D08130BD6FAB343F1_RuntimeMethod_var), NULL);
 						NullCheck(L_42);
 						List_1_Sort_m90CDC07AEBE737318A490F4C2BC6F2955443EDA4(L_42, L_43, List_1_Sort_m90CDC07AEBE737318A490F4C2BC6F2955443EDA4_RuntimeMethod_var);
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:375>
 						V_12 = 0;
 						goto IL_0165_2;
 					}
 
 IL_0141_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:377>
 						List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_44 = __this->___m_SortedToSourceIndex;
 						Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_45 = V_8;
 						List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_46 = V_6;
@@ -21326,12 +22962,14 @@ IL_0141_2:
 						L_49 = Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F(L_45, L_48, Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F_RuntimeMethod_var);
 						NullCheck(L_44);
 						List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_44, L_49, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:375>
 						int32_t L_50 = V_12;
 						V_12 = ((int32_t)il2cpp_codegen_add(L_50, 1));
 					}
 
 IL_0165_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:375>
 						int32_t L_51 = V_12;
 						List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_52 = V_6;
 						NullCheck(L_52);
@@ -21372,22 +23010,26 @@ IL_0198:
 
 IL_019b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:383>
 		V_14 = 0;
 		goto IL_01b7;
 	}
 
 IL_01a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:385>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_55 = __this->___m_SortedToSourceIndex;
 		int32_t L_56 = V_14;
 		NullCheck(L_55);
 		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_55, L_56, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:383>
 		int32_t L_57 = V_14;
 		V_14 = ((int32_t)il2cpp_codegen_add(L_57, 1));
 	}
 
 IL_01b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:383>
 		int32_t L_58 = V_14;
 		int32_t L_59 = V_0;
 		V_15 = (bool)((((int32_t)L_58) < ((int32_t)L_59))? 1 : 0);
@@ -21398,6 +23040,7 @@ IL_01b7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:387>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_61 = __this->___m_SortedToSourceIndex;
 		Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89* L_62 = (Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89*)il2cpp_codegen_object_new(Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89_il2cpp_TypeInfo_var);
 		Comparison_1__ctor_m7E05FE21370A028EA8A2792D028FFDAD83F24F6C(L_62, __this, (intptr_t)((void*)MultiColumnController_CombinedComparisonByIndex_m6FDCE0F06D1FB379694646721C2A6F3C376B8EA1_RuntimeMethod_var), NULL);
@@ -21407,21 +23050,25 @@ IL_01b7:
 
 IL_01db:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:391>
 		V_16 = 0;
 		goto IL_01f5;
 	}
 
 IL_01e0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:393>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_63 = __this->___m_SourceToSortedIndex;
 		NullCheck(L_63);
 		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_63, (-1), List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:391>
 		int32_t L_64 = V_16;
 		V_16 = ((int32_t)il2cpp_codegen_add(L_64, 1));
 	}
 
 IL_01f5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:391>
 		int32_t L_65 = V_16;
 		int32_t L_66 = V_0;
 		V_17 = (bool)((((int32_t)L_65) < ((int32_t)L_66))? 1 : 0);
@@ -21432,12 +23079,14 @@ IL_01f5:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:395>
 		V_18 = 0;
 		goto IL_0228;
 	}
 
 IL_0205:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:397>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_68 = __this->___m_SourceToSortedIndex;
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_69 = __this->___m_SortedToSourceIndex;
 		int32_t L_70 = V_18;
@@ -21447,12 +23096,14 @@ IL_0205:
 		int32_t L_72 = V_18;
 		NullCheck(L_68);
 		List_1_set_Item_m95629806F31CF369D937590912E0B6A53FF7C587(L_68, L_71, L_72, List_1_set_Item_m95629806F31CF369D937590912E0B6A53FF7C587_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:395>
 		int32_t L_73 = V_18;
 		V_18 = ((int32_t)il2cpp_codegen_add(L_73, 1));
 	}
 
 IL_0228:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:395>
 		int32_t L_74 = V_18;
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_75 = __this->___m_SortedToSourceIndex;
 		NullCheck(L_75);
@@ -21468,9 +23119,11 @@ IL_0228:
 
 IL_023d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:399>
 		return;
 	}
 }
+// Method Definition Index: 14631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_CombinedComparisonById_mE6BD82DF0816C960CC378A9D08130BD6FAB343F1 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, int32_t ___0_idA, int32_t ___1_idB, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21508,23 +23161,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_CombinedCompari
 	int32_t G_B18_0 = 0;
 	int32_t G_B31_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:403>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		NullCheck(L_0);
 		CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* L_1;
 		L_1 = BaseVerticalCollectionView_get_viewController_m31FB4608049318BAFF48CA9C922797A0CA59264F_inline(L_0, NULL);
 		V_0 = ((BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0*)IsInstClass((RuntimeObject*)L_1, BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:404>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_2 = V_0;
 		int32_t L_3 = ___0_idA;
 		NullCheck(L_2);
 		int32_t L_4;
 		L_4 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(25, L_2, L_3);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:405>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_5 = V_0;
 		int32_t L_6 = ___1_idB;
 		NullCheck(L_5);
 		int32_t L_7;
 		L_7 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(25, L_5, L_6);
 		V_2 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:408>
 		int32_t L_8 = V_1;
 		int32_t L_9 = V_2;
 		V_6 = (bool)((((int32_t)((((int32_t)L_8) == ((int32_t)L_9))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -21535,20 +23192,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_CombinedCompari
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:410>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_11 = V_0;
 		int32_t L_12 = ___0_idA;
 		NullCheck(L_11);
 		int32_t L_13;
 		L_13 = BaseTreeViewController_GetIndentationDepth_m4284FEA4974C0109EFA0B065AAB37EF6C5CE32EE(L_11, L_12, NULL);
 		V_7 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:411>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_14 = V_0;
 		int32_t L_15 = ___1_idB;
 		NullCheck(L_14);
 		int32_t L_16;
 		L_16 = BaseTreeViewController_GetIndentationDepth_m4284FEA4974C0109EFA0B065AAB37EF6C5CE32EE(L_14, L_15, NULL);
 		V_8 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:412>
 		int32_t L_17 = V_7;
 		V_9 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:413>
 		int32_t L_18 = V_8;
 		V_10 = L_18;
 		goto IL_0062;
@@ -21556,10 +23217,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_CombinedCompari
 
 IL_004f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:418>
 		int32_t L_19 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:419>
 		int32_t L_20 = V_1;
 		___0_idA = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:420>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_21 = V_0;
 		int32_t L_22 = V_1;
 		NullCheck(L_21);
@@ -21570,6 +23234,7 @@ IL_004f:
 
 IL_0062:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:416>
 		int32_t L_24 = V_7;
 		int32_t L_25 = V_8;
 		V_11 = (bool)((((int32_t)L_24) > ((int32_t)L_25))? 1 : 0);
@@ -21585,10 +23250,13 @@ IL_0062:
 
 IL_0070:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:425>
 		int32_t L_27 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_27, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:426>
 		int32_t L_28 = V_2;
 		___1_idB = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:427>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_29 = V_0;
 		int32_t L_30 = V_2;
 		NullCheck(L_29);
@@ -21599,6 +23267,7 @@ IL_0070:
 
 IL_0083:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:423>
 		int32_t L_32 = V_8;
 		int32_t L_33 = V_7;
 		V_12 = (bool)((((int32_t)L_32) > ((int32_t)L_33))? 1 : 0);
@@ -21614,16 +23283,20 @@ IL_0083:
 
 IL_0091:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:433>
 		int32_t L_35 = V_1;
 		___0_idA = L_35;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:434>
 		int32_t L_36 = V_2;
 		___1_idB = L_36;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:435>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_37 = V_0;
 		int32_t L_38 = V_1;
 		NullCheck(L_37);
 		int32_t L_39;
 		L_39 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(25, L_37, L_38);
 		V_1 = L_39;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:436>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_40 = V_0;
 		int32_t L_41 = V_2;
 		NullCheck(L_40);
@@ -21634,6 +23307,7 @@ IL_0091:
 
 IL_00a9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:431>
 		int32_t L_43 = V_1;
 		int32_t L_44 = V_2;
 		V_13 = (bool)((((int32_t)((((int32_t)L_43) == ((int32_t)L_44))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -21644,6 +23318,7 @@ IL_00a9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:440>
 		int32_t L_46 = ___0_idA;
 		int32_t L_47 = ___1_idB;
 		V_14 = (bool)((((int32_t)L_46) == ((int32_t)L_47))? 1 : 0);
@@ -21654,6 +23329,7 @@ IL_00a9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:442>
 		int32_t L_49 = V_10;
 		int32_t L_50;
 		L_50 = Int32_CompareTo_mFA011811D4447442ED442B4A507BD4267621C586((&V_9), L_49, NULL);
@@ -21667,19 +23343,23 @@ IL_00d1:
 
 IL_00d2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:447>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_51 = V_0;
 		int32_t L_52 = ___0_idA;
 		NullCheck(L_51);
 		int32_t L_53;
 		L_53 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(11, L_51, L_52);
 		V_3 = L_53;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:448>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_54 = V_0;
 		int32_t L_55 = ___1_idB;
 		NullCheck(L_54);
 		int32_t L_56;
 		L_56 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(11, L_54, L_55);
 		V_4 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:450>
 		V_5 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:451>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_57;
 		L_57 = MultiColumnController_get_header_mDF5017D7AEE2E66EA19CB9337D1D2BD4DAF002F2_inline(__this, NULL);
 		NullCheck(L_57);
@@ -21723,11 +23403,13 @@ IL_015f:
 
 IL_00fb_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:451>
 				RuntimeObject* L_62 = V_16;
 				NullCheck(L_62);
 				SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_63;
 				L_63 = InterfaceFuncInvoker0< SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* >::Invoke(0, IEnumerator_1_t0BE1512A4B1C9BE1B3332B1F70F118A003849D87_il2cpp_TypeInfo_var, L_62);
 				V_17 = L_63;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:453>
 				SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_64 = V_17;
 				NullCheck(L_64);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_65;
@@ -21761,6 +23443,7 @@ IL_0118_1:
 IL_0120_1:
 			{
 				V_5 = G_B18_0;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:454>
 				int32_t L_71 = V_5;
 				V_18 = (bool)((!(((uint32_t)L_71) <= ((uint32_t)0)))? 1 : 0);
 				bool L_72 = V_18;
@@ -21770,6 +23453,7 @@ IL_0120_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:456>
 				SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_73 = V_17;
 				NullCheck(L_73);
 				int32_t L_74;
@@ -21782,12 +23466,14 @@ IL_0120_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:458>
 				int32_t L_76 = V_5;
 				V_5 = ((-L_76));
 			}
 
 IL_0145_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:460>
 				goto IL_0151_1;
 			}
 
@@ -21797,6 +23483,7 @@ IL_0147_1:
 
 IL_0148_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:451>
 				RuntimeObject* L_77 = V_16;
 				NullCheck(L_77);
 				bool L_78;
@@ -21820,6 +23507,7 @@ IL_0151_1:
 
 IL_0160:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:465>
 		int32_t L_79 = V_5;
 		if (!L_79)
 		{
@@ -21848,10 +23536,12 @@ IL_0170:
 
 IL_0174:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:466>
 		int32_t L_83 = V_15;
 		return L_83;
 	}
 }
+// Method Definition Index: 14632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_CombinedComparisonByIndex_m6FDCE0F06D1FB379694646721C2A6F3C376B8EA1 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21874,7 +23564,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_CombinedCompari
 	int32_t G_B5_0 = 0;
 	int32_t G_B18_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:470>
 		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:471>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0;
 		L_0 = MultiColumnController_get_header_mDF5017D7AEE2E66EA19CB9337D1D2BD4DAF002F2_inline(__this, NULL);
 		NullCheck(L_0);
@@ -21918,11 +23610,13 @@ IL_006d:
 
 IL_0017_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:471>
 				RuntimeObject* L_5 = V_1;
 				NullCheck(L_5);
 				SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_6;
 				L_6 = InterfaceFuncInvoker0< SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* >::Invoke(0, IEnumerator_1_t0BE1512A4B1C9BE1B3332B1F70F118A003849D87_il2cpp_TypeInfo_var, L_5);
 				V_2 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:473>
 				SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_7 = V_2;
 				NullCheck(L_7);
 				Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_8;
@@ -21956,6 +23650,7 @@ IL_0031_1:
 IL_0038_1:
 			{
 				V_0 = G_B5_0;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:474>
 				int32_t L_14 = V_0;
 				V_3 = (bool)((!(((uint32_t)L_14) <= ((uint32_t)0)))? 1 : 0);
 				bool L_15 = V_3;
@@ -21965,6 +23660,7 @@ IL_0038_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:476>
 				SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_16 = V_2;
 				NullCheck(L_16);
 				int32_t L_17;
@@ -21977,12 +23673,14 @@ IL_0038_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:478>
 				int32_t L_19 = V_0;
 				V_0 = ((-L_19));
 			}
 
 IL_0056_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:480>
 				goto IL_0061_1;
 			}
 
@@ -21992,6 +23690,7 @@ IL_0058_1:
 
 IL_0059_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:471>
 				RuntimeObject* L_20 = V_1;
 				NullCheck(L_20);
 				bool L_21;
@@ -22015,6 +23714,7 @@ IL_0061_1:
 
 IL_006e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:485>
 		int32_t L_22 = V_0;
 		if (!L_22)
 		{
@@ -22043,10 +23743,12 @@ IL_007c:
 
 IL_0080:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:486>
 		int32_t L_26 = V_5;
 		return L_26;
 	}
 }
+// Method Definition Index: 14633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetSourceIndex_m4167D0B151DA794691030E0DF1A457B1BBCD7FC5 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, int32_t ___0_sortedIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22056,6 +23758,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetSourceIndex_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:493>
 		int32_t L_0 = ___0_sortedIndex;
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_1 = __this->___m_SortedToSourceIndex;
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
@@ -22064,6 +23767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetSourceIndex_
 		return L_2;
 	}
 }
+// Method Definition Index: 14634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetSortedIndex_m104FC9A44450C3F1DF73D80D33F8788636715050 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, int32_t ___0_sourceIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22073,6 +23777,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetSortedIndex_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:500>
 		int32_t L_0 = ___0_sourceIndex;
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_1 = __this->___m_SourceToSortedIndex;
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var);
@@ -22081,6 +23786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetSortedIndex_
 		return L_2;
 	}
 }
+// Method Definition Index: 14635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetIndexFromList_mC7C28A9A86007AEDB7067823354D8B8BDA1AFB0E (int32_t ___0_index, List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___1_indices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22096,6 +23802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetIndexFromLis
 	int32_t G_B5_0 = 0;
 	int32_t G_B10_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:504>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_0 = ___1_indices;
 		V_0 = (bool)((((RuntimeObject*)(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -22105,6 +23812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetIndexFromLis
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:505>
 		int32_t L_2 = ___0_index;
 		V_1 = L_2;
 		goto IL_003e;
@@ -22112,6 +23820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnController_GetIndexFromLis
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:507>
 		int32_t L_3 = ___0_index;
 		if ((((int32_t)L_3) < ((int32_t)0)))
 		{
@@ -22143,6 +23852,7 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:508>
 		int32_t L_8 = ___0_index;
 		V_1 = L_8;
 		goto IL_003e;
@@ -22150,6 +23860,7 @@ IL_0020:
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:509>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_9 = ___1_indices;
 		NullCheck(L_9);
 		int32_t L_10;
@@ -22183,15 +23894,18 @@ IL_003b:
 
 IL_003e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:510>
 		int32_t L_15 = V_1;
 		return L_15;
 	}
 }
+// Method Definition Index: 14636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnContextMenuPopulateEvent_mFC8F40C80E44DFE9FBB33E073337C63E65E88A85 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, ContextualMenuPopulateEvent_t72C856D9B3951E3AA5901442A98BF6DE7F4258FB* ___0_evt, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_column, const RuntimeMethod* method) 
 {
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* G_B2_0 = NULL;
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:512>
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_0 = __this->___headerContextMenuPopulateEvent;
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_1 = L_0;
 		if (L_1)
@@ -22218,6 +23932,7 @@ IL_0014:
 		return;
 	}
 }
+// Method Definition Index: 14637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnResized_m9D5FF4C787926A7AA8435F84BF2DE206000DC44E (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, int32_t ___0_index, float ___1_width, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22234,6 +23949,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnResized_m9
 	RuntimeObject* V_1 = NULL;
 	ReusableCollectionItem_t58A07E0E19A545B24DBE7711A46490EF5E239086* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:516>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		NullCheck(L_0);
 		bool L_1;
@@ -22246,11 +23962,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnResized_m9
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:520>
 		goto IL_0062;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:523>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_3 = __this->___m_View;
 		NullCheck(L_3);
 		RuntimeObject* L_4;
@@ -22293,11 +24011,13 @@ IL_0061:
 
 IL_0027_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:523>
 				RuntimeObject* L_8 = V_1;
 				NullCheck(L_8);
 				ReusableCollectionItem_t58A07E0E19A545B24DBE7711A46490EF5E239086* L_9;
 				L_9 = InterfaceFuncInvoker0< ReusableCollectionItem_t58A07E0E19A545B24DBE7711A46490EF5E239086* >::Invoke(0, IEnumerator_1_t2A9C63083A2E1F3154B162888A0D4FD37ED0C247_il2cpp_TypeInfo_var, L_8);
 				V_2 = L_9;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:525>
 				ReusableCollectionItem_t58A07E0E19A545B24DBE7711A46490EF5E239086* L_10 = V_2;
 				NullCheck(L_10);
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_11;
@@ -22318,6 +24038,7 @@ IL_0027_1:
 
 IL_004d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:523>
 				RuntimeObject* L_17 = V_1;
 				NullCheck(L_17);
 				bool L_18;
@@ -22339,31 +24060,40 @@ IL_004d_1:
 
 IL_0062:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:527>
 		return;
 	}
 }
+// Method Definition Index: 14638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnAdded_mA6C7E7C253115B832E9AEF10D797CBE651B76E21 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:531>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		NullCheck(L_0);
 		BaseVerticalCollectionView_Rebuild_m2BE0ECE2DC7D003F2B87FFEA3252DFC473B8F9BE(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:532>
 		return;
 	}
 }
+// Method Definition Index: 14639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnRemoved_m1584DF8CC43CFA714D5CFA002F1337F86CC4445C (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:536>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		NullCheck(L_0);
 		BaseVerticalCollectionView_Rebuild_m2BE0ECE2DC7D003F2B87FFEA3252DFC473B8F9BE(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:537>
 		return;
 	}
 }
+// Method Definition Index: 14640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnReordered_m28187DEFDFA9DCD9B289DBCEF5BCC186612DD3AC (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, int32_t ___1_from, int32_t ___2_to, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:541>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		NullCheck(L_0);
 		bool L_1;
@@ -22376,11 +24106,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnReordered_
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:542>
 		goto IL_001e;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:544>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_3 = __this->___m_View;
 		NullCheck(L_3);
 		BaseVerticalCollectionView_Rebuild_m2BE0ECE2DC7D003F2B87FFEA3252DFC473B8F9BE(L_3, NULL);
@@ -22388,14 +24120,17 @@ IL_0012:
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:545>
 		return;
 	}
 }
+// Method Definition Index: 14641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnsChanged_m1CAAAF20A35734D855FD511F75BF5DD8E13DECF7 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_column, int32_t ___1_type, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:549>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		NullCheck(L_0);
 		bool L_1;
@@ -22408,11 +24143,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnsChanged_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:550>
 		goto IL_0026;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:552>
 		int32_t L_3 = ___1_type;
 		V_1 = (bool)((((int32_t)L_3) == ((int32_t)3))? 1 : 0);
 		bool L_4 = V_1;
@@ -22422,6 +24159,7 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:552>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_5 = __this->___m_View;
 		NullCheck(L_5);
 		BaseVerticalCollectionView_ScheduleRebuild_mB84369E51D4CEB2D7592342DB001708AB513C9E7(L_5, NULL);
@@ -22429,14 +24167,17 @@ IL_0012:
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:553>
 		return;
 	}
 }
+// Method Definition Index: 14642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnChanged_m11B31093BE5AC92256DB1D3D9202154849001720 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:557>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		NullCheck(L_0);
 		bool L_1;
@@ -22449,11 +24190,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnColumnChanged_m1
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:558>
 		goto IL_0026;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:560>
 		int32_t L_3 = ___0_type;
 		V_1 = (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
 		bool L_4 = V_1;
@@ -22463,6 +24206,7 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:560>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_5 = __this->___m_View;
 		NullCheck(L_5);
 		BaseVerticalCollectionView_ScheduleRebuild_mB84369E51D4CEB2D7592342DB001708AB513C9E7(L_5, NULL);
@@ -22470,18 +24214,23 @@ IL_0012:
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:561>
 		return;
 	}
 }
+// Method Definition Index: 14643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController_OnViewDataRestored_m6BBC79449C01FDF8D3FDC610BF4FF0EF000DFD30 (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:565>
 		BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* L_0 = __this->___m_View;
 		NullCheck(L_0);
 		BaseVerticalCollectionView_Rebuild_m2BE0ECE2DC7D003F2B87FFEA3252DFC473B8F9BE(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:566>
 		return;
 	}
 }
+// Method Definition Index: 14644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__cctor_m7E420400B6E4151EC01A3634CCE7B98558982DA7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22500,36 +24249,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__cctor_m7E420400B6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:33>
 		PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_0;
 		L_0 = PropertyName_op_Implicit_m45CBB51D96B85B596D3094636A335CD475E10F4F(_stringLiteral79817D1F54D1046CD09592F55B83CC7060025CE5, NULL);
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_BoundColumnVePropertyName = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:34>
 		PropertyName_tE4B4AAA58AF3BF2C0CD95509EB7B786F096901C2 L_1;
 		L_1 = PropertyName_op_Implicit_m45CBB51D96B85B596D3094636A335CD475E10F4F(_stringLiteralABBA541B357BD459BAAF663A431606E293A4B4C9, NULL);
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___bindableElementPropertyName = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:36>
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___baseUssClassName = _stringLiteral005104274C267809B659057DE4F7A94DF8E33DC6;
 		Il2CppCodeGenWriteBarrier((void**)(&((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___baseUssClassName), (void*)_stringLiteral005104274C267809B659057DE4F7A94DF8E33DC6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:37>
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_HeaderContainerViewDataKey = _stringLiteral5E9EE193B930CBCC593E8A566ED43C2BEF25E087;
 		Il2CppCodeGenWriteBarrier((void**)(&((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_HeaderContainerViewDataKey), (void*)_stringLiteral5E9EE193B930CBCC593E8A566ED43C2BEF25E087);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:42>
 		String_t* L_2 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___baseUssClassName;
 		String_t* L_3;
 		L_3 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_2, _stringLiteral0A3D418754DF720EFA26C44333388E05FC0D379A, NULL);
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___headerContainerUssClassName = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___headerContainerUssClassName), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:46>
 		String_t* L_4 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___baseUssClassName;
 		String_t* L_5;
 		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_4, _stringLiteral0A107F0D2D81E481A4E21E4FD13742C5C3E9BCCC, NULL);
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___rowContainerUssClassName = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___rowContainerUssClassName), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:50>
 		String_t* L_6 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___baseUssClassName;
 		String_t* L_7;
 		L_7 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_6, _stringLiteral36FD128FC12B333E03C0F1F7B1EE31A114098A01, NULL);
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___cellUssClassName = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___cellUssClassName), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:54>
 		String_t* L_8 = ((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___cellUssClassName;
 		String_t* L_9;
 		L_9 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_8, _stringLiteralB33F63A61DAA3D769F026D737C92DB30774A8A1B, NULL);
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___cellLabelUssClassName = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___cellLabelUssClassName), (void*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:55>
 		((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_HeaderViewDataKey = _stringLiteralEC8A556F0A8E6FC1246068E30375330FBE1867F0;
 		Il2CppCodeGenWriteBarrier((void**)(&((MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6_il2cpp_TypeInfo_var))->___k_HeaderViewDataKey), (void*)_stringLiteralEC8A556F0A8E6FC1246068E30375330FBE1867F0);
 		return;
@@ -22543,6 +24301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnController__cctor_m7E420400B6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22552,18 +24311,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MultiColumnListViewController_t0762070B0F155E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:136>
 		BaseListViewController_t379A411BBBFADC12829E43420476B1EA096B092E* L_0;
 		L_0 = BaseListView_get_viewController_mDA6595332933FBA6E0DB7A42BEBCB391F20B46FD(__this, NULL);
 		return ((MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA*)IsInstClass((RuntimeObject*)L_0, MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA_il2cpp_TypeInfo_var));
 	}
 }
+// Method Definition Index: 14646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* MultiColumnListView_get_columns_mF7EAC1D137E6AFE4728BA98C86D77B9ECC2B9858 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:161>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		return L_0;
 	}
 }
+// Method Definition Index: 14647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_columns_mE91761A605D3357BDE87AAC3C6F75CB23A800076 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22578,6 +24341,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_columns_mE91761A
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:164>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		V_0 = (bool)((!(((RuntimeObject*)(Columns_t487EAF3B634F6D919D58F1927099A8883964831B*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_1 = V_0;
@@ -22587,6 +24351,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_columns_mE91761A
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:165>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_2 = __this->___m_Columns;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_3 = (EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69*)il2cpp_codegen_object_new(EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mE04B29848A80E008827E634B6FB14A22D1B85175(L_3, __this, (intptr_t)((void*)MultiColumnListView_ColumnsChanged_mDE5A9D350087AE1FFEF5CDD52E28D6C09699A6B7_RuntimeMethod_var), NULL);
@@ -22596,6 +24361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_columns_mE91761A
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:167>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_4 = ___0_value;
 		V_1 = (bool)((((RuntimeObject*)(Columns_t487EAF3B634F6D919D58F1927099A8883964831B*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_5 = V_1;
@@ -22605,22 +24371,27 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:169>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_6 = __this->___m_Columns;
 		NullCheck(L_6);
 		Columns_Clear_mF2C881F5F4F26E2DE1E28E2315C7CB4BA6C2178C(L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:170>
 		goto IL_0083;
 	}
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:173>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_7 = ___0_value;
 		__this->___m_Columns = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Columns), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:174>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_8 = __this->___m_Columns;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_9 = (EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69*)il2cpp_codegen_object_new(EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mE04B29848A80E008827E634B6FB14A22D1B85175(L_9, __this, (intptr_t)((void*)MultiColumnListView_ColumnsChanged_mDE5A9D350087AE1FFEF5CDD52E28D6C09699A6B7_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		Columns_add_propertyChanged_mA5290BC5DC34C047B947930A4A500E3DD98EDE96(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:176>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_10 = __this->___m_Columns;
 		NullCheck(L_10);
 		int32_t L_11;
@@ -22633,28 +24404,34 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:178>
 		CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* L_13;
 		L_13 = BaseVerticalCollectionView_GetOrCreateViewController_mBE5552FD15421451E3968416C1FE3E0B264D3145(__this, NULL);
 	}
 
 IL_0077:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:181>
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var))->___columnsProperty), NULL);
 	}
 
 IL_0083:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:182>
 		return;
 	}
 }
+// Method Definition Index: 14648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* MultiColumnListView_get_sortColumnDescriptions_mBEA3014E08A730BE4665C0E5C5D5F4906171CE1B (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:191>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = __this->___m_SortColumnDescriptions;
 		return L_0;
 	}
 }
+// Method Definition Index: 14649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_sortColumnDescriptions_mCF4B316AA3F0C14C2035303FBC621549FAD8BCDB (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22666,6 +24443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_sortColumnDescri
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:194>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = ___0_value;
 		V_0 = (bool)((((RuntimeObject*)(SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -22675,17 +24453,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_sortColumnDescri
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:196>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_2 = __this->___m_SortColumnDescriptions;
 		NullCheck(L_2);
 		SortColumnDescriptions_Clear_mE75FE492DFD24BC03275E58C6B66C8C067C75D1F(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:197>
 		goto IL_0058;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:200>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_3 = ___0_value;
 		__this->___m_SortColumnDescriptions = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortColumnDescriptions), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:202>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_4;
 		L_4 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		V_1 = (bool)((!(((RuntimeObject*)(MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -22696,6 +24478,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:204>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_6;
 		L_6 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		NullCheck(L_6);
@@ -22707,27 +24490,33 @@ IL_0018:
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_9 = ___0_value;
 		NullCheck(L_8);
 		MultiColumnCollectionHeader_set_sortDescriptions_mAE5354A00522C90A89FD257EE41187BBAE4C088B(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:205>
 		MultiColumnListView_RaiseColumnSortingChanged_mBBD5B26F5DE83B9EF1F32CD5037FE3743387C765(__this, NULL);
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:208>
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var))->___sortColumnDescriptionsProperty), NULL);
 	}
 
 IL_0058:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:209>
 		return;
 	}
 }
+// Method Definition Index: 14650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnListView_get_sortingMode_m6C5E8882D855E145DBC955C066BEDE0B9A6E1411 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:233>
 		int32_t L_0 = __this->___m_SortingMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 14651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_sortingMode_mC4D3E54CA313D1626CC6D165B0111B0E191457D3 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22739,6 +24528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_sortingMode_mC4D
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:236>
 		int32_t L_0;
 		L_0 = MultiColumnListView_get_sortingMode_m6C5E8882D855E145DBC955C066BEDE0B9A6E1411_inline(__this, NULL);
 		int32_t L_1 = ___0_value;
@@ -22750,13 +24540,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_set_sortingMode_mC4D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:237>
 		goto IL_0044;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:239>
 		int32_t L_3 = ___0_value;
 		__this->___m_SortingMode = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:240>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_4;
 		L_4 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		V_1 = (bool)((!(((RuntimeObject*)(MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -22767,6 +24560,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:242>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_6;
 		L_6 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		NullCheck(L_6);
@@ -22779,15 +24573,18 @@ IL_0010:
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:245>
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var))->___sortingModeProperty), NULL);
 	}
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:246>
 		return;
 	}
 }
+// Method Definition Index: 14652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__ctor_mE2D3DBA9D0BF8DEFEC99DDC8C81D87D1C15F336D (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22797,12 +24594,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__ctor_mE2D3DBA9D0BF8
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:253>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = (Columns_t487EAF3B634F6D919D58F1927099A8883964831B*)il2cpp_codegen_object_new(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var);
 		Columns__ctor_mE41E3859EBB487EB15E5E19A7A6AE69034367BA8(L_0, NULL);
 		MultiColumnListView__ctor_m69DF46E2570ACE63E04F12244670BE303949FE2D(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:253>
 		return;
 	}
 }
+// Method Definition Index: 14653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__ctor_m69DF46E2570ACE63E04F12244670BE303949FE2D (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_columns, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22821,20 +24621,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__ctor_m69DF46E2570AC
 	Columns_t487EAF3B634F6D919D58F1927099A8883964831B* G_B1_0 = NULL;
 	MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:130>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA*)il2cpp_codegen_object_new(SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA_il2cpp_TypeInfo_var);
 		SortColumnDescriptions__ctor_mFD236767DDD173C435DFA29EBE413C866A5C59AA(L_0, NULL);
 		__this->___m_SortColumnDescriptions = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortColumnDescriptions), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:131>
 		List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F* L_1 = (List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F*)il2cpp_codegen_object_new(List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F_il2cpp_TypeInfo_var);
 		List_1__ctor_m5B04FE62C17C8E645804236DE55D4821E3C43558(L_1, List_1__ctor_m5B04FE62C17C8E645804236DE55D4821E3C43558_RuntimeMethod_var);
 		__this->___m_SortedColumns = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortedColumns), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:259>
 		il2cpp_codegen_runtime_class_init_inline(BaseListView_t325EC1CB0CDB163106851B43AB91FB9EF0A59926_il2cpp_TypeInfo_var);
 		BaseListView__ctor_m1EC0DCE6656D6456E651EC09AD178A45DEED86E3(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:262>
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_2;
 		L_2 = BaseVerticalCollectionView_get_scrollView_mB4F44C6276CC57A0D8AD030F3C396650532E83CC_inline(__this, NULL);
 		NullCheck(L_2);
 		VisualElement_set_viewDataKey_m6318C0A701350678B0DBF34939C3BC392134B092(L_2, _stringLiteral04A22DEB89CCF39DC168BB37A3598648917C8FC4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:263>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_3 = ___0_columns;
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_4 = L_3;
 		if (L_4)
@@ -22857,9 +24662,11 @@ IL_003a:
 	{
 		NullCheck(G_B2_1);
 		MultiColumnListView_set_columns_mE91761A605D3357BDE87AAC3C6F75CB23A800076(G_B2_1, G_B2_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:264>
 		return;
 	}
 }
+// Method Definition Index: 14654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* MultiColumnListView_CreateViewController_mFC17C7A0A382DDDCB452F192AA4D000EDD2367F7 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22869,6 +24676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:266>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0;
 		L_0 = MultiColumnListView_get_columns_mF7EAC1D137E6AFE4728BA98C86D77B9ECC2B9858_inline(__this, NULL);
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_1;
@@ -22879,6 +24687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF
 		return L_3;
 	}
 }
+// Method Definition Index: 14655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_SetViewController_m63636FB555A65731F5007ED10F983C9A8AD2E83D (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* ___0_controller, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22893,6 +24702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_SetViewController_m6
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:275>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_0;
 		L_0 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		V_0 = (bool)((!(((RuntimeObject*)(MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -22903,6 +24713,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_SetViewController_m6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:277>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_2;
 		L_2 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		NullCheck(L_2);
@@ -22912,6 +24723,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_SetViewController_m6
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_4, __this, (intptr_t)((void*)MultiColumnListView_RaiseColumnSortingChanged_mBBD5B26F5DE83B9EF1F32CD5037FE3743387C765_RuntimeMethod_var), NULL);
 		NullCheck(L_3);
 		MultiColumnController_remove_columnSortingChanged_mA05F7E6E6E4539F12F85D2E0C7DD7EC29A15BD07(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:278>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_5;
 		L_5 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		NullCheck(L_5);
@@ -22925,8 +24737,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_SetViewController_m6
 
 IL_004a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:281>
 		CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* L_8 = ___0_controller;
 		BaseListView_SetViewController_m85B98AA51E7619392D4D3A92EC1DB6C1D0CC2F80(__this, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:283>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_9;
 		L_9 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		V_1 = (bool)((!(((RuntimeObject*)(MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA*)L_9) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -22937,6 +24751,7 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:285>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_11;
 		L_11 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		NullCheck(L_11);
@@ -22945,6 +24760,7 @@ IL_004a:
 		int32_t L_13 = __this->___m_SortingMode;
 		NullCheck(L_12);
 		MultiColumnController_set_sortingMode_mD96281C47051686E56FC8A46CF0470B962B0556D(L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:286>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_14;
 		L_14 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		NullCheck(L_14);
@@ -22954,6 +24770,7 @@ IL_004a:
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_16, __this, (intptr_t)((void*)MultiColumnListView_RaiseColumnSortingChanged_mBBD5B26F5DE83B9EF1F32CD5037FE3743387C765_RuntimeMethod_var), NULL);
 		NullCheck(L_15);
 		MultiColumnController_add_columnSortingChanged_m0644BFFA36968A3EB36BB78D8EA69135CD4D2261(L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:287>
 		MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* L_17;
 		L_17 = MultiColumnListView_get_viewController_mF168A4252995401A8C651C25C627904DFED27BA2(__this, NULL);
 		NullCheck(L_17);
@@ -22967,9 +24784,11 @@ IL_004a:
 
 IL_00b2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:289>
 		return;
 	}
 }
+// Method Definition Index: 14656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_CreateVirtualizationController_m25B4B5ACEBD50B995C48D6BF15A225C112403CC7 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22979,15 +24798,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_CreateVirtualization
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:293>
 		BaseVerticalCollectionView_CreateVirtualizationController_TisReusableMultiColumnListViewItem_tCABA7B853B8B05AB223ADA86EB2FEFB2FDCC9A3A_m48D1DF003EAD283BFD90C92A1480FB28F4199C2D(__this, BaseVerticalCollectionView_CreateVirtualizationController_TisReusableMultiColumnListViewItem_tCABA7B853B8B05AB223ADA86EB2FEFB2FDCC9A3A_m48D1DF003EAD283BFD90C92A1480FB28F4199C2D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:294>
 		return;
 	}
 }
+// Method Definition Index: 14657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_RaiseColumnSortingChanged_mBBD5B26F5DE83B9EF1F32CD5037FE3743387C765 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:298>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___columnSortingChanged;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
 		if (L_1)
@@ -23009,26 +24832,32 @@ IL_000d:
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:299>
 		return;
 	}
 }
+// Method Definition Index: 14658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_ColumnsChanged_mDE5A9D350087AE1FFEF5CDD52E28D6C09699A6B7 (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, RuntimeObject* ___0_sender, BindablePropertyChangedEventArgs_tE40C7BBF5E93423192E64F4A712177E3949E8C32 ___1_args, const RuntimeMethod* method) 
 {
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:304>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindablePropertyChangedEventArgs_get_propertyName_mAAEA8B03BB9CDE60404111B4B382C4A022997075_inline((&___1_args), NULL);
 		V_0 = L_0;
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&V_0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:305>
 		return;
 	}
 }
+// Method Definition Index: 14659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView_RaiseHeaderContextMenuPopulate_m150817C1CC9410B349268353CC28FD971B22121D (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, ContextualMenuPopulateEvent_t72C856D9B3951E3AA5901442A98BF6DE7F4258FB* ___0_evt, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_column, const RuntimeMethod* method) 
 {
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* G_B2_0 = NULL;
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:309>
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_0 = __this->___headerContextMenuPopulateEvent;
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_1 = L_0;
 		if (L_1)
@@ -23052,9 +24881,11 @@ IL_000d:
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:310>
 		return;
 	}
 }
+// Method Definition Index: 14660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__cctor_m185A4C7008299E511ED584DB8FFBBF14BBEEB201 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23068,6 +24899,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__cctor_m185A4C700829
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:14>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral929CDA09F6E77D886FED3A007BD841F2744AF849, NULL);
@@ -23100,6 +24932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__cctor_m185A4C700829
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var))->___columnsProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:15>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral267E3AB2EC5088E32740F416040A7C11745B6556, NULL);
 		((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var))->___sortColumnDescriptionsProperty = L_1;
@@ -23131,6 +24964,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__cctor_m185A4C700829
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var))->___sortColumnDescriptionsProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:16>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralB77552ED9CE21919578A9F02B073879C04E46962, NULL);
 		((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var))->___sortingModeProperty = L_2;
@@ -23173,6 +25007,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnListView__cctor_m185A4C700829
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m5005445DB146B4310148BF67FCB2D21FBC21CA94 (UxmlFactory_tE53A9BFD5A8483024884DD881F70A6659E308F9E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23181,6 +25016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m5005445DB146B4310148B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_m8606986B01CDA016349CBF135AFCDF39D5C28465_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_m8606986B01CDA016349CBF135AFCDF39D5C28465(__this, UxmlFactory_2__ctor_m8606986B01CDA016349CBF135AFCDF39D5C28465_RuntimeMethod_var);
 		return;
@@ -23194,6 +25030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m5005445DB146B4310148B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m64A3D99A6743057BD5675736609FB30F37635C9E (UxmlTraits_t2A6662DF48FB093D4B92E41579AE7D811D83E82C* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, RuntimeObject* ___1_bag, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 ___2_cc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23212,12 +25049,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m64A3D99A6743057BD567573
 	int32_t G_B5_0 = 0;
 	MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* G_B5_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:107>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		RuntimeObject* L_1 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_2 = ___2_cc;
 		UxmlTraits_Init_m326F6DB0576B65912DF1AB72F5545908D0AD4B72(__this, L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:108>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = ___0_ve;
 		V_0 = ((MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7*)CastclassClass((RuntimeObject*)L_3, MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:111>
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_4 = __this->___m_SortingMode;
 		RuntimeObject* L_5 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_6 = ___2_cc;
@@ -23232,6 +25072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m64A3D99A6743057BD567573
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:113>
 		String_t* L_9 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.boolean_class);
 		bool L_10;
@@ -23244,6 +25085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_m64A3D99A6743057BD567573
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:115>
 		MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* L_12 = V_0;
 		bool L_13 = V_3;
 		if (L_13)
@@ -23274,6 +25116,7 @@ IL_003d:
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:119>
 		MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* L_14 = V_0;
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_15 = __this->___m_SortingMode;
 		RuntimeObject* L_16 = ___1_bag;
@@ -23291,6 +25134,7 @@ IL_005c:
 
 IL_005d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:123>
 		MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* L_19 = V_0;
 		UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6* L_20 = __this->___m_SortColumnDescriptions;
 		RuntimeObject* L_21 = ___1_bag;
@@ -23300,6 +25144,7 @@ IL_005d:
 		L_23 = VirtualFuncInvoker2< SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA*, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_20, L_21, L_22);
 		NullCheck(L_19);
 		MultiColumnListView_set_sortColumnDescriptions_mCF4B316AA3F0C14C2035303FBC621549FAD8BCDB(L_19, L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:124>
 		MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* L_24 = V_0;
 		UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6* L_25 = __this->___m_Columns;
 		RuntimeObject* L_26 = ___1_bag;
@@ -23309,9 +25154,11 @@ IL_005d:
 		L_28 = VirtualFuncInvoker2< Columns_t487EAF3B634F6D919D58F1927099A8883964831B*, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_25, L_26, L_27);
 		NullCheck(L_24);
 		MultiColumnListView_set_columns_mE91761A605D3357BDE87AAC3C6F75CB23A800076(L_24, L_28, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:125>
 		return;
 	}
 }
+// Method Definition Index: 14663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2D0FB666620CE745E46156B513807BC6A05D6156 (UxmlTraits_t2A6662DF48FB093D4B92E41579AE7D811D83E82C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23330,6 +25177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2D0FB666620CE745E46156
 	}
 	UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:95>
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_0 = (UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F*)il2cpp_codegen_object_new(UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F_il2cpp_TypeInfo_var);
 		UxmlEnumAttributeDescription_1__ctor_m01CB8B2C0BF1410D0CBDEBA4904C68AFAFF3CF3E(L_0, UxmlEnumAttributeDescription_1__ctor_m01CB8B2C0BF1410D0CBDEBA4904C68AFAFF3CF3E_RuntimeMethod_var);
 		V_0 = L_0;
@@ -23346,10 +25194,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2D0FB666620CE745E46156
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_5 = V_0;
 		__this->___m_SortingMode = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortingMode), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:96>
 		UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6* L_6 = (UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6*)il2cpp_codegen_object_new(UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6_il2cpp_TypeInfo_var);
 		UxmlObjectAttributeDescription_1__ctor_m28C3E3B0A6FD92D4C6071BF9478B6F9B99963882(L_6, UxmlObjectAttributeDescription_1__ctor_m28C3E3B0A6FD92D4C6071BF9478B6F9B99963882_RuntimeMethod_var);
 		__this->___m_Columns = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Columns), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:97>
 		UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6* L_7 = (UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6*)il2cpp_codegen_object_new(UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6_il2cpp_TypeInfo_var);
 		UxmlObjectAttributeDescription_1__ctor_m5674A1C0D22A651BF4A5CB4DE08C38B1A7A2F358(L_7, UxmlObjectAttributeDescription_1__ctor_m5674A1C0D22A651BF4A5CB4DE08C38B1A7A2F358_RuntimeMethod_var);
 		__this->___m_SortColumnDescriptions = L_7;
@@ -23366,6 +25216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2D0FB666620CE745E46156
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23375,18 +25226,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MultiColumnTreeViewController_t9FFDEDF1F2C2F5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:137>
 		BaseTreeViewController_t8359BFF7DA01FF2425D81CB17628B4B43AC6E5C0* L_0;
 		L_0 = BaseTreeView_get_viewController_m40790BAA3A7FB0402B4CA93C1554A6B771015823(__this, NULL);
 		return ((MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC*)IsInstClass((RuntimeObject*)L_0, MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC_il2cpp_TypeInfo_var));
 	}
 }
+// Method Definition Index: 14665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* MultiColumnTreeView_get_columns_mAE094800C39FE95F0124052FECFEF59148344C6C (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:162>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		return L_0;
 	}
 }
+// Method Definition Index: 14666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_columns_mE9AB9EAB3C8088EF73101ACAC74DA9AB2C546D57 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23401,6 +25256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_columns_mE9AB9EA
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:165>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		V_0 = (bool)((!(((RuntimeObject*)(Columns_t487EAF3B634F6D919D58F1927099A8883964831B*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_1 = V_0;
@@ -23410,6 +25266,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_columns_mE9AB9EA
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:166>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_2 = __this->___m_Columns;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_3 = (EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69*)il2cpp_codegen_object_new(EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mE04B29848A80E008827E634B6FB14A22D1B85175(L_3, __this, (intptr_t)((void*)MultiColumnTreeView_ColumnsChanged_m4F0A838B7532BAD17ABACD21C68FDE238DAF4E14_RuntimeMethod_var), NULL);
@@ -23419,6 +25276,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_columns_mE9AB9EA
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:168>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_4 = ___0_value;
 		V_1 = (bool)((((RuntimeObject*)(Columns_t487EAF3B634F6D919D58F1927099A8883964831B*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_5 = V_1;
@@ -23428,22 +25286,27 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:170>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_6 = __this->___m_Columns;
 		NullCheck(L_6);
 		Columns_Clear_mF2C881F5F4F26E2DE1E28E2315C7CB4BA6C2178C(L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:171>
 		goto IL_0083;
 	}
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:174>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_7 = ___0_value;
 		__this->___m_Columns = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Columns), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:175>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_8 = __this->___m_Columns;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_9 = (EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69*)il2cpp_codegen_object_new(EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mE04B29848A80E008827E634B6FB14A22D1B85175(L_9, __this, (intptr_t)((void*)MultiColumnTreeView_ColumnsChanged_m4F0A838B7532BAD17ABACD21C68FDE238DAF4E14_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		Columns_add_propertyChanged_mA5290BC5DC34C047B947930A4A500E3DD98EDE96(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:177>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_10 = __this->___m_Columns;
 		NullCheck(L_10);
 		int32_t L_11;
@@ -23456,28 +25319,34 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:179>
 		CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* L_13;
 		L_13 = BaseVerticalCollectionView_GetOrCreateViewController_mBE5552FD15421451E3968416C1FE3E0B264D3145(__this, NULL);
 	}
 
 IL_0077:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:182>
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var))->___columnsProperty), NULL);
 	}
 
 IL_0083:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:183>
 		return;
 	}
 }
+// Method Definition Index: 14667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* MultiColumnTreeView_get_sortColumnDescriptions_m43910414366752DD9ED3974E698305DEBBACF116 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:192>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = __this->___m_SortColumnDescriptions;
 		return L_0;
 	}
 }
+// Method Definition Index: 14668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_sortColumnDescriptions_m4F72D39D26A4A5FC1FD95328A9B385EA52C6D606 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23489,6 +25358,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_sortColumnDescri
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:195>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = ___0_value;
 		V_0 = (bool)((((RuntimeObject*)(SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -23498,17 +25368,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_sortColumnDescri
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:197>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_2 = __this->___m_SortColumnDescriptions;
 		NullCheck(L_2);
 		SortColumnDescriptions_Clear_mE75FE492DFD24BC03275E58C6B66C8C067C75D1F(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:198>
 		goto IL_0058;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:201>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_3 = ___0_value;
 		__this->___m_SortColumnDescriptions = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortColumnDescriptions), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:203>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_4;
 		L_4 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		V_1 = (bool)((!(((RuntimeObject*)(MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -23519,6 +25393,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:205>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_6;
 		L_6 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		NullCheck(L_6);
@@ -23530,27 +25405,33 @@ IL_0018:
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_9 = ___0_value;
 		NullCheck(L_8);
 		MultiColumnCollectionHeader_set_sortDescriptions_mAE5354A00522C90A89FD257EE41187BBAE4C088B(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:206>
 		MultiColumnTreeView_RaiseColumnSortingChanged_mA1EB765B2963FA688C950AE292D665E033BB9669(__this, NULL);
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:209>
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var))->___sortColumnDescriptionsProperty), NULL);
 	}
 
 IL_0058:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:210>
 		return;
 	}
 }
+// Method Definition Index: 14669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MultiColumnTreeView_get_sortingMode_m2720E481975C324ACB8D2808B297A8BEE9F174E9 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:234>
 		int32_t L_0 = __this->___m_SortingMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 14670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_sortingMode_m7B9D13D6464A4BEEABB85D1E264554DCBAACC1AE (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23562,6 +25443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_sortingMode_m7B9
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:237>
 		int32_t L_0;
 		L_0 = MultiColumnTreeView_get_sortingMode_m2720E481975C324ACB8D2808B297A8BEE9F174E9_inline(__this, NULL);
 		int32_t L_1 = ___0_value;
@@ -23573,13 +25455,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_set_sortingMode_m7B9
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:238>
 		goto IL_0044;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:240>
 		int32_t L_3 = ___0_value;
 		__this->___m_SortingMode = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:241>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_4;
 		L_4 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		V_1 = (bool)((!(((RuntimeObject*)(MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -23590,6 +25475,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:243>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_6;
 		L_6 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		NullCheck(L_6);
@@ -23602,15 +25488,18 @@ IL_0010:
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:246>
 		il2cpp_codegen_runtime_class_init_inline(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var))->___sortingModeProperty), NULL);
 	}
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:247>
 		return;
 	}
 }
+// Method Definition Index: 14671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__ctor_mC2610F178F4E7F5AAC7E6767F3AED858AA1312E4 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23620,12 +25509,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__ctor_mC2610F178F4E7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:254>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = (Columns_t487EAF3B634F6D919D58F1927099A8883964831B*)il2cpp_codegen_object_new(Columns_t487EAF3B634F6D919D58F1927099A8883964831B_il2cpp_TypeInfo_var);
 		Columns__ctor_mE41E3859EBB487EB15E5E19A7A6AE69034367BA8(L_0, NULL);
 		MultiColumnTreeView__ctor_m95D8FEEF09FF16A3EC8C4DD2112A4397B8040DAC(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:254>
 		return;
 	}
 }
+// Method Definition Index: 14672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__ctor_m95D8FEEF09FF16A3EC8C4DD2112A4397B8040DAC (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_columns, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23644,20 +25536,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__ctor_m95D8FEEF09FF1
 	Columns_t487EAF3B634F6D919D58F1927099A8883964831B* G_B1_0 = NULL;
 	MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:131>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA*)il2cpp_codegen_object_new(SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA_il2cpp_TypeInfo_var);
 		SortColumnDescriptions__ctor_mFD236767DDD173C435DFA29EBE413C866A5C59AA(L_0, NULL);
 		__this->___m_SortColumnDescriptions = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortColumnDescriptions), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:132>
 		List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F* L_1 = (List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F*)il2cpp_codegen_object_new(List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F_il2cpp_TypeInfo_var);
 		List_1__ctor_m5B04FE62C17C8E645804236DE55D4821E3C43558(L_1, List_1__ctor_m5B04FE62C17C8E645804236DE55D4821E3C43558_RuntimeMethod_var);
 		__this->___m_SortedColumns = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortedColumns), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:260>
 		il2cpp_codegen_runtime_class_init_inline(BaseTreeView_t4B72EA959CB8F22C78269844A43D51C4AB360DD7_il2cpp_TypeInfo_var);
 		BaseTreeView__ctor_m7FA054768C8EEA68545F785743B61E16962C38B2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:263>
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_2;
 		L_2 = BaseVerticalCollectionView_get_scrollView_mB4F44C6276CC57A0D8AD030F3C396650532E83CC_inline(__this, NULL);
 		NullCheck(L_2);
 		VisualElement_set_viewDataKey_m6318C0A701350678B0DBF34939C3BC392134B092(L_2, _stringLiteral04A22DEB89CCF39DC168BB37A3598648917C8FC4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:264>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_3 = ___0_columns;
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_4 = L_3;
 		if (L_4)
@@ -23680,9 +25577,11 @@ IL_003a:
 	{
 		NullCheck(G_B2_1);
 		MultiColumnTreeView_set_columns_mE9AB9EAB3C8088EF73101ACAC74DA9AB2C546D57(G_B2_1, G_B2_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:265>
 		return;
 	}
 }
+// Method Definition Index: 14673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* MultiColumnTreeView_CreateViewController_m633F9DF0CCEF589855602D98041A094A53E3341D (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23693,6 +25592,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:293>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0;
 		L_0 = MultiColumnTreeView_get_columns_mAE094800C39FE95F0124052FECFEF59148344C6C_inline(__this, NULL);
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_1;
@@ -23703,6 +25603,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF
 		return L_3;
 	}
 }
+// Method Definition Index: 14674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_SetViewController_m48D87E58EC3BF280A02F6390F71BDC0A709CD721 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* ___0_controller, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23717,6 +25618,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_SetViewController_m4
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:302>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_0;
 		L_0 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		V_0 = (bool)((!(((RuntimeObject*)(MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -23727,6 +25629,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_SetViewController_m4
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:304>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_2;
 		L_2 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		NullCheck(L_2);
@@ -23736,6 +25639,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_SetViewController_m4
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_4, __this, (intptr_t)((void*)MultiColumnTreeView_RaiseColumnSortingChanged_mA1EB765B2963FA688C950AE292D665E033BB9669_RuntimeMethod_var), NULL);
 		NullCheck(L_3);
 		MultiColumnController_remove_columnSortingChanged_mA05F7E6E6E4539F12F85D2E0C7DD7EC29A15BD07(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:305>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_5;
 		L_5 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		NullCheck(L_5);
@@ -23749,8 +25653,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_SetViewController_m4
 
 IL_004a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:308>
 		CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* L_8 = ___0_controller;
 		BaseTreeView_SetViewController_m27CF82317E5979F5C997D5600F7ABC12EBB55C30(__this, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:310>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_9;
 		L_9 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		V_1 = (bool)((!(((RuntimeObject*)(MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC*)L_9) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -23761,6 +25667,7 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:312>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_11;
 		L_11 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		NullCheck(L_11);
@@ -23769,6 +25676,7 @@ IL_004a:
 		int32_t L_13 = __this->___m_SortingMode;
 		NullCheck(L_12);
 		MultiColumnController_set_sortingMode_mD96281C47051686E56FC8A46CF0470B962B0556D(L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:313>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_14;
 		L_14 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		NullCheck(L_14);
@@ -23778,6 +25686,7 @@ IL_004a:
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_16, __this, (intptr_t)((void*)MultiColumnTreeView_RaiseColumnSortingChanged_mA1EB765B2963FA688C950AE292D665E033BB9669_RuntimeMethod_var), NULL);
 		NullCheck(L_15);
 		MultiColumnController_add_columnSortingChanged_m0644BFFA36968A3EB36BB78D8EA69135CD4D2261(L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:314>
 		MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* L_17;
 		L_17 = MultiColumnTreeView_get_viewController_m2B659FB6299E6801105D71809BCEBC820102E6B6(__this, NULL);
 		NullCheck(L_17);
@@ -23791,9 +25700,11 @@ IL_004a:
 
 IL_00b2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:316>
 		return;
 	}
 }
+// Method Definition Index: 14675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_CreateVirtualizationController_m935E8B83AA0846966D81836CFFFABB76C6686103 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23803,15 +25714,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_CreateVirtualization
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:320>
 		BaseVerticalCollectionView_CreateVirtualizationController_TisReusableMultiColumnTreeViewItem_t9B978EA663C0A34F0D366EC25206279C67CD74DF_m2CFE93543F79B3AC05197B596803CAC9E134AEFC(__this, BaseVerticalCollectionView_CreateVirtualizationController_TisReusableMultiColumnTreeViewItem_t9B978EA663C0A34F0D366EC25206279C67CD74DF_m2CFE93543F79B3AC05197B596803CAC9E134AEFC_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:321>
 		return;
 	}
 }
+// Method Definition Index: 14676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_RaiseColumnSortingChanged_mA1EB765B2963FA688C950AE292D665E033BB9669 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:325>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___columnSortingChanged;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
 		if (L_1)
@@ -23833,26 +25748,32 @@ IL_000d:
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:326>
 		return;
 	}
 }
+// Method Definition Index: 14677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_ColumnsChanged_m4F0A838B7532BAD17ABACD21C68FDE238DAF4E14 (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, RuntimeObject* ___0_sender, BindablePropertyChangedEventArgs_tE40C7BBF5E93423192E64F4A712177E3949E8C32 ___1_args, const RuntimeMethod* method) 
 {
 	BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:331>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindablePropertyChangedEventArgs_get_propertyName_mAAEA8B03BB9CDE60404111B4B382C4A022997075_inline((&___1_args), NULL);
 		V_0 = L_0;
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&V_0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:332>
 		return;
 	}
 }
+// Method Definition Index: 14678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView_RaiseHeaderContextMenuPopulate_m4CA8767415E131998A4E2A6F601F0624EC4F04FB (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, ContextualMenuPopulateEvent_t72C856D9B3951E3AA5901442A98BF6DE7F4258FB* ___0_evt, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___1_column, const RuntimeMethod* method) 
 {
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* G_B2_0 = NULL;
 	Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:336>
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_0 = __this->___headerContextMenuPopulateEvent;
 		Action_2_t723CF5545926725AE4B055BB8E304D27E617A846* L_1 = L_0;
 		if (L_1)
@@ -23876,9 +25797,11 @@ IL_000d:
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:337>
 		return;
 	}
 }
+// Method Definition Index: 14679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__cctor_m5774B39A9AEAEA230B4E29EC5CDFFD449A4ABEEC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23892,6 +25815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__cctor_m5774B39A9AEA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:14>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral929CDA09F6E77D886FED3A007BD841F2744AF849, NULL);
@@ -23924,6 +25848,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__cctor_m5774B39A9AEA
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var))->___columnsProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:15>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral267E3AB2EC5088E32740F416040A7C11745B6556, NULL);
 		((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var))->___sortColumnDescriptionsProperty = L_1;
@@ -23955,6 +25880,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__cctor_m5774B39A9AEA
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var))->___sortColumnDescriptionsProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:16>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralB77552ED9CE21919578A9F02B073879C04E46962, NULL);
 		((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_StaticFields*)il2cpp_codegen_static_fields_for(MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var))->___sortingModeProperty = L_2;
@@ -23997,6 +25923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultiColumnTreeView__cctor_m5774B39A9AEA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m949A2279E3D54EB142C7851961D1A1DD0C5F36C9 (UxmlFactory_t45D7B5B8312810C5FD92A7F53C55C448284E48A9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24005,6 +25932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m949A2279E3D54EB142C78
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_mE066ADCE3B5030309B13E4F002A1583B78631DE7_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_mE066ADCE3B5030309B13E4F002A1583B78631DE7(__this, UxmlFactory_2__ctor_mE066ADCE3B5030309B13E4F002A1583B78631DE7_RuntimeMethod_var);
 		return;
@@ -24018,6 +25946,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m949A2279E3D54EB142C78
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mD6E70BC65EEC9BA05E6B7B323A499221A9CD3531 (UxmlTraits_t6D0A7D6AAE832548D96B85B8DCEA980213904FE7* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, RuntimeObject* ___1_bag, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 ___2_cc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24036,12 +25965,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mD6E70BC65EEC9BA05E6B7B3
 	int32_t G_B5_0 = 0;
 	MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* G_B5_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:107>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		RuntimeObject* L_1 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_2 = ___2_cc;
 		UxmlTraits_Init_m9F5EC2D6B196EC8D1E3DB831BF970FF85B1D76AC(__this, L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:109>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = ___0_ve;
 		V_0 = ((MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820*)CastclassClass((RuntimeObject*)L_3, MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:112>
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_4 = __this->___m_SortingMode;
 		RuntimeObject* L_5 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_6 = ___2_cc;
@@ -24056,6 +25988,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mD6E70BC65EEC9BA05E6B7B3
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:114>
 		String_t* L_9 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.boolean_class);
 		bool L_10;
@@ -24068,6 +26001,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mD6E70BC65EEC9BA05E6B7B3
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:116>
 		MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* L_12 = V_0;
 		bool L_13 = V_3;
 		if (L_13)
@@ -24098,6 +26032,7 @@ IL_003d:
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:120>
 		MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* L_14 = V_0;
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_15 = __this->___m_SortingMode;
 		RuntimeObject* L_16 = ___1_bag;
@@ -24115,6 +26050,7 @@ IL_005c:
 
 IL_005d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:124>
 		MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* L_19 = V_0;
 		UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6* L_20 = __this->___m_SortColumnDescriptions;
 		RuntimeObject* L_21 = ___1_bag;
@@ -24124,6 +26060,7 @@ IL_005d:
 		L_23 = VirtualFuncInvoker2< SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA*, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_20, L_21, L_22);
 		NullCheck(L_19);
 		MultiColumnTreeView_set_sortColumnDescriptions_m4F72D39D26A4A5FC1FD95328A9B385EA52C6D606(L_19, L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:125>
 		MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* L_24 = V_0;
 		UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6* L_25 = __this->___m_Columns;
 		RuntimeObject* L_26 = ___1_bag;
@@ -24133,9 +26070,11 @@ IL_005d:
 		L_28 = VirtualFuncInvoker2< Columns_t487EAF3B634F6D919D58F1927099A8883964831B*, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_25, L_26, L_27);
 		NullCheck(L_24);
 		MultiColumnTreeView_set_columns_mE9AB9EAB3C8088EF73101ACAC74DA9AB2C546D57(L_24, L_28, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:126>
 		return;
 	}
 }
+// Method Definition Index: 14682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2F3ABA6CEB4313FA2AC5240B018554EE3C7F14EE (UxmlTraits_t6D0A7D6AAE832548D96B85B8DCEA980213904FE7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24154,6 +26093,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2F3ABA6CEB4313FA2AC524
 	}
 	UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:95>
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_0 = (UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F*)il2cpp_codegen_object_new(UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F_il2cpp_TypeInfo_var);
 		UxmlEnumAttributeDescription_1__ctor_m01CB8B2C0BF1410D0CBDEBA4904C68AFAFF3CF3E(L_0, UxmlEnumAttributeDescription_1__ctor_m01CB8B2C0BF1410D0CBDEBA4904C68AFAFF3CF3E_RuntimeMethod_var);
 		V_0 = L_0;
@@ -24170,10 +26110,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2F3ABA6CEB4313FA2AC524
 		UxmlEnumAttributeDescription_1_t122E2BB771358CB82D75349B398A98B1B469EF0F* L_5 = V_0;
 		__this->___m_SortingMode = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SortingMode), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:96>
 		UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6* L_6 = (UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6*)il2cpp_codegen_object_new(UxmlObjectAttributeDescription_1_tF4B29E4862BA15202F66B632F9FC4C9FE692A6D6_il2cpp_TypeInfo_var);
 		UxmlObjectAttributeDescription_1__ctor_m28C3E3B0A6FD92D4C6071BF9478B6F9B99963882(L_6, UxmlObjectAttributeDescription_1__ctor_m28C3E3B0A6FD92D4C6071BF9478B6F9B99963882_RuntimeMethod_var);
 		__this->___m_Columns = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Columns), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:97>
 		UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6* L_7 = (UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6*)il2cpp_codegen_object_new(UxmlObjectAttributeDescription_1_t5E9378C81403AB43C5D13E1EA0EB389A3C47F9F6_il2cpp_TypeInfo_var);
 		UxmlObjectAttributeDescription_1__ctor_m5674A1C0D22A651BF4A5CB4DE08C38B1A7A2F358(L_7, UxmlObjectAttributeDescription_1__ctor_m5674A1C0D22A651BF4A5CB4DE08C38B1A7A2F358_RuntimeMethod_var);
 		__this->___m_SortColumnDescriptions = L_7;
@@ -24198,6 +26140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m2F3ABA6CEB4313FA2AC524
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_add_propertyChanged_mF1411E738C9C44BFB3E46E2A9B8F68E6808191FD (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24206,6 +26149,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_add_propertyChange
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_1 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_2 = NULL;
@@ -24240,6 +26184,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_remove_propertyChanged_m522CEBB3E202BCE9DA2D5DCAFD182835C8DC9E18 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24248,6 +26193,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_remove_propertyCha
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_1 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* V_2 = NULL;
@@ -24282,13 +26228,16 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SortColumnDescription_get_columnName_mAA474D6C029EF017CAF316051291975BAF201276 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:121>
 		String_t* L_0 = __this->___m_ColumnName;
 		return L_0;
 	}
 }
+// Method Definition Index: 14686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_columnName_m48380A906B8355D6F3F18203B9696DA415909103 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24301,6 +26250,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_columnName_m48
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* G_B4_0 = NULL;
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:124>
 		String_t* L_0 = __this->___m_ColumnName;
 		String_t* L_1 = ___0_value;
 		bool L_2;
@@ -24313,14 +26263,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_columnName_m48
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:125>
 		goto IL_0039;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:126>
 		String_t* L_4 = ___0_value;
 		__this->___m_ColumnName = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ColumnName), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:127>
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_5 = __this->___changed;
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_6 = L_5;
 		if (L_6)
@@ -24342,22 +26295,27 @@ IL_0026:
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:128>
 		il2cpp_codegen_runtime_class_init_inline(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var);
 		SortColumnDescription_NotifyPropertyChanged_m8FCD4C07C39DB489937914A764829601B991F1D8(__this, (&((SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_StaticFields*)il2cpp_codegen_static_fields_for(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var))->___columnNameProperty), NULL);
 	}
 
 IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:129>
 		return;
 	}
 }
+// Method Definition Index: 14687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SortColumnDescription_get_columnIndex_mDEC0EE96D60DE260C6003D337BB77464472A92B8 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:138>
 		int32_t L_0 = __this->___m_ColumnIndex;
 		return L_0;
 	}
 }
+// Method Definition Index: 14688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_columnIndex_mE97DBC2A3860E2B205015EC7B28F5DDBBCEA12A6 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24370,6 +26328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_columnIndex_mE
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* G_B4_0 = NULL;
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:141>
 		int32_t L_0 = __this->___m_ColumnIndex;
 		int32_t L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -24380,13 +26339,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_columnIndex_mE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:142>
 		goto IL_0036;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:143>
 		int32_t L_3 = ___0_value;
 		__this->___m_ColumnIndex = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:144>
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_4 = __this->___changed;
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_5 = L_4;
 		if (L_5)
@@ -24408,38 +26370,47 @@ IL_0023:
 
 IL_002a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:145>
 		il2cpp_codegen_runtime_class_init_inline(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var);
 		SortColumnDescription_NotifyPropertyChanged_m8FCD4C07C39DB489937914A764829601B991F1D8(__this, (&((SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_StaticFields*)il2cpp_codegen_static_fields_for(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var))->___columnIndexProperty), NULL);
 	}
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:146>
 		return;
 	}
 }
+// Method Definition Index: 14689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* SortColumnDescription_get_column_m2E048434BB2DC115F9F65BE9926C330A2F56EAD4 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:152>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = __this->___U3CcolumnU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_column_mDFB0476B3C825B42B3DB6C0E5D5583C697EFF360 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:152>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_value;
 		__this->___U3CcolumnU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CcolumnU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SortColumnDescription_get_direction_m78604A5F1651A76642981BBCF9D389CBBF840CBD (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:160>
 		int32_t L_0 = __this->___m_SortDirection;
 		return L_0;
 	}
 }
+// Method Definition Index: 14692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_direction_m28A37600DCBA0259EDCDE484E4F27F7CA11E1804 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24452,6 +26423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_direction_m28A
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* G_B4_0 = NULL;
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:163>
 		int32_t L_0 = __this->___m_SortDirection;
 		int32_t L_1 = ___0_value;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
@@ -24462,13 +26434,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_set_direction_m28A
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:164>
 		goto IL_0036;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:165>
 		int32_t L_3 = ___0_value;
 		__this->___m_SortDirection = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:166>
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_4 = __this->___changed;
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_5 = L_4;
 		if (L_5)
@@ -24490,15 +26465,18 @@ IL_0023:
 
 IL_002a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:167>
 		il2cpp_codegen_runtime_class_init_inline(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var);
 		SortColumnDescription_NotifyPropertyChanged_m8FCD4C07C39DB489937914A764829601B991F1D8(__this, (&((SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_StaticFields*)il2cpp_codegen_static_fields_for(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var))->___directionProperty), NULL);
 	}
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:168>
 		return;
 	}
 }
+// Method Definition Index: 14693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_add_changed_mB2ABBAFF756119BDB5E25F6EA13505539738A82F (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24507,6 +26485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_add_changed_mB2ABB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* V_0 = NULL;
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* V_1 = NULL;
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* V_2 = NULL;
@@ -24541,6 +26520,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_remove_changed_mEFBFA2B6D59D915EDE39798587C8F6E8806DAAC5 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24549,6 +26529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_remove_changed_mEF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* V_0 = NULL;
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* V_1 = NULL;
 	Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* V_2 = NULL;
@@ -24583,43 +26564,61 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__ctor_m508182E087044290C646EEC29A46E12D4BAB4F02 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:102>
 		__this->___m_ColumnIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:179>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:181>
 		return;
 	}
 }
+// Method Definition Index: 14696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__ctor_m59FD47F4249C40134E7165C6A76B65E356A0A148 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, int32_t ___0_columnIndex, int32_t ___1_direction, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:102>
 		__this->___m_ColumnIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:188>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:190>
 		int32_t L_0 = ___0_columnIndex;
 		SortColumnDescription_set_columnIndex_mE97DBC2A3860E2B205015EC7B28F5DDBBCEA12A6(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:191>
 		int32_t L_1 = ___1_direction;
 		SortColumnDescription_set_direction_m28A37600DCBA0259EDCDE484E4F27F7CA11E1804(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:192>
 		return;
 	}
 }
+// Method Definition Index: 14697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__ctor_m4CDF60FC2C353A3A2BD1BED94AA8DCAE6B451E0E (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, String_t* ___0_columnName, int32_t ___1_direction, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:102>
 		__this->___m_ColumnIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:199>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:201>
 		String_t* L_0 = ___0_columnName;
 		SortColumnDescription_set_columnName_m48380A906B8355D6F3F18203B9696DA415909103(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:202>
 		int32_t L_1 = ___1_direction;
 		SortColumnDescription_set_direction_m28A37600DCBA0259EDCDE484E4F27F7CA11E1804(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:203>
 		return;
 	}
 }
+// Method Definition Index: 14698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription_NotifyPropertyChanged_m8FCD4C07C39DB489937914A764829601B991F1D8 (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E* ___0_property, const RuntimeMethod* method) 
 {
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* G_B2_0 = NULL;
 	EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:207>
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_0 = __this->___propertyChanged;
 		EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* L_1 = L_0;
 		if (L_1)
@@ -24645,9 +26644,11 @@ IL_000d:
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:208>
 		return;
 	}
 }
+// Method Definition Index: 14699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__cctor_m8F339468072A43BF1C9619F54437E21B4C01D807 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24661,6 +26662,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__cctor_m8F33946807
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:29>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralCBB042E20EC85A0A3D79F74D5D221B5024583108, NULL);
@@ -24693,6 +26695,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__cctor_m8F33946807
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_StaticFields*)il2cpp_codegen_static_fields_for(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var))->___columnNameProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:30>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralE919B51EB4CA2A9C2B2E529608D521093137D0E9, NULL);
 		((SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_StaticFields*)il2cpp_codegen_static_fields_for(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var))->___columnIndexProperty = L_1;
@@ -24724,6 +26727,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__cctor_m8F33946807
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_StaticFields*)il2cpp_codegen_static_fields_for(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var))->___columnIndexProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:31>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral33287F105C03C1EEEA6FE0E3FD01FE17D1E27838, NULL);
 		((SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_StaticFields*)il2cpp_codegen_static_fields_for(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37_il2cpp_TypeInfo_var))->___directionProperty = L_2;
@@ -24766,6 +26770,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescription__cctor_m8F33946807
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_mC364F12799374FC714CEBDC4422EE19A394A2527 (UxmlObjectFactory_tFEB9CB9BF3B7DFCFE45C2B83654EBAB4BD7CECE3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24774,6 +26779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_mC364F12799374FC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlObjectFactory_1__ctor_mC2AAAB1A0C38E4C9528503CC5CE2BF7FBFB827F6_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlObjectFactory_1__ctor_mC2AAAB1A0C38E4C9528503CC5CE2BF7FBFB827F6(__this, UxmlObjectFactory_1__ctor_mC2AAAB1A0C38E4C9528503CC5CE2BF7FBFB827F6_RuntimeMethod_var);
 		return;
@@ -24787,6 +26793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_mC364F12799374FC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_add_changed_mA22082BE478379CF145C61ECC1E539B5BDEC6D2A (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24795,6 +26802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_add_changed_mA220
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
@@ -24829,6 +26837,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_remove_changed_m4A6F751CA6E4A4514B86A2E6C78100251208ECD9 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24837,6 +26846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_remove_changed_m4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
@@ -24871,6 +26881,7 @@ IL_0007:
 		return;
 	}
 }
+// Method Definition Index: 14706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SortColumnDescriptions_GetEnumerator_m97E9D0EB7D36FFCDD5900E18C1B8299E7318E058 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24881,6 +26892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SortColumnDescriptions_GetEnum
 	}
 	RuntimeObject* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:99>
 		RuntimeObject* L_0 = __this->___m_Descriptions;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -24891,14 +26903,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SortColumnDescriptions_GetEnum
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:100>
 		RuntimeObject* L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 14707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SortColumnDescriptions_System_Collections_IEnumerable_GetEnumerator_m16CAAB3C2F187125FB5B8D11C62AE0CE2A553F67 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:108>
 		RuntimeObject* L_0;
 		L_0 = SortColumnDescriptions_GetEnumerator_m97E9D0EB7D36FFCDD5900E18C1B8299E7318E058(__this, NULL);
 		V_0 = L_0;
@@ -24907,10 +26922,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SortColumnDescriptions_System_
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:109>
 		RuntimeObject* L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Add_m7BA0FEA9AD5FE5C528AA3B0E59FFB67A8EAA0531 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24920,15 +26937,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Add_m7BA0FEA9AD5F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:117>
 		RuntimeObject* L_0 = __this->___m_Descriptions;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0, ICollection_1_t7E67ABD54ABB2B945871077E0A5D6E2063ED685B_il2cpp_TypeInfo_var, L_0);
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_2 = ___0_item;
 		SortColumnDescriptions_Insert_mC64F2A44FF9E8F87F02ED61EAC7ABBA3923C02FC(__this, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:118>
 		return;
 	}
 }
+// Method Definition Index: 14709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Clear_mE75FE492DFD24BC03275E58C6B66C8C067C75D1F (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24945,6 +26965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Clear_mE75FE492DF
 
 IL_0003:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:127>
 		RuntimeObject* L_0 = __this->___m_Descriptions;
 		NullCheck(L_0);
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_1;
@@ -24955,6 +26976,7 @@ IL_0003:
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:125>
 		RuntimeObject* L_3 = __this->___m_Descriptions;
 		NullCheck(L_3);
 		int32_t L_4;
@@ -24967,9 +26989,11 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:129>
 		return;
 	}
 }
+// Method Definition Index: 14710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_Contains_m1B25CED15299CDDE7D32669A3262AC90F9286BD9 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24980,6 +27004,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_Contains_m1B25CED
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:138>
 		RuntimeObject* L_0 = __this->___m_Descriptions;
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_1 = ___0_item;
 		NullCheck(L_0);
@@ -24991,10 +27016,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_Contains_m1B25CED
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:139>
 		bool L_3 = V_0;
 		return L_3;
 	}
 }
+// Method Definition Index: 14711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_CopyTo_m08B4DC90BB1330BD6FDD245E8B325E5C5228A527 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, SortColumnDescriptionU5BU5D_tCC3DBACAFBA412B6F1EA1C4027A27E92D9153948* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25004,14 +27031,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_CopyTo_m08B4DC90B
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:148>
 		RuntimeObject* L_0 = __this->___m_Descriptions;
 		SortColumnDescriptionU5BU5D_tCC3DBACAFBA412B6F1EA1C4027A27E92D9153948* L_1 = ___0_array;
 		int32_t L_2 = ___1_arrayIndex;
 		NullCheck(L_0);
 		InterfaceActionInvoker2< SortColumnDescriptionU5BU5D_tCC3DBACAFBA412B6F1EA1C4027A27E92D9153948*, int32_t >::Invoke(5, ICollection_1_t7E67ABD54ABB2B945871077E0A5D6E2063ED685B_il2cpp_TypeInfo_var, L_0, L_1, L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:149>
 		return;
 	}
 }
+// Method Definition Index: 14712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_Remove_m2E23AFC243EF615AA95FB66457C035ADB709B6A7 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* ___0_desc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25028,6 +27058,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_Remove_m2E23AFC24
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B5_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:158>
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_0 = ___0_desc;
 		V_0 = (bool)((((RuntimeObject*)(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -25037,6 +27068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_Remove_m2E23AFC24
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:159>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral48A9C84941C56BF04A5D6A0A6E6952AF07249027)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SortColumnDescriptions_Remove_m2E23AFC243EF615AA95FB66457C035ADB709B6A7_RuntimeMethod_var)));
@@ -25044,6 +27076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_Remove_m2E23AFC24
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:161>
 		RuntimeObject* L_3 = __this->___m_Descriptions;
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_4 = ___0_desc;
 		NullCheck(L_3);
@@ -25057,14 +27090,17 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:163>
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_7 = ___0_desc;
 		NullCheck(L_7);
 		SortColumnDescription_set_column_mDFB0476B3C825B42B3DB6C0E5D5583C697EFF360_inline(L_7, (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:164>
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_8 = ___0_desc;
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_9 = (Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3*)il2cpp_codegen_object_new(Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3_il2cpp_TypeInfo_var);
 		Action_1__ctor_mD3A02AD3B5F9F2965634611F22729828E01537CD(L_9, __this, (intptr_t)((void*)SortColumnDescriptions_OnDescriptionChanged_m428BDC59C0740E0A6EE280D31DBEF65B4D76923E_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		SortColumnDescription_remove_changed_mEFBFA2B6D59D915EDE39798587C8F6E8806DAAC5(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:165>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = __this->___changed;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_11 = L_10;
 		if (L_11)
@@ -25086,27 +27122,32 @@ IL_004c:
 
 IL_0052:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:166>
 		V_2 = (bool)1;
 		goto IL_005a;
 	}
 
 IL_0056:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:168>
 		V_2 = (bool)0;
 		goto IL_005a;
 	}
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:169>
 		bool L_12 = V_2;
 		return L_12;
 	}
 }
+// Method Definition Index: 14713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_OnDescriptionChanged_m428BDC59C0740E0A6EE280D31DBEF65B4D76923E (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* ___0_desc, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:173>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___changed;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
 		if (L_1)
@@ -25128,9 +27169,11 @@ IL_000d:
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:174>
 		return;
 	}
 }
+// Method Definition Index: 14714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SortColumnDescriptions_get_Count_m50EB1EBBCD1A7CCEFF33565E6B011E43C6EE59B4 (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25140,6 +27183,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SortColumnDescriptions_get_Count_m50E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:179>
 		RuntimeObject* L_0 = __this->___m_Descriptions;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -25147,6 +27191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SortColumnDescriptions_get_Count_m50E
 		return L_1;
 	}
 }
+// Method Definition Index: 14715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_get_IsReadOnly_m448847754EF4D4733D7795F5AD761928B2B9648D (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25156,6 +27201,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_get_IsReadOnly_m4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:184>
 		RuntimeObject* L_0 = __this->___m_Descriptions;
 		NullCheck(L_0);
 		bool L_1;
@@ -25163,6 +27209,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SortColumnDescriptions_get_IsReadOnly_m4
 		return L_1;
 	}
 }
+// Method Definition Index: 14716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Insert_mC64F2A44FF9E8F87F02ED61EAC7ABBA3923C02FC (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, int32_t ___0_index, SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* ___1_desc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25178,6 +27225,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Insert_mC64F2A44F
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B6_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B5_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:203>
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_0 = ___1_desc;
 		V_0 = (bool)((((RuntimeObject*)(SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -25187,6 +27235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Insert_mC64F2A44F
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:204>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFC5C4EB78FE4674A855758C81A71E06B42D38347)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SortColumnDescriptions_Insert_mC64F2A44FF9E8F87F02ED61EAC7ABBA3923C02FC_RuntimeMethod_var)));
@@ -25194,6 +27243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions_Insert_mC64F2A44F
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:206>
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_3 = ___1_desc;
 		bool L_4;
 		L_4 = SortColumnDescriptions_Contains_m1B25CED15299CDDE7D32669A3262AC90F9286BD9(__this, L_3, NULL);
@@ -25205,6 +27255,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:207>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_6 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_6, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral56F18D996D2BA947856836C7948377ED52D2A111)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SortColumnDescriptions_Insert_mC64F2A44FF9E8F87F02ED61EAC7ABBA3923C02FC_RuntimeMethod_var)));
@@ -25212,16 +27263,19 @@ IL_0014:
 
 IL_002a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:209>
 		RuntimeObject* L_7 = __this->___m_Descriptions;
 		int32_t L_8 = ___0_index;
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_9 = ___1_desc;
 		NullCheck(L_7);
 		InterfaceActionInvoker2< int32_t, SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* >::Invoke(3, IList_1_tE1DBB5F3DF28BD7B0DD590F3E34EEB324610B113_il2cpp_TypeInfo_var, L_7, L_8, L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:210>
 		SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* L_10 = ___1_desc;
 		Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3* L_11 = (Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3*)il2cpp_codegen_object_new(Action_1_t437F5B071D68BF73AA318BED11495707D91E02C3_il2cpp_TypeInfo_var);
 		Action_1__ctor_mD3A02AD3B5F9F2965634611F22729828E01537CD(L_11, __this, (intptr_t)((void*)SortColumnDescriptions_OnDescriptionChanged_m428BDC59C0740E0A6EE280D31DBEF65B4D76923E_RuntimeMethod_var), NULL);
 		NullCheck(L_10);
 		SortColumnDescription_add_changed_mB2ABBAFF756119BDB5E25F6EA13505539738A82F(L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:211>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_12 = __this->___changed;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_13 = L_12;
 		if (L_13)
@@ -25243,9 +27297,11 @@ IL_0057:
 
 IL_005d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:212>
 		return;
 	}
 }
+// Method Definition Index: 14717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions__ctor_mFD236767DDD173C435DFA29EBE413C866A5C59AA (SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25256,6 +27312,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions__ctor_mFD236767DD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescriptions.cs:84>
 		List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F* L_0 = (List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F*)il2cpp_codegen_object_new(List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F_il2cpp_TypeInfo_var);
 		List_1__ctor_m5B04FE62C17C8E645804236DE55D4821E3C43558(L_0, List_1__ctor_m5B04FE62C17C8E645804236DE55D4821E3C43558_RuntimeMethod_var);
 		__this->___m_Descriptions = L_0;
@@ -25272,6 +27329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SortColumnDescriptions__ctor_mFD236767DD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m0C5952C1F8921FD3178E58009FCCD7FCF03CFD65 (UxmlObjectFactory_tD312A1CDA52C13C36C3FDA16E7B56CD714C52EC0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25280,6 +27338,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m0C5952C1F8921FD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlObjectFactory_1__ctor_mCDD917E9E437BDBDCE047017CC95F5197515C462_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlObjectFactory_1__ctor_mCDD917E9E437BDBDCE047017CC95F5197515C462(__this, UxmlObjectFactory_1__ctor_mCDD917E9E437BDBDCE047017CC95F5197515C462_RuntimeMethod_var);
 		return;
@@ -25293,6 +27352,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlObjectFactory__ctor_m0C5952C1F8921FD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupWindow__ctor_mC8C9E4CCA6E80F1F7A440B2E8E72219806043F8F (PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25307,11 +27367,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupWindow__ctor_mC8C9E4CCA6E80F1F7A440
 	Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:67>
 		il2cpp_codegen_runtime_class_init_inline(TextElement_tD56C5044CCC5552285DC8A9950CC60448C80FEE0_il2cpp_TypeInfo_var);
 		TextElement__ctor_mB52112242702EEDC8E13BF444AB19E97329B7CE5(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:69>
 		il2cpp_codegen_runtime_class_init_inline(PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_il2cpp_TypeInfo_var);
 		String_t* L_0 = ((PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_StaticFields*)il2cpp_codegen_static_fields_for(PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:71>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_1, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = L_1;
@@ -25319,22 +27382,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupWindow__ctor_mC8C9E4CCA6E80F1F7A440
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_2, _stringLiteral97FCF4C5E9B3B166B1D9C1242C020B41F797EFED, NULL);
 		__this->___m_ContentContainer = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ContentContainer), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:72>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = __this->___m_ContentContainer;
 		String_t* L_4 = ((PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_StaticFields*)il2cpp_codegen_static_fields_for(PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_il2cpp_TypeInfo_var))->___contentUssClassName;
 		NullCheck(L_3);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:73>
 		Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677 L_5;
 		L_5 = VisualElement_get_hierarchy_m2E897DE4CFD349E65CFA38EFF6BAAFECE2F4E3E4_inline(__this, NULL);
 		V_0 = L_5;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6 = __this->___m_ContentContainer;
 		Hierarchy_Add_mDDEF4932C9E9FC302755C45A9F7966AEEBC26648((&V_0), L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:74>
 		return;
 	}
 }
+// Method Definition Index: 14736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* PopupWindow_get_contentContainer_m9A4240E4D3A14BA299697F69F0730C462983705A (PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8* __this, const RuntimeMethod* method) 
 {
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:78>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___m_ContentContainer;
 		V_0 = L_0;
 		goto IL_000a;
@@ -25342,10 +27410,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F22
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:78>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupWindow__cctor_mC85ED8C6E3D81B1FF7DB7944643591236612390E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25357,8 +27427,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupWindow__cctor_mC85ED8C6E3D81B1FF7DB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:58>
 		((PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_StaticFields*)il2cpp_codegen_static_fields_for(PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_il2cpp_TypeInfo_var))->___ussClassName = _stringLiteral054CBD8F637CAEA18595D0667BBE2F500174CB93;
 		Il2CppCodeGenWriteBarrier((void**)(&((PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_StaticFields*)il2cpp_codegen_static_fields_for(PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_il2cpp_TypeInfo_var))->___ussClassName), (void*)_stringLiteral054CBD8F637CAEA18595D0667BBE2F500174CB93);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/PopupWindow.cs:62>
 		String_t* L_0 = ((PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_StaticFields*)il2cpp_codegen_static_fields_for(PopupWindow_t3C459C0874F98199DA2D5940A68374016B56FDF8_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_0, _stringLiteralF13A69EF7199B3EEC17FB03A9A559948C65E70DD, NULL);
@@ -25375,6 +27447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupWindow__cctor_mC85ED8C6E3D81B1FF7DB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m242E0C74D4B271A81BA41E7A31920C34BAF8F16F (UxmlFactory_t516FE1C24CC6B2440DCACBB23513C54C6FEEA678* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25383,6 +27456,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m242E0C74D4B271A81BA41
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_m7B7A7D4F1E202E58955B7010774A33CF9783C134_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_m7B7A7D4F1E202E58955B7010774A33CF9783C134(__this, UxmlFactory_2__ctor_m7B7A7D4F1E202E58955B7010774A33CF9783C134_RuntimeMethod_var);
 		return;
@@ -25396,8 +27470,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m242E0C74D4B271A81BA41
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m11AD161175B06B20598164455EB8E1CC2C66E8F3 (UxmlTraits_t34F909DF058605DF301A19BB8B3A26B47C7A92B4* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		UxmlTraits__ctor_mE40F6FE41E1377B748D9B6D9937634BB44D7B387(__this, NULL);
 		return;
@@ -25411,9 +27487,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m11AD161175B06B20598164
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AbstractProgressBar_get_title_m11A8CE41C55301B4AA6C4AFB618966E80BFC9763 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:118>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_0 = __this->___m_Title;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -25421,6 +27499,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AbstractProgressBar_get_title_m11A8
 		return L_1;
 	}
 }
+// Method Definition Index: 14741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_title_mF1E785303CB4F22C12A18843653E205B5D2E2812 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25432,13 +27511,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_title_mF1E785303
 	String_t* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:121>
 		String_t* L_0;
 		L_0 = AbstractProgressBar_get_title_m11A8CE41C55301B4AA6C4AFB618966E80BFC9763(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:122>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_1 = __this->___m_Title;
 		String_t* L_2 = ___0_value;
 		NullCheck(L_1);
 		VirtualActionInvoker1< String_t* >::Invoke(208, L_1, L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:124>
 		String_t* L_3 = V_0;
 		String_t* L_4;
 		L_4 = AbstractProgressBar_get_title_m11A8CE41C55301B4AA6C4AFB618966E80BFC9763(__this, NULL);
@@ -25452,22 +27534,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_title_mF1E785303
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:125>
 		il2cpp_codegen_runtime_class_init_inline(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleProperty), NULL);
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:126>
 		return;
 	}
 }
+// Method Definition Index: 14742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AbstractProgressBar_get_lowValue_m4FFD1468A1C184A33F71BBFD424067A84F837153 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:135>
 		float L_0 = __this->___m_LowValue;
 		return L_0;
 	}
 }
+// Method Definition Index: 14743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_lowValue_mAD81719AF745FBADE87FC773233FF6A24CBDF7E1 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25479,13 +27566,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_lowValue_mAD8171
 	float V_0 = 0.0f;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:138>
 		float L_0;
 		L_0 = AbstractProgressBar_get_lowValue_m4FFD1468A1C184A33F71BBFD424067A84F837153_inline(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:139>
 		float L_1 = ___0_value;
 		__this->___m_LowValue = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:140>
 		float L_2 = __this->___m_Value;
 		AbstractProgressBar_SetProgress_m20E0F4C0451B1AA67792D7B3BA16F5F98039DD9C(__this, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:142>
 		float L_3 = V_0;
 		float L_4;
 		L_4 = AbstractProgressBar_get_lowValue_m4FFD1468A1C184A33F71BBFD424067A84F837153_inline(__this, NULL);
@@ -25499,22 +27590,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_lowValue_mAD8171
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:143>
 		il2cpp_codegen_runtime_class_init_inline(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___lowValueProperty), NULL);
 	}
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:144>
 		return;
 	}
 }
+// Method Definition Index: 14744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AbstractProgressBar_get_highValue_m7114228D44EB12271298C3671C7D5043C2ED2FE6 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:153>
 		float L_0 = __this->___m_HighValue;
 		return L_0;
 	}
 }
+// Method Definition Index: 14745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_highValue_mD77530EAD3288536610F559592390674F4FD6287 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25526,13 +27622,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_highValue_mD7753
 	float V_0 = 0.0f;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:156>
 		float L_0;
 		L_0 = AbstractProgressBar_get_highValue_m7114228D44EB12271298C3671C7D5043C2ED2FE6_inline(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:158>
 		float L_1 = ___0_value;
 		__this->___m_HighValue = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:159>
 		float L_2 = __this->___m_Value;
 		AbstractProgressBar_SetProgress_m20E0F4C0451B1AA67792D7B3BA16F5F98039DD9C(__this, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:161>
 		float L_3 = V_0;
 		float L_4;
 		L_4 = AbstractProgressBar_get_highValue_m7114228D44EB12271298C3671C7D5043C2ED2FE6_inline(__this, NULL);
@@ -25546,15 +27646,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_highValue_mD7753
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:162>
 		il2cpp_codegen_runtime_class_init_inline(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___highValueProperty), NULL);
 	}
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:163>
 		return;
 	}
 }
+// Method Definition Index: 14746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__ctor_m2FF27E7A85BEFDB7250BA69E82362E09664C9648 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25573,11 +27676,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__ctor_m2FF27E7A85BEF
 	Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:110>
 		__this->___m_HighValue = (100.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:167>
 		BindableElement__ctor_m827E1D7852F342FCC582E31E9857F6976D958454(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:169>
 		il2cpp_codegen_runtime_class_init_inline(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var);
 		String_t* L_0 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:171>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_1, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = L_1;
@@ -25585,81 +27692,102 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__ctor_m2FF27E7A85BEF
 		NullCheck(L_2);
 		VisualElement_set_name_m5ABC7B8D2586B1839DD436E1AAF25D81395759BC(L_2, L_3, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:173>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_4, NULL);
 		__this->___m_Background = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Background), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:174>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_5 = __this->___m_Background;
 		String_t* L_6 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___backgroundUssClassName;
 		NullCheck(L_5);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:175>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_7 = V_0;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8 = __this->___m_Background;
 		NullCheck(L_7);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_7, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:177>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_9 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_9, NULL);
 		__this->___m_Progress = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Progress), (void*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:178>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_10 = __this->___m_Progress;
 		String_t* L_11 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___progressUssClassName;
 		NullCheck(L_10);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:179>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_12 = __this->___m_Background;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_13 = __this->___m_Progress;
 		NullCheck(L_12);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:181>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_14 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_14, NULL);
 		V_1 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:182>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_15 = V_1;
 		String_t* L_16 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleContainerUssClassName;
 		NullCheck(L_15);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:183>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_17 = __this->___m_Background;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_18 = V_1;
 		NullCheck(L_17);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_17, L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:185>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_19 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
 		Label__ctor_mEC3F9EF41CBD508BAA966A8C6C75EABBED3CB365(L_19, NULL);
 		__this->___m_Title = L_19;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Title), (void*)L_19);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:186>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_20 = __this->___m_Title;
 		String_t* L_21 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleUssClassName;
 		NullCheck(L_20);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_20, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:187>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_22 = V_1;
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_23 = __this->___m_Title;
 		NullCheck(L_22);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_22, L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:189>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_24 = V_0;
 		String_t* L_25 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___containerUssClassName;
 		NullCheck(L_24);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_24, L_25, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:190>
 		Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677 L_26;
 		L_26 = VisualElement_get_hierarchy_m2E897DE4CFD349E65CFA38EFF6BAAFECE2F4E3E4_inline(__this, NULL);
 		V_2 = L_26;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_27 = V_0;
 		Hierarchy_Add_mDDEF4932C9E9FC302755C45A9F7966AEEBC26648((&V_2), L_27, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:192>
 		EventCallback_1_t435839AFF4474F7EAE0AA8A59F737E798CEAFD30* L_28 = (EventCallback_1_t435839AFF4474F7EAE0AA8A59F737E798CEAFD30*)il2cpp_codegen_object_new(EventCallback_1_t435839AFF4474F7EAE0AA8A59F737E798CEAFD30_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_mF06BFBEB6C98B9A486C131579BD98388B38997F5(L_28, __this, (intptr_t)((void*)AbstractProgressBar_OnGeometryChanged_m951433FAA604A12DC830C334863234066A0C4363_RuntimeMethod_var), NULL);
 		CallbackEventHandler_RegisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m34764823E27F27068C7C0E4F34879B1C395A117F(__this, L_28, 0, CallbackEventHandler_RegisterCallback_TisGeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A_m34764823E27F27068C7C0E4F34879B1C395A117F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:193>
 		return;
 	}
 }
+// Method Definition Index: 14747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_OnGeometryChanged_m951433FAA604A12DC830C334863234066A0C4363 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A* ___0_e, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:197>
 		float L_0;
 		L_0 = VirtualFuncInvoker0< float >::Invoke(146, __this);
 		AbstractProgressBar_SetProgress_m20E0F4C0451B1AA67792D7B3BA16F5F98039DD9C(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:198>
 		return;
 	}
 }
+// Method Definition Index: 14748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AbstractProgressBar_get_value_m16883E39B72350A2644C2213A4A2001FFC07733E (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:214>
 		float L_0 = __this->___m_Value;
 		V_0 = L_0;
 		goto IL_000a;
@@ -25667,10 +27795,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AbstractProgressBar_get_value_m16883E39
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:214>
 		float L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 14749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_value_mE275AFA68029ADC3A37767F9D929828B1E767775 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25687,6 +27817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_value_mE275AFA68
 	bool V_1 = false;
 	ChangeEvent_1_tAB4351D85EACEBEE9040F90F3A0430C076BE372E* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:217>
 		EqualityComparer_1_t346CEF653847623862FC6F88D66F7933B0039499* L_0;
 		L_0 = EqualityComparer_1_get_Default_m20A1B9861324559044977270E1FAFB09BBE14234_inline(EqualityComparer_1_get_Default_m20A1B9861324559044977270E1FAFB09BBE14234_RuntimeMethod_var);
 		float L_1 = __this->___m_Value;
@@ -25702,6 +27833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_value_mE275AFA68
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:219>
 		RuntimeObject* L_5;
 		L_5 = VisualElement_get_panel_m44AEFA3041785E57641AA3F895D11215C841BED1(__this, NULL);
 		V_1 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_5) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -25712,6 +27844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_set_value_mE275AFA68
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:221>
 		float L_7 = __this->___m_Value;
 		float L_8 = ___0_value;
 		il2cpp_codegen_runtime_class_init_inline(ChangeEvent_1_tAB4351D85EACEBEE9040F90F3A0430C076BE372E_il2cpp_TypeInfo_var);
@@ -25746,13 +27879,17 @@ IL_0067:
 		});
 		try
 		{
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:223>
 			ChangeEvent_1_tAB4351D85EACEBEE9040F90F3A0430C076BE372E* L_12 = V_2;
 			NullCheck(L_12);
 			EventBase_set_elementTarget_m8BF8A4CD508F335210DB9FD2D034549A1EC084A8_inline(L_12, __this, NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:224>
 			float L_13 = ___0_value;
 			AbstractProgressBar_SetValueWithoutNotify_m365D77811FA48B5793DE669FF36BFED70B071C75(__this, L_13, NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:225>
 			ChangeEvent_1_tAB4351D85EACEBEE9040F90F3A0430C076BE372E* L_14 = V_2;
 			VirtualActionInvoker1< EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* >::Invoke(5, __this, L_14);
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:226>
 			il2cpp_codegen_runtime_class_init_inline(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var);
 			CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___valueProperty), NULL);
 			goto IL_0068;
@@ -25770,6 +27907,7 @@ IL_0068:
 
 IL_006b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:231>
 		float L_15 = ___0_value;
 		AbstractProgressBar_SetValueWithoutNotify_m365D77811FA48B5793DE669FF36BFED70B071C75(__this, L_15, NULL);
 	}
@@ -25780,20 +27918,26 @@ IL_0075:
 
 IL_0076:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:234>
 		return;
 	}
 }
+// Method Definition Index: 14750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_SetValueWithoutNotify_m365D77811FA48B5793DE669FF36BFED70B071C75 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, float ___0_newValue, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:243>
 		float L_0 = ___0_newValue;
 		__this->___m_Value = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:244>
 		float L_1;
 		L_1 = VirtualFuncInvoker0< float >::Invoke(146, __this);
 		AbstractProgressBar_SetProgress_m20E0F4C0451B1AA67792D7B3BA16F5F98039DD9C(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:245>
 		return;
 	}
 }
+// Method Definition Index: 14751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_SetProgress_m20E0F4C0451B1AA67792D7B3BA16F5F98039DD9C (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25807,6 +27951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_SetProgress_m20E0F4C
 	bool V_2 = false;
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:250>
 		float L_0 = ___0_p;
 		float L_1;
 		L_1 = AbstractProgressBar_get_lowValue_m4FFD1468A1C184A33F71BBFD424067A84F837153_inline(__this, NULL);
@@ -25818,6 +27963,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_SetProgress_m20E0F4C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:252>
 		float L_3;
 		L_3 = AbstractProgressBar_get_lowValue_m4FFD1468A1C184A33F71BBFD424067A84F837153_inline(__this, NULL);
 		V_0 = L_3;
@@ -25826,6 +27972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar_SetProgress_m20E0F4C
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:254>
 		float L_4 = ___0_p;
 		float L_5;
 		L_5 = AbstractProgressBar_get_highValue_m7114228D44EB12271298C3671C7D5043C2ED2FE6_inline(__this, NULL);
@@ -25837,6 +27984,7 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:256>
 		float L_7;
 		L_7 = AbstractProgressBar_get_highValue_m7114228D44EB12271298C3671C7D5043C2ED2FE6_inline(__this, NULL);
 		V_0 = L_7;
@@ -25845,16 +27993,19 @@ IL_0019:
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:260>
 		float L_8 = ___0_p;
 		V_0 = L_8;
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:263>
 		float L_9 = V_0;
 		float L_10;
 		L_10 = AbstractProgressBar_CalculateOppositeProgressWidth_m9EDC80FA8DD29201F4670D85074460A42CCCA036(__this, L_9, NULL);
 		V_0 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:264>
 		float L_11 = V_0;
 		V_3 = (bool)((((int32_t)((!(((float)L_11) >= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_12 = V_3;
@@ -25864,6 +28015,7 @@ IL_0035:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:266>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_13 = __this->___m_Progress;
 		NullCheck(L_13);
 		RuntimeObject* L_14;
@@ -25877,9 +28029,11 @@ IL_0035:
 
 IL_0065:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:268>
 		return;
 	}
 }
+// Method Definition Index: 14752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AbstractProgressBar_CalculateOppositeProgressWidth_m9EDC80FA8DD29201F4670D85074460A42CCCA036 (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, float ___0_width, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25904,6 +28058,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AbstractProgressBar_CalculateOppositePr
 	memset((&G_B10_0), 0, sizeof(G_B10_0));
 	RuntimeObject* G_B10_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:278>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___m_Background;
 		if (!L_0)
 		{
@@ -25931,12 +28086,14 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:280>
 		V_4 = (0.0f);
 		goto IL_00bf;
 	}
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:283>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = __this->___m_Background;
 		NullCheck(L_3);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_4;
@@ -25955,12 +28112,14 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:285>
 		V_4 = (0.0f);
 		goto IL_00bf;
 	}
 
 IL_004f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:288>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8 = __this->___m_Background;
 		NullCheck(L_8);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_9;
@@ -25972,6 +28131,7 @@ IL_004f:
 		float L_11;
 		L_11 = floorf(((float)il2cpp_codegen_subtract(L_10, (2.0f))));
 		V_0 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:289>
 		float L_12 = V_0;
 		float L_13 = ___0_width;
 		float L_14;
@@ -25979,9 +28139,11 @@ IL_004f:
 		float L_15;
 		L_15 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(((float)il2cpp_codegen_multiply(L_12, L_13))/L_14)), (0.0f), NULL);
 		V_1 = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:290>
 		float L_16 = V_0;
 		float L_17 = V_1;
 		V_2 = ((float)il2cpp_codegen_subtract(L_16, L_17));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:293>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_18 = __this->___m_Progress;
 		NullCheck(L_18);
 		RuntimeObject* L_19;
@@ -26019,6 +28181,7 @@ IL_00b4:
 	{
 		NullCheck(G_B10_1);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(173, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, G_B10_1, G_B10_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:295>
 		float L_25 = V_2;
 		V_4 = L_25;
 		goto IL_00bf;
@@ -26026,10 +28189,12 @@ IL_00b4:
 
 IL_00bf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:296>
 		float L_26 = V_4;
 		return L_26;
 	}
 }
+// Method Definition Index: 14753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__cctor_mB41CA550BEC2497F4CEFD8436C689EC673DC20B8 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26050,6 +28215,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__cctor_mB41CA550BEC2
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:14>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralC7B4D926EF9532A71B25AEC040A33D52C926425F, NULL);
@@ -26082,6 +28248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__cctor_mB41CA550BEC2
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:15>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_1;
 		L_1 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral80BB150F4BBC37BDB6764729B2775DEB4394A6B2, NULL);
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___lowValueProperty = L_1;
@@ -26113,6 +28280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__cctor_mB41CA550BEC2
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___lowValueProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:16>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_2;
 		L_2 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralC64491AE82ED63CAB156E371CDA5644260D22419, NULL);
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___highValueProperty = L_2;
@@ -26144,6 +28312,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__cctor_mB41CA550BEC2
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___highValueProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:17>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_3;
 		L_3 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteral46F273EF641E07D271D91E0DC24A4392582671F8, NULL);
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___valueProperty = L_3;
@@ -26175,28 +28344,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__cctor_mB41CA550BEC2
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___valueProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:22>
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName = _stringLiteralEBE369821C24F2C5E8262806287C368278040040;
 		Il2CppCodeGenWriteBarrier((void**)(&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName), (void*)_stringLiteralEBE369821C24F2C5E8262806287C368278040040);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:26>
 		String_t* L_4 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_5;
 		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_4, _stringLiteralE01FA5CE8B44B90C1B7F4DDB0D3F3FFD74E7B209, NULL);
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___containerUssClassName = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___containerUssClassName), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:30>
 		String_t* L_6 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_7;
 		L_7 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_6, _stringLiteralE573FF5AA5009C23E98024DAA0C77551989D917F, NULL);
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleUssClassName = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleUssClassName), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:34>
 		String_t* L_8 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_9;
 		L_9 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_8, _stringLiteral62A8B1F9AE80DFD7F573569028DC7270F9E60978, NULL);
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleContainerUssClassName = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___titleContainerUssClassName), (void*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:38>
 		String_t* L_10 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_11;
 		L_11 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_10, _stringLiteral7AAE445FDB57C3D7095F5221107B47601E4BD00A, NULL);
 		((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___progressUssClassName = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___progressUssClassName), (void*)L_11);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:42>
 		String_t* L_12 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_StaticFields*)il2cpp_codegen_static_fields_for(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_13;
 		L_13 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_12, _stringLiteral5E196F621D73DB41274AA4B71FB107E58AE2665F, NULL);
@@ -26213,6 +28388,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractProgressBar__cctor_mB41CA550BEC2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mE5AE36159A4D0595C93A06B686A3674A487E3971 (UxmlTraits_t71FC85ADDE15ED13EAEAA0CEF1B5D7F4F44DAFAE* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, RuntimeObject* ___1_bag, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 ___2_cc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26223,12 +28399,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mE5AE36159A4D0595C93A06B
 	}
 	AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:97>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		RuntimeObject* L_1 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_2 = ___2_cc;
 		UxmlTraits_Init_mF7618ABBF84731C43491CE8BD8ADB637AF5CD44D(__this, L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:98>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = ___0_ve;
 		V_0 = ((AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30*)IsInstClass((RuntimeObject*)L_3, AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:99>
 		AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* L_4 = V_0;
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_5 = __this->___m_LowValue;
 		RuntimeObject* L_6 = ___1_bag;
@@ -26238,6 +28417,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mE5AE36159A4D0595C93A06B
 		L_8 = VirtualFuncInvoker2< float, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_5, L_6, L_7);
 		NullCheck(L_4);
 		AbstractProgressBar_set_lowValue_mAD81719AF745FBADE87FC773233FF6A24CBDF7E1(L_4, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:100>
 		AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* L_9 = V_0;
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_10 = __this->___m_HighValue;
 		RuntimeObject* L_11 = ___1_bag;
@@ -26247,6 +28427,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mE5AE36159A4D0595C93A06B
 		L_13 = VirtualFuncInvoker2< float, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_10, L_11, L_12);
 		NullCheck(L_9);
 		AbstractProgressBar_set_highValue_mD77530EAD3288536610F559592390674F4FD6287(L_9, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:101>
 		AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* L_14 = V_0;
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_15 = __this->___m_Value;
 		RuntimeObject* L_16 = ___1_bag;
@@ -26256,6 +28437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mE5AE36159A4D0595C93A06B
 		L_18 = VirtualFuncInvoker2< float, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_15, L_16, L_17);
 		NullCheck(L_14);
 		VirtualActionInvoker1< float >::Invoke(147, L_14, L_18);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:102>
 		AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* L_19 = V_0;
 		UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF* L_20 = __this->___m_Title;
 		RuntimeObject* L_21 = ___1_bag;
@@ -26265,9 +28447,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mE5AE36159A4D0595C93A06B
 		L_23 = VirtualFuncInvoker2< String_t*, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_20, L_21, L_22);
 		NullCheck(L_19);
 		AbstractProgressBar_set_title_mF1E785303CB4F22C12A18843653E205B5D2E2812(L_19, L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:103>
 		return;
 	}
 }
+// Method Definition Index: 14755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mCEF2BF3E30103535062F304FB06BA3F329B96B33 (UxmlTraits_t71FC85ADDE15ED13EAEAA0CEF1B5D7F4F44DAFAE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26284,6 +28468,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mCEF2BF3E30103535062F30
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:90>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_0 = (UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB*)il2cpp_codegen_object_new(UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB_il2cpp_TypeInfo_var);
 		UxmlFloatAttributeDescription__ctor_mC065303B0E84820CB5EF79B9AD3E6CF42A031641(L_0, NULL);
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_1 = L_0;
@@ -26294,6 +28479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mCEF2BF3E30103535062F30
 		TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_inline(L_2, (0.0f), TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_RuntimeMethod_var);
 		__this->___m_LowValue = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LowValue), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:91>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_3 = (UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB*)il2cpp_codegen_object_new(UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB_il2cpp_TypeInfo_var);
 		UxmlFloatAttributeDescription__ctor_mC065303B0E84820CB5EF79B9AD3E6CF42A031641(L_3, NULL);
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_4 = L_3;
@@ -26304,6 +28490,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mCEF2BF3E30103535062F30
 		TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_inline(L_5, (100.0f), TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_RuntimeMethod_var);
 		__this->___m_HighValue = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HighValue), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:92>
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_6 = (UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB*)il2cpp_codegen_object_new(UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB_il2cpp_TypeInfo_var);
 		UxmlFloatAttributeDescription__ctor_mC065303B0E84820CB5EF79B9AD3E6CF42A031641(L_6, NULL);
 		UxmlFloatAttributeDescription_t1B8A606E367C713102FC17E8AC732758B48DD4BB* L_7 = L_6;
@@ -26314,6 +28501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mCEF2BF3E30103535062F30
 		TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_inline(L_8, (0.0f), TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_RuntimeMethod_var);
 		__this->___m_Value = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Value), (void*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:93>
 		UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF* L_9 = (UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF*)il2cpp_codegen_object_new(UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF_il2cpp_TypeInfo_var);
 		UxmlStringAttributeDescription__ctor_mA8A849D4B098131C4D456911CAA16E3A964B51D7(L_9, NULL);
 		UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF* L_10 = L_9;
@@ -26337,6 +28525,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_mCEF2BF3E30103535062F30
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProgressBar__ctor_m2722158866B23E86097367AE41DF229A3CEFCEE1 (ProgressBar_tDEEB2A9728F38D09F4EDB6B9B882CFF74509F233* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26345,6 +28534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProgressBar__ctor_m2722158866B23E8609736
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		il2cpp_codegen_runtime_class_init_inline(AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30_il2cpp_TypeInfo_var);
 		AbstractProgressBar__ctor_m2FF27E7A85BEFDB7250BA69E82362E09664C9648(__this, NULL);
@@ -26359,6 +28549,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProgressBar__ctor_m2722158866B23E8609736
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m918EF7F3A427A1D1C2AA94168F5911CC8264856E (UxmlFactory_tE9EC1F2EEB1D16C012FCCA983EB08631DD8A4BE4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26367,6 +28558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m918EF7F3A427A1D1C2AA9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_mB1659679199D48064FA23BD97BB7C0AFBF829D21_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_mB1659679199D48064FA23BD97BB7C0AFBF829D21(__this, UxmlFactory_2__ctor_mB1659679199D48064FA23BD97BB7C0AFBF829D21_RuntimeMethod_var);
 		return;
@@ -26380,6 +28572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_m918EF7F3A427A1D1C2AA9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RadioButton_get_value_mF9AC6D100248EBB9E0954A32B5F7148099F581E6 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26389,11 +28582,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RadioButton_get_value_mF9AC6D100248EBB9E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:119>
 		bool L_0;
 		L_0 = BaseField_1_get_value_m1B65678910625C38A49C703F22EFBD3D1F1CEB32(__this, BaseField_1_get_value_m1B65678910625C38A49C703F22EFBD3D1F1CEB32_RuntimeMethod_var);
 		return L_0;
 	}
 }
+// Method Definition Index: 14759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_set_value_m02E367F540CDA24124F83032DC75459FBD37024B (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26408,6 +28603,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_set_value_m02E367F540CDA2412
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:122>
 		bool L_0;
 		L_0 = BaseField_1_get_value_m1B65678910625C38A49C703F22EFBD3D1F1CEB32(__this, BaseField_1_get_value_m1B65678910625C38A49C703F22EFBD3D1F1CEB32_RuntimeMethod_var);
 		bool L_1 = ___0_value;
@@ -26419,9 +28615,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_set_value_m02E367F540CDA2412
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:124>
 		bool L_3 = ___0_value;
 		BaseField_1_set_value_m739DB8ED48770F0EC3A9C70E64B64292B5C8A9CF(__this, L_3, BaseField_1_set_value_m739DB8ED48770F0EC3A9C70E64B64292B5C8A9CF_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:125>
 		RadioButton_UpdateCheckmark_m6EEE91D7254F56E86BECB96DAC2C99AC8F56CCD2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:127>
 		bool L_4 = ___0_value;
 		V_1 = L_4;
 		bool L_5 = V_1;
@@ -26431,6 +28630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_set_value_m02E367F540CDA2412
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:129>
 		il2cpp_codegen_runtime_class_init_inline(GroupBoxUtility_t5B29AE5FF7BE272B8A8DFC848149A76F282912DC_il2cpp_TypeInfo_var);
 		GroupBoxUtility_OnOptionSelected_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m8AF2A20DA48C4385D9BD30207EC2EA5EBFA91C97(__this, GroupBoxUtility_OnOptionSelected_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m8AF2A20DA48C4385D9BD30207EC2EA5EBFA91C97_RuntimeMethod_var);
 	}
@@ -26441,16 +28641,21 @@ IL_002f:
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:132>
 		return;
 	}
 }
+// Method Definition Index: 14760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton__ctor_m5477B707EA6A3C3489BF48DFE9284FF12FE6322E (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:139>
 		RadioButton__ctor_mA19672A120C51D898FC14F051BE441E799150D74(__this, (String_t*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:139>
 		return;
 	}
 }
+// Method Definition Index: 14761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton__ctor_mA19672A120C51D898FC14F051BE441E799150D74 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, String_t* ___0_label, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26470,25 +28675,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton__ctor_mA19672A120C51D898FC14
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:149>
 		String_t* L_0 = ___0_label;
 		il2cpp_codegen_runtime_class_init_inline(BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D_il2cpp_TypeInfo_var);
 		BaseBoolField__ctor_m03425F09EE8336FD178562D05EB43ABDFBBAF0BB(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:151>
 		il2cpp_codegen_runtime_class_init_inline(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var);
 		String_t* L_1 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:153>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2;
 		L_2 = BaseField_1_get_visualInput_m6A3524290300B23D39D5D57B06FEDFC8A8103286(__this, BaseField_1_get_visualInput_m6A3524290300B23D39D5D57B06FEDFC8A8103286_RuntimeMethod_var);
 		String_t* L_3 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___inputUssClassName;
 		NullCheck(L_2);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_2, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:154>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_4;
 		L_4 = BaseField_1_get_labelElement_mA164849E98B4DCBCBD6BEFBE33311022B1967769_inline(__this, BaseField_1_get_labelElement_mA164849E98B4DCBCBD6BEFBE33311022B1967769_RuntimeMethod_var);
 		String_t* L_5 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___labelUssClassName;
 		NullCheck(L_4);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:157>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6 = ((BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D*)__this)->___m_CheckMark;
 		NullCheck(L_6);
 		VisualElement_RemoveFromHierarchy_m5F43EA9B8CBA47EA2AEC2D75180713395AEECF64(L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:158>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_7 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_7, NULL);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8 = L_7;
@@ -26496,33 +28707,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton__ctor_mA19672A120C51D898FC14
 		VisualElement_set_pickingMode_m4B12358A0C59640E752A2BB5B3E6F5C76CB9ACD0(L_8, 1, NULL);
 		__this->___m_CheckmarkBackground = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CheckmarkBackground), (void*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:159>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_9 = __this->___m_CheckmarkBackground;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_10 = ((BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D*)__this)->___m_CheckMark;
 		NullCheck(L_9);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:160>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_11 = __this->___m_CheckmarkBackground;
 		String_t* L_12 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___checkmarkBackgroundUssClassName;
 		NullCheck(L_11);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_11, L_12, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:161>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_13 = ((BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D*)__this)->___m_CheckMark;
 		String_t* L_14 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___checkmarkUssClassName;
 		NullCheck(L_13);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_13, L_14, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:162>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_15;
 		L_15 = BaseField_1_get_visualInput_m6A3524290300B23D39D5D57B06FEDFC8A8103286(__this, BaseField_1_get_visualInput_m6A3524290300B23D39D5D57B06FEDFC8A8103286_RuntimeMethod_var);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_16 = __this->___m_CheckmarkBackground;
 		NullCheck(L_15);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_15, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:163>
 		RadioButton_UpdateCheckmark_m6EEE91D7254F56E86BECB96DAC2C99AC8F56CCD2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:165>
 		EventCallback_1_t1FFCCC98AE7C52F427D11F1609ED56BE1E4AEF88* L_17 = (EventCallback_1_t1FFCCC98AE7C52F427D11F1609ED56BE1E4AEF88*)il2cpp_codegen_object_new(EventCallback_1_t1FFCCC98AE7C52F427D11F1609ED56BE1E4AEF88_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_m929B5D5292DB931820A52428141FECB39016A6B7(L_17, __this, (intptr_t)((void*)RadioButton_OnOptionAttachToPanel_m5900393B0D2B89803BF71E359847C3EF3F8FFE82_RuntimeMethod_var), NULL);
 		CallbackEventHandler_RegisterCallback_TisAttachToPanelEvent_t95C0BC3DD37F324A7816CB2574B56D976C932B28_mE90FCB724E9E49659FDCAE9A1BB0FC9BA01C9BEF(__this, L_17, 0, CallbackEventHandler_RegisterCallback_TisAttachToPanelEvent_t95C0BC3DD37F324A7816CB2574B56D976C932B28_mE90FCB724E9E49659FDCAE9A1BB0FC9BA01C9BEF_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:166>
 		EventCallback_1_tCE5E8F1D2A7EE5EC636D68025C6D899BD17EF38B* L_18 = (EventCallback_1_tCE5E8F1D2A7EE5EC636D68025C6D899BD17EF38B*)il2cpp_codegen_object_new(EventCallback_1_tCE5E8F1D2A7EE5EC636D68025C6D899BD17EF38B_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_m0407B736C264F06C81E5CBB70EF40FBB975AC634(L_18, __this, (intptr_t)((void*)RadioButton_OnOptionDetachFromPanel_mE1EE5DF58398D7CA8552ED6D96EB1C80F5192030_RuntimeMethod_var), NULL);
 		CallbackEventHandler_RegisterCallback_TisDetachFromPanelEvent_t5E26427B0E6AF96F0C522D1FCEDDC078D755E496_mED85B91BE761D1DBE3001231E0050CD612946F2C(__this, L_18, 0, CallbackEventHandler_RegisterCallback_TisDetachFromPanelEvent_t5E26427B0E6AF96F0C522D1FCEDDC078D755E496_mED85B91BE761D1DBE3001231E0050CD612946F2C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:167>
 		return;
 	}
 }
+// Method Definition Index: 14762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_OnOptionAttachToPanel_m5900393B0D2B89803BF71E359847C3EF3F8FFE82 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, AttachToPanelEvent_t95C0BC3DD37F324A7816CB2574B56D976C932B28* ___0_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26533,11 +28753,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_OnOptionAttachToPanel_m59003
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:171>
 		il2cpp_codegen_runtime_class_init_inline(GroupBoxUtility_t5B29AE5FF7BE272B8A8DFC848149A76F282912DC_il2cpp_TypeInfo_var);
 		GroupBoxUtility_RegisterGroupBoxOption_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m70DF23B1D9EAC3C42B8ACAD62D579D26E8FFA815(__this, GroupBoxUtility_RegisterGroupBoxOption_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m70DF23B1D9EAC3C42B8ACAD62D579D26E8FFA815_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:172>
 		return;
 	}
 }
+// Method Definition Index: 14763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_OnOptionDetachFromPanel_mE1EE5DF58398D7CA8552ED6D96EB1C80F5192030 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, DetachFromPanelEvent_t5E26427B0E6AF96F0C522D1FCEDDC078D755E496* ___0_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26548,11 +28771,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_OnOptionDetachFromPanel_mE1E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:176>
 		il2cpp_codegen_runtime_class_init_inline(GroupBoxUtility_t5B29AE5FF7BE272B8A8DFC848149A76F282912DC_il2cpp_TypeInfo_var);
 		GroupBoxUtility_UnregisterGroupBoxOption_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m952FB897ECC60452FE382497BE676822C258595C(__this, GroupBoxUtility_UnregisterGroupBoxOption_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m952FB897ECC60452FE382497BE676822C258595C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:177>
 		return;
 	}
 }
+// Method Definition Index: 14764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_InitLabel_m821E81602D8BF0A8F9591210C372C180CA45E3BE (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26562,19 +28788,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_InitLabel_m821E81602D8BF0A8F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:181>
 		BaseBoolField_InitLabel_mA42D7F785A4C5C390A6901193BCCD24F4A6769B7(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:182>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_0 = ((BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D*)__this)->___m_Label;
 		il2cpp_codegen_runtime_class_init_inline(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var);
 		String_t* L_1 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___textUssClassName;
 		NullCheck(L_0);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:183>
 		return;
 	}
 }
+// Method Definition Index: 14765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_ToggleValue_m756F4F9495BE8EFC5E0FDCE5BCAD0DF3647185F7 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:188>
 		bool L_0;
 		L_0 = VirtualFuncInvoker0< bool >::Invoke(148, __this);
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
@@ -26585,31 +28816,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_ToggleValue_m756F4F9495BE8EF
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:190>
 		VirtualActionInvoker1< bool >::Invoke(149, __this, (bool)1);
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:192>
 		return;
 	}
 }
+// Method Definition Index: 14766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_UnityEngine_UIElements_IGroupBoxOption_SetSelected_m41BC91AE1C616FC6F503049DC88F12583DC30DD4 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, bool ___0_selected, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:205>
 		bool L_0 = ___0_selected;
 		VirtualActionInvoker1< bool >::Invoke(149, __this, L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:206>
 		return;
 	}
 }
+// Method Definition Index: 14767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_SetValueWithoutNotify_m6F6E093E0F56E15609B6DDF092AFB6605DED3509 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, bool ___0_newValue, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:210>
 		bool L_0 = ___0_newValue;
 		BaseBoolField_SetValueWithoutNotify_m79A630E64C24214CD4D5468F81CC6279D90D2B0E(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:211>
 		RadioButton_UpdateCheckmark_m6EEE91D7254F56E86BECB96DAC2C99AC8F56CCD2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:212>
 		return;
 	}
 }
+// Method Definition Index: 14768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_UpdateCheckmark_m6EEE91D7254F56E86BECB96DAC2C99AC8F56CCD2 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26624,6 +28865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_UpdateCheckmark_m6EEE91D7254
 	int32_t G_B3_0 = 0;
 	RuntimeObject* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:216>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ((BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D*)__this)->___m_CheckMark;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -26655,9 +28897,11 @@ IL_0018:
 		L_3 = StyleEnum_1_op_Implicit_mE2664CDFC678F602380EED12BA228071E6F49030(G_B3_0, StyleEnum_1_op_Implicit_mE2664CDFC678F602380EED12BA228071E6F49030_RuntimeMethod_var);
 		NullCheck(G_B3_1);
 		InterfaceActionInvoker1< StyleEnum_1_t3B02FFF55849C9C8E6A7C0AA9C7E5F65F10C9C69 >::Invoke(51, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, G_B3_1, L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:217>
 		return;
 	}
 }
+// Method Definition Index: 14769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_UpdateMixedValueContent_mCC208A05F4E37F7EDB850C722F157AA27397B734 (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26669,7 +28913,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_UpdateMixedValueContent_mCC2
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:221>
 		BaseBoolField_UpdateMixedValueContent_mE58CBE5E6790897F118AD45D61D03D779F8CF2AC(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:222>
 		bool L_0;
 		L_0 = BaseField_1_get_showMixedValue_m82F618A9811B9F5C550CAC312D1E844E69BF11E0_inline(__this, BaseField_1_get_showMixedValue_m82F618A9811B9F5C550CAC312D1E844E69BF11E0_RuntimeMethod_var);
 		V_0 = L_0;
@@ -26680,6 +28926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_UpdateMixedValueContent_mCC2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:224>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = __this->___m_CheckmarkBackground;
 		NullCheck(L_2);
 		VisualElement_RemoveFromHierarchy_m5F43EA9B8CBA47EA2AEC2D75180713395AEECF64(L_2, NULL);
@@ -26688,10 +28935,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton_UpdateMixedValueContent_mCC2
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:228>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = __this->___m_CheckmarkBackground;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = ((BaseBoolField_t01F8AFD72D18F0EB65F949062615550A9ED30B0D*)__this)->___m_CheckMark;
 		NullCheck(L_3);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:229>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_5;
 		L_5 = BaseField_1_get_visualInput_m6A3524290300B23D39D5D57B06FEDFC8A8103286(__this, BaseField_1_get_visualInput_m6A3524290300B23D39D5D57B06FEDFC8A8103286_RuntimeMethod_var);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6 = __this->___m_CheckmarkBackground;
@@ -26701,9 +28950,11 @@ IL_0022:
 
 IL_0048:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:231>
 		return;
 	}
 }
+// Method Definition Index: 14770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton__cctor_mEF911B7BB71369C92C89CF4D1404C32BA2F7DEDD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26719,28 +28970,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton__cctor_mEF911B7BB71369C92C89
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:77>
 		((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName = _stringLiteral8C22706601DD2CF4C914DCA6EC0245B68B54697C;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName), (void*)_stringLiteral8C22706601DD2CF4C914DCA6EC0245B68B54697C);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:84>
 		String_t* L_0 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_0, _stringLiteralB33F63A61DAA3D769F026D737C92DB30774A8A1B, NULL);
 		((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___labelUssClassName = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___labelUssClassName), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:92>
 		String_t* L_2 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_3;
 		L_3 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_2, _stringLiteralFA260FC853CB4AA8AF3AC7F64023DE48E0B01E64, NULL);
 		((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___inputUssClassName = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___inputUssClassName), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:99>
 		String_t* L_4 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_5;
 		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_4, _stringLiteral159C600D6345195169D9426F9508A43456E4CCB3, NULL);
 		((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___checkmarkBackgroundUssClassName = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___checkmarkBackgroundUssClassName), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:106>
 		String_t* L_6 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_7;
 		L_7 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_6, _stringLiteral8149A8DD15A75606C6D5787C8BF3C62AC934806D, NULL);
 		((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___checkmarkUssClassName = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___checkmarkUssClassName), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:113>
 		String_t* L_8 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_StaticFields*)il2cpp_codegen_static_fields_for(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_9;
 		L_9 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_8, _stringLiteralA86E3FB289E0A43F5FFD8AEED5C83FA1590C2492, NULL);
@@ -26757,6 +29014,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButton__cctor_mEF911B7BB71369C92C89
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mCF69EA4C7D3090596961C5251A78034EB50C3CB3 (UxmlFactory_t249AC34D5F7B29165319BBB39E55115D72C6C355* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26765,6 +29023,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mCF69EA4C7D3090596961C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UxmlFactory_2__ctor_mF08ACCFC5EF753D498CA2DEEE65F3B97CC7F3C61_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		UxmlFactory_2__ctor_mF08ACCFC5EF753D498CA2DEEE65F3B97CC7F3C61(__this, UxmlFactory_2__ctor_mF08ACCFC5EF753D498CA2DEEE65F3B97CC7F3C61_RuntimeMethod_var);
 		return;
@@ -26778,6 +29037,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlFactory__ctor_mCF69EA4C7D3090596961C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mCAA78F0C64AF84F840C7F8C8D07B0C76384B088E (UxmlTraits_t42E316800695D69D7A3970740D34C8A35F556DF3* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, RuntimeObject* ___1_bag, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 ___2_cc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26788,10 +29048,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mCAA78F0C64AF84F840C7F8C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:65>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		RuntimeObject* L_1 = ___1_bag;
 		CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 L_2 = ___2_cc;
 		BaseFieldTraits_2_Init_m1E2180EBE5AAEA54064ACDF3605BDBF67F2B5643(__this, L_0, L_1, L_2, BaseFieldTraits_2_Init_m1E2180EBE5AAEA54064ACDF3605BDBF67F2B5643_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:66>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = ___0_ve;
 		UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF* L_4 = __this->___m_Text;
 		RuntimeObject* L_5 = ___1_bag;
@@ -26801,9 +29063,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits_Init_mCAA78F0C64AF84F840C7F8C
 		L_7 = VirtualFuncInvoker2< String_t*, RuntimeObject*, CreationContext_t9C57B5BE551CCE200C0A2C72711BFF9DA298C257 >::Invoke(4, L_4, L_5, L_6);
 		NullCheck(((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)CastclassClass((RuntimeObject*)L_3, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var)));
 		BaseBoolField_set_text_mEE1205D6F5A9E94D75B77A385580C0867420A52D(((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)CastclassClass((RuntimeObject*)L_3, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var)), L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:67>
 		return;
 	}
 }
+// Method Definition Index: 14773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m048140A226D36FEDE0D51ACFE78FAAD8F970368D (UxmlTraits_t42E316800695D69D7A3970740D34C8A35F556DF3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26815,6 +29079,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m048140A226D36FEDE0D51A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButton.cs:55>
 		UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF* L_0 = (UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF*)il2cpp_codegen_object_new(UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF_il2cpp_TypeInfo_var);
 		UxmlStringAttributeDescription__ctor_mA8A849D4B098131C4D456911CAA16E3A964B51D7(L_0, NULL);
 		UxmlStringAttributeDescription_t60C9BE81B6A3251AD7A38A90E46F240E016293EF* L_1 = L_0;
@@ -26834,6 +29099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UxmlTraits__ctor_m048140A226D36FEDE0D51A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 14774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* RadioButtonGroup_get_choices_m15DC2EBBC81169B816AD5809A378CBC88BE3243D (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26842,6 +29108,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* RadioButtonGroup_get_choices_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3Cget_choicesU3Ed__17_tE7BE181387FC95BE357C557627F60532139237B0_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	U3Cget_choicesU3Ed__17_tE7BE181387FC95BE357C557627F60532139237B0* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	{
@@ -26858,6 +29125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* RadioButtonGroup_get_choices_m
 		return L_3;
 	}
 }
+// Method Definition Index: 14775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_set_choices_m67A6FABD7E22F1C7997C52F5E68FEE69C6DED64C (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26874,6 +29142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_set_choices_m67A6FABD7E
 	int32_t G_B5_0 = 0;
 	int32_t G_B7_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:144>
 		RuntimeObject* L_0 = ___0_value;
 		if (!L_0)
 		{
@@ -26935,14 +29204,17 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:146>
 		goto IL_0065;
 	}
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:148>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_8 = __this->___m_Choices;
 		NullCheck(L_8);
 		List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_inline(L_8, List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:150>
 		RuntimeObject* L_9 = ___0_value;
 		V_1 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_9) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_10 = V_1;
@@ -26952,6 +29224,7 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:151>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_11 = __this->___m_Choices;
 		RuntimeObject* L_12 = ___0_value;
 		NullCheck(L_11);
@@ -26960,17 +29233,22 @@ IL_002f:
 
 IL_0050:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:152>
 		RadioButtonGroup_RebuildRadioButtonsFromChoices_m4FA19E7DE069A10397BB2EFD458AA663A80EB4E7(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:153>
 		il2cpp_codegen_runtime_class_init_inline(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var);
 		CallbackEventHandler_NotifyPropertyChanged_m9CA05CC71AABC3EB3A77B089D89EBCF999A24891(__this, (&((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___choicesProperty), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:154>
 		goto IL_0065;
 	}
 
 IL_0065:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:184>
 		return;
 	}
 }
+// Method Definition Index: 14776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RebuildRadioButtonsFromChoices_m4FA19E7DE069A10397BB2EFD458AA663A80EB4E7 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26995,6 +29273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RebuildRadioButtonsFrom
 	int32_t V_7 = 0;
 	bool V_8 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:189>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___m_Choices;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -27007,6 +29286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RebuildRadioButtonsFrom
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:191>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3 = __this->___m_ChoiceRadioButtonContainer;
 		NullCheck(L_3);
 		VisualElement_Clear_m201F95F3031691823F39BAEC5ED378C82F34AC7F(L_3, NULL);
@@ -27015,7 +29295,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RebuildRadioButtonsFrom
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:195>
 		V_1 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:196>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_4 = __this->___m_Choices;
 		NullCheck(L_4);
 		Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1 L_5;
@@ -27040,9 +29322,11 @@ FINALLY_00aa:
 
 IL_0038_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:196>
 				String_t* L_6;
 				L_6 = Enumerator_get_Current_m143541DD8FBCD313E7554EA738FA813B8F4DB11A_inline((&V_3), Enumerator_get_Current_m143541DD8FBCD313E7554EA738FA813B8F4DB11A_RuntimeMethod_var);
 				V_4 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:198>
 				int32_t L_7 = V_1;
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8 = __this->___m_ChoiceRadioButtonContainer;
 				NullCheck(L_8);
@@ -27056,6 +29340,7 @@ IL_0038_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:200>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_11 = __this->___m_ChoiceRadioButtonContainer;
 				int32_t L_12 = V_1;
 				NullCheck(L_11);
@@ -27064,12 +29349,14 @@ IL_0038_1:
 				String_t* L_14 = V_4;
 				NullCheck(((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)IsInstClass((RuntimeObject*)L_13, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var)));
 				BaseBoolField_set_text_mEE1205D6F5A9E94D75B77A385580C0867420A52D(((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)IsInstClass((RuntimeObject*)L_13, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var)), L_14, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:201>
 				RadioButtonGroup_ScheduleRadioButtons_m865B0A8A429A16A44B14742A90913B28FF1CB17E(__this, NULL);
 				goto IL_009a_1;
 			}
 
 IL_007a_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:205>
 				RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_15 = (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)il2cpp_codegen_object_new(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var);
 				RadioButton__ctor_m5477B707EA6A3C3489BF48DFE9284FF12FE6322E(L_15, NULL);
 				RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_16 = L_15;
@@ -27077,6 +29364,7 @@ IL_007a_1:
 				NullCheck(L_16);
 				BaseBoolField_set_text_mEE1205D6F5A9E94D75B77A385580C0867420A52D(L_16, L_17, NULL);
 				V_6 = L_16;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:207>
 				VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_18 = __this->___m_ChoiceRadioButtonContainer;
 				RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_19 = V_6;
 				NullCheck(L_18);
@@ -27085,12 +29373,14 @@ IL_007a_1:
 
 IL_009a_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:209>
 				int32_t L_20 = V_1;
 				V_1 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 			}
 
 IL_009f_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:196>
 				bool L_21;
 				L_21 = Enumerator_MoveNext_mDB47EEC4531D33B9C33FD2E70BA15E1535A0F3ED((&V_3), Enumerator_MoveNext_mDB47EEC4531D33B9C33FD2E70BA15E1535A0F3ED_RuntimeMethod_var);
 				if (L_21)
@@ -27110,11 +29400,13 @@ IL_009f_1:
 
 IL_00b9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:212>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_22 = __this->___m_ChoiceRadioButtonContainer;
 		NullCheck(L_22);
 		int32_t L_23;
 		L_23 = VisualElement_get_childCount_m411C1EAE0E8B660CF0F831B38D5AEEBC200F277A(L_22, NULL);
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_23, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:213>
 		int32_t L_24 = V_2;
 		V_7 = L_24;
 		goto IL_00e7;
@@ -27122,6 +29414,7 @@ IL_00b9:
 
 IL_00cc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:217>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_25 = __this->___m_ChoiceRadioButtonContainer;
 		int32_t L_26 = V_7;
 		NullCheck(L_25);
@@ -27129,12 +29422,14 @@ IL_00cc:
 		L_27 = VisualElement_get_Item_m84C0E356F6D66363D97482DC4EFC17060060C693(L_25, L_26, NULL);
 		NullCheck(L_27);
 		VisualElement_RemoveFromHierarchy_m5F43EA9B8CBA47EA2AEC2D75180713395AEECF64(L_27, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:213>
 		int32_t L_28 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(L_28, 1));
 	}
 
 IL_00e7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:213>
 		int32_t L_29 = V_7;
 		int32_t L_30 = V_1;
 		V_8 = (bool)((((int32_t)((((int32_t)L_29) < ((int32_t)L_30))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -27149,22 +29444,27 @@ IL_00e7:
 
 IL_00f6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:220>
 		return;
 	}
 }
+// Method Definition Index: 14777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_set_choicesList_m596F36FA010C35E85DA2C9B6A0B2CF83FE304347 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:225>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___0_value;
 		RadioButtonGroup_set_choices_m67A6FABD7E22F1C7997C52F5E68FEE69C6DED64C(__this, L_0, NULL);
 		return;
 	}
 }
+// Method Definition Index: 14778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* RadioButtonGroup_get_contentContainer_mE51AE01374D758110969558879F01080A5ACF829 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, const RuntimeMethod* method) 
 {
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B2_0 = NULL;
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:228>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___m_ContentContainer;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = L_0;
 		if (L_1)
@@ -27183,13 +29483,17 @@ IL_000b:
 		return G_B2_0;
 	}
 }
+// Method Definition Index: 14779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__ctor_m56E867571DABD90F83C5525D140E1E294A44785A (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:234>
 		RadioButtonGroup__ctor_m0F5732D9CA12364850BA19098EA91D5436B30637(__this, (String_t*)NULL, (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:234>
 		return;
 	}
 }
+// Method Definition Index: 14780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__ctor_m0F5732D9CA12364850BA19098EA91D5436B30637 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, String_t* ___0_label, List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___1_radioButtonChoices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27212,20 +29516,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__ctor_m0F5732D9CA123648
 	}
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:108>
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_0 = (List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4*)il2cpp_codegen_object_new(List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4_il2cpp_TypeInfo_var);
 		List_1__ctor_m328081AD0B796B22D4CA5F149252070633C882AA(L_0, List_1__ctor_m328081AD0B796B22D4CA5F149252070633C882AA_RuntimeMethod_var);
 		__this->___m_RegisteredRadioButtons = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RegisteredRadioButtons), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:119>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_1, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
 		__this->___m_Choices = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Choices), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:242>
 		String_t* L_2 = ___0_label;
 		il2cpp_codegen_runtime_class_init_inline(BaseField_1_tB351B262306464787F5A31B33CDC431E89796615_il2cpp_TypeInfo_var);
 		BaseField_1__ctor_m8F97B29A1539FF5F3EFD6CC93B64213AAB062218(__this, L_2, (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL, BaseField_1__ctor_m8F97B29A1539FF5F3EFD6CC93B64213AAB062218_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:244>
 		il2cpp_codegen_runtime_class_init_inline(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var);
 		String_t* L_3 = ((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___ussClassName;
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(__this, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:246>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4;
 		L_4 = BaseField_1_get_visualInput_m62476B58AAA085A7BC0CC8BB4CE125A196C280CF(__this, BaseField_1_get_visualInput_m62476B58AAA085A7BC0CC8BB4CE125A196C280CF_RuntimeMethod_var);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_5 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
@@ -27241,10 +29550,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__ctor_m0F5732D9CA123648
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_9 = V_0;
 		NullCheck(L_4);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_4, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:247>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_10 = __this->___m_ChoiceRadioButtonContainer;
 		String_t* L_11 = ((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___containerUssClassName;
 		NullCheck(L_10);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:249>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_12;
 		L_12 = BaseField_1_get_visualInput_m62476B58AAA085A7BC0CC8BB4CE125A196C280CF(__this, BaseField_1_get_visualInput_m62476B58AAA085A7BC0CC8BB4CE125A196C280CF_RuntimeMethod_var);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_13 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
@@ -27260,10 +29571,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__ctor_m0F5732D9CA123648
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_17 = V_0;
 		NullCheck(L_12);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_12, L_17, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:250>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_18 = __this->___m_ContentContainer;
 		String_t* L_19 = ((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___containerUssClassName;
 		NullCheck(L_18);
 		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_18, L_19, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:252>
 		il2cpp_codegen_runtime_class_init_inline(UQueryExtensions_t1271382882DF1B8FEEDE5EFA510405ABA7BD3426_il2cpp_TypeInfo_var);
 		UQueryBuilder_1_tE3CA7F292A98F3D4CDB7445FC43B63116E7416DB L_20;
 		L_20 = UQueryExtensions_Query_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m415D854084CD8900BB16B0F3AFD2E5647A87AF09(__this, (String_t*)NULL, (String_t*)NULL, UQueryExtensions_Query_TisRadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_m415D854084CD8900BB16B0F3AFD2E5647A87AF09_RuntimeMethod_var);
@@ -27278,21 +29591,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__ctor_m0F5732D9CA123648
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_GetAllRadioButtonsQuery))->___m_Matchers), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:254>
 		EventCallback_1_t0FE3F70E94CC4C4904A9F1C171A3DE56EE41F103* L_21 = (EventCallback_1_t0FE3F70E94CC4C4904A9F1C171A3DE56EE41F103*)il2cpp_codegen_object_new(EventCallback_1_t0FE3F70E94CC4C4904A9F1C171A3DE56EE41F103_il2cpp_TypeInfo_var);
 		EventCallback_1__ctor_m2AECF13AF3DE354C723AC2C870875E894C4D96C9(L_21, __this, (intptr_t)((void*)RadioButtonGroup_RadioButtonValueChangedCallback_m9C6870FCC0CB7CC8714ED0A2ADFC8B04C94ACA82_RuntimeMethod_var), NULL);
 		__this->___m_RadioButtonValueChangedCallback = L_21;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RadioButtonValueChangedCallback), (void*)L_21);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:256>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_22 = ___1_radioButtonChoices;
 		RadioButtonGroup_set_choices_m67A6FABD7E22F1C7997C52F5E68FEE69C6DED64C(__this, L_22, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:257>
 		VirtualActionInvoker1< int32_t >::Invoke(149, __this, (-1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:258>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_23;
 		L_23 = BaseField_1_get_visualInput_m62476B58AAA085A7BC0CC8BB4CE125A196C280CF(__this, BaseField_1_get_visualInput_m62476B58AAA085A7BC0CC8BB4CE125A196C280CF_RuntimeMethod_var);
 		NullCheck(L_23);
 		VirtualActionInvoker1< bool >::Invoke(17, L_23, (bool)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:259>
 		Focusable_set_delegatesFocus_mC691C4199C88BEF0C55A7F7FD2C6ADDD00402D6F(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:260>
 		return;
 	}
 }
+// Method Definition Index: 14781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RadioButtonValueChangedCallback_m9C6870FCC0CB7CC8714ED0A2ADFC8B04C94ACA82 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, ChangeEvent_1_t2AA4161DCA648D276CFE726DD08B0D55FA799D4B* ___0_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27312,6 +29632,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RadioButtonValueChanged
 	memset((&V_2), 0, sizeof(V_2));
 	List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* V_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:264>
 		ChangeEvent_1_t2AA4161DCA648D276CFE726DD08B0D55FA799D4B* L_0 = ___0_evt;
 		NullCheck(L_0);
 		bool L_1;
@@ -27324,11 +29645,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RadioButtonValueChanged
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:266>
 		ChangeEvent_1_t2AA4161DCA648D276CFE726DD08B0D55FA799D4B* L_3 = ___0_evt;
 		NullCheck(L_3);
 		RuntimeObject* L_4;
 		L_4 = EventBase_get_target_m9E5CB6AC9A51E9F61D9540D279BFA53C04AD010E(L_3, NULL);
 		V_1 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)IsInstClass((RuntimeObject*)L_4, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:267>
 		il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_tCEEFEC94528481AC38EFB91F9E486C227F986801_il2cpp_TypeInfo_var);
 		PooledObject_1_t042AD2081A4E4D75897FD68BF90E48050B06F7C7 L_5;
 		L_5 = CollectionPool_2_Get_mBBB23B082FF58FDFCAE753C289EE9DFFAE53957E((&V_3), CollectionPool_2_Get_mBBB23B082FF58FDFCAE753C289EE9DFFAE53957E_RuntimeMethod_var);
@@ -27346,14 +29669,17 @@ FINALLY_003f:
 		});
 		try
 		{
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:268>
 			List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_6 = V_3;
 			RadioButtonGroup_GetAllRadioButtons_mD149237AE4CD3EF86EF4D810B5A1E48924707A21(__this, L_6, NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:270>
 			List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_7 = V_3;
 			RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_8 = V_1;
 			NullCheck(L_7);
 			int32_t L_9;
 			L_9 = List_1_IndexOf_m85F10268134973632DB030AFC207CFCC8101131D(L_7, L_8, List_1_IndexOf_m85F10268134973632DB030AFC207CFCC8101131D_RuntimeMethod_var);
 			VirtualActionInvoker1< int32_t >::Invoke(149, __this, L_9);
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:271>
 			ChangeEvent_1_t2AA4161DCA648D276CFE726DD08B0D55FA799D4B* L_10 = ___0_evt;
 			NullCheck(L_10);
 			EventBase_StopPropagation_mEFC7E5AB7164157065FF19064A6ADCBB0D8AF6FB(L_10, NULL);
@@ -27371,9 +29697,11 @@ IL_004e:
 
 IL_004f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:273>
 		return;
 	}
 }
+// Method Definition Index: 14782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_SetValueWithoutNotify_m89D267E3CCAE1AFBB713E60587CE0D8956181BBA (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, int32_t ___0_newValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27383,12 +29711,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_SetValueWithoutNotify_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:277>
 		int32_t L_0 = ___0_newValue;
 		BaseField_1_SetValueWithoutNotify_mB16D9A1FF9E29E44947FDAE0357912DB83F3175B(__this, L_0, BaseField_1_SetValueWithoutNotify_mB16D9A1FF9E29E44947FDAE0357912DB83F3175B_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:278>
 		RadioButtonGroup_UpdateRadioButtons_m2DFBBA211045FFC25764B4F518E5A7275455B6B8(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:279>
 		return;
 	}
 }
+// Method Definition Index: 14783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_GetAllRadioButtons_mD149237AE4CD3EF86EF4D810B5A1E48924707A21 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* ___0_radioButtons, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27400,18 +29732,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_GetAllRadioButtons_mD14
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:287>
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_0 = ___0_radioButtons;
 		NullCheck(L_0);
 		List_1_Clear_mF5F1521C576C3E2621390085B3A9BC166D07C396_inline(L_0, List_1_Clear_mF5F1521C576C3E2621390085B3A9BC166D07C396_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:288>
 		UQueryBuilder_1_tE3CA7F292A98F3D4CDB7445FC43B63116E7416DB* L_1 = (UQueryBuilder_1_tE3CA7F292A98F3D4CDB7445FC43B63116E7416DB*)(&__this->___m_GetAllRadioButtonsQuery);
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_2 = ___0_radioButtons;
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_3 = L_2;
 		Action_1_t5929E839C92DDA329AA75512E5DC8044A5C4B1C1* L_4 = (Action_1_t5929E839C92DDA329AA75512E5DC8044A5C4B1C1*)il2cpp_codegen_object_new(Action_1_t5929E839C92DDA329AA75512E5DC8044A5C4B1C1_il2cpp_TypeInfo_var);
 		Action_1__ctor_m3526758A16EB02504787BB5A5F4C7994728E9546(L_4, L_3, (intptr_t)((void*)GetVirtualMethodInfo(L_3, 11)), NULL);
 		UQueryBuilder_1_ForEach_m0E467D601636BB6B729A2D3BC6CD7166D704084E(L_1, L_4, UQueryBuilder_1_ForEach_m0E467D601636BB6B729A2D3BC6CD7166D704084E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:289>
 		return;
 	}
 }
+// Method Definition Index: 14784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UpdateRadioButtons_m2DFBBA211045FFC25764B4F518E5A7275455B6B8 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, bool ___0_notify, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27445,6 +29781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UpdateRadioButtons_m2DF
 	bool V_11 = false;
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:300>
 		RuntimeObject* L_0;
 		L_0 = VisualElement_get_panel_m44AEFA3041785E57641AA3F895D11215C841BED1(__this, NULL);
 		V_2 = (bool)((((RuntimeObject*)(RuntimeObject*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
@@ -27455,11 +29792,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UpdateRadioButtons_m2DF
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:301>
 		goto IL_0145;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:303>
 		il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_tCEEFEC94528481AC38EFB91F9E486C227F986801_il2cpp_TypeInfo_var);
 		PooledObject_1_t042AD2081A4E4D75897FD68BF90E48050B06F7C7 L_2;
 		L_2 = CollectionPool_2_Get_mBBB23B082FF58FDFCAE753C289EE9DFFAE53957E((&V_1), CollectionPool_2_Get_mBBB23B082FF58FDFCAE753C289EE9DFFAE53957E_RuntimeMethod_var);
@@ -27478,8 +29817,10 @@ FINALLY_0136:
 		try
 		{
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:304>
 				List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_3 = V_1;
 				RadioButtonGroup_GetAllRadioButtons_mD149237AE4CD3EF86EF4D810B5A1E48924707A21(__this, L_3, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:306>
 				int32_t L_4;
 				L_4 = VirtualFuncInvoker0< int32_t >::Invoke(148, __this);
 				if ((((int32_t)L_4) < ((int32_t)0)))
@@ -27513,6 +29854,7 @@ IL_003d_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:308>
 				List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_9 = V_1;
 				int32_t L_10;
 				L_10 = VirtualFuncInvoker0< int32_t >::Invoke(148, __this);
@@ -27521,6 +29863,7 @@ IL_003d_1:
 				L_11 = List_1_get_Item_m559A44DBF84FAEBDA4A2C271D1A798CC5CF4D877(L_9, L_10, List_1_get_Item_m559A44DBF84FAEBDA4A2C271D1A798CC5CF4D877_RuntimeMethod_var);
 				__this->___m_SelectedRadioButton = L_11;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SelectedRadioButton), (void*)L_11);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:309>
 				bool L_12 = ___0_notify;
 				V_4 = L_12;
 				bool L_13 = V_4;
@@ -27530,6 +29873,7 @@ IL_003d_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:310>
 				RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_14 = __this->___m_SelectedRadioButton;
 				NullCheck(L_14);
 				VirtualActionInvoker1< bool >::Invoke(149, L_14, (bool)1);
@@ -27538,6 +29882,7 @@ IL_003d_1:
 
 IL_006d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:312>
 				RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_15 = __this->___m_SelectedRadioButton;
 				NullCheck(L_15);
 				VirtualActionInvoker1< bool >::Invoke(159, L_15, (bool)1);
@@ -27545,6 +29890,7 @@ IL_006d_1:
 
 IL_007a_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:315>
 				List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_16 = V_1;
 				NullCheck(L_16);
 				Enumerator_tF921693E6FCB66C86DC10AA4FFC276E4D86C0596 L_17;
@@ -27569,9 +29915,11 @@ FINALLY_00c9_1:
 
 IL_0085_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:315>
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_18;
 						L_18 = Enumerator_get_Current_m12601EA6B5D2E9008374DBE5FC0F2BE727889F7F_inline((&V_5), Enumerator_get_Current_m12601EA6B5D2E9008374DBE5FC0F2BE727889F7F_RuntimeMethod_var);
 						V_6 = L_18;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:317>
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_19 = V_6;
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_20 = __this->___m_SelectedRadioButton;
 						V_7 = (bool)((((int32_t)((((RuntimeObject*)(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)L_19) == ((RuntimeObject*)(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)L_20))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -27582,6 +29930,7 @@ IL_0085_2:
 						}
 					}
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:318>
 						bool L_22 = ___0_notify;
 						V_8 = L_22;
 						bool L_23 = V_8;
@@ -27591,6 +29940,7 @@ IL_0085_2:
 						}
 					}
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:319>
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_24 = V_6;
 						NullCheck(L_24);
 						VirtualActionInvoker1< bool >::Invoke(149, L_24, (bool)0);
@@ -27599,6 +29949,7 @@ IL_0085_2:
 
 IL_00b4_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:321>
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_25 = V_6;
 						NullCheck(L_25);
 						VirtualActionInvoker1< bool >::Invoke(159, L_25, (bool)0);
@@ -27610,6 +29961,7 @@ IL_00bd_2:
 
 IL_00be_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:315>
 						bool L_26;
 						L_26 = Enumerator_MoveNext_mF9E11CE363C163AA3E0AC10DE336B225426584CE((&V_5), Enumerator_MoveNext_mF9E11CE363C163AA3E0AC10DE336B225426584CE_RuntimeMethod_var);
 						if (L_26)
@@ -27634,6 +29986,7 @@ IL_00d8_1:
 
 IL_00db_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:327>
 				List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_27 = __this->___m_RegisteredRadioButtons;
 				NullCheck(L_27);
 				Enumerator_tF921693E6FCB66C86DC10AA4FFC276E4D86C0596 L_28;
@@ -27658,9 +30011,11 @@ FINALLY_011d_1:
 
 IL_00ec_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:327>
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_29;
 						L_29 = Enumerator_get_Current_m12601EA6B5D2E9008374DBE5FC0F2BE727889F7F_inline((&V_9), Enumerator_get_Current_m12601EA6B5D2E9008374DBE5FC0F2BE727889F7F_RuntimeMethod_var);
 						V_10 = L_29;
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:329>
 						bool L_30 = ___0_notify;
 						V_11 = L_30;
 						bool L_31 = V_11;
@@ -27670,6 +30025,7 @@ IL_00ec_2:
 						}
 					}
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:330>
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_32 = V_10;
 						NullCheck(L_32);
 						VirtualActionInvoker1< bool >::Invoke(149, L_32, (bool)0);
@@ -27678,6 +30034,7 @@ IL_00ec_2:
 
 IL_0108_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:332>
 						RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_33 = V_10;
 						NullCheck(L_33);
 						VirtualActionInvoker1< bool >::Invoke(159, L_33, (bool)0);
@@ -27689,6 +30046,7 @@ IL_0111_2:
 
 IL_0112_2:
 					{
+						//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:327>
 						bool L_34;
 						L_34 = Enumerator_MoveNext_mF9E11CE363C163AA3E0AC10DE336B225426584CE((&V_9), Enumerator_MoveNext_mF9E11CE363C163AA3E0AC10DE336B225426584CE_RuntimeMethod_var);
 						if (L_34)
@@ -27712,7 +30070,9 @@ IL_012c_1:
 
 IL_012d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:336>
 				__this->___m_UpdatingButtons = (bool)0;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:337>
 				goto IL_0145;
 			}
 		}
@@ -27724,9 +30084,11 @@ IL_012d_1:
 
 IL_0145:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:337>
 		return;
 	}
 }
+// Method Definition Index: 14785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_ScheduleRadioButtons_m865B0A8A429A16A44B14742A90913B28FF1CB17E (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27739,6 +30101,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_ScheduleRadioButtons_m8
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:341>
 		bool L_0 = __this->___m_UpdatingButtons;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -27748,11 +30111,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_ScheduleRadioButtons_m8
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:342>
 		goto IL_002c;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:343>
 		RuntimeObject* L_2;
 		L_2 = VisualElement_get_schedule_m2BFE6967ED82371ACE1CD1FC32B8D8B93646ED76(__this, NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -27760,14 +30125,17 @@ IL_000d:
 		NullCheck(L_2);
 		RuntimeObject* L_4;
 		L_4 = InterfaceFuncInvoker1< RuntimeObject*, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(1, IVisualElementScheduler_tA68650FA9218398E77265748741B091638336FD8_il2cpp_TypeInfo_var, L_2, L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:344>
 		__this->___m_UpdatingButtons = (bool)1;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:345>
 		return;
 	}
 }
+// Method Definition Index: 14786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RegisterRadioButton_m6C4056E1FF11F6B49AA46A51AB3DC5577BF840AB (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* ___0_radioButton, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27789,6 +30157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RegisterRadioButton_m6C
 	List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* V_3 = NULL;
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:353>
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_0 = __this->___m_RegisteredRadioButtons;
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_1 = ___0_radioButton;
 		NullCheck(L_0);
@@ -27802,19 +30171,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_RegisterRadioButton_m6C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:354>
 		goto IL_007b;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:355>
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_4 = __this->___m_RegisteredRadioButtons;
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_5 = ___0_radioButton;
 		NullCheck(L_4);
 		List_1_Add_mF81F70B762D95E3B813C39ACE3E12BB9CD7DFB3E_inline(L_4, L_5, List_1_Add_mF81F70B762D95E3B813C39ACE3E12BB9CD7DFB3E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:356>
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_6 = ___0_radioButton;
 		EventCallback_1_t0FE3F70E94CC4C4904A9F1C171A3DE56EE41F103* L_7 = __this->___m_RadioButtonValueChangedCallback;
 		bool L_8;
 		L_8 = INotifyValueChangedExtensions_RegisterValueChangedCallback_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m21346157EFCB13A3F77EDC25116E4898A4C1FB90(L_6, L_7, INotifyValueChangedExtensions_RegisterValueChangedCallback_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m21346157EFCB13A3F77EDC25116E4898A4C1FB90_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:359>
 		int32_t L_9;
 		L_9 = VirtualFuncInvoker0< int32_t >::Invoke(148, __this);
 		if ((!(((uint32_t)L_9) == ((uint32_t)(-1)))))
@@ -27846,6 +30219,7 @@ IL_003f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:361>
 		il2cpp_codegen_runtime_class_init_inline(CollectionPool_2_tCEEFEC94528481AC38EFB91F9E486C227F986801_il2cpp_TypeInfo_var);
 		PooledObject_1_t042AD2081A4E4D75897FD68BF90E48050B06F7C7 L_13;
 		L_13 = CollectionPool_2_Get_mBBB23B082FF58FDFCAE753C289EE9DFFAE53957E((&V_3), CollectionPool_2_Get_mBBB23B082FF58FDFCAE753C289EE9DFFAE53957E_RuntimeMethod_var);
@@ -27863,8 +30237,10 @@ FINALLY_0064:
 		});
 		try
 		{
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:362>
 			List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_14 = V_3;
 			RadioButtonGroup_GetAllRadioButtons_mD149237AE4CD3EF86EF4D810B5A1E48924707A21(__this, L_14, NULL);
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:364>
 			List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_15 = V_3;
 			RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_16 = ___0_radioButton;
 			NullCheck(L_15);
@@ -27885,14 +30261,17 @@ IL_0073:
 
 IL_0074:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:366>
 		RadioButtonGroup_ScheduleRadioButtons_m865B0A8A429A16A44B14742A90913B28FF1CB17E(__this, NULL);
 	}
 
 IL_007b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:367>
 		return;
 	}
 }
+// Method Definition Index: 14787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnregisterRadioButton_mB8D40FB68B81C82AA77D59D6E9235B35ABF13C29 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* ___0_radioButton, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27905,6 +30284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnregisterRadioButton_m
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:375>
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_0 = __this->___m_RegisteredRadioButtons;
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_1 = ___0_radioButton;
 		NullCheck(L_0);
@@ -27918,28 +30298,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnregisterRadioButton_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:376>
 		goto IL_0038;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:377>
 		List_1_t83677DD3658C07F0F0DD73BD808F8F9EE45CDDE4* L_4 = __this->___m_RegisteredRadioButtons;
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_5 = ___0_radioButton;
 		NullCheck(L_4);
 		bool L_6;
 		L_6 = List_1_Remove_mE1C7CC4323471F4EFBC418A8EB9732E2890F18F9(L_4, L_5, List_1_Remove_mE1C7CC4323471F4EFBC418A8EB9732E2890F18F9_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:378>
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_7 = ___0_radioButton;
 		EventCallback_1_t0FE3F70E94CC4C4904A9F1C171A3DE56EE41F103* L_8 = __this->___m_RadioButtonValueChangedCallback;
 		bool L_9;
 		L_9 = INotifyValueChangedExtensions_UnregisterValueChangedCallback_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEAD714B520C067AEC7B997DDFA1C6985EADCFEF0(L_7, L_8, INotifyValueChangedExtensions_UnregisterValueChangedCallback_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEAD714B520C067AEC7B997DDFA1C6985EADCFEF0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:379>
 		RadioButtonGroup_UpdateRadioButtons_m2DFBBA211045FFC25764B4F518E5A7275455B6B8(__this, (bool)0, NULL);
 	}
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:380>
 		return;
 	}
 }
+// Method Definition Index: 14788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_IGroupBox_OnOptionAdded_m0C002427C351A09CBD51D3D956250A92A028B424 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, RuntimeObject* ___0_option, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27951,6 +30337,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_
 	RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:384>
 		RuntimeObject* L_0 = ___0_option;
 		V_0 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)IsInstClass((RuntimeObject*)L_0, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var));
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_1 = V_0;
@@ -27962,6 +30349,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:385>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_3 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC5B71989E331673E6E728BC11489CEF51234519D)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&RadioButtonGroup_UnityEngine_UIElements_IGroupBox_OnOptionAdded_m0C002427C351A09CBD51D3D956250A92A028B424_RuntimeMethod_var)));
@@ -27969,11 +30357,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:386>
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_4 = V_0;
 		RadioButtonGroup_RegisterRadioButton_m6C4056E1FF11F6B49AA46A51AB3DC5577BF840AB(__this, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:387>
 		return;
 	}
 }
+// Method Definition Index: 14789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_IGroupBox_OnOptionRemoved_m116BC227DDB868473823EDD00C720A81E8BC74B8 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, RuntimeObject* ___0_option, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27986,6 +30377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:391>
 		RuntimeObject* L_0 = ___0_option;
 		V_0 = ((RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)IsInstClass((RuntimeObject*)L_0, RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8_il2cpp_TypeInfo_var));
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_1 = V_0;
@@ -27997,6 +30389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:392>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_3 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC5B71989E331673E6E728BC11489CEF51234519D)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&RadioButtonGroup_UnityEngine_UIElements_IGroupBox_OnOptionRemoved_m116BC227DDB868473823EDD00C720A81E8BC74B8_RuntimeMethod_var)));
@@ -28004,8 +30397,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_UnityEngine_UIElements_
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:394>
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_4 = V_0;
 		RadioButtonGroup_UnregisterRadioButton_mB8D40FB68B81C82AA77D59D6E9235B35ABF13C29(__this, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:396>
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_5 = __this->___m_SelectedRadioButton;
 		RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8* L_6 = V_0;
 		V_2 = (bool)((((RuntimeObject*)(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)L_5) == ((RuntimeObject*)(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)L_6))? 1 : 0);
@@ -28016,16 +30411,20 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:398>
 		__this->___m_SelectedRadioButton = (RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SelectedRadioButton), (void*)(RadioButton_t47B7368AB0B24A865401F69F0AC0BFB54F3CE8C8*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:399>
 		VirtualActionInvoker1< int32_t >::Invoke(149, __this, (-1));
 	}
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:401>
 		return;
 	}
 }
+// Method Definition Index: 14790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__cctor_m45D2846E88941B18183D11B845EAD441FA3C4683 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28041,6 +30440,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__cctor_m45D2846E88941B1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:15>
 		il2cpp_codegen_runtime_class_init_inline(BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E_il2cpp_TypeInfo_var);
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0;
 		L_0 = BindingId_op_Implicit_mF43027FCA60BD4AEC267D144641BC0E6E91686CC(_stringLiteralF1EF7C872CC643B32A30371B136F5234F6C7B3F0, NULL);
@@ -28073,20 +30473,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup__cctor_m45D2846E88941B1
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___choicesProperty))->___m_Path), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:86>
 		((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___ussClassName = _stringLiteral4D34F9DCC20B711B1B285216A88E5F8B6F46FC4C;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___ussClassName), (void*)_stringLiteral4D34F9DCC20B711B1B285216A88E5F8B6F46FC4C);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:90>
 		String_t* L_1 = ((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___ussClassName;
 		String_t* L_2;
 		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteralE01FA5CE8B44B90C1B7F4DDB0D3F3FFD74E7B209, NULL);
 		((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___containerUssClassName = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___containerUssClassName), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:94>
 		((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___containerName = _stringLiteralCA04879966816562A9E27A67EA78E31BDAAAAF97;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___containerName), (void*)_stringLiteralCA04879966816562A9E27A67EA78E31BDAAAAF97);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:98>
 		((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___choicesContainerName = _stringLiteral4DDEA641891F988CFC5F2812CAF1E644EBFAECEE;
 		Il2CppCodeGenWriteBarrier((void**)(&((RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_StaticFields*)il2cpp_codegen_static_fields_for(RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE_il2cpp_TypeInfo_var))->___choicesContainerName), (void*)_stringLiteral4DDEA641891F988CFC5F2812CAF1E644EBFAECEE);
 		return;
 	}
 }
+// Method Definition Index: 14791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RadioButtonGroup_U3Cset_choicesU3Eg__AreListEqualU7C18_0_m8F3D21898650B98866D25330FD3C5541D8D3228C (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___0_list1, RuntimeObject* ___1_list2, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28110,7 +30515,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RadioButtonGroup_U3Cset_choicesU3Eg__Are
 	bool V_7 = false;
 	bool V_8 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:158>
 		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:160>
 		RuntimeObject* L_0 = ___1_list2;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -28150,12 +30557,14 @@ IL_002a:
 
 IL_000d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:164>
 				int32_t L_4 = V_0;
 				V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 			}
 
 IL_0013_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:162>
 				RuntimeObject* L_5 = V_2;
 				NullCheck(L_5);
 				bool L_6;
@@ -28179,6 +30588,7 @@ IL_0013_1:
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:168>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_8 = ___0_list1;
 		NullCheck(L_8);
 		int32_t L_9;
@@ -28192,13 +30602,16 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:169>
 		V_5 = (bool)0;
 		goto IL_0098;
 	}
 
 IL_0042:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:171>
 		V_1 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:172>
 		RuntimeObject* L_12 = ___1_list2;
 		NullCheck(L_12);
 		RuntimeObject* L_13;
@@ -28238,6 +30651,7 @@ IL_0092:
 
 IL_004f_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:176>
 				List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_16 = ___0_list1;
 				int32_t L_17 = V_1;
 				NullCheck(L_16);
@@ -28257,18 +30671,21 @@ IL_004f_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:177>
 				V_5 = (bool)0;
 				goto IL_0098;
 			}
 
 IL_0071_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:178>
 				int32_t L_23 = V_1;
 				V_1 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 			}
 
 IL_0076_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:174>
 				RuntimeObject* L_24 = V_6;
 				NullCheck(L_24);
 				bool L_25;
@@ -28292,19 +30709,23 @@ IL_0076_1:
 
 IL_0093:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:182>
 		V_5 = (bool)1;
 		goto IL_0098;
 	}
 
 IL_0098:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:183>
 		bool L_27 = V_5;
 		return L_27;
 	}
 }
+// Method Definition Index: 14792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_U3CScheduleRadioButtonsU3Eb__31_0_m199D997256F95AE1B1AD7D5423CA1E000D5CFBA8 (RadioButtonGroup_t92E82155D2102EA368B854C8F088737BED188DDE* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/RadioButtonGroup.cs:343>
 		RadioButtonGroup_UpdateRadioButtons_m2DFBBA211045FFC25764B4F518E5A7275455B6B8(__this, (bool)0, NULL);
 		return;
 	}
@@ -28312,11 +30733,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RadioButtonGroup_U3CScheduleRadioButtons
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 69287
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:640>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
 		float L_1 = L_0.___x;
@@ -28328,39 +30751,50 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
+// Method Definition Index: 14352
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* ListView_get_makeItem_mF8D7DDB7089A9720F2E15D9616E4D270F18B0359_inline (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:158>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = __this->___m_MakeItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 14357
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* ListView_get_bindItem_m673E95F8115AD45A8B5581532162B3E35441FE51_inline (ListView_t46F7BEBFA3240E5A3BE3AC4EF5173C442B5C71FD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ListView.cs:232>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = __this->___m_BindItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 22301
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UxmlAttributeDescription_set_name_mCE9C58621BAD7AB4E59D83DD21224A8FA6517E3E_inline (UxmlAttributeDescription_t742D021489DB2B564142146CAAAC3F9191825EF2* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/UXML/UxmlAttributeDescription.cs:51>
 		String_t* L_0 = ___0_value;
 		__this->___U3CnameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CnameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 69258
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		return;
 	}
 }
+// Method Definition Index: 69240
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28371,6 +30805,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD01
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:419>
 		float L_0 = ___1_b;
 		float L_1 = ___0_a;
 		float L_2;
@@ -28392,87 +30827,108 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD01
 
 IL_0035:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:420>
 		bool L_10 = V_0;
 		return L_10;
 	}
 }
+// Method Definition Index: 19168
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* VisualElement_get_viewDataKey_m1F990A70B7861D0071A4462C62477363C69223F5_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:560>
 		String_t* L_0 = __this->___m_ViewDataKey;
 		return L_0;
 	}
 }
+// Method Definition Index: 14388
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MinMaxSlider_set_dragElement_mC77E4978405261AAA274B2DD596E1FB8DED6CF7B_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:148>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_value;
 		__this->___U3CdragElementU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdragElementU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14387
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MinMaxSlider_get_dragElement_mAD64ED89C1932B20A2810795B5136DF70BCA90E7_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:148>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CdragElementU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14390
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MinMaxSlider_set_dragMinThumb_m897CB8CA807C4756DACB6606C298FCF54B0CE6D0_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:149>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_value;
 		__this->___U3CdragMinThumbU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdragMinThumbU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14392
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MinMaxSlider_set_dragMaxThumb_m69F021E09522AB8C4ECD00EC32880E0143067984_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:150>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_value;
 		__this->___U3CdragMaxThumbU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdragMaxThumbU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14389
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MinMaxSlider_get_dragMinThumb_mB816F10C4B631954C399C052E91E59AD5201EFE2_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:149>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CdragMinThumbU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14391
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MinMaxSlider_get_dragMaxThumb_m73F20516C2772D73C3D48D3D5E56A80BEEDEB883_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:150>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CdragMaxThumbU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MinMaxSlider_set_clampedDragger_m87253191753CBB4895B40E2F2BFCA81D0F424D69_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:151>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_0 = ___0_value;
 		__this->___U3CclampedDraggerU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CclampedDraggerU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14393
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* MinMaxSlider_get_clampedDragger_m7A2E1EEF98980C539031A1D3B44DB426E3EFF88B_inline (MinMaxSlider_t61CC3B1523FCBE362A1ECD7D7D96C9E27F7D22D4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MinMaxSlider.cs:151>
 		ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* L_0 = __this->___U3CclampedDraggerU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69235
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	bool V_1 = false;
 	float V_2 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:289>
 		float L_0 = ___0_value;
 		float L_1 = ___1_min;
 		V_0 = (bool)((((float)L_0) < ((float)L_1))? 1 : 0);
@@ -28483,6 +30939,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:290>
 		float L_3 = ___1_min;
 		___0_value = L_3;
 		goto IL_0019;
@@ -28490,6 +30947,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D2
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:291>
 		float L_4 = ___0_value;
 		float L_5 = ___2_max;
 		V_1 = (bool)((((float)L_4) > ((float)L_5))? 1 : 0);
@@ -28500,12 +30958,14 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:292>
 		float L_7 = ___2_max;
 		___0_value = L_7;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:293>
 		float L_8 = ___0_value;
 		V_2 = L_8;
 		goto IL_001d;
@@ -28513,22 +30973,27 @@ IL_0019:
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:294>
 		float L_9 = V_2;
 		return L_9;
 	}
 }
+// Method Definition Index: 15873
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D GeometryChangedEvent_get_oldRect_m9961ACE622E851C4770B205C57664F90F3E0E9A7_inline (GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/LayoutEvents.cs:53>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0 = __this->___U3ColdRectU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 68292
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:140>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		float L_0 = __this->___m_Width;
 		(&V_0)->___x = L_0;
@@ -28538,29 +31003,35 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_2;
 	}
 }
+// Method Definition Index: 15875
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D GeometryChangedEvent_get_newRect_mF2297BA96DD0F80412FF5FA99654FA176E8ACD15_inline (GeometryChangedEvent_tB4A621001850F337A676F8CC27F172B8ADB22A9A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/LayoutEvents.cs:57>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0 = __this->___U3CnewRectU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69285
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Equality_m6F2E069A50E787D131261E5CB25FC9E03F95B5E1_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:585>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_rhs;
 		float L_3 = L_2.___x;
 		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:586>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_lhs;
 		float L_5 = L_4.___y;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_rhs;
 		float L_7 = L_6.___y;
 		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:587>
 		float L_8 = V_0;
 		float L_9 = V_0;
 		float L_10 = V_1;
@@ -28571,21 +31042,26 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Equality_m6F2E069
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:588>
 		bool L_12 = V_2;
 		return L_12;
 	}
 }
+// Method Definition Index: 68288
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:128>
 		float L_0 = __this->___m_Width;
 		return L_0;
 	}
 }
+// Method Definition Index: 69239
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_LerpUnclamped_mF35042F9D25A221BDD4B3FD6251224610AFC1F35_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:341>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		float L_2 = ___0_a;
@@ -28596,17 +31072,21 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_LerpUnclamped_mF35042
 
 IL_000b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:342>
 		float L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 16058
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavigationMoveEvent_get_direction_m16FD5A515392149F0E1891E69F32B30C49B457D3_inline (NavigationMoveEvent_t70F4AAAE0B5287449430A2A7A2DC78A2AF1364DF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/NavigationEvents.cs:291>
 		int32_t L_0 = __this->___U3CdirectionU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 2091
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Math_Clamp_m2D8871E051EC5CE8F3960882AE72E2AD5A1C410F_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28616,6 +31096,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Math_Clamp_m2D8871E051EC5CE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		float L_0 = ___1_min;
 		float L_1 = ___2_max;
@@ -28665,6 +31146,7 @@ IL_0017:
 		return L_10;
 	}
 }
+// Method Definition Index: 68302
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_Contains_mAB270D6B7E3B0009A50D142C569D63E8FE59F48B_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_point, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28675,6 +31157,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_Contains_mAB270D6B7E3B0
 	}
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:166>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_point;
 		float L_1 = L_0.___x;
 		float L_2 = __this->___m_XMin;
@@ -28723,79 +31206,101 @@ IL_003b:
 		return (bool)G_B5_0;
 	}
 }
+// Method Definition Index: 68294
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:146>
 		float L_0 = __this->___m_XMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 68298
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:156>
 		float L_0 = __this->___m_Width;
 		float L_1 = __this->___m_XMin;
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
+// Method Definition Index: 68277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:92>
 		float L_0 = __this->___m_XMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 14478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* Column_get_collection_mD981141D4B7BA0B21C5BF6CCF356D0C18A9D5749_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:760>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___U3CcollectionU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14447
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 Column_get_width_m61BDC79AAEAE4458710DD35EA38B79EA55A4AEE6_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:472>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_Width;
 		return L_0;
 	}
 }
+// Method Definition Index: 20480
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Length_get_unit_m35495152DF180B333572A9BB8C24452530BB338E_inline (Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Style/Length.cs:94>
 		int32_t L_0 = __this->___m_Unit;
 		return (int32_t)(L_0);
 	}
 }
+// Method Definition Index: 20478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Length_get_value_m28A7FBD9908A795F0C73FED461EE32E5A3D6456F_inline (Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Style/Length.cs:83>
 		float L_0 = __this->___m_Value;
 		return L_0;
 	}
 }
+// Method Definition Index: 14451
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 Column_get_maxWidth_m88DC7670CE0CE1AAB0F99903717D99EF9BC5C690_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:510>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_MaxWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14449
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 Column_get_minWidth_m8852F098DD64AFD4D4D45E68A70F4BF846B1C0DD_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:493>
 		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_0 = __this->___m_MinWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Column_get_desiredWidth_m56C369D2EBD650019B930D0A9C4968C9994FBCFF_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:526>
 		float L_0 = __this->___m_DesiredWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 2453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline (float ___0_f, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		float L_0 = ___0_f;
 		int32_t L_1;
@@ -28803,165 +31308,211 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F76
 		return (bool)((((int32_t)((int32_t)(L_1&((int32_t)2147483647LL)))) > ((int32_t)((int32_t)2139095040)))? 1 : 0);
 	}
 }
+// Method Definition Index: 883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 14561
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Columns_get_stretchMode_mF67A0D74F035ECADF827F808457A2954C0B73E4B_inline (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:309>
 		int32_t L_0 = __this->___m_StretchMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 14445
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Column_get_visible_m013450BB86A15EAD47F9AB5B46EED48E6E70F013_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:452>
 		bool L_0 = __this->___m_Visible;
 		return L_0;
 	}
 }
+// Method Definition Index: 14502
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ColumnLayout_get_layoutWidth_m6EDB79AD62B0A0B7AA11EE9CDE4CED873D94788C_inline (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:73>
 		float L_0 = __this->___m_LayoutWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14457
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Column_get_stretchable_m8BFD705FDF5DB0C1E376D79DD625206C026CCF0D_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:559>
 		bool L_0 = __this->___m_Stretchable;
 		return L_0;
 	}
 }
+// Method Definition Index: 14500
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ColumnLayout_get_columns_mC8EB19CEEA96E15868ED9BBBBBD530C39328B656_inline (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:40>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		return L_0;
 	}
 }
+// Method Definition Index: 14503
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ColumnLayout_get_minColumnsWidth_m91711F9DCF95933A10E96B9128B46F7170862B50_inline (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:78>
 		float L_0 = __this->___m_MinColumnsWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14504
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ColumnLayout_get_maxColumnsWidth_mF6B5AF21E9A09033437A3F2446A27EEBCCD30518_inline (ColumnLayout_tF0A72BFB169B3329F9720AF33516EBAFAB4400B4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/ColumnLayout.cs:83>
 		float L_0 = __this->___m_MaxColumnsWidth;
 		return L_0;
 	}
 }
+// Method Definition Index: 14549
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Columns_get_primaryColumnName_m7BDA72F8E945CCE6EDE7B507AA0CD27103934F07_inline (Columns_t487EAF3B634F6D919D58F1927099A8883964831B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Columns.cs:200>
 		String_t* L_0 = __this->___m_PrimaryColumnName;
 		return L_0;
 	}
 }
+// Method Definition Index: 14435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Column_get_name_mE905E1F11D923A1364A7B6B93FC0145139DC86AE_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:362>
 		String_t* L_0 = __this->___m_Name;
 		return L_0;
 	}
 }
+// Method Definition Index: 14479
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Column_set_collection_m31993F10F47ABFEA9BA523CC9DB916DCA10893C6_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, Columns_t487EAF3B634F6D919D58F1927099A8883964831B* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:760>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = ___0_value;
 		__this->___U3CcollectionU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CcollectionU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 12874
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E BindablePropertyChangedEventArgs_get_propertyName_mAAEA8B03BB9CDE60404111B4B382C4A022997075_inline (BindablePropertyChangedEventArgs_tE40C7BBF5E93423192E64F4A712177E3949E8C32* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Bindings/INotifyBindablePropertyChanged.cs:21>
 		BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E L_0 = __this->___m_PropertyName;
 		return L_0;
 	}
 }
+// Method Definition Index: 14610
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* MultiColumnController_get_header_mDF5017D7AEE2E66EA19CB9337D1D2BD4DAF002F2_inline (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:75>
 		MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* L_0 = __this->___m_MultiColumnHeader;
 		return L_0;
 	}
 }
+// Method Definition Index: 24520
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* MultiColumnCollectionHeader_get_columns_mCD478DC5065BA9B43AD13D998169055EAF1C3655_inline (MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnCollectionHeader.cs:214>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___U3CcolumnsU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14476
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* Column_get_unbindCell_mABCA9651F91CE7ABE4C99956A9FC01CC99EF0247_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:742>
 		Action_2_tA1EAD43A5C76FF3E77D1705EC83B9AB7B1BE7D88* L_0 = __this->___m_UnbindCellItem;
 		return L_0;
 	}
 }
+// Method Definition Index: 14473
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* Column_get_makeCell_m41A3D42C2D0010F095C1F5EA37FF3DD6B7E6FCB2_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:712>
 		Func_1_tEA19435E526C20D577E34BADB14CA06F066636C2* L_0 = __this->___m_MakeCell;
 		return L_0;
 	}
 }
+// Method Definition Index: 14477
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* Column_get_destroyCell_m092A9DABEC6CAF09F2B984741F2EA09370982BD3_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:755>
 		Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* L_0 = __this->___U3CdestroyCellU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 13654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* BaseVerticalCollectionView_get_scrollView_mB4F44C6276CC57A0D8AD030F3C396650532E83CC_inline (BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/BaseVerticalCollectionView.cs:561>
 		ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* L_0 = __this->___m_ScrollView;
 		return L_0;
 	}
 }
+// Method Definition Index: 19362
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677 VisualElement_get_hierarchy_m2E897DE4CFD349E65CFA38EFF6BAAFECE2F4E3E4_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElementHierarchy.cs:21>
 		Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677 L_0 = __this->___U3ChierarchyU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14888
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Scroller_tFE2BC2FCB5D2BD623828C332E0BBF95D472D99A8* ScrollView_get_horizontalScroller_mF0791CC587E399B708C24885E89301F2633712E8_inline (ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ScrollView.cs:973>
 		Scroller_tFE2BC2FCB5D2BD623828C332E0BBF95D472D99A8* L_0 = __this->___U3ChorizontalScrollerU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14887
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ScrollView_get_contentViewport_mC91CCE63C249B77A5D192BEBC9C600C212C724B8_inline (ScrollView_t7CE209084E084FAA0E8DF3CD8E3B8BB9EB27E8D9* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ScrollView.cs:968>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CcontentViewportU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 24514
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MultiColumnCollectionHeader_get_columnContainer_m33E41CBB68DF0781F002B266F332F8B8CF4BF179_inline (MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnCollectionHeader.cs:183>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CcolumnContainerU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 19217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 VisualElement_get_layoutSize_m9BD5E3873E98B8D66582571A7F62F890FE970F70_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1393>
 		LayoutNode_tADF081B0F16F76B66459DE38F3AD8EC098F22CBE* L_0;
 		L_0 = VisualElement_get_layoutNode_mDEB89DEE452812FE70D90C54203C03DC216A66CB(__this, NULL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
@@ -28972,15 +31523,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1394>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 69221
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	float G_B3_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -29008,297 +31562,380 @@ IL_0009:
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 14611
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MultiColumnController_get_sortingMode_m0934133F1EDCC1F830B432C4076DA6B76F4011F0_inline (MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnController.cs:79>
 		int32_t L_0 = __this->___m_SortingMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 13655
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ListViewDragger_t692E8911568C27949D7B443C4B82CB7925111BBD* BaseVerticalCollectionView_get_dragger_m561975581D087B9C51C90CDFC1D68EE6CECD9446_inline (BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/BaseVerticalCollectionView.cs:564>
 		ListViewDragger_t692E8911568C27949D7B443C4B82CB7925111BBD* L_0 = __this->___m_Dragger;
 		return L_0;
 	}
 }
+// Method Definition Index: 24517
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* MultiColumnCollectionHeader_get_sortedColumnReadonly_m2029C7FA8EC490D3DB67282FD8568C628EC93638_inline (MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnCollectionHeader.cs:195>
 		List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F* L_0 = __this->___m_SortedColumns;
 		return L_0;
 	}
 }
+// Method Definition Index: 13657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* BaseVerticalCollectionView_get_viewController_m31FB4608049318BAFF48CA9C922797A0CA59264F_inline (BaseVerticalCollectionView_t2BCDC86B9E301E46CFB2500A834D640F0B96ADAE* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/BaseVerticalCollectionView.cs:578>
 		CollectionViewController_t89D7C4989B72B4127DF82DC97FED5D7FE01D9768* L_0 = __this->___m_ViewController;
 		return L_0;
 	}
 }
+// Method Definition Index: 24516
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* MultiColumnCollectionHeader_get_sortedColumns_mC33C8CC43BB2674570116BDA529E2E27865907CB_inline (MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnCollectionHeader.cs:193>
 		List_1_t75E66FBE18EAE33E2DBD8F2C48C54549332A997F* L_0 = __this->___m_SortedColumns;
 		return L_0;
 	}
 }
+// Method Definition Index: 14689
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* SortColumnDescription_get_column_m2E048434BB2DC115F9F65BE9926C330A2F56EAD4_inline (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:152>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = __this->___U3CcolumnU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14441
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89* Column_get_comparison_mC165E735908300718AFE937B6CE64CB79B7A6128_inline (Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/Column.cs:414>
 		Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89* L_0 = __this->___U3CcomparisonU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14691
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SortColumnDescription_get_direction_m78604A5F1651A76642981BBCF9D389CBBF840CBD_inline (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:160>
 		int32_t L_0 = __this->___m_SortDirection;
 		return L_0;
 	}
 }
+// Method Definition Index: 13275
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ReusableCollectionItem_get_bindableElement_m3A2BBD4C95A69A2AAC6292651AEA58B6D41CDF95_inline (ReusableCollectionItem_t58A07E0E19A545B24DBE7711A46490EF5E239086* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Collections/Virtualization/ReusableCollectionItem.cs:11>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CbindableElementU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 24511
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MultiColumnCollectionHeader_get_isApplyingViewState_mBC74AD0189B485B572640C881D0524F5AD9ABC4D_inline (MultiColumnCollectionHeader_t0B041BD57A14950E8C33DCD854F3A3C2C3DA706D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnCollectionHeader.cs:166>
 		bool L_0 = __this->___m_ApplyingViewState;
 		return L_0;
 	}
 }
+// Method Definition Index: 13154
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* MultiColumnListViewController_get_columnController_mA81F819F18C565C416B9CA7DC5825F14F103C5C4_inline (MultiColumnListViewController_t0762070B0F155EB21EC6814602CB603E3B4860EA* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Collections/Controllers/MultiColumnListViewController.cs:16>
 		MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* L_0 = __this->___m_ColumnController;
 		return L_0;
 	}
 }
+// Method Definition Index: 14650
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MultiColumnListView_get_sortingMode_m6C5E8882D855E145DBC955C066BEDE0B9A6E1411_inline (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:233>
 		int32_t L_0 = __this->___m_SortingMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 14646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* MultiColumnListView_get_columns_mF7EAC1D137E6AFE4728BA98C86D77B9ECC2B9858_inline (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:161>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		return L_0;
 	}
 }
+// Method Definition Index: 14648
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* MultiColumnListView_get_sortColumnDescriptions_mBEA3014E08A730BE4665C0E5C5D5F4906171CE1B_inline (MultiColumnListView_t99A2B2EFE585F76E64712E352BDA5CF1451E5FD7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnListView.cs:191>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = __this->___m_SortColumnDescriptions;
 		return L_0;
 	}
 }
+// Method Definition Index: 13170
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* MultiColumnTreeViewController_get_columnController_m9B69A4909AFEDA14CFD76E9B2EFC91D808E01CCD_inline (MultiColumnTreeViewController_t9FFDEDF1F2C2F5476271370488740DB7A8C70BAC* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Collections/Controllers/MultiColumnTreeViewController.cs:18>
 		MultiColumnController_t25BFE9B50BC0D69925EC7EEE090F256FFE1244B6* L_0 = __this->___m_ColumnController;
 		return L_0;
 	}
 }
+// Method Definition Index: 14669
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MultiColumnTreeView_get_sortingMode_m2720E481975C324ACB8D2808B297A8BEE9F174E9_inline (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:234>
 		int32_t L_0 = __this->___m_SortingMode;
 		return L_0;
 	}
 }
+// Method Definition Index: 14665
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Columns_t487EAF3B634F6D919D58F1927099A8883964831B* MultiColumnTreeView_get_columns_mAE094800C39FE95F0124052FECFEF59148344C6C_inline (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:162>
 		Columns_t487EAF3B634F6D919D58F1927099A8883964831B* L_0 = __this->___m_Columns;
 		return L_0;
 	}
 }
+// Method Definition Index: 14667
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* MultiColumnTreeView_get_sortColumnDescriptions_m43910414366752DD9ED3974E698305DEBBACF116_inline (MultiColumnTreeView_tE2032AE85DFC5A8FF67DBCE64622AF1A67E41820* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/MultiColumnTreeView.cs:192>
 		SortColumnDescriptions_tDC3FDF948D96F26E0BCB2C971C6EDA1E02BAB1EA* L_0 = __this->___m_SortColumnDescriptions;
 		return L_0;
 	}
 }
+// Method Definition Index: 14690
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SortColumnDescription_set_column_mDFB0476B3C825B42B3DB6C0E5D5583C697EFF360_inline (SortColumnDescription_t278A693B84340D73A6FADCFB1521E313A80F9C37* __this, Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/MultiColumn/SortColumnDescription.cs:152>
 		Column_tD686764EBBB4AFE8473E2464D0039885E3A2EC6A* L_0 = ___0_value;
 		__this->___U3CcolumnU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CcolumnU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14742
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AbstractProgressBar_get_lowValue_m4FFD1468A1C184A33F71BBFD424067A84F837153_inline (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:135>
 		float L_0 = __this->___m_LowValue;
 		return L_0;
 	}
 }
+// Method Definition Index: 14744
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AbstractProgressBar_get_highValue_m7114228D44EB12271298C3671C7D5043C2ED2FE6_inline (AbstractProgressBar_t953B809E5B45C1CF994EDD60757A74B59267BC30* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/ProgressBar.cs:153>
 		float L_0 = __this->___m_HighValue;
 		return L_0;
 	}
 }
+// Method Definition Index: 15626
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventBase_set_elementTarget_m8BF8A4CD508F335210DB9FD2D034549A1EC084A8_inline (EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/EventBase.cs:191>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_value;
 		__this->___U3CelementTargetU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CelementTargetU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 15118
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextValueInput_set_formatString_mF07C9A3474A0992DDA0EDD61AC23731BC0651B21_gshared_inline (TextValueInput_tB94B84DFB8186C94DF938F51BF343FB6244D627B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/TextValueField.cs:366>
 		String_t* L_0 = ___0_value;
 		__this->___U3CformatStringU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CformatStringU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 15093
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextValueField_1_get_supportExpressions_mE7B016AD31BF5E9EE1BBF90EC34959986D0A4310_gshared_inline (TextValueField_1_tEFB845C43DBCCED53F3348C4641127EE3AF0127E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/TextValueField.cs:120>
 		bool L_0 = __this->___m_SupportExpressions;
 		return L_0;
 	}
 }
+// Method Definition Index: 15117
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* TextValueInput_get_formatString_mAAF464D24542B83DA6495868DB0A7437D315C76D_gshared_inline (TextValueInput_tB94B84DFB8186C94DF938F51BF343FB6244D627B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/TextValueField.cs:366>
 		String_t* L_0 = __this->___U3CformatStringU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14231
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextInputBase_t0021DA4B6B176547906F16FC084DC50E43716BD7* TextInputBaseField_1_get_textInputBase_m5363FB72FF2E5D0A3A0CFB3A8BC97295489269D0_gshared_inline (TextInputBaseField_1_tD863D3F1FEC67E004479FCF5081BA84B77B06A1A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/InputField/TextInputFieldBase.cs:366>
 		TextInputBase_t0021DA4B6B176547906F16FC084DC50E43716BD7* L_0 = __this->___m_TextInputBase;
 		return L_0;
 	}
 }
+// Method Definition Index: 885
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 14152
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* BaseField_1_get_labelElement_m4928B60AAB4F9A0E683041C9DA800342E35C4DB8_gshared_inline (BaseField_1_t1D211F1196D45DED55807E268A8B0E0D9F5D5088* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/InputField/BaseField.cs:250>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_0 = __this->___U3ClabelElementU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 15118
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextValueInput_set_formatString_m907CA43EEAB3B650FCAAF6ED6708127F868663C1_gshared_inline (TextValueInput_t22DADC7EA4FEE2FC943D30FAB8A67AA0C0FA7608* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/TextValueField.cs:366>
 		String_t* L_0 = ___0_value;
 		__this->___U3CformatStringU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CformatStringU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 15093
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextValueField_1_get_supportExpressions_m1ADC25A221FC0FB54898717D81BD8655B4A103F1_gshared_inline (TextValueField_1_tE271E455D914413AD41123CF9A1ABC76CC5551E2* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/TextValueField.cs:120>
 		bool L_0 = __this->___m_SupportExpressions;
 		return L_0;
 	}
 }
+// Method Definition Index: 15117
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* TextValueInput_get_formatString_m52AD493BBF62950A17DBFCF7953A57AAC32A4122_gshared_inline (TextValueInput_t22DADC7EA4FEE2FC943D30FAB8A67AA0C0FA7608* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/TextValueField.cs:366>
 		String_t* L_0 = __this->___U3CformatStringU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14152
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* BaseField_1_get_labelElement_m38806C5C5005D95F6B639B5F9D78C96401419543_gshared_inline (BaseField_1_t24288AF0F89D70409E802DB92E87D9CA0A822507* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/InputField/BaseField.cs:250>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_0 = __this->___U3ClabelElementU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 12923
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClampedDragger_1_get_dragDirection_m70AB4E223490AA57540857D60048A3C11B8836D6_gshared_inline (ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/ClampedDragger.cs:20>
 		int32_t L_0 = __this->___U3CdragDirectionU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 12926
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ClampedDragger_1_get_startMousePosition_mA17A5785502269D3667D845EC21714AD16C2B0F3_gshared_inline (ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/ClampedDragger.cs:24>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CstartMousePositionU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 12924
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClampedDragger_1_set_dragDirection_mE4FA132E4B2303903B5C1B5F5C400224AFD862CE_gshared_inline (ClampedDragger_1_t18A937D027747303C3811CCC9FAD288366DF8DC3* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/ClampedDragger.cs:20>
 		int32_t L_0 = ___0_value;
 		__this->___U3CdragDirectionU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 22316
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TypedUxmlAttributeDescription_1_set_defaultValue_m9CD397DCF26F3871BE330F890164CB7C3B5E9BBD_gshared_inline (TypedUxmlAttributeDescription_1_t460827E989E5BB273194A7D197EAF27D7FE88F40* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/UXML/UxmlAttributeDescription.cs:325>
 		float L_0 = ___0_value;
 		__this->___U3CdefaultValueU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 22316
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TypedUxmlAttributeDescription_1_set_defaultValue_m79AF47A81305A712EECAA1732B7F0D328C0BD9EB_gshared_inline (TypedUxmlAttributeDescription_1_t9D2289098FC52844881F6536BCAA110E7F1D5B9C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/UXML/UxmlAttributeDescription.cs:325>
 		int32_t L_0 = ___0_value;
 		__this->___U3CdefaultValueU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m3BFB5987F7235AEF25980B76D635DBD5B56B0F7A_gshared_inline (Action_2_t9C4E97D0565650F0AEF7C72077EB8A0F9326E40B* __this, RuntimeObject* ___0_arg1, int32_t ___1_arg2, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 1652
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventHandler_1_Invoke_m5C7C32D77BF92F33B2B3AE0BEBE1392718DF9647_gshared_inline (EventHandler_1_t522C29C2B48DA5A0C0D9F0978320FD1F630ADE69* __this, RuntimeObject* ___0_sender, BindablePropertyChangedEventArgs_tE40C7BBF5E93423192E64F4A712177E3949E8C32 ___1_e, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, BindablePropertyChangedEventArgs_tE40C7BBF5E93423192E64F4A712177E3949E8C32, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_sender, ___1_e, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 11375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -29334,15 +31971,19 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 11436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		RuntimeObject* L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		int32_t L_0 = __this->____version;
@@ -29370,49 +32011,65 @@ IL_003c:
 		return;
 	}
 }
+// Method Definition Index: 11282
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tA76653DFC8A4C9B07EC11B4FF878E42681D3EACE Enumerator_get_Current_m4BB037FEFB35F886088FC522D0C6932B05735A3D_gshared_inline (Enumerator_tFBEC3A5A35B9411AFAAD1638F1411BD5CCB36BF2* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		KeyValuePair_2_tA76653DFC8A4C9B07EC11B4FF878E42681D3EACE L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11366
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_m0B6F02450AE5541F7814A6C8C48B92F6D992762E_gshared_inline (KeyValuePair_2_tA76653DFC8A4C9B07EC11B4FF878E42681D3EACE* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		RuntimeObject* L_0 = __this->___key;
 		return L_0;
 	}
 }
+// Method Definition Index: 11367
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float KeyValuePair_2_get_Value_mA5BE7C11B215197C303FBF99576CBDE919413929_gshared_inline (KeyValuePair_2_tA76653DFC8A4C9B07EC11B4FF878E42681D3EACE* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		float L_0 = __this->___value;
 		return L_0;
 	}
 }
+// Method Definition Index: 889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m88484A213EB00FF7254FE3DB935BFB06DD3F5753_gshared_inline (Action_2_tAC461AE4F7B507965CE2E6A32853473F8C02CD75* __this, RuntimeObject* ___0_arg1, int32_t ___1_arg2, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mE590BEEF4C696BB21BD2007A0128C2B873BE9FDE_gshared_inline (Action_3_t3E14C5AE586D1A19350D32B719359B1F1EB79ABE* __this, RuntimeObject* ___0_arg1, int32_t ___1_arg2, int32_t ___2_arg3, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, int32_t, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 885
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mBF7DDBCD230E9D28EDF45D3E65F907DE1AE0CCBC_gshared_inline (Action_1_tC926860F20D428DA3E93D6FBA36420E904DD903B* __this, int32_t ___0_obj, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Func_1_Invoke_m1412272198DFA4066C83206E5B43353AF10A2EEE_gshared_inline (Func_1_tD5C081AE11746B200C711DD48DBEB00E3A9276D4* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef RuntimeObject* (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 11394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mF6795DE5F49C1D0B91D6A0955F448B22970D67A9_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		int32_t L_0 = __this->____version;
@@ -29430,8 +32087,10 @@ IL_003c:
 		return;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -29467,25 +32126,33 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 11375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 927
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Comparison_1_Invoke_m74D1F3D1E02FB2C6032F573384848B34BEA210A8_gshared_inline (Comparison_1_tB7DE1436CB53924C2FC41FF926D074C1ACC14D89* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef int32_t (*FunctionPointerType) (RuntimeObject*, int32_t, int32_t, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_x, ___1_y, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m7BFCE0BBCF67689D263059B56A8D79161B698587_gshared_inline (Action_2_t156C43F079E7E68155FCDCD12DC77DD11AEF7E3C* __this, RuntimeObject* ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 11607
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EqualityComparer_1_t346CEF653847623862FC6F88D66F7933B0039499* EqualityComparer_1_get_Default_m20A1B9861324559044977270E1FAFB09BBE14234_gshared_inline (const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	EqualityComparer_1_t346CEF653847623862FC6F88D66F7933B0039499* V_0 = NULL;
 	{
 		EqualityComparer_1_t346CEF653847623862FC6F88D66F7933B0039499* L_0 = ((EqualityComparer_1_t346CEF653847623862FC6F88D66F7933B0039499_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___defaultComparer;
@@ -29513,51 +32180,64 @@ IL_0019:
 		return L_4;
 	}
 }
+// Method Definition Index: 22316
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TypedUxmlAttributeDescription_1_set_defaultValue_m1A0A92FE2F99CC7D699DF2B86856706B8A65CFC8_gshared_inline (TypedUxmlAttributeDescription_1_t5E34790227C12B474992B598302046D14D52C69E* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/UXML/UxmlAttributeDescription.cs:325>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CdefaultValueU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdefaultValueU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 14152
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* BaseField_1_get_labelElement_mA164849E98B4DCBCBD6BEFBE33311022B1967769_gshared_inline (BaseField_1_t33E37D3A182C1DDE900EA4039FE03BF68FD0CD26* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/InputField/BaseField.cs:250>
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_0 = __this->___U3ClabelElementU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 14156
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BaseField_1_get_showMixedValue_m82F618A9811B9F5C550CAC312D1E844E69BF11E0_gshared_inline (BaseField_1_t33E37D3A182C1DDE900EA4039FE03BF68FD0CD26* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Controls/InputField/BaseField.cs:295>
 		bool L_0 = __this->___m_ShowMixedValue;
 		return L_0;
 	}
 }
+// Method Definition Index: 15563
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ChangeEvent_1_get_newValue_m0D62ED9449CF3368792D1D5BBC7839722E995776_gshared_inline (ChangeEvent_1_t2AA4161DCA648D276CFE726DD08B0D55FA799D4B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Events/ChangeEvent.cs:28>
 		bool L_0 = __this->___U3CnewValueU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 68300
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:161>
 		float L_0 = __this->___m_Height;
 		float L_1 = __this->___m_YMin;
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
+// Method Definition Index: 1050
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt32Bits_mC760C7CFC89725E3CF68DC45BE3A9A42A7E7DA73_inline (float ___0_value, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = *((int32_t*)((uintptr_t)(&___0_value)));
 		return L_0;
 	}
 }
+// Method Definition Index: 23754
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 LayoutNode_GetLayoutSize_m9DD2A25D8C470FF99CF5CD4072986F190E5DDFF6_inline (LayoutNode_tADF081B0F16F76B66459DE38F3AD8EC098F22CBE* __this, const RuntimeMethod* method) 
 {
 	LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1 V_0;
@@ -29566,6 +32246,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:34>
 		bool L_0;
 		L_0 = LayoutNode_get_IsUndefined_m665915BF5E18265221ECD4DA8AFC287BBB217A42(__this, NULL);
 		V_1 = L_0;
@@ -29576,6 +32257,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:36>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_2), (std::numeric_limits<float>::quiet_NaN()), (std::numeric_limits<float>::quiet_NaN()), NULL);
@@ -29585,10 +32267,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:39>
 		LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1* L_3;
 		L_3 = LayoutNode_get_Layout_m9F093131CB0361F4C75858AF3F3F0CA1DFBC55F5(__this, NULL);
 		LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1 L_4 = (*(LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1*)L_3);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:40>
 		U3CDimensionsU3Ee__FixedBuffer_tD2708ED4F2A6D227404834E91D6359AB4B954457* L_5 = (U3CDimensionsU3Ee__FixedBuffer_tD2708ED4F2A6D227404834E91D6359AB4B954457*)(&(&V_0)->___Dimensions);
 		float* L_6 = (float*)(&L_5->___FixedElementField);
 		float L_7 = *((float*)L_6);
@@ -29604,6 +32288,7 @@ IL_001e:
 
 IL_004e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:42>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = V_2;
 		return L_12;
 	}

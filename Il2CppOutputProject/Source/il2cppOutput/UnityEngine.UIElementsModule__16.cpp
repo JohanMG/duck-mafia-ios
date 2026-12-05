@@ -213,6 +213,7 @@ struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
 struct Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE;
 struct Allocator2D_t5B53CF899C3FABD99F29602424924ACAB9E2A157;
 struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
 struct AtlasBase_t196C45243F41C19DC6258965057BBAA150D278BC;
 struct BaseElementBuilder_t7AD7947872717E2F4C56F8A02A656F63A563DAFE;
 struct BaseShaderInfoStorage_tA4E5F167749C2492F7933E0B660BF9CF8F6716A2;
@@ -239,6 +240,7 @@ struct Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E;
 struct GradientRemap_t74470C9887918BD4AFA8BB25818F21AFB414F307;
 struct GradientRemapPool_t92123B2D5FEB0D9D60A2DF4BB39A4254B68BCF5B;
 struct GradientSettingsAtlas_t086C45D0F3B8F47571912544D8B6DEC6E8EC8C1A;
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
 struct IBinding_t02FD99E9C9F2072B28E110F16C157666F5B2DBC7;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
 struct IMeshGenerator_t7D9347975F868EAA1F3EB73AC1BC4F540C8591CB;
@@ -5280,6 +5282,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LayoutComputedData_t37CD62B9A6B59283679F1126A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 22967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D__ctor_mF447F3CFE8488ADC58D611C98A44CFC88B5CBEF3 (Allocator2D_t5B53CF899C3FABD99F29602424924ACAB9E2A157* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_minSize, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_maxSize, int32_t ___2_rowHeightBias, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5294,11 +5297,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D__ctor_mF447F3CFE8488ADC58D61
 	int32_t G_B5_0 = 0;
 	int32_t G_B10_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:12>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_0 = (List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D*)il2cpp_codegen_object_new(List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D_il2cpp_TypeInfo_var);
 		List_1__ctor_m40E66DC0BE791C301DF7D695393146E6B520F276(L_0, List_1__ctor_m40E66DC0BE791C301DF7D695393146E6B520F276_RuntimeMethod_var);
 		__this->___m_Areas = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Areas), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:78>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:80>
 		int32_t L_1;
 		L_1 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_minSize), NULL);
 		if ((((int32_t)L_1) <= ((int32_t)0)))
@@ -5342,6 +5348,7 @@ IL_004d:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B5_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:83>
 		int32_t L_7;
 		L_7 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_minSize), NULL);
 		int32_t L_8;
@@ -5401,23 +5408,30 @@ IL_00aa:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B10_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:88>
 		int32_t L_19 = ___2_rowHeightBias;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((((int32_t)L_19) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:90>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_20 = ___0_minSize;
 		__this->___m_MinSize = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:91>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_21 = ___1_maxSize;
 		__this->___m_MaxSize = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:92>
 		int32_t L_22 = ___2_rowHeightBias;
 		__this->___m_RowHeightBias = L_22;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:94>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_23 = __this->___m_Areas;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_24 = ___0_minSize;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_25 = ___1_maxSize;
 		Allocator2D_BuildAreas_m73E5797F108C15826B1DC36319B6E40C1CC7E9FE(L_23, L_24, L_25, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:95>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_26 = __this->___m_Areas;
 		int32_t L_27 = ___2_rowHeightBias;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_28;
 		L_28 = Allocator2D_ComputeMaxAllocSize_mEE716715C1B66652A3AD990505753EAD6385FC1D(L_26, L_27, NULL);
 		__this->___m_MaxAllocSize = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:96>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_29 = (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)(&__this->___m_MaxAllocSize);
 		int32_t L_30;
 		L_30 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline(L_29, NULL);
@@ -5426,9 +5440,11 @@ IL_00aa:
 		L_32 = Allocator2D_BuildRowArray_m31238A2E45B0EDC9626083113E44FB5DE1712C6E(L_30, L_31, NULL);
 		__this->___m_Rows = L_32;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Rows), (void*)L_32);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:97>
 		return;
 	}
 }
+// Method Definition Index: 22968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Allocator2D_TryAllocate_m3362F136C536996E5725228F8E4C9DD0560C0620 (Allocator2D_t5B53CF899C3FABD99F29602424924ACAB9E2A157* __this, int32_t ___0_width, int32_t ___1_height, Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E* ___2_alloc2D, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5466,6 +5482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Allocator2D_TryAllocate_m3362F136C536996
 	int32_t G_B5_0 = 0;
 	int32_t G_B18_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:101>
 		int32_t L_0 = ___0_width;
 		if ((((int32_t)L_0) < ((int32_t)1)))
 		{
@@ -5513,14 +5530,17 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:104>
 		Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E* L_9 = ___2_alloc2D;
 		il2cpp_codegen_initobj(L_9, sizeof(Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:105>
 		V_4 = (bool)0;
 		goto IL_0222;
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:108>
 		int32_t L_10 = ___1_height;
 		int32_t L_11 = __this->___m_RowHeightBias;
 		int32_t L_12;
@@ -5529,6 +5549,7 @@ IL_003c:
 		int32_t L_13;
 		L_13 = UIRUtility_GetNextPow2Exp_m34FE711F73DC22E03DC11A9EEEF7ADCC432C6058(L_12, NULL);
 		V_0 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:111>
 		RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* L_14 = __this->___m_Rows;
 		int32_t L_15 = V_0;
 		NullCheck(L_14);
@@ -5540,6 +5561,7 @@ IL_003c:
 
 IL_005b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:114>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_18 = V_1;
 		NullCheck(L_18);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_19 = (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8*)(&L_18->___rect);
@@ -5555,6 +5577,7 @@ IL_005b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:116>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_23 = V_1;
 		NullCheck(L_23);
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_24 = L_23->___allocator;
@@ -5563,6 +5586,7 @@ IL_005b:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_26;
 		L_26 = BestFitAllocator_Allocate_mA91E886990BE3F2C7B704F8BF83A8ABEFD00BBA4(L_24, L_25, NULL);
 		V_6 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:117>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_27 = V_6;
 		uint32_t L_28 = L_27.___size;
 		V_7 = (bool)((!(((uint32_t)L_28) <= ((uint32_t)0)))? 1 : 0);
@@ -5573,6 +5597,7 @@ IL_005b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:119>
 		Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E* L_30 = ___2_alloc2D;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_31 = V_1;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_32 = V_6;
@@ -5586,6 +5611,7 @@ IL_005b:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&((&(((Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E*)L_30)->___alloc))->___handle), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:120>
 		V_4 = (bool)1;
 		goto IL_0222;
 	}
@@ -5596,6 +5622,7 @@ IL_00ab:
 
 IL_00ac:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:124>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_36 = V_1;
 		NullCheck(L_36);
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_37 = L_36->___next;
@@ -5604,6 +5631,7 @@ IL_00ac:
 
 IL_00b4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:112>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_38 = V_1;
 		V_8 = (bool)((!(((RuntimeObject*)(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999*)L_38) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_39 = V_8;
@@ -5613,25 +5641,30 @@ IL_00b4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:128>
 		int32_t L_40 = V_0;
 		int32_t L_41 = __this->___m_RowHeightBias;
 		V_2 = ((int32_t)il2cpp_codegen_add(((int32_t)(1<<((int32_t)(L_40&((int32_t)31))))), L_41));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:129>
 		int32_t L_42 = V_2;
 		int32_t L_43 = ___1_height;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((((int32_t)L_42) < ((int32_t)L_43))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:130>
 		V_9 = 0;
 		goto IL_01fe;
 	}
 
 IL_00e1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:132>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_44 = __this->___m_Areas;
 		int32_t L_45 = V_9;
 		NullCheck(L_44);
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_46;
 		L_46 = List_1_get_Item_mF8B61F47645D8DA1389E927174D787AFB95F5234(L_44, L_45, List_1_get_Item_mF8B61F47645D8DA1389E927174D787AFB95F5234_RuntimeMethod_var);
 		V_10 = L_46;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:133>
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_47 = V_10;
 		NullCheck(L_47);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_48 = (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8*)(&L_47->___rect);
@@ -5671,6 +5704,7 @@ IL_0115:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:135>
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_56 = V_10;
 		NullCheck(L_56);
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_57 = L_56->___allocator;
@@ -5679,6 +5713,7 @@ IL_0115:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_59;
 		L_59 = BestFitAllocator_Allocate_mA91E886990BE3F2C7B704F8BF83A8ABEFD00BBA4(L_57, L_58, NULL);
 		V_12 = L_59;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:136>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_60 = V_12;
 		uint32_t L_61 = L_60.___size;
 		V_13 = (bool)((!(((uint32_t)L_61) <= ((uint32_t)0)))? 1 : 0);
@@ -5689,17 +5724,20 @@ IL_0115:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:138>
 		il2cpp_codegen_runtime_class_init_inline(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_il2cpp_TypeInfo_var);
 		LinkedPool_1_t1CD6081B7D940DE69E6B215B1237AAA6FA01F72E* L_63 = ((Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_StaticFields*)il2cpp_codegen_static_fields_for(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_il2cpp_TypeInfo_var))->___pool;
 		NullCheck(L_63);
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_64;
 		L_64 = LinkedPool_1_Get_mC2799956CFD71A284533F44570A2E28BA6D98CB1(L_63, LinkedPool_1_Get_mC2799956CFD71A284533F44570A2E28BA6D98CB1_RuntimeMethod_var);
 		V_1 = L_64;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:139>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_65 = V_1;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_66 = V_12;
 		NullCheck(L_65);
 		L_65->___alloc = L_66;
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_65->___alloc))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:140>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_67 = V_1;
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_68 = V_10;
 		NullCheck(L_68);
@@ -5712,11 +5750,13 @@ IL_0115:
 		NullCheck(L_67);
 		L_67->___allocator = L_71;
 		Il2CppCodeGenWriteBarrier((void**)(&L_67->___allocator), (void*)L_71);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:141>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_72 = V_1;
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_73 = V_10;
 		NullCheck(L_72);
 		L_72->___area = L_73;
 		Il2CppCodeGenWriteBarrier((void**)(&L_72->___area), (void*)L_73);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:142>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_74 = V_1;
 		RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* L_75 = __this->___m_Rows;
 		int32_t L_76 = V_0;
@@ -5726,6 +5766,7 @@ IL_0115:
 		NullCheck(L_74);
 		L_74->___next = L_78;
 		Il2CppCodeGenWriteBarrier((void**)(&L_74->___next), (void*)L_78);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:143>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_79 = V_1;
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_80 = V_10;
 		NullCheck(L_80);
@@ -5750,12 +5791,14 @@ IL_0115:
 		RectInt__ctor_m6E8B3A6C7EE11257A6B438E36274116FE39B5B42_inline((&L_92), L_82, ((int32_t)il2cpp_codegen_add(L_85, (int32_t)L_87)), L_90, L_91, NULL);
 		NullCheck(L_79);
 		L_79->___rect = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:144>
 		RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* L_93 = __this->___m_Rows;
 		int32_t L_94 = V_0;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_95 = V_1;
 		NullCheck(L_93);
 		ArrayElementTypeCheck (L_93, L_95);
 		(L_93)->SetAt(static_cast<il2cpp_array_size_t>(L_94), (Row_t5CAF04F94A4359C08ADDBA867B0817101F351999*)L_95);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:145>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_96 = V_1;
 		NullCheck(L_96);
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_97 = L_96->___allocator;
@@ -5764,10 +5807,12 @@ IL_0115:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_99;
 		L_99 = BestFitAllocator_Allocate_mA91E886990BE3F2C7B704F8BF83A8ABEFD00BBA4(L_97, L_98, NULL);
 		V_14 = L_99;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:146>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_100 = V_14;
 		uint32_t L_101 = L_100.___size;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((uint32_t)L_101) <= ((uint32_t)0)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:147>
 		Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E* L_102 = ___2_alloc2D;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_103 = V_1;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_104 = V_14;
@@ -5781,6 +5826,7 @@ IL_0115:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&((&(((Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E*)L_102)->___alloc))->___handle), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:148>
 		V_4 = (bool)1;
 		goto IL_0222;
 	}
@@ -5791,12 +5837,14 @@ IL_01f6:
 
 IL_01f7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:130>
 		int32_t L_108 = V_9;
 		V_9 = ((int32_t)il2cpp_codegen_add(L_108, 1));
 	}
 
 IL_01fe:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:130>
 		int32_t L_109 = V_9;
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_110 = __this->___m_Areas;
 		NullCheck(L_110);
@@ -5810,18 +5858,22 @@ IL_01fe:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:153>
 		Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E* L_113 = ___2_alloc2D;
 		il2cpp_codegen_initobj(L_113, sizeof(Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:154>
 		V_4 = (bool)0;
 		goto IL_0222;
 	}
 
 IL_0222:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:155>
 		bool L_114 = V_4;
 		return L_114;
 	}
 }
+// Method Definition Index: 22969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D_Free_m8F67C78992C9E83DA965F0C456A0DA7757ABBA89 (Allocator2D_t5B53CF899C3FABD99F29602424924ACAB9E2A157* __this, Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E ___0_alloc2D, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5842,6 +5894,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D_Free_m8F67C78992C9E83DA965F0
 	Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* V_6 = NULL;
 	bool V_7 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:159>
 		Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E L_0 = ___0_alloc2D;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_1 = L_0.___alloc;
 		uint32_t L_2 = L_1.___size;
@@ -5853,14 +5906,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D_Free_m8F67C78992C9E83DA965F0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:160>
 		goto IL_00d9;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:163>
 		Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E L_4 = ___0_alloc2D;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_5 = L_4.___row;
 		V_0 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:164>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_6 = V_0;
 		NullCheck(L_6);
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_7 = L_6->___allocator;
@@ -5868,6 +5924,7 @@ IL_0018:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_9 = L_8.___alloc;
 		NullCheck(L_7);
 		BestFitAllocator_Free_mB44B05995E04B7B5CF693DA646FA84218F15B08B(L_7, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:165>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_10 = V_0;
 		NullCheck(L_10);
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_11 = L_10->___allocator;
@@ -5882,6 +5939,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:168>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_14 = V_0;
 		NullCheck(L_14);
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_15 = L_14->___area;
@@ -5892,6 +5950,7 @@ IL_0018:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_18 = L_17->___alloc;
 		NullCheck(L_16);
 		BestFitAllocator_Free_mB44B05995E04B7B5CF693DA646FA84218F15B08B(L_16, L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:169>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_19 = V_0;
 		NullCheck(L_19);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_20 = (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8*)(&L_19->___rect);
@@ -5903,12 +5962,14 @@ IL_0018:
 		int32_t L_23;
 		L_23 = UIRUtility_GetNextPow2Exp_m34FE711F73DC22E03DC11A9EEEF7ADCC432C6058(((int32_t)il2cpp_codegen_subtract(L_21, L_22)), NULL);
 		V_3 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:170>
 		RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* L_24 = __this->___m_Rows;
 		int32_t L_25 = V_3;
 		NullCheck(L_24);
 		int32_t L_26 = L_25;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
 		V_4 = L_27;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:171>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_28 = V_4;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_29 = V_0;
 		V_5 = (bool)((((RuntimeObject*)(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999*)L_28) == ((RuntimeObject*)(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999*)L_29))? 1 : 0);
@@ -5919,6 +5980,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:172>
 		RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* L_31 = __this->___m_Rows;
 		int32_t L_32 = V_3;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_33 = V_0;
@@ -5932,6 +5994,7 @@ IL_0018:
 
 IL_009b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:175>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_35 = V_4;
 		V_6 = L_35;
 		goto IL_00ab;
@@ -5939,6 +6002,7 @@ IL_009b:
 
 IL_00a2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:177>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_36 = V_6;
 		NullCheck(L_36);
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_37 = L_36->___next;
@@ -5947,6 +6011,7 @@ IL_00a2:
 
 IL_00ab:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:176>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_38 = V_6;
 		NullCheck(L_38);
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_39 = L_38->___next;
@@ -5959,6 +6024,7 @@ IL_00ab:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:178>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_42 = V_6;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_43 = V_0;
 		NullCheck(L_43);
@@ -5970,6 +6036,7 @@ IL_00ab:
 
 IL_00cc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:181>
 		il2cpp_codegen_runtime_class_init_inline(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_il2cpp_TypeInfo_var);
 		LinkedPool_1_t1CD6081B7D940DE69E6B215B1237AAA6FA01F72E* L_45 = ((Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_StaticFields*)il2cpp_codegen_static_fields_for(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_il2cpp_TypeInfo_var))->___pool;
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_46 = V_0;
@@ -5979,9 +6046,11 @@ IL_00cc:
 
 IL_00d9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:183>
 		return;
 	}
 }
+// Method Definition Index: 22970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D_BuildAreas_m73E5797F108C15826B1DC36319B6E40C1CC7E9FE (List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* ___0_areas, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_minSize, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___2_maxSize, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5998,6 +6067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D_BuildAreas_m73E5797F108C1582
 	bool V_4 = false;
 	int32_t G_B9_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:215>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___1_minSize), NULL);
 		int32_t L_1;
@@ -6005,8 +6075,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D_BuildAreas_m73E5797F108C1582
 		int32_t L_2;
 		L_2 = Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:216>
 		int32_t L_3 = V_0;
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:217>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_4 = ___0_areas;
 		int32_t L_5 = V_0;
 		int32_t L_6 = V_1;
@@ -6022,6 +6094,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Allocator2D_BuildAreas_m73E5797F108C1582
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:222>
 		int32_t L_9 = V_0;
 		int32_t L_10;
 		L_10 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___2_maxSize), NULL);
@@ -6033,6 +6106,7 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:224>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_12 = ___0_areas;
 		int32_t L_13 = V_0;
 		int32_t L_14 = V_0;
@@ -6044,12 +6118,14 @@ IL_002e:
 		Area__ctor_m6128DC659857264FD4FBF06C01E0C2F04EAA4105(L_17, L_16, NULL);
 		NullCheck(L_12);
 		List_1_Add_mB7AF81DF77FDCB65B8C9ABEEEBE94E2F2AA3651E_inline(L_12, L_17, List_1_Add_mB7AF81DF77FDCB65B8C9ABEEEBE94E2F2AA3651E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:225>
 		int32_t L_18 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(L_18, 2));
 	}
 
 IL_0058:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:229>
 		int32_t L_19 = V_1;
 		int32_t L_20;
 		L_20 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline((&___2_maxSize), NULL);
@@ -6061,6 +6137,7 @@ IL_0058:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:231>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_22 = ___0_areas;
 		int32_t L_23 = V_1;
 		int32_t L_24 = V_0;
@@ -6072,6 +6149,7 @@ IL_0058:
 		Area__ctor_m6128DC659857264FD4FBF06C01E0C2F04EAA4105(L_27, L_26, NULL);
 		NullCheck(L_22);
 		List_1_Add_mB7AF81DF77FDCB65B8C9ABEEEBE94E2F2AA3651E_inline(L_22, L_27, List_1_Add_mB7AF81DF77FDCB65B8C9ABEEEBE94E2F2AA3651E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:232>
 		int32_t L_28 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_multiply(L_28, 2));
 	}
@@ -6082,6 +6160,7 @@ IL_0081:
 
 IL_0082:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:219>
 		int32_t L_29 = V_0;
 		int32_t L_30;
 		L_30 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___2_maxSize), NULL);
@@ -6113,9 +6192,11 @@ IL_0099:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:235>
 		return;
 	}
 }
+// Method Definition Index: 22971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Allocator2D_ComputeMaxAllocSize_mEE716715C1B66652A3AD990505753EAD6385FC1D (List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* ___0_areas, int32_t ___1_rowHeightBias, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6135,20 +6216,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3
 	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:239>
 		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:240>
 		V_1 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:241>
 		V_2 = 0;
 		goto IL_003b;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:243>
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_0 = ___0_areas;
 		int32_t L_1 = V_2;
 		NullCheck(L_0);
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_2;
 		L_2 = List_1_get_Item_mF8B61F47645D8DA1389E927174D787AFB95F5234(L_0, L_1, List_1_get_Item_mF8B61F47645D8DA1389E927174D787AFB95F5234_RuntimeMethod_var);
 		V_3 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:244>
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_3 = V_3;
 		NullCheck(L_3);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_4 = (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8*)(&L_3->___rect);
@@ -6159,6 +6245,7 @@ IL_0009:
 		int32_t L_7;
 		L_7 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(L_5, L_6, NULL);
 		V_0 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:245>
 		Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* L_8 = V_3;
 		NullCheck(L_8);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_9 = (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8*)(&L_8->___rect);
@@ -6168,12 +6255,14 @@ IL_0009:
 		int32_t L_12;
 		L_12 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(L_10, L_11, NULL);
 		V_1 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:241>
 		int32_t L_13 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:241>
 		int32_t L_14 = V_2;
 		List_1_tCD8F482BA6987909B251341014B70FB8CCFC735D* L_15 = ___0_areas;
 		NullCheck(L_15);
@@ -6187,6 +6276,7 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:248>
 		int32_t L_18 = V_0;
 		int32_t L_19 = V_1;
 		int32_t L_20 = ___1_rowHeightBias;
@@ -6203,10 +6293,12 @@ IL_003b:
 
 IL_005e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:249>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_24 = V_5;
 		return L_24;
 	}
 }
+// Method Definition Index: 22972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* Allocator2D_BuildRowArray_m31238A2E45B0EDC9626083113E44FB5DE1712C6E (int32_t ___0_maxRowHeight, int32_t ___1_rowHeightBias, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6219,12 +6311,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF10
 	int32_t V_0 = 0;
 	RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:253>
 		int32_t L_0 = ___0_maxRowHeight;
 		int32_t L_1 = ___1_rowHeightBias;
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		int32_t L_2;
 		L_2 = UIRUtility_GetNextPow2Exp_m34FE711F73DC22E03DC11A9EEEF7ADCC432C6058(((int32_t)il2cpp_codegen_subtract(L_0, L_1)), NULL);
 		V_0 = ((int32_t)il2cpp_codegen_add(L_2, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:254>
 		int32_t L_3 = V_0;
 		RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* L_4 = (RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D*)(RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D*)SZArrayNew(RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D_il2cpp_TypeInfo_var, (uint32_t)L_3);
 		V_1 = L_4;
@@ -6233,6 +6327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF10
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:255>
 		RowU5BU5D_tD00D1CA580C47C485027A84FED0305EF1055A67D* L_5 = V_1;
 		return L_5;
 	}
@@ -6245,6 +6340,7 @@ IL_0015:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 22973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Area__ctor_m6128DC659857264FD4FBF06C01E0C2F04EAA4105 (Area_t73C633C1FD6561DA1C71995069E04A9750255AA3* __this, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___0_rect, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6255,9 +6351,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Area__ctor_m6128DC659857264FD4FBF06C01E0
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:23>
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_0 = ___0_rect;
 		__this->___rect = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:24>
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
 		int32_t L_1;
 		L_1 = RectInt_get_height_mE25FB938714942D7A3BA0B3C21BC5CB913D5709C_inline((&___0_rect), NULL);
@@ -6265,6 +6364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Area__ctor_m6128DC659857264FD4FBF06C01E0
 		BestFitAllocator__ctor_m7DF0BF6C825993EC0FE08B9A0B59594A9CC45480(L_2, L_1, NULL);
 		__this->___allocator = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___allocator), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:25>
 		return;
 	}
 }
@@ -6276,6 +6376,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Area__ctor_m6128DC659857264FD4FBF06C01E0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 22974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* Row_Create_mF2AF8376908747DA557FDC3409D0DB84F57394C7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6285,37 +6386,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Row_t5CAF04F94A4359C08ADDBA867B0817101F351999
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:39>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_0 = (Row_t5CAF04F94A4359C08ADDBA867B0817101F351999*)il2cpp_codegen_object_new(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_il2cpp_TypeInfo_var);
 		Row__ctor_mAED3DBF6FD647A25A782E8272566D69F161C2303(L_0, NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 22975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Row_Reset_mB79F77A96C7482E5EBBD6A4432E7D2BDBA67A983 (Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* ___0_row, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:44>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_0 = ___0_row;
 		NullCheck(L_0);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_1 = (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8*)(&L_0->___rect);
 		il2cpp_codegen_initobj(L_1, sizeof(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:45>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_2 = ___0_row;
 		NullCheck(L_2);
 		L_2->___area = (Area_t73C633C1FD6561DA1C71995069E04A9750255AA3*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___area), (void*)(Area_t73C633C1FD6561DA1C71995069E04A9750255AA3*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:46>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_3 = ___0_row;
 		NullCheck(L_3);
 		L_3->___allocator = (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___allocator), (void*)(BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:47>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_4 = ___0_row;
 		NullCheck(L_4);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_5 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_4->___alloc);
 		il2cpp_codegen_initobj(L_5, sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:48>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_6 = ___0_row;
 		NullCheck(L_6);
 		L_6->___next = (Row_t5CAF04F94A4359C08ADDBA867B0817101F351999*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_6->___next), (void*)(Row_t5CAF04F94A4359C08ADDBA867B0817101F351999*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:49>
 		return;
 	}
 }
+// Method Definition Index: 22976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Row__ctor_mAED3DBF6FD647A25A782E8272566D69F161C2303 (Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6324,11 +6434,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Row__ctor_mAED3DBF6FD647A25A782E8272566D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LinkedPoolItem_1__ctor_mFAD7ACD69AE91161A4B3732AB5B063160AB45606_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		LinkedPoolItem_1__ctor_mFAD7ACD69AE91161A4B3732AB5B063160AB45606(__this, LinkedPoolItem_1__ctor_mFAD7ACD69AE91161A4B3732AB5B063160AB45606_RuntimeMethod_var);
 		return;
 	}
 }
+// Method Definition Index: 22977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Row__cctor_m8CD0F7B739CEEE7EF11A290786CAE6F14A60C926 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6344,6 +6456,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Row__cctor_m8CD0F7B739CEEE7EF11A290786CA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:36>
 		Func_1_tFD260A9106E37BD66BCBF98EFC3F1ECCBC00F9D9* L_0 = (Func_1_tFD260A9106E37BD66BCBF98EFC3F1ECCBC00F9D9*)il2cpp_codegen_object_new(Func_1_tFD260A9106E37BD66BCBF98EFC3F1ECCBC00F9D9_il2cpp_TypeInfo_var);
 		Func_1__ctor_mCFB1C37952678D704532DE72920EFC47B1D76470(L_0, NULL, (intptr_t)((void*)Row_Create_mF2AF8376908747DA557FDC3409D0DB84F57394C7_RuntimeMethod_var), NULL);
 		Action_1_t2528C58650D318DE010822863ABDC90228124C52* L_1 = (Action_1_t2528C58650D318DE010822863ABDC90228124C52*)il2cpp_codegen_object_new(Action_1_t2528C58650D318DE010822863ABDC90228124C52_il2cpp_TypeInfo_var);
@@ -6421,6 +6534,7 @@ IL2CPP_EXTERN_C void Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E_marshal_c
 IL2CPP_EXTERN_C void Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E_marshal_com_cleanup(Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 22978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Alloc2D__ctor_m1C17AFB5107B14438AE6BBBFA43535589C3182F2 (Alloc2D_tB9971776E3506C8F38C7F3C66690F9AC0322542E* __this, Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* ___0_row, Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE ___1_alloc, int32_t ___2_width, int32_t ___3_height, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6430,12 +6544,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Alloc2D__ctor_m1C17AFB5107B14438AE6BBBFA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:60>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_0 = ___1_alloc;
 		__this->___alloc = L_0;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___alloc))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:61>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_1 = ___0_row;
 		__this->___row = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___row), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:62>
 		Row_t5CAF04F94A4359C08ADDBA867B0817101F351999* L_2 = ___0_row;
 		NullCheck(L_2);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_3 = (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8*)(&L_2->___rect);
@@ -6455,6 +6572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Alloc2D__ctor_m1C17AFB5107B14438AE6BBBFA
 		memset((&L_12), 0, sizeof(L_12));
 		RectInt__ctor_m6E8B3A6C7EE11257A6B438E36274116FE39B5B42_inline((&L_12), ((int32_t)il2cpp_codegen_add(L_4, (int32_t)L_6)), L_9, L_10, L_11, NULL);
 		__this->___rect = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRAllocator2D.cs:67>
 		return;
 	}
 }
@@ -6543,6 +6661,7 @@ IL2CPP_EXTERN_C void SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 22979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList__ctor_mBE9126CCE41DDD27004A8AD0AE540BA873FA6A65 (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, intptr_t ___0_vertexDecl, intptr_t ___1_stencilState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6559,37 +6678,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList__ctor_mBE9126CCE41DDD27004A8
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:43>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_0 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
 		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_0, NULL);
 		__this->___constantProps = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___constantProps), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:48>
 		List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_1 = (List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289*)il2cpp_codegen_object_new(List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289_il2cpp_TypeInfo_var);
 		List_1__ctor_m67D6AC643E5FFDC5961A65D45618A3B3EDE151BE(L_1, List_1__ctor_m67D6AC643E5FFDC5961A65D45618A3B3EDE151BE_RuntimeMethod_var);
 		__this->___m_Commands = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Commands), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:49>
 		il2cpp_codegen_runtime_class_init_inline(TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_il2cpp_TypeInfo_var);
 		int32_t L_2 = ((TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_StaticFields*)il2cpp_codegen_static_fields_for(TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_il2cpp_TypeInfo_var))->___k_SlotSize;
 		int32_t L_3 = ((TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_StaticFields*)il2cpp_codegen_static_fields_for(TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_il2cpp_TypeInfo_var))->___k_MaxSlotCount;
 		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_4 = (Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)SZArrayNew(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_2, L_3)));
 		__this->___m_GpuTextureData = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GpuTextureData), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:52>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:54>
 		intptr_t L_5 = ___0_vertexDecl;
 		__this->___m_VertexDecl = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:55>
 		intptr_t L_6 = ___1_stencilState;
 		__this->___m_StencilState = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:56>
 		il2cpp_codegen_runtime_class_init_inline(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0_il2cpp_TypeInfo_var);
 		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_7 = ((CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0_StaticFields*)il2cpp_codegen_static_fields_for(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0_il2cpp_TypeInfo_var))->___k_MemoryLabel;
 		NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C* L_8 = (NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C*)il2cpp_codegen_object_new(NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C_il2cpp_TypeInfo_var);
 		NativeList_1__ctor_m4A1F5BDA672ED65071E79B922933BBEA58589758(L_8, ((int32_t)1024), L_7, NativeList_1__ctor_m4A1F5BDA672ED65071E79B922933BBEA58589758_RuntimeMethod_var);
 		__this->___m_DrawRanges = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DrawRanges), (void*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:57>
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_9;
 		L_9 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(__this, NULL);
 		__this->___handle = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:58>
 		return;
 	}
 }
+// Method Definition Index: 22980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Reset_mE3F7A5E55C8AB5831582E23106E00ACCBF8FB107 (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6600,24 +6729,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Reset_mE3F7A5E55C8AB5831582E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:64>
 		__this->___m_Owner = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Owner), (void*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:65>
 		__this->___m_Renderer = (UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Renderer), (void*)(UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:66>
 		__this->___m_Material = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Material), (void*)(Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:67>
 		List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_0 = __this->___m_Commands;
 		NullCheck(L_0);
 		List_1_Clear_m21715021B02C254E47950F5A93901B42EECBD039_inline(L_0, List_1_Clear_m21715021B02C254E47950F5A93901B42EECBD039_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:68>
 		NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C* L_1 = __this->___m_DrawRanges;
 		NullCheck(L_1);
 		NativeList_1_Clear_mEC4C32701E5E758ACE7CBE5D2D3F919788B7E971(L_1, NativeList_1_Clear_mEC4C32701E5E758ACE7CBE5D2D3F919788B7E971_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:69>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_2 = __this->___constantProps;
 		NullCheck(L_2);
 		MaterialPropertyBlock_Clear_m83CE1CC476A80F162FC89DBF6C2C78659B6E1253(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:70>
 		return;
 	}
 }
+// Method Definition Index: 22981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Init_m3FC058CAC26959FBA91FD3B204BB9912C8C16F6E (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_owner, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_material, int32_t ___2_commandFlags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6636,12 +6773,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Init_m3FC058CAC26959FBA91FD3
 	UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* G_B3_0 = NULL;
 	CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:74>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___m_Owner;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:75>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = ___0_owner;
 		__this->___m_Owner = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Owner), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:76>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = ___0_owner;
 		UIDocumentRootElement_t4BF84EDFF075AB09BDCCE2D6E401D2EF1B4AB328* L_3 = ((UIDocumentRootElement_t4BF84EDFF075AB09BDCCE2D6E401D2EF1B4AB328*)IsInstClass((RuntimeObject*)L_2, UIDocumentRootElement_t4BF84EDFF075AB09BDCCE2D6E401D2EF1B4AB328_il2cpp_TypeInfo_var));
 		if (L_3)
@@ -6673,29 +6813,35 @@ IL_002a:
 		NullCheck(G_B3_1);
 		G_B3_1->___m_Renderer = G_B3_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B3_1->___m_Renderer), (void*)G_B3_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:77>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_5 = ___1_material;
 		__this->___m_Material = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Material), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:78>
 		int32_t L_6 = ___2_commandFlags;
 		__this->___flags = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:80>
 		V_0 = 0;
 		goto IL_0056;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:81>
 		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_7 = __this->___m_GpuTextureData;
 		int32_t L_8 = V_0;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_9;
 		L_9 = Vector4_get_zero_m3D61F5FA9483CD9C08977D9D8852FB448B4CE6D1_inline(NULL);
 		NullCheck(L_7);
 		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:80>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0056:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:80>
 		int32_t L_11 = V_0;
 		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_12 = __this->___m_GpuTextureData;
 		NullCheck(L_12);
@@ -6707,9 +6853,11 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:82>
 		return;
 	}
 }
+// Method Definition Index: 22982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Execute_mD17D9535F28D315D4C7CB4417CBDBD85C64E308D (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6737,6 +6885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Execute_mD17D9535F28D315D4C7
 	int32_t V_8 = 0;
 	bool V_9 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:86>
 		uint32_t L_0 = sizeof(intptr_t);
 		if ((uintptr_t)((uintptr_t)1) * (uintptr_t)L_0 > (uintptr_t)kIl2CppUIntPtrMax)
 			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_overflow_exception(), CommandList_Execute_mD17D9535F28D315D4C7CB4417CBDBD85C64E308D_RuntimeMethod_var);
@@ -6744,16 +6893,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Execute_mD17D9535F28D315D4C7
 		int8_t* L_2 = (int8_t*) (L_1 ? alloca(L_1) : NULL);
 		memset(L_2, 0, L_1);
 		V_0 = (intptr_t*)(L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:89>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_3 = __this->___constantProps;
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_SetPropertyBlock_m59F944B121081657B00046BF83A82615A7E8C044(L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:90>
 		intptr_t L_4 = __this->___m_StencilState;
 		Utility_SetStencilState_m4DF0C0C280574024D5CF91E5002D061A1EA99B07(L_4, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:92>
 		V_1 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:93>
 		uintptr_t L_5 = ((uintptr_t)((int32_t)32));
 		int8_t* L_6 = (int8_t*) (L_5 ? alloca(L_5) : NULL);
 		memset(L_6, 0, L_5);
 		V_2 = (int32_t*)(L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:94>
 		uint32_t L_7 = sizeof(intptr_t);
 		if ((uintptr_t)((uintptr_t)8) * (uintptr_t)L_7 > (uintptr_t)kIl2CppUIntPtrMax)
 			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_overflow_exception(), CommandList_Execute_mD17D9535F28D315D4C7CB4417CBDBD85C64E308D_RuntimeMethod_var);
@@ -6761,6 +6915,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Execute_mD17D9535F28D315D4C7
 		int8_t* L_9 = (int8_t*) (L_8 ? alloca(L_8) : NULL);
 		memset(L_9, 0, L_8);
 		V_3 = (intptr_t*)(L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:96>
 		intptr_t L_10;
 		L_10 = Utility_AllocateShaderPropertySheet_m9FFB4F6D98BBB0FE90010DE727112BA10DC1AFF7(NULL);
 		V_4 = L_10;
@@ -6771,6 +6926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Execute_mD17D9535F28D315D4C7
 
 FINALLY_0196:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:132>
 				intptr_t L_11 = V_4;
 				il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 				Utility_ReleasePropertySheet_m7BCEB6F9246299A7B2953A8AFDD4B84877E31BF4(L_11, NULL);
@@ -6780,18 +6936,21 @@ FINALLY_0196:
 		try
 		{
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:99>
 				V_5 = 0;
 				goto IL_017b_1;
 			}
 
 IL_004a_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:102>
 				List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_12 = __this->___m_Commands;
 				int32_t L_13 = V_5;
 				NullCheck(L_12);
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_14;
 				L_14 = List_1_get_Item_mF046B65C7304E4214022FCBC4F1C7C760834DF4C(L_12, L_13, List_1_get_Item_mF046B65C7304E4214022FCBC4F1C7C760834DF4C_RuntimeMethod_var);
 				V_6 = L_14;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:103>
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_15 = V_6;
 				int32_t L_16 = L_15.___type;
 				V_8 = L_16;
@@ -6824,19 +6983,23 @@ IL_004a_1:
 
 IL_0083_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:106>
 				int32_t* L_19 = V_2;
 				int32_t L_20 = V_1;
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_21 = V_6;
 				int32_t L_22 = L_21.___textureName;
 				*((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_20), 4))))) = (int32_t)L_22;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:107>
 				intptr_t* L_23 = V_3;
 				int32_t L_24 = V_1;
 				uint32_t L_25 = sizeof(intptr_t);
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_26 = V_6;
 				intptr_t L_27 = L_26.___texturePtr;
 				*((intptr_t*)((intptr_t*)il2cpp_codegen_add((intptr_t)L_23, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_24), (int32_t)L_25))))) = (intptr_t)L_27;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:108>
 				int32_t L_28 = V_1;
 				V_1 = ((int32_t)il2cpp_codegen_add(L_28, 1));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:109>
 				Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_29 = __this->___m_GpuTextureData;
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_30 = V_6;
 				int32_t L_31 = L_30.___gpuDataOffset;
@@ -6844,6 +7007,7 @@ IL_0083_1:
 				Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_33 = L_32.___gpuData0;
 				NullCheck(L_29);
 				(L_29)->SetAt(static_cast<il2cpp_array_size_t>(L_31), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_33);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:110>
 				Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_34 = __this->___m_GpuTextureData;
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_35 = V_6;
 				int32_t L_36 = L_35.___gpuDataOffset;
@@ -6851,11 +7015,13 @@ IL_0083_1:
 				Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_38 = L_37.___gpuData1;
 				NullCheck(L_34);
 				(L_34)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_36, 1))), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_38);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:111>
 				goto IL_0174_1;
 			}
 
 IL_00e1_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:113>
 				intptr_t L_39 = V_4;
 				int32_t* L_40 = V_2;
 				intptr_t L_41;
@@ -6868,32 +7034,40 @@ IL_00e1_1:
 				int32_t L_44 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 				Utility_SetAllTextures_mD350F2AC9BF41A1F17AA9BD22E4311AC22F09844(L_39, L_41, L_43, L_44, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:114>
 				V_1 = 0;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:115>
 				intptr_t L_45 = V_4;
 				il2cpp_codegen_runtime_class_init_inline(TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_il2cpp_TypeInfo_var);
 				int32_t L_46 = ((TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_StaticFields*)il2cpp_codegen_static_fields_for(TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_il2cpp_TypeInfo_var))->___textureTableId;
 				Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_47 = __this->___m_GpuTextureData;
 				Utility_SetVectorArray_m18D9A1B6671B101F8F47E89DD0A2820F689725FC(L_45, L_46, L_47, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:116>
 				intptr_t L_48 = V_4;
 				Utility_ApplyShaderPropertySheet_m6F64370391740FC76FD4226709368643190575F2(L_48, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:117>
 				goto IL_0174_1;
 			}
 
 IL_0115_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:119>
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_49 = V_6;
 				MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_50 = L_49.___userProps;
 				il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 				Utility_SetPropertyBlock_m59F944B121081657B00046BF83A82615A7E8C044(L_50, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:120>
 				goto IL_0174_1;
 			}
 
 IL_0124_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:122>
 				intptr_t* L_51 = V_0;
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_52 = V_6;
 				intptr_t L_53 = L_52.___vertexBuffer;
 				*((intptr_t*)L_51) = (intptr_t)L_53;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:123>
 				SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_54 = V_6;
 				intptr_t L_55 = L_54.___indexBuffer;
 				intptr_t* L_56 = V_0;
@@ -6915,11 +7089,13 @@ IL_0124_1:
 				intptr_t L_67 = __this->___m_VertexDecl;
 				il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 				Utility_DrawRanges_m4411B4CBCE573FBEEF8A6A33787758B8DD91FEE6(L_55, L_56, 1, L_64, L_66, L_67, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:124>
 				goto IL_0174_1;
 			}
 
 IL_016e_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:126>
 				NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_68 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 				NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_68, NULL);
 				IL2CPP_RAISE_MANAGED_EXCEPTION(L_68, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CommandList_Execute_mD17D9535F28D315D4C7CB4417CBDBD85C64E308D_RuntimeMethod_var)));
@@ -6927,12 +7103,14 @@ IL_016e_1:
 
 IL_0174_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:99>
 				int32_t L_69 = V_5;
 				V_5 = ((int32_t)il2cpp_codegen_add(L_69, 1));
 			}
 
 IL_017b_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:99>
 				int32_t L_70 = V_5;
 				List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_71 = __this->___m_Commands;
 				NullCheck(L_71);
@@ -6957,9 +7135,11 @@ IL_017b_1:
 
 IL_01a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:134>
 		return;
 	}
 }
+// Method Definition Index: 22983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_SetTexture_m5BC2BC78B5F891D2A3856CF445EC9E980FBED0CE (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, int32_t ___0_name, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_texture, int32_t ___2_gpuDataOffset, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___3_gpuData0, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___4_gpuData1, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6974,6 +7154,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_SetTexture_m5BC2BC78B5F891D2
 	SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:138>
 		il2cpp_codegen_initobj((&V_1), sizeof(SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB));
 		(&V_1)->___type = 1;
 		int32_t L_0 = ___0_name;
@@ -6990,13 +7171,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_SetTexture_m5BC2BC78B5F891D2
 		(&V_1)->___gpuData1 = L_5;
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_6 = V_1;
 		V_0 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:148>
 		List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_7 = __this->___m_Commands;
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_8 = V_0;
 		NullCheck(L_7);
 		List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_inline(L_7, L_8, List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:149>
 		return;
 	}
 }
+// Method Definition Index: 22984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_ApplyUserProps_m7A73C09E188F0942D4890F31C9310581E0CD5B45 (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_userProps, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7010,6 +7194,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_ApplyUserProps_m7A73C09E188F
 	SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:153>
 		il2cpp_codegen_initobj((&V_1), sizeof(SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB));
 		(&V_1)->___type = 3;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_0 = ___0_userProps;
@@ -7017,13 +7202,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_ApplyUserProps_m7A73C09E188F
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_1)->___userProps), (void*)L_0);
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_1 = V_1;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:158>
 		List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_2 = __this->___m_Commands;
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_3 = V_0;
 		NullCheck(L_2);
 		List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_inline(L_2, L_3, List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:159>
 		return;
 	}
 }
+// Method Definition Index: 22985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_ApplyBatchProps_m7722C7DF15DE1B9826D61951808A0707D1C01957 (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7037,17 +7225,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_ApplyBatchProps_m7722C7DF15D
 	SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:163>
 		il2cpp_codegen_initobj((&V_1), sizeof(SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB));
 		(&V_1)->___type = 2;
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_0 = V_1;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:168>
 		List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_1 = __this->___m_Commands;
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_2 = V_0;
 		NullCheck(L_1);
 		List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_inline(L_1, L_2, List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:169>
 		return;
 	}
 }
+// Method Definition Index: 22986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_DrawRanges_m4048C56CF1ACEEC2DD3B4935718FE1E0E5C36017 (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, GPUBuffer_1_tB27A42EE52EA38FD7117C4EC0B1E42703FFE4C36* ___0_ib, GPUBuffer_1_tA6A8BA754BA691383F7FA4302803FC11DA7373F3* ___1_vb, NativeSlice_1_tAF349534A3BD2A4AC09D9555714E39314906CB3F ___2_ranges, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7066,6 +7258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_DrawRanges_m4048C56CF1ACEEC2
 	SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:173>
 		il2cpp_codegen_initobj((&V_1), sizeof(SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB));
 		(&V_1)->___type = 0;
 		GPUBuffer_1_tA6A8BA754BA691383F7FA4302803FC11DA7373F3* L_0 = ___1_vb;
@@ -7088,39 +7281,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_DrawRanges_m4048C56CF1ACEEC2
 		(&V_1)->___rangeCount = L_6;
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_7 = V_1;
 		V_0 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:181>
 		List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* L_8 = __this->___m_Commands;
 		SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB L_9 = V_0;
 		NullCheck(L_8);
 		List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_inline(L_8, L_9, List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:182>
 		NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C* L_10 = __this->___m_DrawRanges;
 		NativeSlice_1_tAF349534A3BD2A4AC09D9555714E39314906CB3F L_11 = ___2_ranges;
 		NullCheck(L_10);
 		NativeList_1_Add_m8EA022FF68D65DB8229639689AB85BBFF380493E(L_10, L_11, NativeList_1_Add_m8EA022FF68D65DB8229639689AB85BBFF380493E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:183>
 		return;
 	}
 }
+// Method Definition Index: 22987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CommandList_get_disposed_mA78E54ACCDC51D9BF2E52B38C850295F41A064F1 (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:187>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 22988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_set_disposed_mEB5BF4CB35829CD158060996C2F5EAD680FCCCDB (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:187>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 22989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Dispose_mBF9750671C4D3A6810207557863E80C4C41FA80D (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:199>
 		CommandList_Dispose_m2AF90573C7F99018814CFEC980056E3856795A68(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:203>
 		return;
 	}
 }
+// Method Definition Index: 22990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Dispose_m2AF90573C7F99018814CFEC980056E3856795A68 (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7133,6 +7337,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Dispose_m2AF90573C7F99018814
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:207>
 		bool L_0;
 		L_0 = CommandList_get_disposed_mA78E54ACCDC51D9BF2E52B38C850295F41A064F1_inline(__this, NULL);
 		V_0 = L_0;
@@ -7143,11 +7348,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList_Dispose_m2AF90573C7F99018814
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:208>
 		goto IL_004c;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:210>
 		bool L_2 = ___0_disposing;
 		V_1 = L_2;
 		bool L_3 = V_1;
@@ -7157,11 +7364,14 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:212>
 		NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C* L_4 = __this->___m_DrawRanges;
 		NullCheck(L_4);
 		NativeList_1_Dispose_mA6D529BA0E9A3711A447D09F7DF40041A42EFB37(L_4, NativeList_1_Dispose_mA6D529BA0E9A3711A447D09F7DF40041A42EFB37_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:213>
 		__this->___m_DrawRanges = (NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DrawRanges), (void*)(NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:214>
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_5 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&__this->___handle);
 		bool L_6;
 		L_6 = GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843_inline(L_5, NULL);
@@ -7173,6 +7383,7 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:215>
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_8 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&__this->___handle);
 		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3(L_8, NULL);
 	}
@@ -7184,14 +7395,17 @@ IL_0041:
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:219>
 		CommandList_set_disposed_mEB5BF4CB35829CD158060996C2F5EAD680FCCCDB_inline(__this, (bool)1, NULL);
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:220>
 		return;
 	}
 }
+// Method Definition Index: 22991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList__cctor_mFAD06C840F5C1B8B8382FF3B6F245D4C23669562 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7203,6 +7417,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList__cctor_mFAD06C840F5C1B8B8382
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:37>
 		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		MemoryLabel__ctor_m9EBEB7071302DF5EC12EB34EB2949E01617C5191((&L_0), _stringLiteral47E8CCB1C331C9476E88F8A6179C1466CBA62167, _stringLiteralA6453AE57B47906990C14825E31B0B48F520587D, 4, NULL);
@@ -7218,6 +7433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandList__cctor_mFAD06C840F5C1B8B8382
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 22992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager__ctor_m5B2119684542AAE34B406B534D2B9383DF03D27D (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, intptr_t ___0_vertexDecl, intptr_t ___1_defaultStencilState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7236,33 +7452,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager__ctor_m5B2119684542AA
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:16>
 		__this->___m_CurrentIndex = 3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:18>
 		Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE* L_0 = (Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE*)il2cpp_codegen_object_new(Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE_il2cpp_TypeInfo_var);
 		Stack_1__ctor_m37EB6A1B4AE1E28FDE68D6DBC4872CF6EBF866D5(L_0, Stack_1__ctor_m37EB6A1B4AE1E28FDE68D6DBC4872CF6EBF866D5_RuntimeMethod_var);
 		__this->___m_CommandListPool = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CommandListPool), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:20>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_1 = (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)il2cpp_codegen_object_new(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0_il2cpp_TypeInfo_var);
 		CommandList__ctor_mBE9126CCE41DDD27004A8AD0AE540BA873FA6A65(L_1, 0, 0, NULL);
 		__this->___m_DefaultCommandList = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DefaultCommandList), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:23>
 		List_1_t31D18B622460B95797066758CBE5FCA81B7B5737* L_2 = (List_1_t31D18B622460B95797066758CBE5FCA81B7B5737*)il2cpp_codegen_object_new(List_1_t31D18B622460B95797066758CBE5FCA81B7B5737_il2cpp_TypeInfo_var);
 		List_1__ctor_mF751AE088BE9BAABC9E8B2A35A95A4560F5FA54C(L_2, List_1__ctor_mF751AE088BE9BAABC9E8B2A35A95A4560F5FA54C_RuntimeMethod_var);
 		__this->___m_UIRenderersWithDrawCallData = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UIRenderersWithDrawCallData), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:27>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:29>
 		intptr_t L_3 = ___0_vertexDecl;
 		__this->___m_VertexDecl = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:30>
 		intptr_t L_4 = ___1_defaultStencilState;
 		__this->___m_DefaultStencilState = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:32>
 		List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421* L_5 = (List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421*)(List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421*)SZArrayNew(List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421_il2cpp_TypeInfo_var, (uint32_t)4);
 		__this->___m_CommandListsArray = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CommandListsArray), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:33>
 		V_0 = 0;
 		goto IL_0069;
 	}
 
 IL_0058:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:34>
 		List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421* L_6 = __this->___m_CommandListsArray;
 		int32_t L_7 = V_0;
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_8 = (List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E*)il2cpp_codegen_object_new(List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E_il2cpp_TypeInfo_var);
@@ -7270,12 +7496,14 @@ IL_0058:
 		NullCheck(L_6);
 		ArrayElementTypeCheck (L_6, L_8);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:33>
 		int32_t L_9 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0069:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:33>
 		int32_t L_10 = V_0;
 		V_1 = (bool)((((int64_t)((int64_t)L_10)) < ((int64_t)((int64_t)4)))? 1 : 0);
 		bool L_11 = V_1;
@@ -7285,16 +7513,20 @@ IL_0069:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:35>
 		return;
 	}
 }
+// Method Definition Index: 22993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* CommandListManager_get_defaultCommandList_mDC52F67C1EE366A2BA2C34374BCCD54BA719BFBD (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:37>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_0 = __this->___m_DefaultCommandList;
 		return L_0;
 	}
 }
+// Method Definition Index: 22994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* CommandListManager_GetOrCreateCommandList_mFE9C7AA622533990447CF9C0816FAC67F185B16E (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_owner, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_material, int32_t ___2_commandFlags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7310,6 +7542,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandList_t8553A361F36DBF9C304D626BE58FC5AE
 	bool V_1 = false;
 	CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:43>
 		Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE* L_0 = __this->___m_CommandListPool;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -7322,6 +7555,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandList_t8553A361F36DBF9C304D626BE58FC5AE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:44>
 		Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE* L_3 = __this->___m_CommandListPool;
 		NullCheck(L_3);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_4;
@@ -7332,6 +7566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandList_t8553A361F36DBF9C304D626BE58FC5AE
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:46>
 		intptr_t L_5 = __this->___m_VertexDecl;
 		intptr_t L_6 = __this->___m_DefaultStencilState;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_7 = (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)il2cpp_codegen_object_new(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0_il2cpp_TypeInfo_var);
@@ -7341,16 +7576,19 @@ IL_0021:
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:48>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_8 = V_0;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_9 = ___0_owner;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_10 = ___1_material;
 		int32_t L_11 = ___2_commandFlags;
 		NullCheck(L_8);
 		CommandList_Init_m3FC058CAC26959FBA91FD3B204BB9912C8C16F6E(L_8, L_9, L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:49>
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_12 = __this->___m_CurrentFrameCommandLists;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_13 = V_0;
 		NullCheck(L_12);
 		List_1_Add_m339E6637B1422F7F0E1B78DC43FAE9748071F49A_inline(L_12, L_13, List_1_Add_m339E6637B1422F7F0E1B78DC43FAE9748071F49A_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:51>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_14 = V_0;
 		V_2 = L_14;
 		goto IL_004e;
@@ -7358,10 +7596,12 @@ IL_0033:
 
 IL_004e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:52>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_15 = V_2;
 		return L_15;
 	}
 }
+// Method Definition Index: 22995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_AdvanceFrame_m1EE66587BCD025B1C1FA317FF458793DA28E94EE (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7378,8 +7618,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_AdvanceFrame_m1EE6658
 	CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* V_2 = NULL;
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:57>
 		uint32_t L_0 = __this->___m_CurrentIndex;
 		__this->___m_CurrentIndex = ((int32_t)il2cpp_codegen_add((int32_t)L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:58>
 		uint32_t L_1 = __this->___m_CurrentIndex;
 		V_0 = (bool)((((int32_t)L_1) == ((int32_t)4))? 1 : 0);
 		bool L_2 = V_0;
@@ -7389,11 +7631,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_AdvanceFrame_m1EE6658
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:59>
 		__this->___m_CurrentIndex = 0;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:62>
 		List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421* L_3 = __this->___m_CommandListsArray;
 		uint32_t L_4 = __this->___m_CurrentIndex;
 		NullCheck(L_3);
@@ -7401,31 +7645,37 @@ IL_0023:
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		__this->___m_CurrentFrameCommandLists = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentFrameCommandLists), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:65>
 		V_1 = 0;
 		goto IL_0061;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:67>
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_7 = __this->___m_CurrentFrameCommandLists;
 		int32_t L_8 = V_1;
 		NullCheck(L_7);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_9;
 		L_9 = List_1_get_Item_mCB3FD53015068B987616021A01B297F3E214AA8F(L_7, L_8, List_1_get_Item_mCB3FD53015068B987616021A01B297F3E214AA8F_RuntimeMethod_var);
 		V_2 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:68>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_10 = V_2;
 		NullCheck(L_10);
 		CommandList_Reset_mE3F7A5E55C8AB5831582E23106E00ACCBF8FB107(L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:69>
 		Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE* L_11 = __this->___m_CommandListPool;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_12 = V_2;
 		NullCheck(L_11);
 		Stack_1_Push_m150CDCAAB61171AB3502163F5EBCE1F31A22A9CA(L_11, L_12, Stack_1_Push_m150CDCAAB61171AB3502163F5EBCE1F31A22A9CA_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:65>
 		int32_t L_13 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_0061:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:65>
 		int32_t L_14 = V_1;
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_15 = __this->___m_CurrentFrameCommandLists;
 		NullCheck(L_15);
@@ -7439,24 +7689,32 @@ IL_0061:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:71>
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_18 = __this->___m_CurrentFrameCommandLists;
 		NullCheck(L_18);
 		List_1_Clear_m745E831F1993BA635818099D88D38E176E5A3E32_inline(L_18, List_1_Clear_m745E831F1993BA635818099D88D38E176E5A3E32_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:73>
 		CommandListManager_ResetUIRendererDrawCallData_m48CAEE30DAB8A1F4E9B9B6B0EB928C125713A039(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:74>
 		return;
 	}
 }
+// Method Definition Index: 22996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_BeginSerialize_m7E6779A4F9DC3624DB645AC597E166C53D4669C2 (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, int32_t ___0_textureSlotCount, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:78>
 		int32_t L_0 = ___0_textureSlotCount;
 		__this->___m_TextureSlotCount = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:80>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_1 = __this->___m_DefaultCommandList;
 		NullCheck(L_1);
 		CommandList_Init_m3FC058CAC26959FBA91FD3B204BB9912C8C16F6E(L_1, (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL, (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:81>
 		return;
 	}
 }
+// Method Definition Index: 22997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_EndSerialize_m15A5236C4223B9A546BF1F013644AE47A8C24D5E (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7493,22 +7751,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_EndSerialize_m15A5236
 	UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* G_B5_4 = NULL;
 	int32_t G_B8_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:88>
 		V_0 = 0;
 		goto IL_00bf;
 	}
 
 IL_0008:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:90>
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_0 = __this->___m_CurrentFrameCommandLists;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_2;
 		L_2 = List_1_get_Item_mCB3FD53015068B987616021A01B297F3E214AA8F(L_0, L_1, List_1_get_Item_mCB3FD53015068B987616021A01B297F3E214AA8F_RuntimeMethod_var);
 		V_1 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:91>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_3 = V_1;
 		NullCheck(L_3);
 		UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_4 = L_3->___m_Renderer;
 		V_2 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:92>
 		UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_5 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -7521,20 +7783,24 @@ IL_0008:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:94>
 		UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_8 = V_2;
 		List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421* L_9 = __this->___m_CommandListsArray;
 		NullCheck(L_8);
 		il2cpp_codegen_memory_barrier();
 		L_8->___commandLists = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&L_8->___commandLists), (void*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:95>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_10 = V_1;
 		NullCheck(L_10);
 		int32_t L_11 = L_10->___flags;
 		V_4 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_11&((int32_t)16)))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:96>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_12 = V_1;
 		NullCheck(L_12);
 		int32_t L_13 = L_12->___flags;
 		V_5 = ((int32_t)((uint32_t)((int32_t)((int32_t)L_13&((int32_t)14)))>>1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:97>
 		UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_14 = V_2;
 		uint32_t L_15 = __this->___m_CurrentIndex;
 		int32_t L_16 = V_0;
@@ -7579,6 +7845,7 @@ IL_0070:
 		uint32_t L_21 = V_5;
 		NullCheck(G_B5_4);
 		UIRenderer_AddDrawCallData_m8D0B9813995314DFE0D88389DFA3022134CBF744(G_B5_4, G_B5_3, G_B5_2, G_B5_1, G_B5_0, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:99>
 		List_1_t31D18B622460B95797066758CBE5FCA81B7B5737* L_22 = __this->___m_UIRenderersWithDrawCallData;
 		NullCheck(L_22);
 		int32_t L_23;
@@ -7620,6 +7887,7 @@ IL_00a6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:100>
 		List_1_t31D18B622460B95797066758CBE5FCA81B7B5737* L_31 = __this->___m_UIRenderersWithDrawCallData;
 		UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_32 = V_2;
 		NullCheck(L_31);
@@ -7632,12 +7900,14 @@ IL_00b9:
 
 IL_00ba:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:88>
 		int32_t L_33 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_33, 1));
 	}
 
 IL_00bf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:88>
 		int32_t L_34 = V_0;
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_35 = __this->___m_CurrentFrameCommandLists;
 		NullCheck(L_35);
@@ -7651,34 +7921,44 @@ IL_00bf:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:107>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_38 = __this->___m_DefaultCommandList;
 		NullCheck(L_38);
 		CommandList_Reset_mE3F7A5E55C8AB5831582E23106E00ACCBF8FB107(L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:108>
 		return;
 	}
 }
+// Method Definition Index: 22998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CommandListManager_get_disposed_m48867A61204DCECCC832473AFA817D66F3A75CAF (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:112>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 22999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_set_disposed_m795D5DD46224473D09840B0EC058A908D795A5CC (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:112>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 23000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_Dispose_m915C6D1F1F2C2DBC7FDCD2B2764261D3C90FC002 (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:123>
 		CommandListManager_Dispose_m26B39B3AF305C03BE6E790566C574880ED097FA9(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:127>
 		return;
 	}
 }
+// Method Definition Index: 23001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_ResetUIRendererDrawCallData_m48CAEE30DAB8A1F4E9B9B6B0EB928C125713A039 (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7697,6 +7977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_ResetUIRendererDrawCa
 	UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* V_1 = NULL;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:131>
 		List_1_t31D18B622460B95797066758CBE5FCA81B7B5737* L_0 = __this->___m_UIRenderersWithDrawCallData;
 		NullCheck(L_0);
 		Enumerator_t935C72590E841241F4AA953B60BAF5A70BA7E910 L_1;
@@ -7721,9 +8002,11 @@ FINALLY_0037:
 
 IL_0010_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:131>
 				UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_2;
 				L_2 = Enumerator_get_Current_m6554E64409D0870B438357B8A4A73D7746C8CF6A_inline((&V_0), Enumerator_get_Current_m6554E64409D0870B438357B8A4A73D7746C8CF6A_RuntimeMethod_var);
 				V_1 = L_2;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:135>
 				UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_3 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 				bool L_4;
@@ -7736,6 +8019,7 @@ IL_0010_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:136>
 				UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_6 = V_1;
 				NullCheck(L_6);
 				UIRenderer_ResetDrawCallData_m3492EB7405FAAA6C48E38E8D8253B83C321878E5(L_6, NULL);
@@ -7747,6 +8031,7 @@ IL_002b_1:
 
 IL_002c_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:131>
 				bool L_7;
 				L_7 = Enumerator_MoveNext_m0A6115E954F130E7C4DF205753F4930A10FF74C9((&V_0), Enumerator_MoveNext_m0A6115E954F130E7C4DF205753F4930A10FF74C9_RuntimeMethod_var);
 				if (L_7)
@@ -7766,12 +8051,15 @@ IL_002c_1:
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:139>
 		List_1_t31D18B622460B95797066758CBE5FCA81B7B5737* L_8 = __this->___m_UIRenderersWithDrawCallData;
 		NullCheck(L_8);
 		List_1_Clear_mC6C2045729E5793ED977AF839EEF26110D035ACB_inline(L_8, List_1_Clear_mC6C2045729E5793ED977AF839EEF26110D035ACB_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:140>
 		return;
 	}
 }
+// Method Definition Index: 23002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_Dispose_m26B39B3AF305C03BE6E790566C574880ED097FA9 (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7794,6 +8082,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_Dispose_m26B39B3AF305
 	CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* V_7 = NULL;
 	bool V_8 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:144>
 		bool L_0;
 		L_0 = CommandListManager_get_disposed_m48867A61204DCECCC832473AFA817D66F3A75CAF_inline(__this, NULL);
 		V_0 = L_0;
@@ -7804,11 +8093,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandListManager_Dispose_m26B39B3AF305
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:145>
 		goto IL_00c8;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:147>
 		bool L_2 = ___0_disposing;
 		V_1 = L_2;
 		bool L_3 = V_1;
@@ -7818,29 +8109,35 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:149>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_4 = __this->___m_DefaultCommandList;
 		NullCheck(L_4);
 		CommandList_Dispose_mBF9750671C4D3A6810207557863E80C4C41FA80D(L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:150>
 		__this->___m_DefaultCommandList = (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DefaultCommandList), (void*)(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:152>
 		V_2 = 0;
 		goto IL_0071;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:154>
 		List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421* L_5 = __this->___m_CommandListsArray;
 		int32_t L_6 = V_2;
 		NullCheck(L_5);
 		int32_t L_7 = L_6;
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		V_3 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:155>
 		V_4 = 0;
 		goto IL_0055;
 	}
 
 IL_003f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:157>
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_9 = V_3;
 		int32_t L_10 = V_4;
 		NullCheck(L_9);
@@ -7848,12 +8145,14 @@ IL_003f:
 		L_11 = List_1_get_Item_mCB3FD53015068B987616021A01B297F3E214AA8F(L_9, L_10, List_1_get_Item_mCB3FD53015068B987616021A01B297F3E214AA8F_RuntimeMethod_var);
 		NullCheck(L_11);
 		CommandList_Dispose_mBF9750671C4D3A6810207557863E80C4C41FA80D(L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:155>
 		int32_t L_12 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_0055:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:155>
 		int32_t L_13 = V_4;
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_14 = V_3;
 		NullCheck(L_14);
@@ -7867,15 +8166,18 @@ IL_0055:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:159>
 		List_1_t2A1B5F23CE88404F66E4A1AB7ADC7F78F18B6E9E* L_17 = V_3;
 		NullCheck(L_17);
 		List_1_Clear_m745E831F1993BA635818099D88D38E176E5A3E32_inline(L_17, List_1_Clear_m745E831F1993BA635818099D88D38E176E5A3E32_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:152>
 		int32_t L_18 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0071:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:152>
 		int32_t L_19 = V_2;
 		List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421* L_20 = __this->___m_CommandListsArray;
 		NullCheck(L_20);
@@ -7887,6 +8189,7 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:161>
 		__this->___m_CommandListsArray = (List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CommandListsArray), (void*)(List_1U5BU5D_tD7E8D354E002BAA9C366B7ED1871E18A44619421*)NULL);
 		goto IL_00a2;
@@ -7894,11 +8197,13 @@ IL_0071:
 
 IL_008b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:165>
 		Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE* L_22 = __this->___m_CommandListPool;
 		NullCheck(L_22);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_23;
 		L_23 = Stack_1_Pop_mF661DDF37DB376351245F449FD6E6CA51E0B4FFC(L_22, Stack_1_Pop_mF661DDF37DB376351245F449FD6E6CA51E0B4FFC_RuntimeMethod_var);
 		V_7 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:166>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_24 = V_7;
 		NullCheck(L_24);
 		CommandList_Dispose_mBF9750671C4D3A6810207557863E80C4C41FA80D(L_24, NULL);
@@ -7906,6 +8211,7 @@ IL_008b:
 
 IL_00a2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:163>
 		Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE* L_25 = __this->___m_CommandListPool;
 		NullCheck(L_25);
 		int32_t L_26;
@@ -7918,6 +8224,7 @@ IL_00a2:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:168>
 		__this->___m_CommandListPool = (Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CommandListPool), (void*)(Stack_1_t51DE9BC4E6B7880A3EB505E28ABC7D43498289DE*)NULL);
 		goto IL_00c0;
@@ -7925,11 +8232,13 @@ IL_00a2:
 
 IL_00c0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:172>
 		CommandListManager_set_disposed_m795D5DD46224473D09840B0EC058A908D795A5CC_inline(__this, (bool)1, NULL);
 	}
 
 IL_00c8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:173>
 		return;
 	}
 }
@@ -7941,6 +8250,7 @@ IL_00c8:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceHeadCommands_m3515F14D712566C51CC8FF0BA6FE6B4D0D6A3302 (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* ___0_renderTreeManager, RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___1_renderData, EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* ___2_processor, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -7952,9 +8262,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceHeadCommands_m
 	bool V_6 = false;
 	bool V_7 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:11>
 		V_0 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:12>
 		V_1 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:13>
 		V_2 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:14>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_0 = ___1_renderData;
 		NullCheck(L_0);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1 = L_0->___firstHeadCommand;
@@ -7966,18 +8280,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceHeadCommands_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:16>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = ___1_renderData;
 		NullCheck(L_3);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4 = L_3->___firstHeadCommand;
 		NullCheck(L_4);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_5 = L_4->___prev;
 		V_1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:17>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_6 = ___1_renderData;
 		NullCheck(L_6);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = L_6->___lastHeadCommand;
 		NullCheck(L_7);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_8 = L_7->___next;
 		V_2 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:18>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_9 = ___1_renderData;
 		NullCheck(L_9);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_10 = L_9->___renderTree;
@@ -7988,11 +8305,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceHeadCommands_m
 		NullCheck(L_13);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_14 = L_13->___lastHeadCommand;
 		CommandManipulator_RemoveChain_m117EB683BE7650027046069E145F3E9EB761E3C6(L_10, L_12, L_14, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:19>
 		V_0 = (bool)1;
 	}
 
 IL_0048:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:23>
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_15 = ___2_processor;
 		NullCheck(L_15);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_16;
@@ -8005,6 +8324,7 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:25>
 		bool L_18 = V_0;
 		V_5 = (bool)((((int32_t)L_18) == ((int32_t)0))? 1 : 0);
 		bool L_19 = V_5;
@@ -8014,12 +8334,14 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:26>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_20 = ___1_renderData;
 		CommandManipulator_FindHeadCommandInsertionPoint_m5D038DAF07358788EE6CC19C47701E5E2DA64F21(L_20, (&V_1), (&V_2), NULL);
 	}
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:28>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_21 = V_1;
 		V_6 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_21) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_22 = V_6;
@@ -8029,6 +8351,7 @@ IL_006d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:30>
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_23 = ___2_processor;
 		NullCheck(L_23);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_24;
@@ -8037,6 +8360,7 @@ IL_006d:
 		NullCheck(L_24);
 		L_24->___prev = L_25;
 		Il2CppCodeGenWriteBarrier((void**)(&L_24->___prev), (void*)L_25);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:31>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_26 = V_1;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_27 = ___2_processor;
 		NullCheck(L_27);
@@ -8049,6 +8373,7 @@ IL_006d:
 
 IL_0091:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:34>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_29 = V_2;
 		V_7 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_29) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_30 = V_7;
@@ -8058,6 +8383,7 @@ IL_0091:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:36>
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_31 = ___2_processor;
 		NullCheck(L_31);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_32;
@@ -8066,6 +8392,7 @@ IL_0091:
 		NullCheck(L_32);
 		L_32->___next = L_33;
 		Il2CppCodeGenWriteBarrier((void**)(&L_32->___next), (void*)L_33);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:37>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_34 = V_2;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_35 = ___2_processor;
 		NullCheck(L_35);
@@ -8078,6 +8405,7 @@ IL_0091:
 
 IL_00b5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:40>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_37 = ___1_renderData;
 		NullCheck(L_37);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_38 = L_37->___renderTree;
@@ -8091,6 +8419,7 @@ IL_00b5:
 
 IL_00c8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:43>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_41 = ___1_renderData;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_42 = ___2_processor;
 		NullCheck(L_42);
@@ -8099,6 +8428,7 @@ IL_00c8:
 		NullCheck(L_41);
 		L_41->___firstHeadCommand = L_43;
 		Il2CppCodeGenWriteBarrier((void**)(&L_41->___firstHeadCommand), (void*)L_43);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:44>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_44 = ___1_renderData;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_45 = ___2_processor;
 		NullCheck(L_45);
@@ -8107,9 +8437,11 @@ IL_00c8:
 		NullCheck(L_44);
 		L_44->___lastHeadCommand = L_46;
 		Il2CppCodeGenWriteBarrier((void**)(&L_44->___lastHeadCommand), (void*)L_46);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:45>
 		return;
 	}
 }
+// Method Definition Index: 23004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceTailCommands_m9BF48A5BE14AB4FFA06C0E97B0AFE4F64D4E055E (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* ___0_renderTreeManager, RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___1_renderData, EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* ___2_processor, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -8121,9 +8453,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceTailCommands_m
 	bool V_6 = false;
 	bool V_7 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:50>
 		V_0 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:51>
 		V_1 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:52>
 		V_2 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:53>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_0 = ___1_renderData;
 		NullCheck(L_0);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1 = L_0->___firstTailCommand;
@@ -8135,18 +8471,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceTailCommands_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:55>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = ___1_renderData;
 		NullCheck(L_3);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4 = L_3->___firstTailCommand;
 		NullCheck(L_4);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_5 = L_4->___prev;
 		V_1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:56>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_6 = ___1_renderData;
 		NullCheck(L_6);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = L_6->___lastTailCommand;
 		NullCheck(L_7);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_8 = L_7->___next;
 		V_2 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:57>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_9 = ___1_renderData;
 		NullCheck(L_9);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_10 = L_9->___renderTree;
@@ -8157,11 +8496,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ReplaceTailCommands_m
 		NullCheck(L_13);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_14 = L_13->___lastTailCommand;
 		CommandManipulator_RemoveChain_m117EB683BE7650027046069E145F3E9EB761E3C6(L_10, L_12, L_14, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:58>
 		V_0 = (bool)1;
 	}
 
 IL_0048:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:62>
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_15 = ___2_processor;
 		NullCheck(L_15);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_16;
@@ -8174,6 +8515,7 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:64>
 		bool L_18 = V_0;
 		V_5 = (bool)((((int32_t)L_18) == ((int32_t)0))? 1 : 0);
 		bool L_19 = V_5;
@@ -8183,12 +8525,14 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:65>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_20 = ___1_renderData;
 		CommandManipulator_FindTailCommandInsertionPoint_m37D8CC8277E588A4588C648B3B9085D1DD7DD0C9(L_20, (&V_1), (&V_2), NULL);
 	}
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:67>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_21 = V_1;
 		V_6 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_21) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_22 = V_6;
@@ -8198,6 +8542,7 @@ IL_006d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:69>
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_23 = ___2_processor;
 		NullCheck(L_23);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_24;
@@ -8206,6 +8551,7 @@ IL_006d:
 		NullCheck(L_24);
 		L_24->___prev = L_25;
 		Il2CppCodeGenWriteBarrier((void**)(&L_24->___prev), (void*)L_25);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:70>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_26 = V_1;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_27 = ___2_processor;
 		NullCheck(L_27);
@@ -8218,6 +8564,7 @@ IL_006d:
 
 IL_0091:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:73>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_29 = V_2;
 		V_7 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_29) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_30 = V_7;
@@ -8227,6 +8574,7 @@ IL_0091:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:75>
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_31 = ___2_processor;
 		NullCheck(L_31);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_32;
@@ -8235,6 +8583,7 @@ IL_0091:
 		NullCheck(L_32);
 		L_32->___next = L_33;
 		Il2CppCodeGenWriteBarrier((void**)(&L_32->___next), (void*)L_33);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:76>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_34 = V_2;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_35 = ___2_processor;
 		NullCheck(L_35);
@@ -8247,6 +8596,7 @@ IL_0091:
 
 IL_00b5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:79>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_37 = ___1_renderData;
 		NullCheck(L_37);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_38 = L_37->___renderTree;
@@ -8260,6 +8610,7 @@ IL_00b5:
 
 IL_00c8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:82>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_41 = ___1_renderData;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_42 = ___2_processor;
 		NullCheck(L_42);
@@ -8268,6 +8619,7 @@ IL_00c8:
 		NullCheck(L_41);
 		L_41->___firstTailCommand = L_43;
 		Il2CppCodeGenWriteBarrier((void**)(&L_41->___firstTailCommand), (void*)L_43);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:83>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_44 = ___1_renderData;
 		EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* L_45 = ___2_processor;
 		NullCheck(L_45);
@@ -8276,9 +8628,11 @@ IL_00c8:
 		NullCheck(L_44);
 		L_44->___lastTailCommand = L_46;
 		Il2CppCodeGenWriteBarrier((void**)(&L_44->___lastTailCommand), (void*)L_46);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:84>
 		return;
 	}
 }
+// Method Definition Index: 23005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* CommandManipulator_FindPrevCommand_m37D5738E8C755EBDCB2CCD6A6F6FCF9395E71E17 (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___0_candidate, bool ___1_searchFromHead, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -8295,6 +8649,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:108>
 		bool L_0 = ___1_searchFromHead;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 		bool L_1 = V_0;
@@ -8304,6 +8659,7 @@ IL_0006:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:110>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_2 = ___0_candidate;
 		NullCheck(L_2);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_3 = L_2->___lastTailCommand;
@@ -8315,6 +8671,7 @@ IL_0006:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:111>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_5 = ___0_candidate;
 		NullCheck(L_5);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = L_5->___lastTailCommand;
@@ -8324,6 +8681,7 @@ IL_0006:
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:113>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_7 = ___0_candidate;
 		NullCheck(L_7);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_8 = L_7->___lastChild;
@@ -8335,10 +8693,12 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:115>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_10 = ___0_candidate;
 		NullCheck(L_10);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_11 = L_10->___lastChild;
 		___0_candidate = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:116>
 		goto IL_0093;
 	}
 
@@ -8348,7 +8708,9 @@ IL_003e:
 
 IL_003f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:120>
 		___1_searchFromHead = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:122>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_12 = ___0_candidate;
 		NullCheck(L_12);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_13 = L_12->___lastHeadCommand;
@@ -8360,6 +8722,7 @@ IL_003f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:123>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_15 = ___0_candidate;
 		NullCheck(L_15);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_16 = L_15->___lastHeadCommand;
@@ -8369,6 +8732,7 @@ IL_003f:
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:125>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_17 = ___0_candidate;
 		NullCheck(L_17);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_18 = L_17->___prevSibling;
@@ -8380,15 +8744,18 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:127>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_20 = ___0_candidate;
 		NullCheck(L_20);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_21 = L_20->___prevSibling;
 		___0_candidate = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:128>
 		goto IL_0093;
 	}
 
 IL_0074:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:131>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_22 = ___0_candidate;
 		NullCheck(L_22);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_23 = L_22->___parent;
@@ -8400,31 +8767,37 @@ IL_0074:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:132>
 		V_2 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		goto IL_009b;
 	}
 
 IL_0087:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:134>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_25 = ___0_candidate;
 		NullCheck(L_25);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_26 = L_25->___parent;
 		___0_candidate = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:135>
 		___1_searchFromHead = (bool)1;
 	}
 
 IL_0093:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:106>
 		V_7 = (bool)1;
 		goto IL_0006;
 	}
 
 IL_009b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:137>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_27 = V_2;
 		return L_27;
 	}
 }
+// Method Definition Index: 23006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_FindHeadCommandInsertionPoint_m5D038DAF07358788EE6CC19C47701E5E2DA64F21 (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___0_renderData, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** ___1_prev, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** ___2_next, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8435,17 +8808,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_FindHeadCommandInsert
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:141>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_0 = ___0_renderData;
 		NullCheck(L_0);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1 = L_0->___firstHeadCommand;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_1) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:142>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_2 = ___1_prev;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = ___0_renderData;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4;
 		L_4 = CommandManipulator_FindPrevCommand_m37D5738E8C755EBDCB2CCD6A6F6FCF9395E71E17(L_3, (bool)1, NULL);
 		*((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_2) = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_4;
 		Il2CppCodeGenWriteBarrier((void**)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_2, (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:143>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_5 = ___1_prev;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = *((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_5);
 		V_0 = (bool)((((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_6) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
@@ -8456,6 +8832,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_FindHeadCommandInsert
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:144>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_8 = ___2_next;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_9 = ___0_renderData;
 		NullCheck(L_9);
@@ -8470,6 +8847,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_FindHeadCommandInsert
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:146>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_12 = ___2_next;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_13 = ___1_prev;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_14 = *((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_13);
@@ -8481,9 +8859,11 @@ IL_0031:
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:147>
 		return;
 	}
 }
+// Method Definition Index: 23007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_FindTailCommandInsertionPoint_m37D8CC8277E588A4588C648B3B9085D1DD7DD0C9 (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___0_renderData, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** ___1_prev, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** ___2_next, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8493,20 +8873,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_FindTailCommandInsert
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:151>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_0 = ___0_renderData;
 		NullCheck(L_0);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1 = L_0->___firstTailCommand;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_1) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:152>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_2 = ___1_prev;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = ___0_renderData;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4;
 		L_4 = CommandManipulator_FindPrevCommand_m37D5738E8C755EBDCB2CCD6A6F6FCF9395E71E17(L_3, (bool)0, NULL);
 		*((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_2) = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_4;
 		Il2CppCodeGenWriteBarrier((void**)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_2, (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:153>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_5 = ___1_prev;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = *((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_5);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_6) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:154>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_7 = ___2_next;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727** L_8 = ___1_prev;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_9 = *((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_8);
@@ -8514,9 +8898,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_FindTailCommandInsert
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_10 = L_9->___next;
 		*((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_7) = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_10;
 		Il2CppCodeGenWriteBarrier((void**)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727**)L_7, (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_10);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:155>
 		return;
 	}
 }
+// Method Definition Index: 23008
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveChain_m117EB683BE7650027046069E145F3E9EB761E3C6 (RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* ___0_renderTree, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___1_first, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___2_last, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8532,16 +8918,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveChain_m117EB683
 	RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* V_4 = NULL;
 	bool V_5 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:159>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___1_first;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:160>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1 = ___2_last;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_1) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:162>
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_2 = ___0_renderTree;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_3 = ___1_first;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4 = ___2_last;
 		NullCheck(L_2);
 		RenderTree_OnRenderCommandsRemoved_m507D50BC29DEC4320DD3ECC343A5FF9F00E897CF(L_2, L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:165>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_5 = ___1_first;
 		NullCheck(L_5);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = L_5->___prev;
@@ -8553,6 +8943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveChain_m117EB683
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:166>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_8 = ___1_first;
 		NullCheck(L_8);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_9 = L_8->___prev;
@@ -8566,6 +8957,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveChain_m117EB683
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:167>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_12 = ___2_last;
 		NullCheck(L_12);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_13 = L_12->___next;
@@ -8577,6 +8969,7 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:168>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_15 = ___2_last;
 		NullCheck(L_15);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_16 = L_15->___next;
@@ -8590,16 +8983,19 @@ IL_003c:
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:171>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_19 = ___1_first;
 		V_0 = L_19;
 	}
 
 IL_005c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:175>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_20 = V_0;
 		NullCheck(L_20);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_21 = L_20->___next;
 		V_4 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:176>
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_22 = ___0_renderTree;
 		NullCheck(L_22);
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_23;
@@ -8607,10 +9003,13 @@ IL_005c:
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_24 = V_0;
 		NullCheck(L_23);
 		RenderTreeManager_FreeCommand_m84493D70C4FC2CC6CC8AFD41AF829CB1FF96E9CB(L_23, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:177>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_25 = V_0;
 		V_1 = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:178>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_26 = V_4;
 		V_0 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:179>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_27 = V_1;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_28 = ___2_last;
 		V_5 = (bool)((((int32_t)((((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_27) == ((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_28))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -8621,9 +9020,11 @@ IL_005c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:180>
 		return;
 	}
 }
+// Method Definition Index: 23009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ResetCommands_m74E5319CC29754A0A90C968B94C6429F720539EA (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* ___0_renderTreeManager, RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___1_renderData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8657,6 +9058,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ResetCommands_m74E531
 	int32_t G_B33_0 = 0;
 	int32_t G_B36_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:184>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_0 = ___1_renderData;
 		NullCheck(L_0);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1 = L_0->___firstHeadCommand;
@@ -8668,6 +9070,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ResetCommands_m74E531
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:185>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = ___1_renderData;
 		NullCheck(L_3);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_4 = L_3->___renderTree;
@@ -8683,6 +9086,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_ResetCommands_m74E531
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:187>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_9 = ___1_renderData;
 		NullCheck(L_9);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_10 = L_9->___firstHeadCommand;
@@ -8709,6 +9113,7 @@ IL_0031:
 IL_003c:
 	{
 		V_0 = G_B5_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:188>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_14 = ___1_renderData;
 		NullCheck(L_14);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_15 = L_14->___lastHeadCommand;
@@ -8735,6 +9140,7 @@ IL_0048:
 IL_0053:
 	{
 		V_1 = G_B8_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:189>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_19 = V_0;
 		if (!L_19)
 		{
@@ -8759,6 +9165,7 @@ IL_0066:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B11_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:190>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_23 = V_1;
 		if (!L_23)
 		{
@@ -8793,6 +9200,7 @@ IL_0087:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B15_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:191>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_30 = V_0;
 		V_3 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_30) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_31 = V_3;
@@ -8802,6 +9210,7 @@ IL_0087:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:191>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_32 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_33 = V_1;
 		NullCheck(L_32);
@@ -8811,6 +9220,7 @@ IL_0087:
 
 IL_009c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:192>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_34 = V_1;
 		V_4 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_34) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_35 = V_4;
@@ -8820,6 +9230,7 @@ IL_009c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:192>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_36 = V_1;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_37 = V_0;
 		NullCheck(L_36);
@@ -8829,6 +9240,7 @@ IL_009c:
 
 IL_00ad:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:194>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_38 = ___1_renderData;
 		NullCheck(L_38);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_39 = L_38->___firstHeadCommand;
@@ -8840,6 +9252,7 @@ IL_00ad:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:196>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_41 = ___1_renderData;
 		NullCheck(L_41);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_42 = L_41->___firstHeadCommand;
@@ -8849,20 +9262,24 @@ IL_00ad:
 
 IL_00c7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:199>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_43 = V_6;
 		NullCheck(L_43);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_44 = L_43->___next;
 		V_7 = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:200>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_45 = ___0_renderTreeManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_46 = V_6;
 		NullCheck(L_45);
 		RenderTreeManager_FreeCommand_m84493D70C4FC2CC6CC8AFD41AF829CB1FF96E9CB(L_45, L_46, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:201>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_47 = V_7;
 		V_6 = L_47;
 	}
 
 IL_00df:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:197>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_48 = V_6;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_49 = ___1_renderData;
 		NullCheck(L_49);
@@ -8875,6 +9292,7 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:203>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_52 = ___0_renderTreeManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_53 = V_6;
 		NullCheck(L_52);
@@ -8883,6 +9301,7 @@ IL_00df:
 
 IL_00fc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:205>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_54 = ___1_renderData;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_55 = ___1_renderData;
 		V_9 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
@@ -8893,6 +9312,7 @@ IL_00fc:
 		NullCheck(L_54);
 		L_54->___firstHeadCommand = L_56;
 		Il2CppCodeGenWriteBarrier((void**)(&L_54->___firstHeadCommand), (void*)L_56);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:207>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_57 = ___1_renderData;
 		NullCheck(L_57);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_58 = L_57->___firstTailCommand;
@@ -8919,6 +9339,7 @@ IL_0119:
 IL_0124:
 	{
 		V_0 = G_B27_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:208>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_62 = ___1_renderData;
 		NullCheck(L_62);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_63 = L_62->___lastTailCommand;
@@ -8945,6 +9366,7 @@ IL_0130:
 IL_013b:
 	{
 		V_1 = G_B30_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:209>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_67 = V_0;
 		if (!L_67)
 		{
@@ -8969,6 +9391,7 @@ IL_014e:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B33_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:210>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_71 = V_1;
 		if (!L_71)
 		{
@@ -8993,6 +9416,7 @@ IL_0166:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B36_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:211>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_75 = V_0;
 		V_10 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_75) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_76 = V_10;
@@ -9002,6 +9426,7 @@ IL_0166:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:211>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_77 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_78 = V_1;
 		NullCheck(L_77);
@@ -9011,6 +9436,7 @@ IL_0166:
 
 IL_017d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:212>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_79 = V_1;
 		V_11 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_79) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_80 = V_11;
@@ -9020,6 +9446,7 @@ IL_017d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:212>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_81 = V_1;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_82 = V_0;
 		NullCheck(L_81);
@@ -9029,6 +9456,7 @@ IL_017d:
 
 IL_018e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:214>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_83 = ___1_renderData;
 		NullCheck(L_83);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_84 = L_83->___firstTailCommand;
@@ -9040,6 +9468,7 @@ IL_018e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:216>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_86 = ___1_renderData;
 		NullCheck(L_86);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_87 = L_86->___renderTree;
@@ -9051,6 +9480,7 @@ IL_018e:
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_91 = L_90->___lastTailCommand;
 		NullCheck(L_87);
 		RenderTree_OnRenderCommandsRemoved_m507D50BC29DEC4320DD3ECC343A5FF9F00E897CF(L_87, L_89, L_91, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:218>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_92 = ___1_renderData;
 		NullCheck(L_92);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_93 = L_92->___firstTailCommand;
@@ -9060,20 +9490,24 @@ IL_018e:
 
 IL_01c0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:221>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_94 = V_13;
 		NullCheck(L_94);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_95 = L_94->___next;
 		V_14 = L_95;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:222>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_96 = ___0_renderTreeManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_97 = V_13;
 		NullCheck(L_96);
 		RenderTreeManager_FreeCommand_m84493D70C4FC2CC6CC8AFD41AF829CB1FF96E9CB(L_96, L_97, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:223>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_98 = V_14;
 		V_13 = L_98;
 	}
 
 IL_01d8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:219>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_99 = V_13;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_100 = ___1_renderData;
 		NullCheck(L_100);
@@ -9086,6 +9520,7 @@ IL_01d8:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:225>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_103 = ___0_renderTreeManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_104 = V_13;
 		NullCheck(L_103);
@@ -9094,6 +9529,7 @@ IL_01d8:
 
 IL_01f5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:227>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_105 = ___1_renderData;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_106 = ___1_renderData;
 		V_9 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
@@ -9104,9 +9540,11 @@ IL_01f5:
 		NullCheck(L_105);
 		L_105->___firstTailCommand = L_107;
 		Il2CppCodeGenWriteBarrier((void**)(&L_105->___firstTailCommand), (void*)L_107);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:228>
 		return;
 	}
 }
+// Method Definition Index: 23010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_InjectCommandInBetween_m533E05FCD4EEA8F5A7B8134651D8BED844397D2B (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_cmd, bool ___1_isHeadCommand, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___2_prev, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___3_next, const RuntimeMethod* method) 
 {
 	RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* V_0 = NULL;
@@ -9122,6 +9560,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_InjectCommandInBetwee
 	int32_t G_B19_0 = 0;
 	int32_t G_B24_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:232>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___2_prev;
 		V_1 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_1 = V_1;
@@ -9131,11 +9570,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_InjectCommandInBetwee
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:234>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_2 = ___0_cmd;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_3 = ___2_prev;
 		NullCheck(L_2);
 		L_2->___prev = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___prev), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:235>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4 = ___2_prev;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_5 = ___0_cmd;
 		NullCheck(L_4);
@@ -9145,6 +9586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_InjectCommandInBetwee
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:237>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = ___3_next;
 		V_2 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_6) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_7 = V_2;
@@ -9154,11 +9596,13 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:239>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_8 = ___0_cmd;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_9 = ___3_next;
 		NullCheck(L_8);
 		L_8->___next = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&L_8->___next), (void*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:240>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_10 = ___3_next;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_11 = ___0_cmd;
 		NullCheck(L_10);
@@ -9168,10 +9612,12 @@ IL_0019:
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:242>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_12 = ___0_cmd;
 		NullCheck(L_12);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_13 = L_12->___owner;
 		V_0 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:244>
 		bool L_14 = ___1_isHeadCommand;
 		V_3 = L_14;
 		bool L_15 = V_3;
@@ -9181,6 +9627,7 @@ IL_0031:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:246>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_16 = V_0;
 		NullCheck(L_16);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_17 = L_16->___firstHeadCommand;
@@ -9213,6 +9660,7 @@ IL_0052:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:247>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_22 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_23 = ___0_cmd;
 		NullCheck(L_22);
@@ -9222,6 +9670,7 @@ IL_0052:
 
 IL_005f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:249>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_24 = V_0;
 		NullCheck(L_24);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_25 = L_24->___lastHeadCommand;
@@ -9254,6 +9703,7 @@ IL_0073:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:250>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_30 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_31 = ___0_cmd;
 		NullCheck(L_30);
@@ -9268,6 +9718,7 @@ IL_0080:
 
 IL_0083:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:254>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_32 = V_0;
 		NullCheck(L_32);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_33 = L_32->___firstTailCommand;
@@ -9300,6 +9751,7 @@ IL_0098:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:255>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_38 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_39 = ___0_cmd;
 		NullCheck(L_38);
@@ -9309,6 +9761,7 @@ IL_0098:
 
 IL_00a5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:257>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_40 = V_0;
 		NullCheck(L_40);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_41 = L_40->___lastTailCommand;
@@ -9341,6 +9794,7 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:258>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_46 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_47 = ___0_cmd;
 		NullCheck(L_46);
@@ -9354,15 +9808,18 @@ IL_00c6:
 
 IL_00c7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:261>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_48 = V_0;
 		NullCheck(L_48);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_49 = L_48->___renderTree;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_50 = ___0_cmd;
 		NullCheck(L_49);
 		RenderTree_OnRenderCommandAdded_mD49A14B238382D9A9506B317492D76F05DE0E160(L_49, L_50, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:262>
 		return;
 	}
 }
+// Method Definition Index: 23011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_DisableElementRendering_mBE699767A9BABF697AFA65E2C969D6E598F0CF1E (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* ___0_renderTreeManager, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___1_ve, bool ___2_renderingDisabled, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9396,10 +9853,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_DisableElementRenderi
 	int32_t G_B23_0 = 0;
 	int32_t G_B28_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:266>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___1_ve;
 		NullCheck(L_0);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_1 = L_0->___renderData;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:268>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_2 = V_0;
 		V_1 = (bool)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_3 = V_1;
@@ -9409,11 +9868,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_DisableElementRenderi
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:269>
 		goto IL_01cb;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:271>
 		bool L_4 = ___2_renderingDisabled;
 		V_2 = L_4;
 		bool L_5 = V_2;
@@ -9423,6 +9884,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:273>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_6 = V_0;
 		NullCheck(L_6);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = L_6->___firstHeadCommand;
@@ -9456,19 +9918,23 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:275>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_12 = ___0_renderTreeManager;
 		NullCheck(L_12);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_13;
 		L_13 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_12, NULL);
 		V_4 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:276>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_14 = V_4;
 		NullCheck(L_14);
 		L_14->___type = ((int32_t)9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:277>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_15 = V_4;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_16 = V_0;
 		NullCheck(L_15);
 		L_15->___owner = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&L_15->___owner), (void*)L_16);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:279>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_17 = V_0;
 		NullCheck(L_17);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_18 = L_17->___firstHeadCommand;
@@ -9480,8 +9946,10 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:281>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_20 = V_0;
 		CommandManipulator_FindHeadCommandInsertionPoint_m5D038DAF07358788EE6CC19C47701E5E2DA64F21(L_20, (&V_6), (&V_7), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:282>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_21 = V_4;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_22 = V_6;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_23 = V_7;
@@ -9491,31 +9959,38 @@ IL_003b:
 
 IL_0087:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:287>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_24 = V_0;
 		NullCheck(L_24);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_25 = L_24->___firstHeadCommand;
 		NullCheck(L_25);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_26 = L_25->___prev;
 		V_8 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:288>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_27 = V_0;
 		NullCheck(L_27);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_28 = L_27->___firstHeadCommand;
 		V_9 = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:289>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_29 = V_0;
 		NullCheck(L_29);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_30 = L_29->___lastHeadCommand;
 		V_10 = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:290>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_31 = V_10;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_31) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:291>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_32 = V_0;
 		NullCheck(L_32);
 		L_32->___firstHeadCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_32->___firstHeadCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:292>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_33 = V_4;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_34 = V_8;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_35 = V_9;
 		CommandManipulator_InjectCommandInBetween_m533E05FCD4EEA8F5A7B8134651D8BED844397D2B(L_33, (bool)1, L_34, L_35, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:293>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_36 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_37 = V_10;
 		NullCheck(L_36);
@@ -9529,6 +10004,7 @@ IL_00cd:
 
 IL_00ce:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:297>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_38 = V_0;
 		NullCheck(L_38);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_39 = L_38->___lastTailCommand;
@@ -9562,19 +10038,23 @@ IL_00eb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:299>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_44 = ___0_renderTreeManager;
 		NullCheck(L_44);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_45;
 		L_45 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_44, NULL);
 		V_12 = L_45;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:300>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_46 = V_12;
 		NullCheck(L_46);
 		L_46->___type = ((int32_t)10);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:301>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_47 = V_12;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_48 = V_0;
 		NullCheck(L_47);
 		L_47->___owner = L_48;
 		Il2CppCodeGenWriteBarrier((void**)(&L_47->___owner), (void*)L_48);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:303>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_49 = V_0;
 		NullCheck(L_49);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_50 = L_49->___lastTailCommand;
@@ -9586,8 +10066,10 @@ IL_00eb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:305>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_52 = V_0;
 		CommandManipulator_FindTailCommandInsertionPoint_m37D8CC8277E588A4588C648B3B9085D1DD7DD0C9(L_52, (&V_14), (&V_15), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:306>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_53 = V_12;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_54 = V_14;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_55 = V_15;
@@ -9597,21 +10079,25 @@ IL_00eb:
 
 IL_0136:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:311>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_56 = V_0;
 		NullCheck(L_56);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_57 = L_56->___lastTailCommand;
 		V_16 = L_57;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:312>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_58 = V_0;
 		NullCheck(L_58);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_59 = L_58->___lastTailCommand;
 		NullCheck(L_59);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_60 = L_59->___next;
 		V_17 = L_60;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:313>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_61 = V_0;
 		NullCheck(L_61);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_62 = L_61->___firstTailCommand;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_62) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:314>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_63 = V_12;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_64 = V_16;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_65 = V_17;
@@ -9629,6 +10115,7 @@ IL_016a:
 
 IL_016d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:320>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_66 = V_0;
 		NullCheck(L_66);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_67 = L_66->___firstHeadCommand;
@@ -9662,6 +10149,7 @@ IL_0188:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:321>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_72 = ___0_renderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_73 = V_0;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_74 = V_0;
@@ -9672,6 +10160,7 @@ IL_0188:
 
 IL_019c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:323>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_76 = V_0;
 		NullCheck(L_76);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_77 = L_76->___lastTailCommand;
@@ -9705,6 +10194,7 @@ IL_01b6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:324>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_82 = ___0_renderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_83 = V_0;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_84 = V_0;
@@ -9719,9 +10209,11 @@ IL_01ca:
 
 IL_01cb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:327>
 		return;
 	}
 }
+// Method Definition Index: 23012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveSingleCommand_mFBDD191D9DC6C4BD2E8B9D1F715EDAF874983E61 (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* ___0_renderTreeManager, RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___1_renderData, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___2_cmd, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9756,14 +10248,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveSingleCommand_m
 	RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* G_B29_0 = NULL;
 	RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* G_B31_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:331>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___2_cmd;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:332>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1 = ___2_cmd;
 		NullCheck(L_1);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_2 = L_1->___owner;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = ___1_renderData;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_2) == ((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_3))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:333>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_4 = ___1_renderData;
 		NullCheck(L_4);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_5 = L_4->___renderTree;
@@ -9771,14 +10266,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveSingleCommand_m
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = ___2_cmd;
 		NullCheck(L_5);
 		RenderTree_OnRenderCommandsRemoved_m507D50BC29DEC4320DD3ECC343A5FF9F00E897CF(L_5, L_6, L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:334>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_8 = ___2_cmd;
 		NullCheck(L_8);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_9 = L_8->___prev;
 		V_0 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:335>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_10 = ___2_cmd;
 		NullCheck(L_10);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_11 = L_10->___next;
 		V_1 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:336>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_12 = V_0;
 		V_2 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_12) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_13 = V_2;
@@ -9788,6 +10286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveSingleCommand_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:336>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_14 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_15 = V_1;
 		NullCheck(L_14);
@@ -9797,6 +10296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManipulator_RemoveSingleCommand_m
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:337>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_16 = V_1;
 		V_3 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_16) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_17 = V_3;
@@ -9806,6 +10306,7 @@ IL_0045:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:337>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_18 = V_1;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_19 = V_0;
 		NullCheck(L_18);
@@ -9815,6 +10316,7 @@ IL_0045:
 
 IL_0054:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:340>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_20 = ___1_renderData;
 		NullCheck(L_20);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_21 = L_20->___firstHeadCommand;
@@ -9827,6 +10329,7 @@ IL_0054:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:343>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_24 = ___1_renderData;
 		NullCheck(L_24);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_25 = L_24->___firstHeadCommand;
@@ -9841,6 +10344,7 @@ IL_0054:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:346>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_29 = ___2_cmd;
 		NullCheck(L_29);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_30 = L_29->___prev;
@@ -9869,6 +10373,7 @@ IL_008e:
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_33 = ___1_renderData;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6((bool)((((int32_t)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)G_B9_0) == ((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_33))? 1 : 0)) == ((int32_t)0))? 1 : 0), _stringLiteral639EB125FEF782C26A4E16A4CACCE3855F338413, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:347>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_34 = ___2_cmd;
 		NullCheck(L_34);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_35 = L_34->___next;
@@ -9920,10 +10425,12 @@ IL_00c5:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B15_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:348>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_43 = ___1_renderData;
 		NullCheck(L_43);
 		L_43->___firstHeadCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_43->___firstHeadCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:349>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_44 = ___1_renderData;
 		NullCheck(L_44);
 		L_44->___lastHeadCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
@@ -9933,6 +10440,7 @@ IL_00c5:
 
 IL_00dc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:353>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_45 = ___2_cmd;
 		NullCheck(L_45);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_46 = L_45->___next;
@@ -9941,10 +10449,12 @@ IL_00dc:
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_48 = ___1_renderData;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_47) == ((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_48))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:354>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_49 = ___1_renderData;
 		NullCheck(L_49);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_50 = L_49->___lastHeadCommand;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_50) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:355>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_51 = ___1_renderData;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_52 = ___2_cmd;
 		NullCheck(L_52);
@@ -9961,6 +10471,7 @@ IL_010d:
 
 IL_0110:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:358>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_54 = ___1_renderData;
 		NullCheck(L_54);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_55 = L_54->___lastHeadCommand;
@@ -9973,6 +10484,7 @@ IL_0110:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:360>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_58 = ___2_cmd;
 		NullCheck(L_58);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_59 = L_58->___prev;
@@ -9981,10 +10493,12 @@ IL_0110:
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_61 = ___1_renderData;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_60) == ((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_61))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:361>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_62 = ___1_renderData;
 		NullCheck(L_62);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_63 = L_62->___firstHeadCommand;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_63) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:362>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_64 = ___1_renderData;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_65 = ___2_cmd;
 		NullCheck(L_65);
@@ -9996,6 +10510,7 @@ IL_0110:
 
 IL_0150:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:367>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_67 = ___1_renderData;
 		NullCheck(L_67);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_68 = L_67->___firstTailCommand;
@@ -10008,6 +10523,7 @@ IL_0150:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:370>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_71 = ___1_renderData;
 		NullCheck(L_71);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_72 = L_71->___firstTailCommand;
@@ -10022,6 +10538,7 @@ IL_0150:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:373>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_76 = ___2_cmd;
 		NullCheck(L_76);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_77 = L_76->___prev;
@@ -10073,6 +10590,7 @@ IL_019e:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B28_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:374>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_85 = ___2_cmd;
 		NullCheck(L_85);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_86 = L_85->___next;
@@ -10101,10 +10619,12 @@ IL_01b6:
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_89 = ___1_renderData;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)G_B31_0) == ((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_89))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:375>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_90 = ___1_renderData;
 		NullCheck(L_90);
 		L_90->___firstTailCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_90->___firstTailCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:376>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_91 = ___1_renderData;
 		NullCheck(L_91);
 		L_91->___lastTailCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
@@ -10114,6 +10634,7 @@ IL_01b6:
 
 IL_01d3:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:380>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_92 = ___2_cmd;
 		NullCheck(L_92);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_93 = L_92->___next;
@@ -10122,10 +10643,12 @@ IL_01d3:
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_95 = ___1_renderData;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_94) == ((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_95))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:381>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_96 = ___1_renderData;
 		NullCheck(L_96);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_97 = L_96->___lastTailCommand;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_97) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:382>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_98 = ___1_renderData;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_99 = ___2_cmd;
 		NullCheck(L_99);
@@ -10142,6 +10665,7 @@ IL_0204:
 
 IL_0207:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:385>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_101 = ___1_renderData;
 		NullCheck(L_101);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_102 = L_101->___lastTailCommand;
@@ -10154,6 +10678,7 @@ IL_0207:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:387>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_105 = ___2_cmd;
 		NullCheck(L_105);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_106 = L_105->___prev;
@@ -10162,10 +10687,12 @@ IL_0207:
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_108 = ___1_renderData;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_107) == ((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_108))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:388>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_109 = ___1_renderData;
 		NullCheck(L_109);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_110 = L_109->___firstTailCommand;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_110) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:389>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_111 = ___1_renderData;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_112 = ___2_cmd;
 		NullCheck(L_112);
@@ -10177,10 +10704,12 @@ IL_0207:
 
 IL_0247:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:391>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_114 = ___0_renderTreeManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_115 = ___2_cmd;
 		NullCheck(L_114);
 		RenderTreeManager_FreeCommand_m84493D70C4FC2CC6CC8AFD41AF829CB1FF96E9CB(L_114, L_115, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandManipulator.cs:392>
 		return;
 	}
 }
@@ -10192,6 +10721,7 @@ IL_0247:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DetachedAllocator__ctor_mFE6EB8007C9E0B92B7C2158E124A4C1220637718 (DetachedAllocator_tBE2444DA2373005B5DF5E6A96F8CDC329A9D701E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10212,39 +10742,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DetachedAllocator__ctor_mFE6EB8007C9E0B9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:24>
 		List_1_t05E9D64FA04264FFFD8318E39EE4EFC55D386E13* L_0 = (List_1_t05E9D64FA04264FFFD8318E39EE4EFC55D386E13*)il2cpp_codegen_object_new(List_1_t05E9D64FA04264FFFD8318E39EE4EFC55D386E13_il2cpp_TypeInfo_var);
 		List_1__ctor_mB1C66E719D981BFE5DC22DB62AF228F0F54879AC(L_0, ((int32_t)16), List_1__ctor_mB1C66E719D981BFE5DC22DB62AF228F0F54879AC_RuntimeMethod_var);
 		__this->___m_MeshWriteDataPool = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MeshWriteDataPool), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:25>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_1 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
 		List_1__ctor_m30DD6F0F8DFBA9856BF7220A3CDB1C89ECEC0D98(L_1, ((int32_t)16), List_1__ctor_m30DD6F0F8DFBA9856BF7220A3CDB1C89ECEC0D98_RuntimeMethod_var);
 		__this->___m_FillGradientMeshIndices = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FillGradientMeshIndices), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:26>
 		List_1_t35EEFDCE86013E3F65E61C3A91559BB2255F7F73* L_2 = (List_1_t35EEFDCE86013E3F65E61C3A91559BB2255F7F73*)il2cpp_codegen_object_new(List_1_t35EEFDCE86013E3F65E61C3A91559BB2255F7F73_il2cpp_TypeInfo_var);
 		List_1__ctor_m7A5BA9B16F0431D70571E8D392C205AE1BB9ED10(L_2, ((int32_t)16), List_1__ctor_m7A5BA9B16F0431D70571E8D392C205AE1BB9ED10_RuntimeMethod_var);
 		__this->___m_FillGradients = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FillGradients), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:27>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_3 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
 		List_1__ctor_m30DD6F0F8DFBA9856BF7220A3CDB1C89ECEC0D98(L_3, ((int32_t)16), List_1__ctor_m30DD6F0F8DFBA9856BF7220A3CDB1C89ECEC0D98_RuntimeMethod_var);
 		__this->___m_FillTextureMeshIndices = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FillTextureMeshIndices), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:28>
 		List_1_t6E9F60A9560151988FBFFAE2D966D20615C353FB* L_4 = (List_1_t6E9F60A9560151988FBFFAE2D966D20615C353FB*)il2cpp_codegen_object_new(List_1_t6E9F60A9560151988FBFFAE2D966D20615C353FB_il2cpp_TypeInfo_var);
 		List_1__ctor_m4F19308BAD86E334E7ACA5AC3A2C83E232F0EA9C(L_4, ((int32_t)16), List_1__ctor_m4F19308BAD86E334E7ACA5AC3A2C83E232F0EA9C_RuntimeMethod_var);
 		__this->___m_FillTextures = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FillTextures), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:29>
 		__this->___m_MeshWriteDataCount = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:30>
 		TempAllocator_1_t3D5BCA4AD052923F7BE25B783A180559F1670526* L_5 = (TempAllocator_1_t3D5BCA4AD052923F7BE25B783A180559F1670526*)il2cpp_codegen_object_new(TempAllocator_1_t3D5BCA4AD052923F7BE25B783A180559F1670526_il2cpp_TypeInfo_var);
 		TempAllocator_1__ctor_mE6EBED9C8A766876AB137C448EAD67B4C74C3E48(L_5, ((int32_t)8192), ((int32_t)2048), ((int32_t)65536), TempAllocator_1__ctor_mE6EBED9C8A766876AB137C448EAD67B4C74C3E48_RuntimeMethod_var);
 		__this->___m_VertsPool = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_VertsPool), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:31>
 		TempAllocator_1_tD7EBD4B5F72ACA4230D146F39013345C46D597D7* L_6 = (TempAllocator_1_tD7EBD4B5F72ACA4230D146F39013345C46D597D7*)il2cpp_codegen_object_new(TempAllocator_1_tD7EBD4B5F72ACA4230D146F39013345C46D597D7_il2cpp_TypeInfo_var);
 		TempAllocator_1__ctor_m58A71A23E7527B4FB941C7551AC69491C61F9C44(L_6, ((int32_t)16384), ((int32_t)4096), ((int32_t)131072), TempAllocator_1__ctor_m58A71A23E7527B4FB941C7551AC69491C61F9C44_RuntimeMethod_var);
 		__this->___m_IndexPool = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_IndexPool), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:32>
 		return;
 	}
 }
+// Method Definition Index: 23014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DetachedAllocator_Dispose_m1E9489859D6286B3BEA90F36E23745C410917A4A (DetachedAllocator_tBE2444DA2373005B5DF5E6A96F8CDC329A9D701E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10254,12 +10795,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DetachedAllocator_Dispose_m1E9489859D628
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:36>
 		DetachedAllocator_Dispose_mDC457FBB3F4E84AFFBF5E7106080CCC84C321ACA(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:37>
 		il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:38>
 		return;
 	}
 }
+// Method Definition Index: 23015
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DetachedAllocator_Dispose_mDC457FBB3F4E84AFFBF5E7106080CCC84C321ACA (DetachedAllocator_tBE2444DA2373005B5DF5E6A96F8CDC329A9D701E* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10272,6 +10817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DetachedAllocator_Dispose_mDC457FBB3F4E8
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:43>
 		bool L_0 = __this->___m_Disposed;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -10281,11 +10827,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DetachedAllocator_Dispose_mDC457FBB3F4E8
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:44>
 		goto IL_0035;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:46>
 		bool L_2 = ___0_disposing;
 		V_1 = L_2;
 		bool L_3 = V_1;
@@ -10295,9 +10843,11 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:48>
 		TempAllocator_1_t3D5BCA4AD052923F7BE25B783A180559F1670526* L_4 = __this->___m_VertsPool;
 		NullCheck(L_4);
 		TempAllocator_1_Dispose_m96817B1689FC0EA085DCE359FAD96C4D2358D19B(L_4, TempAllocator_1_Dispose_m96817B1689FC0EA085DCE359FAD96C4D2358D19B_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:49>
 		TempAllocator_1_tD7EBD4B5F72ACA4230D146F39013345C46D597D7* L_5 = __this->___m_IndexPool;
 		NullCheck(L_5);
 		TempAllocator_1_Dispose_mC76E190D7289C257FE5B97FADE30A66BCA9AAA31(L_5, TempAllocator_1_Dispose_mC76E190D7289C257FE5B97FADE30A66BCA9AAA31_RuntimeMethod_var);
@@ -10306,11 +10856,13 @@ IL_000d:
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:54>
 		__this->___m_Disposed = (bool)1;
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRDetachedAllocator.cs:55>
 		return;
 	}
 }
@@ -10322,10 +10874,12 @@ IL_0035:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_Build_mE6EDC124200B43F475E053C1BA3285626CFDBAE4 (BaseElementBuilder_t7AD7947872717E2F4C56F8A02A656F63A563DAFE* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:14>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_1;
@@ -10341,6 +10895,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_Build_mE6EDC124200B43
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:15>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_4 = ___0_mgc;
 		BaseElementBuilder_BuildRenderTreeQuadElement_m0C8184E52389E9B055F72315B9D0E367531D7DF7(__this, L_4, NULL);
 		goto IL_0022;
@@ -10348,15 +10903,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_Build_mE6EDC124200B43
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:17>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_5 = ___0_mgc;
 		BaseElementBuilder_BuildStandardElement_m4D8EE7A7848AEB4BBAA64C99C085D71AEB3E461D(__this, L_5, NULL);
 	}
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:18>
 		return;
 	}
 }
+// Method Definition Index: 23018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadElement_m0C8184E52389E9B055F72315B9D0E367531D7DF7 (BaseElementBuilder_t7AD7947872717E2F4C56F8A02A656F63A563DAFE* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10385,25 +10943,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadEl
 	Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7 V_8;
 	memset((&V_8), 0, sizeof(V_8));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:22>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
 		L_1 = MeshGenerationContext_get_visualElement_m5BD62AB93701F205885266F97A216B7E0EE7BC31_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:23>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = V_0;
 		NullCheck(L_2);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = L_2->___nestedRenderData;
 		NullCheck(L_3);
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_4 = L_3->___renderTree;
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:24>
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_5 = V_1;
 		NullCheck(L_5);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_6 = L_5->___quadRect;
 		V_2 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:25>
 		RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* L_7 = V_1;
 		NullCheck(L_7);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_8 = L_7->___quadUVRect;
 		V_3 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:27>
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_9 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_10;
@@ -10418,12 +10981,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadEl
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:29>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_13;
 		L_13 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		V_5 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:31>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_14 = ___0_mgc;
 		NullCheck(L_14);
 		MeshGenerationContext_AllocateTempMesh_m40B13566F773A7F39F2EA578F99B3D22D6AC7BB9(L_14, 4, 6, (&V_6), (&V_7), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:33>
 		il2cpp_codegen_initobj((&V_8), sizeof(Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7));
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
 		int32_t L_15;
@@ -10450,6 +11016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadEl
 		(&V_8)->___uv = L_23;
 		Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7 L_24 = V_8;
 		NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D((&V_6), 0, L_24, NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:34>
 		il2cpp_codegen_initobj((&V_8), sizeof(Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7));
 		int32_t L_25;
 		L_25 = RectInt_get_xMin_mA5FB5AF1133380E080CF750D21327DE27EADEE1B_inline((&V_2), NULL);
@@ -10474,6 +11041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadEl
 		(&V_8)->___uv = L_33;
 		Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7 L_34 = V_8;
 		NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D((&V_6), 1, L_34, NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:35>
 		il2cpp_codegen_initobj((&V_8), sizeof(Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7));
 		int32_t L_35;
 		L_35 = RectInt_get_xMax_mBA05CE52847E3D3CB8295055706B3E0D4350E9F0_inline((&V_2), NULL);
@@ -10498,6 +11066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadEl
 		(&V_8)->___uv = L_43;
 		Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7 L_44 = V_8;
 		NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D((&V_6), 2, L_44, NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:36>
 		il2cpp_codegen_initobj((&V_8), sizeof(Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7));
 		int32_t L_45;
 		L_45 = RectInt_get_xMax_mBA05CE52847E3D3CB8295055706B3E0D4350E9F0_inline((&V_2), NULL);
@@ -10522,12 +11091,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadEl
 		(&V_8)->___uv = L_53;
 		Vertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7 L_54 = V_8;
 		NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D((&V_6), 3, L_54, NativeSlice_1_set_Item_mA399DFB2E256B56A7CFF60590B546F63F036C29D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:38>
 		NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_7), 0, (uint16_t)0, NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:39>
 		NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_7), 1, (uint16_t)1, NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:40>
 		NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_7), 2, (uint16_t)2, NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:41>
 		NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_7), 3, (uint16_t)2, NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:42>
 		NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_7), 4, (uint16_t)3, NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:43>
 		NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_7), 5, (uint16_t)0, NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:45>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_55 = ___0_mgc;
 		NullCheck(L_55);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_56;
@@ -10547,6 +11123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildRenderTreeQuadEl
 
 IL_0215:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:48>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_63 = ___0_mgc;
 		NullCheck(L_63);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_64;
@@ -10557,9 +11134,11 @@ IL_0215:
 		L_66 = MeshGenerationContext_get_parentEntry_m3268F4013D059959D8D269C0093B604D74B22313_inline(L_65, NULL);
 		NullCheck(L_64);
 		EntryRecorder_DrawChildren_m491DC7298B6E48B30D75D95F8026AB0083CE63CB_inline(L_64, L_66, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:49>
 		return;
 	}
 }
+// Method Definition Index: 23019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildStandardElement_m4D8EE7A7848AEB4BBAA64C99C085D71AEB3E461D (BaseElementBuilder_t7AD7947872717E2F4C56F8A02A656F63A563DAFE* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10592,22 +11171,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildStandardElement_
 	bool V_18 = false;
 	bool V_19 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:53>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
 		L_1 = MeshGenerationContext_get_visualElement_m5BD62AB93701F205885266F97A216B7E0EE7BC31_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:54>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_2 = ___0_mgc;
 		NullCheck(L_2);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3;
 		L_3 = MeshGenerationContext_get_renderData_m9AB9D0080F42A314BCB2B5C057A8CE3714DCBD5F_inline(L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:56>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = V_0;
 		NullCheck(L_4);
 		bool L_5;
 		L_5 = VisualElement_get_areAncestorsAndSelfDisplayed_m155C85DE4C859BE338C58CDC5695079123DAD625(L_4, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D(L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:58>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6 = V_0;
 		NullCheck(L_6);
 		bool L_7;
@@ -10620,6 +11203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildStandardElement_
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:59>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_9 = ___0_mgc;
 		NullCheck(L_9);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_10;
@@ -10634,11 +11218,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_BuildStandardElement_
 
 IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:61>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_13 = V_1;
 		NullCheck(L_13);
 		bool L_14;
 		L_14 = RenderData_get_isGroupTransform_m6468EE90AFB0A8428B7303E799083782E8B42835_inline(L_13, NULL);
 		V_2 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:62>
 		bool L_15 = V_2;
 		V_7 = L_15;
 		bool L_16 = V_7;
@@ -10648,6 +11234,7 @@ IL_0039:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:63>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_17 = ___0_mgc;
 		NullCheck(L_17);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_18;
@@ -10662,6 +11249,7 @@ IL_0039:
 
 IL_0059:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:65>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_21 = V_0;
 		NullCheck(L_21);
 		RuntimeObject* L_22;
@@ -10670,13 +11258,16 @@ IL_0059:
 		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD L_23;
 		L_23 = InterfaceFuncInvoker0< MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD >::Invoke(66, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_22);
 		V_3 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:66>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_24;
 		L_24 = MaterialDefinition_get_material_mCED08D5D5953280A579C98C91C4C085237AC7E8B((&V_3), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_25;
 		L_25 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_24, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		V_4 = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:67>
 		V_5 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:69>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_26 = V_0;
 		NullCheck(L_26);
 		bool L_27;
@@ -10689,6 +11280,7 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:71>
 		bool L_29 = V_4;
 		V_9 = L_29;
 		bool L_30 = V_9;
@@ -10698,6 +11290,7 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:72>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_31 = ___0_mgc;
 		NullCheck(L_31);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_32;
@@ -10713,15 +11306,21 @@ IL_0059:
 
 IL_009f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:74>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_36 = ___0_mgc;
 		VirtualActionInvoker1< MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* >::Invoke(5, __this, L_36);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:75>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_37 = ___0_mgc;
 		VirtualActionInvoker1< MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* >::Invoke(6, __this, L_37);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:76>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_38 = ___0_mgc;
 		BaseElementBuilder_PushVisualElementClipping_m0D2CCFD1E11F03987348DE77082DB3BB77BF6480(__this, L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:77>
 		V_5 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:78>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_39 = ___0_mgc;
 		BaseElementBuilder_InvokeGenerateVisualContent_m2B16126E300614FB43930C53A6FD89530559DFAA(L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:80>
 		bool L_40 = V_4;
 		V_10 = L_40;
 		bool L_41 = V_10;
@@ -10731,6 +11330,7 @@ IL_009f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:81>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_42 = ___0_mgc;
 		NullCheck(L_42);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_43;
@@ -10750,14 +11350,17 @@ IL_00db:
 
 IL_00de:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:85>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_46 = V_1;
 		NullCheck(L_46);
 		int32_t L_47 = L_46->___clipMethod;
 		V_11 = (bool)((((int32_t)L_47) == ((int32_t)4))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:86>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_48 = V_1;
 		NullCheck(L_48);
 		int32_t L_49 = L_48->___clipMethod;
 		V_12 = (bool)((((int32_t)L_49) == ((int32_t)2))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:89>
 		bool L_50 = V_12;
 		bool L_51 = V_11;
 		V_13 = (bool)((int32_t)((int32_t)L_50|(int32_t)L_51));
@@ -10768,6 +11371,7 @@ IL_00de:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:91>
 		bool L_53 = V_4;
 		V_14 = L_53;
 		bool L_54 = V_14;
@@ -10777,6 +11381,7 @@ IL_00de:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:92>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_55 = ___0_mgc;
 		NullCheck(L_55);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_56;
@@ -10792,9 +11397,12 @@ IL_00de:
 
 IL_011c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:94>
 		V_5 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:95>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_60 = ___0_mgc;
 		BaseElementBuilder_PushVisualElementClipping_m0D2CCFD1E11F03987348DE77082DB3BB77BF6480(__this, L_60, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:97>
 		bool L_61 = V_4;
 		V_15 = L_61;
 		bool L_62 = V_15;
@@ -10804,6 +11412,7 @@ IL_011c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:98>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_63 = ___0_mgc;
 		NullCheck(L_63);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_64;
@@ -10826,6 +11435,7 @@ IL_0142:
 
 IL_0143:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:102>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_67 = ___0_mgc;
 		NullCheck(L_67);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_68;
@@ -10836,6 +11446,7 @@ IL_0143:
 		L_70 = MeshGenerationContext_get_parentEntry_m3268F4013D059959D8D269C0093B604D74B22313_inline(L_69, NULL);
 		NullCheck(L_68);
 		EntryRecorder_DrawChildren_m491DC7298B6E48B30D75D95F8026AB0083CE63CB_inline(L_68, L_70, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:104>
 		bool L_71 = V_5;
 		V_16 = L_71;
 		bool L_72 = V_16;
@@ -10845,6 +11456,7 @@ IL_0143:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:106>
 		bool L_73 = V_4;
 		V_17 = L_73;
 		bool L_74 = V_17;
@@ -10854,6 +11466,7 @@ IL_0143:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:107>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_75 = ___0_mgc;
 		NullCheck(L_75);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_76;
@@ -10869,8 +11482,10 @@ IL_0143:
 
 IL_0179:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:109>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_80 = ___0_mgc;
 		BaseElementBuilder_PopVisualElementClipping_mD22B5E160632B963701D2F9A06BC76E4EC864CCC(L_80, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:111>
 		bool L_81 = V_4;
 		V_18 = L_81;
 		bool L_82 = V_18;
@@ -10880,6 +11495,7 @@ IL_0179:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:112>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_83 = ___0_mgc;
 		NullCheck(L_83);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_84;
@@ -10898,6 +11514,7 @@ IL_019a:
 
 IL_019b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:115>
 		bool L_87 = V_2;
 		V_19 = L_87;
 		bool L_88 = V_19;
@@ -10907,6 +11524,7 @@ IL_019b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:116>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_89 = ___0_mgc;
 		NullCheck(L_89);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_90;
@@ -10921,20 +11539,24 @@ IL_019b:
 
 IL_01b4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:117>
 		return;
 	}
 }
+// Method Definition Index: 23024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_PushVisualElementClipping_m0D2CCFD1E11F03987348DE77082DB3BB77BF6480 (BaseElementBuilder_t7AD7947872717E2F4C56F8A02A656F63A563DAFE* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* V_0 = NULL;
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:129>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_1;
 		L_1 = MeshGenerationContext_get_renderData_m9AB9D0080F42A314BCB2B5C057A8CE3714DCBD5F_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:131>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_2 = V_0;
 		NullCheck(L_2);
 		int32_t L_3 = L_2->___clipMethod;
@@ -10946,6 +11568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_PushVisualElementClip
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:133>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_5 = ___0_mgc;
 		NullCheck(L_5);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_6;
@@ -10961,6 +11584,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_PushVisualElementClip
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:135>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_9 = V_0;
 		NullCheck(L_9);
 		int32_t L_10 = L_9->___clipMethod;
@@ -10972,6 +11596,7 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:137>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_12 = ___0_mgc;
 		NullCheck(L_12);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_13;
@@ -10982,8 +11607,10 @@ IL_002b:
 		L_15 = MeshGenerationContext_get_parentEntry_m3268F4013D059959D8D269C0093B604D74B22313_inline(L_14, NULL);
 		NullCheck(L_13);
 		EntryRecorder_BeginStencilMask_m85530E539AE187A4CBA03393D5C4CBFA55415FD9_inline(L_13, L_15, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:138>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_16 = ___0_mgc;
 		VirtualActionInvoker1< MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* >::Invoke(7, __this, L_16);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:139>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_17 = ___0_mgc;
 		NullCheck(L_17);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_18;
@@ -10998,6 +11625,7 @@ IL_002b:
 
 IL_0066:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:141>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_21 = ___0_mgc;
 		NullCheck(L_21);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_22;
@@ -11008,20 +11636,24 @@ IL_0066:
 		L_24 = MeshGenerationContext_get_parentEntry_m3268F4013D059959D8D269C0093B604D74B22313_inline(L_23, NULL);
 		NullCheck(L_22);
 		EntryRecorder_PushClippingRect_m616AA9E86D959B594749E2F0104425B71D91497A_inline(L_22, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:142>
 		return;
 	}
 }
+// Method Definition Index: 23025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_PopVisualElementClipping_mD22B5E160632B963701D2F9A06BC76E4EC864CCC (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* V_0 = NULL;
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:146>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_1;
 		L_1 = MeshGenerationContext_get_renderData_m9AB9D0080F42A314BCB2B5C057A8CE3714DCBD5F_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:148>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_2 = ___0_mgc;
 		NullCheck(L_2);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_3;
@@ -11032,6 +11664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_PopVisualElementClipp
 		L_5 = MeshGenerationContext_get_parentEntry_m3268F4013D059959D8D269C0093B604D74B22313_inline(L_4, NULL);
 		NullCheck(L_3);
 		EntryRecorder_PopClippingRect_m3A08A776F7007F80F9B9D1AFE7A8F4043FB30E3C_inline(L_3, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:150>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_6 = V_0;
 		NullCheck(L_6);
 		int32_t L_7 = L_6->___clipMethod;
@@ -11043,6 +11676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_PopVisualElementClipp
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:151>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_9 = ___0_mgc;
 		NullCheck(L_9);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_10;
@@ -11058,6 +11692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_PopVisualElementClipp
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:152>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_13 = V_0;
 		NullCheck(L_13);
 		int32_t L_14 = L_13->___clipMethod;
@@ -11069,6 +11704,7 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:153>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_16 = ___0_mgc;
 		NullCheck(L_16);
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_17;
@@ -11083,9 +11719,11 @@ IL_003b:
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:154>
 		return;
 	}
 }
+// Method Definition Index: 23026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_InvokeGenerateVisualContent_m2B16126E300614FB43930C53A6FD89530559DFAA (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11096,23 +11734,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder_InvokeGenerateVisualC
 	}
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:158>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
 		L_1 = MeshGenerationContext_get_visualElement_m5BD62AB93701F205885266F97A216B7E0EE7BC31_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:160>
 		il2cpp_codegen_runtime_class_init_inline(Painter2D_t537467DC4761991243516EDAC5DA2949FEC24837_il2cpp_TypeInfo_var);
 		Painter2D_set_isPainterActive_m9A5949AFDCA7EDA52F1244D8594EB72688D4F6B5_inline((bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:161>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = V_0;
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_3 = ___0_mgc;
 		NullCheck(L_2);
 		VisualElement_InvokeGenerateVisualContent_m7882F56F4FFEA0E26B9BE1109BF930B5EE43F2DF(L_2, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:162>
 		Painter2D_set_isPainterActive_m9A5949AFDCA7EDA52F1244D8594EB72688D4F6B5_inline((bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:163>
 		return;
 	}
 }
+// Method Definition Index: 23027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder__ctor_m7D5319BA8CC50A5DB218FA57B5C7641D7368764C (BaseElementBuilder_t7AD7947872717E2F4C56F8A02A656F63A563DAFE* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
@@ -11126,16 +11771,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseElementBuilder__ctor_m7D5319BA8CC50A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder__ctor_m2D937492325909379DC5469492DAEADDACFEF29E (DefaultElementBuilder_tC0D3D375E5AA4C700DF3020A6D8EE04D3384CA3C* __this, RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* ___0_renderTreeManager, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:170>
 		BaseElementBuilder__ctor_m7D5319BA8CC50A5DB218FA57B5C7641D7368764C(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:172>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_0 = ___0_renderTreeManager;
 		__this->___m_RenderTreeManager = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RenderTreeManager), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:173>
 		return;
 	}
 }
+// Method Definition Index: 23029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DefaultElementBuilder_RequiresStencilMask_m42C98E2A6BBF0FB3A9C78D8221E07BD6A390BEF8 (DefaultElementBuilder_tC0D3D375E5AA4C700DF3020A6D8EE04D3384CA3C* __this, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11147,6 +11797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DefaultElementBuilder_RequiresStencilMas
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:177>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11178,10 +11829,12 @@ IL_0012:
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:178>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 23030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementBackground_m153E5FC519CE891ACB77421F63C322A0A03F7988 (DefaultElementBuilder_tC0D3D375E5AA4C700DF3020A6D8EE04D3384CA3C* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11304,21 +11957,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementB
 	memset((&G_B44_3), 0, sizeof(G_B44_3));
 	int32_t G_B56_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:182>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
 		L_1 = MeshGenerationContext_get_visualElement_m5BD62AB93701F205885266F97A216B7E0EE7BC31_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:183>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_2 = ___0_mgc;
 		NullCheck(L_2);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3;
 		L_3 = MeshGenerationContext_get_renderData_m9AB9D0080F42A314BCB2B5C057A8CE3714DCBD5F_inline(L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:185>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = V_0;
 		NullCheck(L_4);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
 		L_5 = VisualElement_get_layoutSize_m9BD5E3873E98B8D66582571A7F62F890FE970F70_inline(L_4, NULL);
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:186>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_2;
 		float L_7 = L_6.___x;
 		if ((((float)L_7) <= ((float)(1.0E-30f))))
@@ -11348,31 +12005,37 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:187>
 		goto IL_06bc;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:189>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_11 = V_0;
 		NullCheck(L_11);
 		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_12;
 		L_12 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_11, NULL);
 		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C L_13 = (*(ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C*)L_12);
 		V_3 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:191>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = V_2;
 		float L_15 = L_14.___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16 = V_2;
 		float L_17 = L_16.___y;
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&V_4), (0.0f), (0.0f), L_15, L_17, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:194>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_18;
 		L_18 = ComputedStyle_get_backgroundColor_m504A3843A96727FD70B1ACA523F27EAD1BAF8A21((&V_3), NULL);
 		V_5 = L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:195>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_19 = V_1;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20 = V_5;
 		float L_21 = L_20.___a;
 		NullCheck(L_19);
 		L_19->___backgroundAlpha = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:197>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_22 = V_5;
 		float L_23 = L_22.___a;
 		V_10 = (bool)((((float)L_23) > ((float)(1.0E-30f)))? 1 : 0);
@@ -11383,6 +12046,7 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:200>
 		il2cpp_codegen_initobj((&V_12), sizeof(RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D));
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_25 = V_4;
 		(&V_12)->___rect = L_25;
@@ -11406,6 +12070,7 @@ IL_0041:
 		(&V_12)->___playmodeTintColor = L_33;
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_34 = V_12;
 		V_11 = L_34;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:210>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_35 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_36 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_11)->___topLeftRadius);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_37 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_11)->___bottomLeftRadius);
@@ -11413,8 +12078,10 @@ IL_0041:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_39 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_11)->___bottomRightRadius);
 		il2cpp_codegen_runtime_class_init_inline(MeshGenerator_t22961EB21257C82AF8E8CF5056B80FCA6B850B25_il2cpp_TypeInfo_var);
 		MeshGenerator_GetVisualElementRadii_mAB1D39D828285E5478677FF72CF3F4A00414766C(L_35, L_36, L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:216>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_40 = V_0;
 		MeshGenerator_AdjustBackgroundSizeForBorders_mF0BF9B3A781EA6FF5636C5E1EB5FB6D983132A14(L_40, (&V_11), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:218>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_41 = ___0_mgc;
 		NullCheck(L_41);
 		RuntimeObject* L_42;
@@ -11426,6 +12093,7 @@ IL_0041:
 
 IL_0136:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:221>
 		int32_t L_44;
 		L_44 = ComputedStyle_get_unitySliceLeft_mAF9F39984C608FE1F1FEBCE6779EE1BE77C5D72F((&V_3), NULL);
 		int32_t L_45;
@@ -11435,7 +12103,9 @@ IL_0136:
 		int32_t L_47;
 		L_47 = ComputedStyle_get_unitySliceBottom_m8C7E80317111D45183392C3C28974D1462D45032((&V_3), NULL);
 		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&V_6), ((float)L_44), ((float)L_45), ((float)L_46), ((float)L_47), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:227>
 		il2cpp_codegen_initobj((&V_7), sizeof(RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:228>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_48 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_49 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_7)->___topLeftRadius);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_50 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_7)->___bottomLeftRadius);
@@ -11443,9 +12113,11 @@ IL_0136:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_52 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_7)->___bottomRightRadius);
 		il2cpp_codegen_runtime_class_init_inline(MeshGenerator_t22961EB21257C82AF8E8CF5056B80FCA6B850B25_il2cpp_TypeInfo_var);
 		MeshGenerator_GetVisualElementRadii_mAB1D39D828285E5478677FF72CF3F4A00414766C(L_48, L_49, L_50, L_51, L_52, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:234>
 		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_53;
 		L_53 = ComputedStyle_get_backgroundImage_mDA7EAE73F023BAEC1831613F8AE8168E5065E68C((&V_3), NULL);
 		V_8 = L_53;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:235>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_54;
 		L_54 = Background_get_texture_mB5F42EF624BBBF324E912C2C0AD9439DAD9C2491((&V_8), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11503,7 +12175,9 @@ IL_01ce:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:238>
 		il2cpp_codegen_initobj((&V_14), sizeof(RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:239>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_63 = V_0;
 		NullCheck(L_63);
 		RuntimeObject* L_64;
@@ -11512,11 +12186,13 @@ IL_01ce:
 		float L_65;
 		L_65 = InterfaceFuncInvoker0< float >::Invoke(71, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_64);
 		V_15 = L_65;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:240>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_66 = V_0;
 		NullCheck(L_66);
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_67;
 		L_67 = VisualElement_get_playModeTintColor_m2B313C47524EEFC081AD2C2BE13A65209344AEDE(L_66, NULL);
 		V_16 = L_67;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:242>
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_68;
 		L_68 = ComputedStyle_get_backgroundPositionX_m0C634D48C84E4BE9CD43B5F812C719CFEEF10DE2((&V_3), NULL);
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_69;
@@ -11528,6 +12204,7 @@ IL_01ce:
 		int32_t L_72;
 		L_72 = BackgroundPropertyHelper_ResolveUnityBackgroundScaleMode_m59CA67E3499FBF6532371E823669B66DFAC09F63(L_68, L_69, L_70, L_71, (&V_18), NULL);
 		V_17 = L_72;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:248>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_73;
 		L_73 = Background_get_texture_mB5F42EF624BBBF324E912C2C0AD9439DAD9C2491((&V_8), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11541,6 +12218,7 @@ IL_01ce:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:250>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_76 = V_6;
 		float L_77 = L_76.___x;
 		int32_t L_78;
@@ -11587,6 +12265,7 @@ IL_026c:
 IL_026d:
 	{
 		V_20 = (bool)G_B19_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:255>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_88 = V_4;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_89;
 		memset((&L_89), 0, sizeof(L_89));
@@ -11650,6 +12329,7 @@ IL_02a1:
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_95;
 		L_95 = RectangleParams_MakeTextured_m129876E1633664DFEE20DF7711D6C81A39E288E7(G_B24_3, G_B24_2, G_B24_1, G_B24_0, L_94, NULL);
 		V_14 = L_95;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:262>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_96 = V_14;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_97 = L_96.___texture;
 		NullCheck(L_97);
@@ -11669,6 +12349,7 @@ IL_02a1:
 
 IL_02e0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:264>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_103;
 		L_103 = Background_get_sprite_m256B207C4821A236775103B4099FFCEF259ABDC4((&V_8), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11682,6 +12363,7 @@ IL_02e0:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:266>
 		bool L_106 = V_18;
 		if (!L_106)
 		{
@@ -11702,6 +12384,7 @@ IL_0302:
 IL_0303:
 	{
 		V_22 = (bool)G_B29_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:268>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_108 = V_4;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_109;
 		memset((&L_109), 0, sizeof(L_109));
@@ -11746,6 +12429,7 @@ IL_0330:
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_116;
 		L_116 = RectangleParams_MakeSprite_m2C67648DB5BD19872E71610FC5CF0D7FEF90F17C(G_B32_3, G_B32_2, G_B32_1, G_B32_0, L_113, L_114, (&V_6), L_115, NULL);
 		V_14 = L_116;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:278>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_117 = V_14;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_118 = L_117.___texture;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11759,6 +12443,7 @@ IL_0330:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:280>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_121;
 		L_121 = Background_get_sprite_m256B207C4821A236775103B4099FFCEF259ABDC4((&V_8), NULL);
 		NullCheck(L_121);
@@ -11784,6 +12469,7 @@ IL_0330:
 
 IL_039e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:283>
 		float L_128 = V_15;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_129 = V_0;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_130;
@@ -11797,6 +12483,7 @@ IL_039e:
 
 IL_03b6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:285>
 		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_132;
 		L_132 = Background_get_renderTexture_m1C191641D51A335D3EAA26C0552D6969BE08B092((&V_8), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11810,6 +12497,7 @@ IL_03b6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:287>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_135 = V_4;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_136;
 		memset((&L_136), 0, sizeof(L_136));
@@ -11820,6 +12508,7 @@ IL_03b6:
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_139;
 		L_139 = RectangleParams_MakeTextured_m129876E1633664DFEE20DF7711D6C81A39E288E7(L_135, L_136, L_137, 2, L_138, NULL);
 		V_14 = L_139;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:294>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_140 = V_14;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_141 = L_140.___texture;
 		NullCheck(L_141);
@@ -11839,6 +12528,7 @@ IL_03b6:
 
 IL_042c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:297>
 		VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC* L_147;
 		L_147 = Background_get_vectorImage_mE0E820B1991F56BBCE8A9EE63B7A20BF843BD455((&V_8), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -11852,6 +12542,7 @@ IL_042c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:300>
 		bool L_150 = V_18;
 		if (!L_150)
 		{
@@ -11872,6 +12563,7 @@ IL_044b:
 IL_044c:
 	{
 		V_27 = (bool)G_B41_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:302>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_152 = V_4;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_153;
 		memset((&L_153), 0, sizeof(L_153));
@@ -11913,6 +12605,7 @@ IL_0479:
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_158;
 		L_158 = RectangleParams_MakeVectorTextured_mF9BB4A205846B07512CFCFA6C4308D679853D9E1(G_B44_3, G_B44_2, G_B44_1, G_B44_0, L_157, NULL);
 		V_14 = L_158;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:309>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_159 = V_14;
 		VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC* L_160 = L_159.___vectorImage;
 		NullCheck(L_160);
@@ -11931,18 +12624,23 @@ IL_0479:
 
 IL_04bb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:312>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_168 = V_7;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_169 = L_168.___topLeftRadius;
 		(&V_14)->___topLeftRadius = L_169;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:313>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_170 = V_7;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_171 = L_170.___topRightRadius;
 		(&V_14)->___topRightRadius = L_171;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:314>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_172 = V_7;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_173 = L_172.___bottomRightRadius;
 		(&V_14)->___bottomRightRadius = L_173;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:315>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_174 = V_7;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_175 = L_174.___bottomLeftRadius;
 		(&V_14)->___bottomLeftRadius = L_175;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:317>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_176 = V_6;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_177;
 		L_177 = Vector4_get_zero_m3D61F5FA9483CD9C08977D9D8852FB448B4CE6D1_inline(NULL);
@@ -11956,28 +12654,34 @@ IL_04bb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:319>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_180 = V_6;
 		float L_181 = L_180.___x;
 		int32_t L_182;
 		L_182 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_181, NULL);
 		(&V_14)->___leftSlice = L_182;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:320>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_183 = V_6;
 		float L_184 = L_183.___y;
 		int32_t L_185;
 		L_185 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_184, NULL);
 		(&V_14)->___topSlice = L_185;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:321>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_186 = V_6;
 		float L_187 = L_186.___z;
 		int32_t L_188;
 		L_188 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_187, NULL);
 		(&V_14)->___rightSlice = L_188;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:322>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_189 = V_6;
 		float L_190 = L_189.___w;
 		int32_t L_191;
 		L_191 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_190, NULL);
 		(&V_14)->___bottomSlice = L_191;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:323>
 		float L_192 = V_15;
 		(&V_14)->___sliceScale = L_192;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:324>
 		int32_t L_193;
 		L_193 = ComputedStyle_get_unitySliceType_m32B1EDAE5A7DB19AED31742F3312021C11CD3C99((&V_3), NULL);
 		V_29 = (bool)((((int32_t)L_193) == ((int32_t)1))? 1 : 0);
@@ -11988,6 +12692,7 @@ IL_04bb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:325>
 		int32_t* L_195 = (int32_t*)(&(&V_14)->___meshFlags);
 		int32_t* L_196 = L_195;
 		int32_t L_197 = *((int32_t*)L_196);
@@ -11996,6 +12701,7 @@ IL_04bb:
 
 IL_057a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:328>
 		bool L_198 = V_18;
 		V_30 = (bool)((((int32_t)L_198) == ((int32_t)0))? 1 : 0);
 		bool L_199 = V_30;
@@ -12005,15 +12711,19 @@ IL_057a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:330>
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_200;
 		L_200 = BackgroundPropertyHelper_ConvertScaleModeToBackgroundPosition_m9BAD4DCBBD38A291D0B1A75C49DC23D1087CC47D(0, NULL);
 		(&V_14)->___backgroundPositionX = L_200;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:331>
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_201;
 		L_201 = BackgroundPropertyHelper_ConvertScaleModeToBackgroundPosition_m9BAD4DCBBD38A291D0B1A75C49DC23D1087CC47D(0, NULL);
 		(&V_14)->___backgroundPositionY = L_201;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:332>
 		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F L_202;
 		L_202 = BackgroundPropertyHelper_ConvertScaleModeToBackgroundRepeat_m10A953A3406245B351877DADCF9768BB3BBDD2D3(0, NULL);
 		(&V_14)->___backgroundRepeat = L_202;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:333>
 		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 L_203;
 		L_203 = BackgroundPropertyHelper_ConvertScaleModeToBackgroundSize_m5E02DC35A12F72925AF845B0FFE2541AE8826CAD(0, NULL);
 		(&V_14)->___backgroundSize = L_203;
@@ -12022,15 +12732,19 @@ IL_057a:
 
 IL_05bd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:337>
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_204;
 		L_204 = ComputedStyle_get_backgroundPositionX_m0C634D48C84E4BE9CD43B5F812C719CFEEF10DE2((&V_3), NULL);
 		(&V_14)->___backgroundPositionX = L_204;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:338>
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_205;
 		L_205 = ComputedStyle_get_backgroundPositionY_m6E2A4CA5944F68551BEC6D3371625F077EA80FEC((&V_3), NULL);
 		(&V_14)->___backgroundPositionY = L_205;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:339>
 		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F L_206;
 		L_206 = ComputedStyle_get_backgroundRepeat_m65F461A96E6BAD07DF57530E1F7BD3B5E45756AF((&V_3), NULL);
 		(&V_14)->___backgroundRepeat = L_206;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:340>
 		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 L_207;
 		L_207 = ComputedStyle_get_backgroundSize_mD90708BC43E054958E859DD0567F467304B4AC36((&V_3), NULL);
 		(&V_14)->___backgroundSize = L_207;
@@ -12043,15 +12757,19 @@ IL_05f7:
 
 IL_05fa:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:345>
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_208;
 		L_208 = ComputedStyle_get_backgroundPositionX_m0C634D48C84E4BE9CD43B5F812C719CFEEF10DE2((&V_3), NULL);
 		(&V_14)->___backgroundPositionX = L_208;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:346>
 		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_209;
 		L_209 = ComputedStyle_get_backgroundPositionY_m6E2A4CA5944F68551BEC6D3371625F077EA80FEC((&V_3), NULL);
 		(&V_14)->___backgroundPositionY = L_209;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:347>
 		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F L_210;
 		L_210 = ComputedStyle_get_backgroundRepeat_m65F461A96E6BAD07DF57530E1F7BD3B5E45756AF((&V_3), NULL);
 		(&V_14)->___backgroundRepeat = L_210;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:348>
 		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 L_211;
 		L_211 = ComputedStyle_get_backgroundSize_mD90708BC43E054958E859DD0567F467304B4AC36((&V_3), NULL);
 		(&V_14)->___backgroundSize = L_211;
@@ -12059,9 +12777,11 @@ IL_05fa:
 
 IL_0634:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:352>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_212;
 		L_212 = ComputedStyle_get_unityBackgroundImageTintColor_mA6C8A9BCBC7585D3DD68B1E3EEC7FD3238DD016A((&V_3), NULL);
 		(&V_14)->___color = L_212;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:353>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_213 = __this->___m_RenderTreeManager;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_214 = V_0;
 		NullCheck(L_214);
@@ -12071,9 +12791,11 @@ IL_0634:
 		ColorPage_t7C2B8995DE8D27CED5E55F7BFE4E6C70C971FAE0 L_217;
 		L_217 = ColorPage_Init_m643EFF8384EB669471F8C539FE932ED6F26C857A(L_213, L_216, NULL);
 		(&V_14)->___colorPage = L_217;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:355>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_218 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(MeshGenerator_t22961EB21257C82AF8E8CF5056B80FCA6B850B25_il2cpp_TypeInfo_var);
 		MeshGenerator_AdjustBackgroundSizeForBorders_mF0BF9B3A781EA6FF5636C5E1EB5FB6D983132A14(L_218, (&V_14), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:357>
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_219 = V_14;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_220 = L_219.___texture;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -12109,6 +12831,7 @@ IL_0687:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:359>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_226 = ___0_mgc;
 		NullCheck(L_226);
 		RuntimeObject* L_227;
@@ -12129,6 +12852,7 @@ IL_0687:
 
 IL_06ab:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:363>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_233 = ___0_mgc;
 		NullCheck(L_233);
 		RuntimeObject* L_234;
@@ -12144,9 +12868,11 @@ IL_06bb:
 
 IL_06bc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:366>
 		return;
 	}
 }
+// Method Definition Index: 23031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementBorder_mB924C176116DD7B3DDBE54A617EEBFA206FF2C5D (DefaultElementBuilder_tC0D3D375E5AA4C700DF3020A6D8EE04D3384CA3C* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12171,21 +12897,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementB
 	int32_t G_B3_0 = 0;
 	int32_t G_B9_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:370>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
 		L_1 = MeshGenerationContext_get_visualElement_m5BD62AB93701F205885266F97A216B7E0EE7BC31_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:371>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_2 = ___0_mgc;
 		NullCheck(L_2);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3;
 		L_3 = MeshGenerationContext_get_renderData_m9AB9D0080F42A314BCB2B5C057A8CE3714DCBD5F_inline(L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:373>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = V_0;
 		NullCheck(L_4);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
 		L_5 = VisualElement_get_layoutSize_m9BD5E3873E98B8D66582571A7F62F890FE970F70_inline(L_4, NULL);
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:375>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_2;
 		float L_7 = L_6.___x;
 		if ((!(((float)L_7) >= ((float)(1.0E-30f)))))
@@ -12215,11 +12945,13 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:377>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_11 = V_0;
 		NullCheck(L_11);
 		RuntimeObject* L_12;
 		L_12 = VisualElement_get_resolvedStyle_m3885B7534A94E0BCE024A9621465A0F273DA0AEB(L_11, NULL);
 		V_4 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:378>
 		RuntimeObject* L_13 = V_4;
 		NullCheck(L_13);
 		float L_14;
@@ -12273,6 +13005,7 @@ IL_0081:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:380>
 		il2cpp_codegen_initobj((&V_7), sizeof(BorderParams_tA3F0684BE19E681B68F40A773737978EB3FD1509));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_22 = V_2;
 		float L_23 = L_22.___x;
@@ -12357,6 +13090,7 @@ IL_0081:
 		(&V_7)->___playmodeTintColor = L_60;
 		BorderParams_tA3F0684BE19E681B68F40A773737978EB3FD1509 L_61 = V_7;
 		V_6 = L_61;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:399>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_62 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_63 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_6)->___topLeftRadius);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_64 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_6)->___bottomLeftRadius);
@@ -12364,6 +13098,7 @@ IL_0081:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_66 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&(&V_6)->___bottomRightRadius);
 		il2cpp_codegen_runtime_class_init_inline(MeshGenerator_t22961EB21257C82AF8E8CF5056B80FCA6B850B25_il2cpp_TypeInfo_var);
 		MeshGenerator_GetVisualElementRadii_mAB1D39D828285E5478677FF72CF3F4A00414766C(L_62, L_63, L_64, L_65, L_66, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:405>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_67 = ___0_mgc;
 		NullCheck(L_67);
 		RuntimeObject* L_68;
@@ -12379,9 +13114,11 @@ IL_01c8:
 
 IL_01c9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:408>
 		return;
 	}
 }
+// Method Definition Index: 23032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementStencilMask_mC9F7B7D04FF76B1467F18E44D0570A846E12098C (DefaultElementBuilder_tC0D3D375E5AA4C700DF3020A6D8EE04D3384CA3C* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12392,6 +13129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementS
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:412>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
@@ -12407,6 +13145,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementS
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:416>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_4 = ___0_mgc;
 		VirtualActionInvoker1< MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* >::Invoke(5, __this, L_4);
 		goto IL_0021;
@@ -12414,15 +13153,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_DrawVisualElementS
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:418>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_5 = ___0_mgc;
 		DefaultElementBuilder_GenerateStencilClipEntryForRoundedRectBackground_m45FE22A65CDEB1A0030C86D6D3D145FB70929D9A(L_5, NULL);
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:419>
 		return;
 	}
 }
+// Method Definition Index: 23033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_GenerateStencilClipEntryForRoundedRectBackground_m45FE22A65CDEB1A0030C86D6D3D145FB70929D9A (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12458,16 +13200,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_GenerateStencilCli
 	bool V_14 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:423>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1;
 		L_1 = MeshGenerationContext_get_visualElement_m5BD62AB93701F205885266F97A216B7E0EE7BC31_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:425>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_2 = V_0;
 		NullCheck(L_2);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
 		L_3 = VisualElement_get_layoutSize_m9BD5E3873E98B8D66582571A7F62F890FE970F70_inline(L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:426>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_1;
 		float L_5 = L_4.___x;
 		if ((((float)L_5) <= ((float)(1.0E-30f))))
@@ -12497,39 +13242,47 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:427>
 		goto IL_0232;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:429>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_9 = V_0;
 		NullCheck(L_9);
 		RuntimeObject* L_10;
 		L_10 = VisualElement_get_resolvedStyle_m3885B7534A94E0BCE024A9621465A0F273DA0AEB(L_9, NULL);
 		V_2 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:431>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_11 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(MeshGenerator_t22961EB21257C82AF8E8CF5056B80FCA6B850B25_il2cpp_TypeInfo_var);
 		MeshGenerator_GetVisualElementRadii_mAB1D39D828285E5478677FF72CF3F4A00414766C(L_11, (&V_3), (&V_5), (&V_4), (&V_6), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:432>
 		RuntimeObject* L_12 = V_2;
 		NullCheck(L_12);
 		float L_13;
 		L_13 = InterfaceFuncInvoker0< float >::Invoke(21, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_12);
 		V_7 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:433>
 		RuntimeObject* L_14 = V_2;
 		NullCheck(L_14);
 		float L_15;
 		L_15 = InterfaceFuncInvoker0< float >::Invoke(15, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_14);
 		V_8 = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:434>
 		RuntimeObject* L_16 = V_2;
 		NullCheck(L_16);
 		float L_17;
 		L_17 = InterfaceFuncInvoker0< float >::Invoke(13, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_16);
 		V_9 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:435>
 		RuntimeObject* L_18 = V_2;
 		NullCheck(L_18);
 		float L_19;
 		L_19 = InterfaceFuncInvoker0< float >::Invoke(17, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_18);
 		V_10 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:437>
 		il2cpp_codegen_initobj((&V_13), sizeof(RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20 = V_1;
 		float L_21 = L_20.___x;
@@ -12601,6 +13354,7 @@ IL_003a:
 		(&V_13)->___playmodeTintColor = L_55;
 		RectangleParams_t13A34E9E14DEF5B8B0349F7C543FAE7EBF22064D L_56 = V_13;
 		V_11 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:453>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_57 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_58 = L_57;
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
@@ -12608,12 +13362,14 @@ IL_003a:
 		L_59 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline(L_58, NULL);
 		float L_60 = V_8;
 		Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406_inline(L_58, ((float)il2cpp_codegen_add(L_59, L_60)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:454>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_61 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_62 = L_61;
 		float L_63;
 		L_63 = Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline(L_62, NULL);
 		float L_64 = V_7;
 		Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629_inline(L_62, ((float)il2cpp_codegen_add(L_63, L_64)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:455>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_65 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_66 = L_65;
 		float L_67;
@@ -12621,6 +13377,7 @@ IL_003a:
 		float L_68 = V_8;
 		float L_69 = V_10;
 		Rect_set_width_m93B6217CF3EFF89F9B0C81F34D7345DE90B93E5A_inline(L_66, ((float)il2cpp_codegen_subtract(L_67, ((float)il2cpp_codegen_add(L_68, L_69)))), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:456>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_70 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_71 = L_70;
 		float L_72;
@@ -12628,6 +13385,7 @@ IL_003a:
 		float L_73 = V_7;
 		float L_74 = V_9;
 		Rect_set_height_mD00038E6E06637137A5626CA8CD421924005BF03_inline(L_71, ((float)il2cpp_codegen_subtract(L_72, ((float)il2cpp_codegen_add(L_73, L_74)))), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:459>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_75 = V_0;
 		NullCheck(L_75);
 		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_76;
@@ -12642,6 +13400,7 @@ IL_003a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:461>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_79 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_80 = L_79;
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
@@ -12652,6 +13411,7 @@ IL_003a:
 		float L_83;
 		L_83 = InterfaceFuncInvoker0< float >::Invoke(46, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_82);
 		Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406_inline(L_80, ((float)il2cpp_codegen_add(L_81, L_83)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:462>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_84 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_85 = L_84;
 		float L_86;
@@ -12661,6 +13421,7 @@ IL_003a:
 		float L_88;
 		L_88 = InterfaceFuncInvoker0< float >::Invoke(48, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_87);
 		Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629_inline(L_85, ((float)il2cpp_codegen_add(L_86, L_88)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:463>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_89 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_90 = L_89;
 		float L_91;
@@ -12674,6 +13435,7 @@ IL_003a:
 		float L_95;
 		L_95 = InterfaceFuncInvoker0< float >::Invoke(47, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_94);
 		Rect_set_width_m93B6217CF3EFF89F9B0C81F34D7345DE90B93E5A_inline(L_90, ((float)il2cpp_codegen_subtract(L_91, ((float)il2cpp_codegen_add(L_93, L_95)))), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:464>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_96 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_11)->___rect);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_97 = L_96;
 		float L_98;
@@ -12691,6 +13453,7 @@ IL_003a:
 
 IL_0224:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:467>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_103 = ___0_mgc;
 		NullCheck(L_103);
 		RuntimeObject* L_104;
@@ -12702,9 +13465,11 @@ IL_0224:
 
 IL_0232:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:468>
 		return;
 	}
 }
+// Method Definition Index: 23034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_ScheduleMeshGenerationJobs_m9D90C80FB5E00942FBE4D2DA9470E761A69511C6 (DefaultElementBuilder_tC0D3D375E5AA4C700DF3020A6D8EE04D3384CA3C* __this, MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* ___0_mgc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12715,6 +13480,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_ScheduleMeshGenera
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:472>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_0 = ___0_mgc;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -12722,6 +13488,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_ScheduleMeshGenera
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_2 = ___0_mgc;
 		NullCheck(L_1);
 		InterfaceActionInvoker1< MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* >::Invoke(7, IMeshGenerator_t7D9347975F868EAA1F3EB73AC1BC4F540C8591CB_il2cpp_TypeInfo_var, L_1, L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:473>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_3 = ___0_mgc;
 		NullCheck(L_3);
 		bool L_4;
@@ -12734,6 +13501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_ScheduleMeshGenera
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:474>
 		MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* L_6 = ___0_mgc;
 		NullCheck(L_6);
 		Painter2D_t537467DC4761991243516EDAC5DA2949FEC24837* L_7;
@@ -12745,6 +13513,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultElementBuilder_ScheduleMeshGenera
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRElementBuilder.cs:475>
 		return;
 	}
 }
@@ -12756,6 +13525,7 @@ IL_0025:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshHandle__ctor_m000E1D4AFFFF44FB73C577EBACEAFE307D563BDE (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12764,6 +13534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshHandle__ctor_m000E1D4AFFFF44FB73C577
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LinkedPoolItem_1__ctor_m439AE5EBEA5134583C2F5AE554E61767646769BF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		LinkedPoolItem_1__ctor_m439AE5EBEA5134583C2F5AE554E61767646769BF(__this, LinkedPoolItem_1__ctor_m439AE5EBEA5134583C2F5AE554E61767646769BF_RuntimeMethod_var);
 		return;
@@ -12777,41 +13548,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshHandle__ctor_m000E1D4AFFFF44FB73C577
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t UIRenderDevice_get_maxVerticesPerPage_mAEF2D856352CFBCDBF341E76DC05FC15D86EE66F (const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:117>
 		return ((int32_t)65535);
 	}
 }
+// Method Definition Index: 23037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_get_breakBatches_mE0089CEE906C7B9747D0EAFD0BF0594749EFBE20 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:118>
 		bool L_0 = __this->___U3CbreakBatchesU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_set_breakBatches_m301332D143892B4498E39DED35FE0DC3256880D4 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:118>
 		bool L_0 = ___0_value;
 		__this->___U3CbreakBatchesU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 23039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_get_isFlat_mA4769C3F0E08C0FCD4BF72AFBD779355BE23C632 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:119>
 		bool L_0 = __this->___U3CisFlatU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_get_forceGammaRendering_m8570E2DCFCD8CA33956BCC45807CCAF84B23FF4B (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:120>
 		bool L_0 = __this->___U3CforceGammaRenderingU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice__cctor_mAD850EF6FD7D14FE8F890FC680895471E526E60D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12837,59 +13619,74 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice__cctor_mAD850EF6FD7D14FE8
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:104>
 		LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7* L_0 = (LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7*)il2cpp_codegen_object_new(LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7_il2cpp_TypeInfo_var);
 		LinkedList_1__ctor_m177248C72A7DFD82F212ED690BB296BCFC8BC75B(L_0, LinkedList_1__ctor_m177248C72A7DFD82F212ED690BB296BCFC8BC75B_RuntimeMethod_var);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_DeviceFreeQueue = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_DeviceFreeQueue), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:105>
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:109>
 		int32_t L_1;
 		L_1 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral89971683196E19DDC1E9D0FFA8D31AD5BF642787, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_GradientSettingsTexID = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:110>
 		int32_t L_2;
 		L_2 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteralE81D54CE15DA5FD320A4C088169F5E00A92C4F97, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_ShaderInfoTexID = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:111>
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		ProfilerMarker__ctor_mDD68B0A8B71E0301F592AF8891560150E55699C8_inline((&L_3), _stringLiteral650D8AED90738575378C56F0AC507E554DC06AF4, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerAllocate = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:112>
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_4;
 		memset((&L_4), 0, sizeof(L_4));
 		ProfilerMarker__ctor_mDD68B0A8B71E0301F592AF8891560150E55699C8_inline((&L_4), _stringLiteral60DC1357DE86AEC09CE29A262C20B6A54C35F21A, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerFree = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:113>
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		ProfilerMarker__ctor_mDD68B0A8B71E0301F592AF8891560150E55699C8_inline((&L_5), _stringLiteral3D7C239AFC6736A02BC719DBF9762D7EBE147B4C, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerAdvanceFrame = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:114>
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_6;
 		memset((&L_6), 0, sizeof(L_6));
 		ProfilerMarker__ctor_mDD68B0A8B71E0301F592AF8891560150E55699C8_inline((&L_6), _stringLiteral17C22194C41E33E9EEEDE6933DF7F3D75FF9D8C0, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerFence = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:115>
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_7;
 		memset((&L_7), 0, sizeof(L_7));
 		ProfilerMarker__ctor_mDD68B0A8B71E0301F592AF8891560150E55699C8_inline((&L_7), _stringLiteral50BCE4DC590E32A1C5BFD4CA6DC307CF8D2DE312, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerBeforeDraw = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:692>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_8 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)8);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_9 = L_8;
 		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_10 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t03ED7C6DFD030F64BE095A77446098CAA515B661____2F269D2A8EF796C043C723708D9E8499CBA82CAABF814C96C12B82A9841E9328_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_9, L_10, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_EvaluationFlagsToTextureSlotCount = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_EvaluationFlagsToTextureSlotCount), (void*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:695>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_11 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_12 = L_11;
 		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_13 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t03ED7C6DFD030F64BE095A77446098CAA515B661____4B50D9B8B782CDCE13AAB200E0762FF2DEAE224C020DCA140549CCBF7E4E9247_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_12, L_13, NULL);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_TextureSlotCountToEvaluationFlags = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_TextureSlotCountToEvaluationFlags), (void*)L_12);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:139>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_14 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_14, NULL, (intptr_t)((void*)UIRenderDevice_OnEngineUpdateGlobal_m2A6A033AD59809CD1A9FC44EF3ACFCB81A1760B9_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_add_EngineUpdate_m7E336BA9F562AC3F45FCBB48C22E906792E46E60(L_14, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:140>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_15 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_15, NULL, (intptr_t)((void*)UIRenderDevice_OnFlushPendingResources_mDD4D89EFCE82EBCFFB1CE69E6CBA291B2A63316B_RuntimeMethod_var), NULL);
 		Utility_add_FlushPendingResources_mEBDAC2911088C3D87CA41C7DE64A87AB1114567A(L_15, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:141>
 		return;
 	}
 }
+// Method Definition Index: 23042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice__ctor_m09A4FE209374A928E8093E63076CFDA28EDAE427 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, uint32_t ___0_initialVertexCapacity, uint32_t ___1_initialIndexCapacity, bool ___2_isFlat, bool ___3_forceGammaRendering, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12944,7 +13741,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice__ctor_m09A4FE209374A928E8
 	Func_1_t8D65D629C8C51A932FBFED703C764E27182018B8* G_B3_1 = NULL;
 	UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* G_B3_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:96>
 		__this->___m_NextUpdateID = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:100>
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA_il2cpp_TypeInfo_var);
 		Func_1_t8D65D629C8C51A932FBFED703C764E27182018B8* L_0 = ((U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA_il2cpp_TypeInfo_var))->___U3CU3E9__53_0;
 		Func_1_t8D65D629C8C51A932FBFED703C764E27182018B8* L_1 = L_0;
@@ -13005,24 +13804,31 @@ IL_0046:
 		NullCheck(G_B4_2);
 		G_B4_2->___m_MeshHandles = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B4_2->___m_MeshHandles), (void*)L_10);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:101>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_11 = (DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443*)il2cpp_codegen_object_new(DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_il2cpp_TypeInfo_var);
 		DrawParams__ctor_mB32E5A17EE38E8D728A265460BC709DDE4BE95B0(L_11, NULL);
 		__this->___m_DrawParams = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DrawParams), (void*)L_11);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:102>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_12 = (TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D*)il2cpp_codegen_object_new(TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D_il2cpp_TypeInfo_var);
 		TextureSlotManager__ctor_mEBC84CCC93A32AAAF79D89198EE985B002C5C794(L_12, NULL);
 		__this->___m_TextureSlotManager = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TextureSlotManager), (void*)L_12);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:103>
 		HashSet_1_t4F9A3293A1900B4644ABD68CB0C220E392C709DE* L_13 = (HashSet_1_t4F9A3293A1900B4644ABD68CB0C220E392C709DE*)il2cpp_codegen_object_new(HashSet_1_t4F9A3293A1900B4644ABD68CB0C220E392C709DE_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m6E3CEF953D3F3EBD8D096B5C1DCBA06F9BDCC81F(L_13, HashSet_1__ctor_m6E3CEF953D3F3EBD8D096B5C1DCBA06F9BDCC81F_RuntimeMethod_var);
 		__this->___m_ScreenSpaceAlteredMaterials = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ScreenSpaceAlteredMaterials), (void*)L_13);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:143>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:145>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		bool L_14 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SynchronousFree;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_14) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:146>
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:147>
 		int32_t L_15 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount;
 		int32_t L_16 = L_15;
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount = ((int32_t)il2cpp_codegen_add(L_16, 1));
@@ -13034,6 +13840,7 @@ IL_0046:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:149>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		bool L_18 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SubscribedToNotifications;
 		V_1 = (bool)((((int32_t)L_18) == ((int32_t)0))? 1 : 0);
@@ -13044,8 +13851,10 @@ IL_0046:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:151>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_NotifyOfUIREvents_m7E36EF779B8717DAA31CA61918934FE836C47CB0((bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:152>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SubscribedToNotifications = (bool)1;
 	}
@@ -13056,58 +13865,72 @@ IL_00c3:
 
 IL_00c4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:156>
 		bool L_20 = ___2_isFlat;
 		__this->___U3CisFlatU3Ek__BackingField = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:157>
 		bool L_21 = ___3_forceGammaRendering;
 		__this->___U3CforceGammaRenderingU3Ek__BackingField = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:159>
 		uint32_t L_22 = ___0_initialVertexCapacity;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		uint32_t L_23;
 		L_23 = Math_Max_m6612C5AE2D40056418765878E8787E4828D2ADD7(((int32_t)((uint32_t)(int32_t)L_22/(uint32_t)(int32_t)2)), ((int32_t)2048), NULL);
 		__this->___m_NextPageVertexCount = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:160>
 		uint32_t L_24 = __this->___m_NextPageVertexCount;
 		__this->___m_LargeMeshVertexCount = L_24;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:161>
 		uint32_t L_25 = ___1_initialIndexCapacity;
 		uint32_t L_26 = ___0_initialVertexCapacity;
 		__this->___m_IndexToVertexCountRatio = ((float)(((float)((double)(uint32_t)L_25))/((float)((double)(uint32_t)L_26))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:162>
 		float L_27 = __this->___m_IndexToVertexCountRatio;
 		float L_28;
 		L_28 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_27, (2.0f), NULL);
 		__this->___m_IndexToVertexCountRatio = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:164>
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_29 = (List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210*)il2cpp_codegen_object_new(List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210_il2cpp_TypeInfo_var);
 		List_1__ctor_m51AFBAFD8A59157600C5A5A8395684FF86FEF331(L_29, 4, List_1__ctor_m51AFBAFD8A59157600C5A5A8395684FF86FEF331_RuntimeMethod_var);
 		__this->___m_DeferredFrees = L_29;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DeferredFrees), (void*)L_29);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:165>
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_30 = (List_1_tA79C35FB5E50135962B53960CB758B9262700632*)il2cpp_codegen_object_new(List_1_tA79C35FB5E50135962B53960CB758B9262700632_il2cpp_TypeInfo_var);
 		List_1__ctor_m6142B682C51D80D6945D3AF4D85F402B124A1967(L_30, 4, List_1__ctor_m6142B682C51D80D6945D3AF4D85F402B124A1967_RuntimeMethod_var);
 		__this->___m_Updates = L_30;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Updates), (void*)L_30);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:166>
 		List_1_t5C642E497E84A11D96D7387A1B546577D1804D43* L_31 = (List_1_t5C642E497E84A11D96D7387A1B546577D1804D43*)il2cpp_codegen_object_new(List_1_t5C642E497E84A11D96D7387A1B546577D1804D43_il2cpp_TypeInfo_var);
 		List_1__ctor_mC83D9081E2E1712382695172380013F203314892(L_31, List_1__ctor_mC83D9081E2E1712382695172380013F203314892_RuntimeMethod_var);
 		__this->___m_MeshesPendingFree = L_31;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MeshesPendingFree), (void*)L_31);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:167>
 		V_2 = 0;
 		goto IL_0164;
 	}
 
 IL_013c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:169>
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_32 = __this->___m_DeferredFrees;
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_33 = (List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15*)il2cpp_codegen_object_new(List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15_il2cpp_TypeInfo_var);
 		List_1__ctor_m0AD2E7BA265F543E575880C0C94460CB920853A8(L_33, List_1__ctor_m0AD2E7BA265F543E575880C0C94460CB920853A8_RuntimeMethod_var);
 		NullCheck(L_32);
 		List_1_Add_m4978BAA84C83BB382DCC59A2CB3B5545A19E5F07_inline(L_32, L_33, List_1_Add_m4978BAA84C83BB382DCC59A2CB3B5545A19E5F07_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:170>
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_34 = __this->___m_Updates;
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_35 = (List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2*)il2cpp_codegen_object_new(List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2_il2cpp_TypeInfo_var);
 		List_1__ctor_mB4846F12D974AD97542F789DA2AB3CC555567663(L_35, List_1__ctor_mB4846F12D974AD97542F789DA2AB3CC555567663_RuntimeMethod_var);
 		NullCheck(L_34);
 		List_1_Add_mE647CAC1D5A363EE207D5BBCAFD28C6B3C96C004_inline(L_34, L_35, List_1_Add_mE647CAC1D5A363EE207D5BBCAFD28C6B3C96C004_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:167>
 		int32_t L_36 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_36, 1));
 	}
 
 IL_0164:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:167>
 		int32_t L_37 = V_2;
 		V_3 = (bool)((((int64_t)((int64_t)L_37)) < ((int64_t)((int64_t)4)))? 1 : 0);
 		bool L_38 = V_3;
@@ -13117,18 +13940,23 @@ IL_0164:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:173>
 		UIRenderDevice_InitVertexDeclaration_mC1F81AF763D3E9E5497F854C4FBFD98D341CAE31(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:175>
 		UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* L_39 = (UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA*)(UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA*)SZArrayNew(UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA_il2cpp_TypeInfo_var, (uint32_t)4);
 		__this->___m_Fences = L_39;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Fences), (void*)L_39);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:176>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_40 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
 		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_40, NULL);
 		__this->___m_ConstantProps = L_40;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ConstantProps), (void*)L_40);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:177>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_41 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
 		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_41, NULL);
 		__this->___m_BatchProps = L_41;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_BatchProps), (void*)L_41);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:178>
 		il2cpp_codegen_initobj((&V_4), sizeof(StencilState_tBE5F7C1134E50C5E93B45A626D4FB4690F1C91A9));
 		bool L_42 = ___2_isFlat;
 		StencilState_set_enabled_m6DC861C699D1044E896E833D2DAE69B82F796564((&V_4), L_42, NULL);
@@ -13147,15 +13975,18 @@ IL_0164:
 		intptr_t L_44;
 		L_44 = Utility_CreateStencilState_mD9DB4D568EB84E86627BF0CD17BEF0EFA41B22D7(L_43, NULL);
 		__this->___m_DefaultStencilState = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:195>
 		intptr_t L_45 = __this->___m_VertexDecl;
 		intptr_t L_46 = __this->___m_DefaultStencilState;
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_47 = (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764*)il2cpp_codegen_object_new(CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764_il2cpp_TypeInfo_var);
 		CommandListManager__ctor_m5B2119684542AAE34B406B534D2B9383DF03D27D(L_47, L_45, L_46, NULL);
 		__this->___m_CommandListManager = L_47;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CommandListManager), (void*)L_47);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:196>
 		return;
 	}
 }
+// Method Definition Index: 23043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_InitVertexDeclaration_mC1F81AF763D3E9E5497F854C4FBFD98D341CAE31 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13167,6 +13998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_InitVertexDeclaration_mC1
 	}
 	VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:200>
 		VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* L_0 = (VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2*)(VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2*)SZArrayNew(VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2_il2cpp_TypeInfo_var, (uint32_t)((int32_t)10));
 		VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* L_1 = L_0;
 		VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 L_2;
@@ -13229,29 +14061,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_InitVertexDeclaration_mC1
 		NullCheck(L_19);
 		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)9)), (VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76)L_20);
 		V_0 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:234>
 		VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* L_21 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		intptr_t L_22;
 		L_22 = Utility_GetVertexDeclaration_m3FD701802D709C21ADE66B9778C62ED84B93210F(L_21, NULL);
 		__this->___m_VertexDecl = L_22;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:235>
 		return;
 	}
 }
+// Method Definition Index: 23044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_get_disposed_mDC422B67D86477F49BB442FB27941FC3D5E04A1F (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:239>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_set_disposed_mCA915754987CCF0C5BFB214CEE51BD1345B91151 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:239>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 23046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Dispose_m701B69F9DF325FBF85B2206D5C9FB812FF5D8125 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13261,12 +14100,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Dispose_m701B69F9DF325FBF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:251>
 		VirtualActionInvoker1< bool >::Invoke(5, __this, (bool)1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:252>
 		il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:253>
 		return;
 	}
 }
+// Method Definition Index: 23047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Dispose_m140F091182FA0518E8BBE952128D1EC317725C68 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13286,6 +14129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Dispose_m140F091182FA0518
 	bool V_4 = false;
 	bool V_5 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:266>
 		bool L_0;
 		L_0 = UIRenderDevice_get_disposed_mDC422B67D86477F49BB442FB27941FC3D5E04A1F_inline(__this, NULL);
 		V_0 = L_0;
@@ -13296,14 +14140,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Dispose_m140F091182FA0518
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:267>
 		goto IL_00a1;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:269>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		int32_t L_2 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount;
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount = ((int32_t)il2cpp_codegen_subtract(L_2, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:271>
 		bool L_3 = ___0_disposing;
 		V_1 = L_3;
 		bool L_4 = V_1;
@@ -13313,9 +14160,11 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:273>
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_5 = __this->___m_CommandListManager;
 		NullCheck(L_5);
 		CommandListManager_ResetUIRendererDrawCallData_m48CAEE30DAB8A1F4E9B9B6B0EB928C125713A039(L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:275>
 		il2cpp_codegen_initobj((&V_3), sizeof(DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B));
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		uint32_t L_6;
@@ -13329,6 +14178,7 @@ IL_0010:
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_3)->___commandListManager), (void*)L_8);
 		DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B L_9 = V_3;
 		V_2 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:281>
 		DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B L_10 = V_2;
 		uint32_t L_11 = L_10.___handle;
 		V_4 = (bool)((((int32_t)L_11) == ((int32_t)0))? 1 : 0);
@@ -13339,18 +14189,21 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:282>
 		DeviceToFree_Dispose_m77269878F0DABBDED05EC935FEAC958DD5444DDE((&V_2), NULL);
 		goto IL_0096;
 	}
 
 IL_0077:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:285>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7* L_13 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_DeviceFreeQueue;
 		DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B L_14 = V_2;
 		NullCheck(L_13);
 		LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* L_15;
 		L_15 = LinkedList_1_AddLast_m4A85D1442E7A8610FFD5386F9A2366D243DAC801(L_13, L_14, LinkedList_1_AddLast_m4A85D1442E7A8610FFD5386F9A2366D243DAC801_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:286>
 		bool L_16 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SynchronousFree;
 		V_5 = L_16;
 		bool L_17 = V_5;
@@ -13360,6 +14213,7 @@ IL_0077:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:287>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		UIRenderDevice_ProcessDeviceFreeQueue_mAE86D31E256DEB4C438ECCD949C61FD305700A21(NULL);
 	}
@@ -13375,14 +14229,17 @@ IL_0096:
 
 IL_0099:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:293>
 		UIRenderDevice_set_disposed_mCA915754987CCF0C5BFB214CEE51BD1345B91151_inline(__this, (bool)1, NULL);
 	}
 
 IL_00a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:294>
 		return;
 	}
 }
+// Method Definition Index: 23048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* UIRenderDevice_Allocate_m0504064141D6EA7F692319462FB0C70C572357FC (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, uint32_t ___0_vertexCount, uint32_t ___1_indexCount, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* ___2_vertexData, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* ___3_indexData, uint16_t* ___4_indexOffset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13395,30 +14252,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5
 	MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* V_0 = NULL;
 	MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:300>
 		bool L_0 = __this->___m_RenderingInProgress;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:301>
 		LinkedPool_1_tD8A175EE023C8220138E51E722F4A20ACE9CA851* L_1 = __this->___m_MeshHandles;
 		NullCheck(L_1);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_2;
 		L_2 = LinkedPool_1_Get_m8E521D36BEDC49C15F899FC92116357D750EAB23(L_1, LinkedPool_1_Get_m8E521D36BEDC49C15F899FC92116357D750EAB23_RuntimeMethod_var);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:302>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_3 = V_0;
 		uint32_t L_4 = ___1_indexCount;
 		NullCheck(L_3);
 		L_3->___triangleCount = ((int32_t)((uint32_t)(int32_t)L_4/(uint32_t)(int32_t)3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:303>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_5 = V_0;
 		uint32_t L_6 = ___0_vertexCount;
 		uint32_t L_7 = ___1_indexCount;
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_8 = ___2_vertexData;
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_9 = ___3_indexData;
 		UIRenderDevice_Allocate_m3519AAAA880D45E70AF037163498B5C3DF8CD566(__this, L_5, L_6, L_7, L_8, L_9, (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:304>
 		uint16_t* L_10 = ___4_indexOffset;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_11 = V_0;
 		NullCheck(L_11);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_12 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_11->___allocVerts);
 		uint32_t L_13 = L_12->___start;
 		*((int16_t*)L_10) = (int16_t)((int32_t)(uint16_t)L_13);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:305>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_14 = V_0;
 		V_1 = L_14;
 		goto IL_0046;
@@ -13426,10 +14289,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5
 
 IL_0046:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:306>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_15 = V_1;
 		return L_15;
 	}
 }
+// Method Definition Index: 23049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_m66ACAADBD144EF4A82044B18F27010E36445D983 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mesh, uint32_t ___1_vertexCount, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* ___2_vertexData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13456,15 +14321,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_m66ACAADBD144EF4A8
 	int32_t V_8 = 0;
 	bool V_9 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:310>
 		bool L_0 = __this->___m_RenderingInProgress;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:311>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_1 = ___0_mesh;
 		NullCheck(L_1);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_2 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_1->___allocVerts);
 		uint32_t L_3 = L_2->___size;
 		uint32_t L_4 = ___1_vertexCount;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((!(((uint32_t)L_3) >= ((uint32_t)L_4)))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:312>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_5 = ___0_mesh;
 		NullCheck(L_5);
 		uint32_t L_6 = L_5->___allocTime;
@@ -13477,6 +14345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_m66ACAADBD144EF4A8
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:315>
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_9 = ___2_vertexData;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_10 = ___0_mesh;
 		NullCheck(L_10);
@@ -13493,16 +14362,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_m66ACAADBD144EF4A8
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_18;
 		L_18 = NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_m0D7D6BAB64810308797BD6D6C898432E45D4AC4C(L_13, L_16, L_17, NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_m0D7D6BAB64810308797BD6D6C898432E45D4AC4C_RuntimeMethod_var);
 		*(NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)L_9 = L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:316>
 		goto IL_00fd;
 	}
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:319>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_19 = ___0_mesh;
 		NullCheck(L_19);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_20 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_19->___allocVerts);
 		uint32_t L_21 = L_20->___start;
 		V_0 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:320>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_22 = ___0_mesh;
 		NullCheck(L_22);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_23 = L_22->___allocPage;
@@ -13519,6 +14391,7 @@ IL_0068:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_30 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_29->___allocIndices);
 		uint32_t L_31 = L_30->___size;
 		NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28((&V_1), L_25, L_28, L_31, NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:324>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_32 = ___0_mesh;
 		uint32_t L_33 = ___1_vertexCount;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_34 = ___0_mesh;
@@ -13527,32 +14400,38 @@ IL_0068:
 		uint32_t L_36 = L_35->___size;
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_37 = ___2_vertexData;
 		UIRenderDevice_UpdateAfterGPUUsedData_mEBAB8DA173F999294078A30383BC9DADE29A975B(__this, L_32, L_33, L_36, L_37, (&V_3), (&V_2), (&V_4), (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:327>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_38 = ___0_mesh;
 		NullCheck(L_38);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_39 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_38->___allocIndices);
 		uint32_t L_40 = L_39->___size;
 		V_5 = L_40;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:328>
 		uint16_t L_41 = V_2;
 		uint32_t L_42 = V_0;
 		V_6 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_41, (int32_t)L_42));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:329>
 		V_8 = 0;
 		goto IL_00f1;
 	}
 
 IL_00d4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:330>
 		int32_t L_43 = V_8;
 		int32_t L_44 = V_8;
 		uint16_t L_45;
 		L_45 = NativeSlice_1_get_Item_m68B26E5D2BA77AD2C22D55743D46D2CFC1C8935D((&V_1), L_44, NativeSlice_1_get_Item_m68B26E5D2BA77AD2C22D55743D46D2CFC1C8935D_RuntimeMethod_var);
 		int32_t L_46 = V_6;
 		NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_3), L_43, (uint16_t)((int32_t)(uint16_t)((int32_t)il2cpp_codegen_add((int32_t)L_45, L_46))), NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:329>
 		int32_t L_47 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_47, 1));
 	}
 
 IL_00f1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:329>
 		int32_t L_48 = V_8;
 		int32_t L_49 = V_5;
 		V_9 = (bool)((((int32_t)L_48) < ((int32_t)L_49))? 1 : 0);
@@ -13565,9 +14444,11 @@ IL_00f1:
 
 IL_00fd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:331>
 		return;
 	}
 }
+// Method Definition Index: 23050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_mDB382A6F3934ACA5E30A204F9749B1B29738F7D6 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mesh, uint32_t ___1_vertexCount, uint32_t ___2_indexCount, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* ___3_vertexData, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* ___4_indexData, uint16_t* ___5_indexOffset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13582,21 +14463,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_mDB382A6F3934ACA5E
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:335>
 		bool L_0 = __this->___m_RenderingInProgress;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:336>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_1 = ___0_mesh;
 		NullCheck(L_1);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_2 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_1->___allocVerts);
 		uint32_t L_3 = L_2->___size;
 		uint32_t L_4 = ___1_vertexCount;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((!(((uint32_t)L_3) >= ((uint32_t)L_4)))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:337>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_5 = ___0_mesh;
 		NullCheck(L_5);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_6 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_5->___allocIndices);
 		uint32_t L_7 = L_6->___size;
 		uint32_t L_8 = ___2_indexCount;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((!(((uint32_t)L_7) >= ((uint32_t)L_8)))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:338>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_9 = ___0_mesh;
 		NullCheck(L_9);
 		uint32_t L_10 = L_9->___allocTime;
@@ -13609,6 +14494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_mDB382A6F3934ACA5E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:341>
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_13 = ___3_vertexData;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_14 = ___0_mesh;
 		NullCheck(L_14);
@@ -13625,6 +14511,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_mDB382A6F3934ACA5E
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_22;
 		L_22 = NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_m0D7D6BAB64810308797BD6D6C898432E45D4AC4C(L_17, L_20, L_21, NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_m0D7D6BAB64810308797BD6D6C898432E45D4AC4C_RuntimeMethod_var);
 		*(NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)L_13 = L_22;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:342>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_23 = ___4_indexData;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_24 = ___0_mesh;
 		NullCheck(L_24);
@@ -13641,19 +14528,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Update_mDB382A6F3934ACA5E
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A L_32;
 		L_32 = NativeSliceExtensions_Slice_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_mEE155357C8BB83BD4B7D34471587738A86B0D851(L_27, L_30, L_31, NativeSliceExtensions_Slice_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_mEE155357C8BB83BD4B7D34471587738A86B0D851_RuntimeMethod_var);
 		*(NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)L_23 = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:343>
 		uint16_t* L_33 = ___5_indexOffset;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_34 = ___0_mesh;
 		NullCheck(L_34);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_35 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_34->___allocVerts);
 		uint32_t L_36 = L_35->___start;
 		*((int16_t*)L_33) = (int16_t)((int32_t)(uint16_t)L_36);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:347>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_37 = ___0_mesh;
 		UIRenderDevice_UpdateCopyBackIndices_m35FC133333DB4F448D31798652412E11296C1F3D(__this, L_37, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:349>
 		goto IL_00ce;
 	}
 
 IL_00bb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:353>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_38 = ___0_mesh;
 		uint32_t L_39 = ___1_vertexCount;
 		uint32_t L_40 = ___2_indexCount;
@@ -13665,9 +14556,11 @@ IL_00bb:
 
 IL_00ce:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:354>
 		return;
 	}
 }
+// Method Definition Index: 23051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateCopyBackIndices_m35FC133333DB4F448D31798652412E11296C1F3D (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mesh, bool ___1_copyBackIndices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13683,6 +14576,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateCopyBackIndices_m35
 	memset((&V_2), 0, sizeof(V_2));
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:358>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_0 = ___0_mesh;
 		NullCheck(L_0);
 		uint32_t L_1 = L_0->___updateAllocID;
@@ -13694,26 +14588,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateCopyBackIndices_m35
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:359>
 		goto IL_003a;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:361>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_3 = ___0_mesh;
 		NullCheck(L_3);
 		uint32_t L_4 = L_3->___updateAllocID;
 		V_0 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_4, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:362>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_5 = ___0_mesh;
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_6;
 		L_6 = UIRenderDevice_ActiveUpdatesForMeshHandle_m296019C73AF3F39D0149B0EFCDE5180E41406788(__this, L_5, NULL);
 		V_1 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:363>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_7 = V_1;
 		int32_t L_8 = V_0;
 		NullCheck(L_7);
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_9;
 		L_9 = List_1_get_Item_mD160E82FAAE683BED4FB8100E091F090E0970049(L_7, L_8, List_1_get_Item_mD160E82FAAE683BED4FB8100E091F090E0970049_RuntimeMethod_var);
 		V_2 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:364>
 		(&V_2)->___copyBackIndices = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:365>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_10 = V_1;
 		int32_t L_11 = V_0;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_12 = V_2;
@@ -13723,9 +14623,11 @@ IL_0010:
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:366>
 		return;
 	}
 }
+// Method Definition Index: 23052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* UIRenderDevice_ActiveUpdatesForMeshHandle_m296019C73AF3F39D0149B0EFCDE5180E41406788 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mesh, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13737,6 +14639,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D40
 	}
 	List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:370>
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_0 = __this->___m_Updates;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_1 = ___0_mesh;
 		NullCheck(L_1);
@@ -13754,16 +14657,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D40
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:371>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_6 = V_0;
 		return L_6;
 	}
 }
+// Method Definition Index: 23053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_TryAllocFromPage_m495431D5B0433ED1DD1E33B7D5333B76CF04AF9A (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* ___0_page, uint32_t ___1_vertexCount, uint32_t ___2_indexCount, Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* ___3_va, Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* ___4_ia, bool ___5_shortLived, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:378>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_0 = ___3_va;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_1 = ___0_page;
 		NullCheck(L_1);
@@ -13777,6 +14683,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_TryAllocFromPage_m495431D
 		L_6 = GPUBufferAllocator_Allocate_mBA523C4FA94503D884280F3D3E4E34754CD7E13B(L_3, L_4, L_5, NULL);
 		*(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)L_0 = L_6;
 		Il2CppCodeGenWriteBarrier((void**)&(((Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)L_0)->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:379>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_7 = ___3_va;
 		uint32_t L_8 = L_7->___size;
 		V_0 = (bool)((!(((uint32_t)L_8) <= ((uint32_t)0)))? 1 : 0);
@@ -13787,6 +14694,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_TryAllocFromPage_m495431D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:381>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_10 = ___4_ia;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_11 = ___0_page;
 		NullCheck(L_11);
@@ -13800,6 +14708,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_TryAllocFromPage_m495431D
 		L_16 = GPUBufferAllocator_Allocate_mBA523C4FA94503D884280F3D3E4E34754CD7E13B(L_13, L_14, L_15, NULL);
 		*(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)L_10 = L_16;
 		Il2CppCodeGenWriteBarrier((void**)&(((Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)L_10)->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:382>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_17 = ___4_ia;
 		uint32_t L_18 = L_17->___size;
 		V_1 = (bool)((!(((uint32_t)L_18) <= ((uint32_t)0)))? 1 : 0);
@@ -13810,12 +14719,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRenderDevice_TryAllocFromPage_m495431D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:383>
 		V_2 = (bool)1;
 		goto IL_007b;
 	}
 
 IL_0056:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:385>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_20 = ___0_page;
 		NullCheck(L_20);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_21 = L_20->___vertices;
@@ -13825,22 +14736,26 @@ IL_0056:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_24 = (*(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)L_23);
 		NullCheck(L_22);
 		GPUBufferAllocator_Free_m6DA2A5389DCC4834A6814B0BA893F7C10AB27215(L_22, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:386>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_25 = ___3_va;
 		L_25->___size = 0;
 	}
 
 IL_0077:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:388>
 		V_2 = (bool)0;
 		goto IL_007b;
 	}
 
 IL_007b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:389>
 		bool L_26 = V_2;
 		return L_26;
 	}
 }
+// Method Definition Index: 23054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Allocate_m3519AAAA880D45E70AF037163498B5C3DF8CD566 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_meshHandle, uint32_t ___1_vertexCount, uint32_t ___2_indexCount, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* ___3_vertexData, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* ___4_indexData, bool ___5_shortLived, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13888,14 +14803,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Allocate_m3519AAAA880D45E
 	uint32_t G_B31_0 = 0;
 	int32_t G_B39_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:393>
 		bool L_0 = __this->___m_RenderingInProgress;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:395>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerAllocate), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:397>
 		V_0 = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:398>
 		il2cpp_codegen_initobj((&V_1), sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:398>
 		il2cpp_codegen_initobj((&V_2), sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:406>
 		uint32_t L_1 = ___1_vertexCount;
 		uint32_t L_2 = __this->___m_LargeMeshVertexCount;
 		V_3 = (bool)((((int32_t)((!(((uint32_t)L_1) <= ((uint32_t)L_2)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -13906,6 +14827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Allocate_m3519AAAA880D45E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:409>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_4 = __this->___m_FirstPage;
 		V_4 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_5 = V_4;
@@ -13915,6 +14837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Allocate_m3519AAAA880D45E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:411>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_6 = __this->___m_FirstPage;
 		V_0 = L_6;
 		goto IL_0088;
@@ -13922,6 +14845,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Allocate_m3519AAAA880D45E
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:414>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_7 = V_0;
 		uint32_t L_8 = ___1_vertexCount;
 		uint32_t L_9 = ___2_indexCount;
@@ -13956,11 +14880,13 @@ IL_0078:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:415>
 		goto IL_008a;
 	}
 
 IL_0080:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:416>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_15 = V_0;
 		NullCheck(L_15);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_16 = L_15->___next;
@@ -13978,6 +14904,7 @@ IL_008a:
 
 IL_008b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:420>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_17 = V_2;
 		uint32_t L_18 = L_17.___size;
 		V_6 = (bool)((((int32_t)L_18) == ((int32_t)0))? 1 : 0);
@@ -13988,14 +14915,17 @@ IL_008b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:422>
 		uint32_t L_20 = __this->___m_NextPageVertexCount;
 		__this->___m_NextPageVertexCount = ((int32_t)((int32_t)L_20<<1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:423>
 		uint32_t L_21 = __this->___m_NextPageVertexCount;
 		uint32_t L_22 = ___1_vertexCount;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		uint32_t L_23;
 		L_23 = Math_Max_m6612C5AE2D40056418765878E8787E4828D2ADD7(L_21, ((int32_t)il2cpp_codegen_multiply((int32_t)L_22, 2)), NULL);
 		__this->___m_NextPageVertexCount = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:424>
 		uint32_t L_24 = __this->___m_NextPageVertexCount;
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		uint32_t L_25;
@@ -14003,14 +14933,17 @@ IL_008b:
 		uint32_t L_26;
 		L_26 = Math_Min_m66781C8F3800C6682369B449FFDB62FAD5E87121(L_24, L_25, NULL);
 		__this->___m_NextPageVertexCount = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:425>
 		uint32_t L_27 = __this->___m_NextPageVertexCount;
 		float L_28 = __this->___m_IndexToVertexCountRatio;
 		V_7 = il2cpp_codegen_cast_floating_point<uint32_t, int32_t, float>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)((double)(uint32_t)L_27)), L_28)), (0.5f))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:426>
 		uint32_t L_29 = V_7;
 		uint32_t L_30 = ___2_indexCount;
 		uint32_t L_31;
 		L_31 = Math_Max_m6612C5AE2D40056418765878E8787E4828D2ADD7(L_29, ((int32_t)il2cpp_codegen_multiply((int32_t)L_30, 2)), NULL);
 		V_7 = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:427>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_32 = V_0;
 		if (L_32)
 		{
@@ -14034,19 +14967,23 @@ IL_0106:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)G_B15_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:428>
 		uint32_t L_35 = __this->___m_NextPageVertexCount;
 		uint32_t L_36 = V_7;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_37 = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)il2cpp_codegen_object_new(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9_il2cpp_TypeInfo_var);
 		Page__ctor_mB4A44C18D08B63C9B006A249972F766195E17375(L_37, L_35, L_36, 4, NULL);
 		V_0 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:430>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_38 = V_0;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_39 = __this->___m_FirstPage;
 		NullCheck(L_38);
 		L_38->___next = L_39;
 		Il2CppCodeGenWriteBarrier((void**)(&L_38->___next), (void*)L_39);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:431>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_40 = V_0;
 		__this->___m_FirstPage = L_40;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstPage), (void*)L_40);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:432>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_41 = V_0;
 		NullCheck(L_41);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_42 = L_41->___vertices;
@@ -14058,6 +14995,7 @@ IL_0106:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_46;
 		L_46 = GPUBufferAllocator_Allocate_mBA523C4FA94503D884280F3D3E4E34754CD7E13B(L_43, L_44, L_45, NULL);
 		V_1 = L_46;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:433>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_47 = V_0;
 		NullCheck(L_47);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_48 = L_47->___indices;
@@ -14069,9 +15007,11 @@ IL_0106:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_52;
 		L_52 = GPUBufferAllocator_Allocate_mBA523C4FA94503D884280F3D3E4E34754CD7E13B(L_49, L_50, L_51, NULL);
 		V_2 = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:434>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_53 = V_1;
 		uint32_t L_54 = L_53.___size;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((uint32_t)L_54) <= ((uint32_t)0)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:435>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_55 = V_2;
 		uint32_t L_56 = L_55.___size;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((uint32_t)L_56) <= ((uint32_t)0)))? 1 : 0), NULL);
@@ -14084,16 +15024,20 @@ IL_0178:
 
 IL_017e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:446>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_57 = __this->___m_FirstPage;
 		V_8 = L_57;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:447>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_58 = __this->___m_FirstPage;
 		V_9 = L_58;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:448>
 		V_10 = ((int32_t)2147483647LL);
 		goto IL_01fc;
 	}
 
 IL_0198:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:451>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_59 = V_8;
 		NullCheck(L_59);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_60 = L_59->___vertices;
@@ -14103,6 +15047,7 @@ IL_0198:
 		L_62 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_61)->___m_Length);
 		uint32_t L_63 = ___1_vertexCount;
 		V_11 = ((int32_t)il2cpp_codegen_subtract(L_62, (int32_t)L_63));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:452>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_64 = V_8;
 		NullCheck(L_64);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_65 = L_64->___indices;
@@ -14112,6 +15057,7 @@ IL_0198:
 		L_67 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_66)->___m_Length);
 		uint32_t L_68 = ___2_indexCount;
 		V_12 = ((int32_t)il2cpp_codegen_subtract(L_67, (int32_t)L_68));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:453>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_69 = V_8;
 		NullCheck(L_69);
 		bool L_70;
@@ -14157,16 +15103,20 @@ IL_01df:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:456>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_76 = V_8;
 		V_0 = L_76;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:457>
 		int32_t L_77 = V_11;
 		V_10 = L_77;
 	}
 
 IL_01ee:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:460>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_78 = V_8;
 		V_9 = L_78;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:461>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_79 = V_8;
 		NullCheck(L_79);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_80 = L_79->___next;
@@ -14175,6 +15125,7 @@ IL_01ee:
 
 IL_01fc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:449>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_81 = V_8;
 		V_14 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_81) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_82 = V_14;
@@ -14184,6 +15135,7 @@ IL_01fc:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:464>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_83 = V_0;
 		V_15 = (bool)((((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_83) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_84 = V_15;
@@ -14193,6 +15145,7 @@ IL_01fc:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:470>
 		uint32_t L_85 = ___1_vertexCount;
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		uint32_t L_86;
@@ -14216,17 +15169,20 @@ IL_021d:
 IL_021e:
 	{
 		V_16 = G_B31_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:471>
 		uint32_t L_88 = ___1_vertexCount;
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		uint32_t L_89;
 		L_89 = UIRenderDevice_get_maxVerticesPerPage_mAEF2D856352CFBCDBF341E76DC05FC15D86EE66F(NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6((bool)((((int32_t)((!(((uint32_t)L_88) <= ((uint32_t)L_89)))? 1 : 0)) == ((int32_t)0))? 1 : 0), _stringLiteralB5E811B7F2EA2B5B4BF2B2CF74E2965A5BF6E8C2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:474>
 		uint32_t L_90 = V_16;
 		uint32_t L_91 = ___2_indexCount;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_92 = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)il2cpp_codegen_object_new(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9_il2cpp_TypeInfo_var);
 		Page__ctor_mB4A44C18D08B63C9B006A249972F766195E17375(L_92, L_90, L_91, 4, NULL);
 		V_0 = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:475>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_93 = V_9;
 		V_17 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_93) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_94 = V_17;
@@ -14236,6 +15192,7 @@ IL_021e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:476>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_95 = V_9;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_96 = V_0;
 		NullCheck(L_95);
@@ -14246,6 +15203,7 @@ IL_021e:
 
 IL_0255:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:477>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_97 = V_0;
 		__this->___m_FirstPage = L_97;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstPage), (void*)L_97);
@@ -14257,6 +15215,7 @@ IL_025c:
 
 IL_025d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:480>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_98 = V_0;
 		NullCheck(L_98);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_99 = L_98->___vertices;
@@ -14268,6 +15227,7 @@ IL_025d:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_103;
 		L_103 = GPUBufferAllocator_Allocate_mBA523C4FA94503D884280F3D3E4E34754CD7E13B(L_100, L_101, L_102, NULL);
 		V_1 = L_103;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:481>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_104 = V_0;
 		NullCheck(L_104);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_105 = L_104->___indices;
@@ -14283,15 +15243,18 @@ IL_025d:
 
 IL_0286:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:490>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_110 = V_1;
 		uint32_t L_111 = L_110.___size;
 		uint32_t L_112 = ___1_vertexCount;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6((bool)((((int32_t)L_111) == ((int32_t)L_112))? 1 : 0), _stringLiteral2B781469BAF8C2B040EECFA8C60A59727DFA29F7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:491>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_113 = V_2;
 		uint32_t L_114 = L_113.___size;
 		uint32_t L_115 = ___2_indexCount;
 		Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6((bool)((((int32_t)L_114) == ((int32_t)L_115))? 1 : 0), _stringLiteralA6386A69FF112EE862C5B77C75A70952F697D491, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:495>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_116 = V_1;
 		uint32_t L_117 = L_116.___size;
 		uint32_t L_118 = ___1_vertexCount;
@@ -14323,6 +15286,7 @@ IL_02c6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:497>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_123 = V_1;
 		RuntimeObject* L_124 = L_123.___handle;
 		V_19 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_124) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -14333,6 +15297,7 @@ IL_02c6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:498>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_126 = V_0;
 		NullCheck(L_126);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_127 = L_126->___vertices;
@@ -14345,6 +15310,7 @@ IL_02c6:
 
 IL_02ee:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:499>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_130 = V_2;
 		RuntimeObject* L_131 = L_130.___handle;
 		V_20 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_131) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -14355,6 +15321,7 @@ IL_02ee:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:500>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_133 = V_0;
 		NullCheck(L_133);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_134 = L_133->___vertices;
@@ -14367,12 +15334,15 @@ IL_02ee:
 
 IL_030f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:502>
 		il2cpp_codegen_initobj((&V_2), sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:503>
 		il2cpp_codegen_initobj((&V_1), sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
 	}
 
 IL_0320:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:506>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_137 = V_0;
 		NullCheck(L_137);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_138 = L_137->___vertices;
@@ -14382,6 +15352,7 @@ IL_0320:
 		uint32_t L_142 = L_141.___size;
 		NullCheck(L_138);
 		DataSet_1_RegisterUpdate_mA4D1CC618747094CDCA3CE176693E52901898085(L_138, L_140, L_142, DataSet_1_RegisterUpdate_mA4D1CC618747094CDCA3CE176693E52901898085_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:507>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_143 = V_0;
 		NullCheck(L_143);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_144 = L_143->___indices;
@@ -14391,6 +15362,7 @@ IL_0320:
 		uint32_t L_148 = L_147.___size;
 		NullCheck(L_144);
 		DataSet_1_RegisterUpdate_mBB1E17474C6B85A5F7E5596EA5C8CF98F9BB1744(L_144, L_146, L_148, DataSet_1_RegisterUpdate_mBB1E17474C6B85A5F7E5596EA5C8CF98F9BB1744_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:509>
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_149 = ___3_vertexData;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_150 = V_0;
 		NullCheck(L_150);
@@ -14405,6 +15377,7 @@ IL_0320:
 		memset((&L_157), 0, sizeof(L_157));
 		NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C((&L_157), L_152, L_154, L_156, NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C_RuntimeMethod_var);
 		*(NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)L_149 = L_157;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:510>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_158 = ___4_indexData;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_159 = V_0;
 		NullCheck(L_159);
@@ -14419,30 +15392,37 @@ IL_0320:
 		memset((&L_166), 0, sizeof(L_166));
 		NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28((&L_166), L_161, L_163, L_165, NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28_RuntimeMethod_var);
 		*(NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)L_158 = L_166;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:512>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_167 = ___0_meshHandle;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_168 = V_0;
 		NullCheck(L_167);
 		L_167->___allocPage = L_168;
 		Il2CppCodeGenWriteBarrier((void**)(&L_167->___allocPage), (void*)L_168);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:513>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_169 = ___0_meshHandle;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_170 = V_1;
 		NullCheck(L_169);
 		L_169->___allocVerts = L_170;
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_169->___allocVerts))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:514>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_171 = ___0_meshHandle;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_172 = V_2;
 		NullCheck(L_171);
 		L_171->___allocIndices = L_172;
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_171->___allocIndices))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:515>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_173 = ___0_meshHandle;
 		uint32_t L_174 = __this->___m_FrameIndex;
 		NullCheck(L_173);
 		L_173->___allocTime = L_174;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:520>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerAllocate), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:521>
 		return;
 	}
 }
+// Method Definition Index: 23055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateAfterGPUUsedData_mEBAB8DA173F999294078A30383BC9DADE29A975B (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mesh, uint32_t ___1_vertexCount, uint32_t ___2_indexCount, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* ___3_vertexData, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* ___4_indexData, uint16_t* ___5_indexOffset, AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* ___6_allocToUpdate, bool ___7_copyBackIndices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14476,6 +15456,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateAfterGPUUsedData_mE
 	memset((&V_7), 0, sizeof(V_7));
 	bool V_8 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:525>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_0 = ___6_allocToUpdate;
 		il2cpp_codegen_initobj((&V_0), sizeof(AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512));
 		uint32_t L_1 = __this->___m_NextUpdateID;
@@ -14503,9 +15484,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateAfterGPUUsedData_mE
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512*)L_0)->___permPage), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:527>
 		uint32_t L_8 = __this->___m_NextUpdateID;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((uint32_t)L_8) <= ((uint32_t)0)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:530>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_9 = ___0_mesh;
 		NullCheck(L_9);
 		uint32_t L_10 = L_9->___updateAllocID;
@@ -14517,18 +15500,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateAfterGPUUsedData_mE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:532>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_12 = ___6_allocToUpdate;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_13 = ___0_mesh;
 		NullCheck(L_13);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_14 = L_13->___allocVerts;
 		L_12->___permAllocVerts = L_14;
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_12->___permAllocVerts))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:533>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_15 = ___6_allocToUpdate;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_16 = ___0_mesh;
 		NullCheck(L_16);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_17 = L_16->___allocIndices;
 		L_15->___permAllocIndices = L_17;
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_15->___permAllocIndices))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:534>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_18 = ___6_allocToUpdate;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_19 = ___0_mesh;
 		NullCheck(L_19);
@@ -14540,10 +15526,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateAfterGPUUsedData_mE
 
 IL_0091:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:538>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_21 = ___0_mesh;
 		NullCheck(L_21);
 		uint32_t L_22 = L_21->___updateAllocID;
 		V_3 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_22, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:539>
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_23 = __this->___m_Updates;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_24 = ___0_mesh;
 		NullCheck(L_24);
@@ -14556,12 +15544,14 @@ IL_0091:
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_28;
 		L_28 = List_1_get_Item_mCE554C02FDE30698BC0627CE297319055E9DA0E4(L_23, ((int32_t)((int32_t)L_25%L_27)), List_1_get_Item_mCE554C02FDE30698BC0627CE297319055E9DA0E4_RuntimeMethod_var);
 		V_4 = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:540>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_29 = V_4;
 		int32_t L_30 = V_3;
 		NullCheck(L_29);
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_31;
 		L_31 = List_1_get_Item_mD160E82FAAE683BED4FB8100E091F090E0970049(L_29, L_30, List_1_get_Item_mD160E82FAAE683BED4FB8100E091F090E0970049_RuntimeMethod_var);
 		V_5 = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:541>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_32 = V_5;
 		uint32_t L_33 = L_32.___id;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_34 = ___0_mesh;
@@ -14569,6 +15559,7 @@ IL_0091:
 		uint32_t L_35 = L_34->___updateAllocID;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_33) == ((int32_t)L_35))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:543>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_36 = ___6_allocToUpdate;
 		bool* L_37 = (bool*)(&L_36->___copyBackIndices);
 		bool* L_38 = L_37;
@@ -14576,27 +15567,33 @@ IL_0091:
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_40 = V_5;
 		bool L_41 = L_40.___copyBackIndices;
 		*((int8_t*)L_38) = (int8_t)((int32_t)(L_39|(int32_t)L_41));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:544>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_42 = ___6_allocToUpdate;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_43 = V_5;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_44 = L_43.___permAllocVerts;
 		L_42->___permAllocVerts = L_44;
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_42->___permAllocVerts))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:545>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_45 = ___6_allocToUpdate;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_46 = V_5;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_47 = L_46.___permAllocIndices;
 		L_45->___permAllocIndices = L_47;
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_45->___permAllocIndices))->___handle), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:546>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_48 = ___6_allocToUpdate;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_49 = V_5;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_50 = L_49.___permPage;
 		L_48->___permPage = L_50;
 		Il2CppCodeGenWriteBarrier((void**)(&L_48->___permPage), (void*)L_50);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:547>
 		(&V_5)->___allocTime = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:548>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_51 = V_4;
 		int32_t L_52 = V_3;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_53 = V_5;
 		NullCheck(L_51);
 		List_1_set_Item_mD62ADBD1618B96E3FBEDF0DC64C0CE97CE889B6F(L_51, L_52, L_53, List_1_set_Item_mD62ADBD1618B96E3FBEDF0DC64C0CE97CE889B6F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:550>
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_54 = __this->___m_DeferredFrees;
 		uint32_t L_55 = __this->___m_FrameIndex;
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_56 = __this->___m_DeferredFrees;
@@ -14607,6 +15604,7 @@ IL_0091:
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_58;
 		L_58 = List_1_get_Item_m88260DD29DD6AB178C173727E99D2DD7F90EB81D(L_54, ((int32_t)((uint32_t)(int32_t)L_55%(uint32_t)(int32_t)L_57)), List_1_get_Item_m88260DD29DD6AB178C173727E99D2DD7F90EB81D_RuntimeMethod_var);
 		V_6 = L_58;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:551>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_59 = V_6;
 		il2cpp_codegen_initobj((&V_7), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_60 = ___0_mesh;
@@ -14623,6 +15621,7 @@ IL_0091:
 		AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_64 = V_7;
 		NullCheck(L_59);
 		List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_59, L_64, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:552>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_65 = V_6;
 		il2cpp_codegen_initobj((&V_7), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_66 = ___0_mesh;
@@ -14643,6 +15642,7 @@ IL_0091:
 
 IL_01b0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:556>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_71 = ___0_mesh;
 		NullCheck(L_71);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_72 = L_71->___allocPage;
@@ -14664,6 +15664,7 @@ IL_01b0:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:558>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_81 = ___0_mesh;
 		NullCheck(L_81);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_82 = L_81->___allocPage;
@@ -14679,6 +15680,7 @@ IL_01b0:
 		uint32_t L_89 = L_88->___size;
 		NullCheck(L_83);
 		DataSet_1_RegisterUpdate_mA4D1CC618747094CDCA3CE176693E52901898085(L_83, L_86, L_89, DataSet_1_RegisterUpdate_mA4D1CC618747094CDCA3CE176693E52901898085_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:559>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_90 = ___0_mesh;
 		NullCheck(L_90);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_91 = L_90->___allocPage;
@@ -14699,6 +15701,7 @@ IL_01b0:
 
 IL_0223:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:561>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_99 = ___0_mesh;
 		uint32_t L_100 = ___1_vertexCount;
 		uint32_t L_101 = ___2_indexCount;
@@ -14709,20 +15712,24 @@ IL_0223:
 
 IL_0232:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:563>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_104 = ___0_mesh;
 		uint32_t L_105 = ___2_indexCount;
 		NullCheck(L_104);
 		L_104->___triangleCount = ((int32_t)((uint32_t)(int32_t)L_105/(uint32_t)(int32_t)3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:564>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_106 = ___0_mesh;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_107 = ___6_allocToUpdate;
 		uint32_t L_108 = L_107->___id;
 		NullCheck(L_106);
 		L_106->___updateAllocID = L_108;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:565>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_109 = ___0_mesh;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512* L_110 = ___6_allocToUpdate;
 		uint32_t L_111 = L_110->___allocTime;
 		NullCheck(L_109);
 		L_109->___allocTime = L_111;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:567>
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_112 = __this->___m_Updates;
 		uint32_t L_113 = __this->___m_FrameIndex;
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_114 = __this->___m_Updates;
@@ -14736,6 +15743,7 @@ IL_0232:
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_118 = (*(AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512*)L_117);
 		NullCheck(L_116);
 		List_1_Add_m104238356C938EAB72AC1CF2B72B2929B954A70E_inline(L_116, L_118, List_1_Add_m104238356C938EAB72AC1CF2B72B2929B954A70E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:569>
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_119 = ___3_vertexData;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_120 = ___0_mesh;
 		NullCheck(L_120);
@@ -14753,6 +15761,7 @@ IL_0232:
 		memset((&L_128), 0, sizeof(L_128));
 		NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C((&L_128), L_123, L_126, L_127, NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C_RuntimeMethod_var);
 		*(NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)L_119 = L_128;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:570>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_129 = ___4_indexData;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_130 = ___0_mesh;
 		NullCheck(L_130);
@@ -14770,15 +15779,18 @@ IL_0232:
 		memset((&L_138), 0, sizeof(L_138));
 		NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28((&L_138), L_133, L_136, L_137, NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28_RuntimeMethod_var);
 		*(NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)L_129 = L_138;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:571>
 		uint16_t* L_139 = ___5_indexOffset;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_140 = ___0_mesh;
 		NullCheck(L_140);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_141 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_140->___allocVerts);
 		uint32_t L_142 = L_141->___start;
 		*((int16_t*)L_139) = (int16_t)((int32_t)(uint16_t)L_142);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:572>
 		return;
 	}
 }
+// Method Definition Index: 23056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Free_mA976972C22FC00FA5CABBDEAD053A1390F4BDB92 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mesh, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14808,6 +15820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Free_mA976972C22FC00FA5CA
 	bool V_7 = false;
 	int32_t V_8 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:576>
 		bool L_0 = __this->___m_RenderingInProgress;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -14817,15 +15830,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_Free_mA976972C22FC00FA5CA
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:579>
 		List_1_t5C642E497E84A11D96D7387A1B546577D1804D43* L_2 = __this->___m_MeshesPendingFree;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_3 = ___0_mesh;
 		NullCheck(L_2);
 		List_1_Add_m17E2E89A4AB30A30DAC72F0DB8652D4275C2DC8A_inline(L_2, L_3, List_1_Add_m17E2E89A4AB30A30DAC72F0DB8652D4275C2DC8A_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:580>
 		goto IL_029c;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:586>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_4 = ___0_mesh;
 		NullCheck(L_4);
 		uint32_t L_5 = L_4->___updateAllocID;
@@ -14837,10 +15853,12 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:588>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_7 = ___0_mesh;
 		NullCheck(L_7);
 		uint32_t L_8 = L_7->___updateAllocID;
 		V_2 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_8, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:589>
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_9 = __this->___m_Updates;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_10 = ___0_mesh;
 		NullCheck(L_10);
@@ -14853,12 +15871,14 @@ IL_001e:
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_14;
 		L_14 = List_1_get_Item_mCE554C02FDE30698BC0627CE297319055E9DA0E4(L_9, ((int32_t)((int32_t)L_11%L_13)), List_1_get_Item_mCE554C02FDE30698BC0627CE297319055E9DA0E4_RuntimeMethod_var);
 		V_3 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:590>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_15 = V_3;
 		int32_t L_16 = V_2;
 		NullCheck(L_15);
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_17;
 		L_17 = List_1_get_Item_mD160E82FAAE683BED4FB8100E091F090E0970049(L_15, L_16, List_1_get_Item_mD160E82FAAE683BED4FB8100E091F090E0970049_RuntimeMethod_var);
 		V_4 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:591>
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_18 = V_4;
 		uint32_t L_19 = L_18.___id;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_20 = ___0_mesh;
@@ -14866,6 +15886,7 @@ IL_001e:
 		uint32_t L_21 = L_20->___updateAllocID;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_19) == ((int32_t)L_21))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:593>
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_22 = __this->___m_DeferredFrees;
 		uint32_t L_23 = __this->___m_FrameIndex;
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_24 = __this->___m_DeferredFrees;
@@ -14876,6 +15897,7 @@ IL_001e:
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_26;
 		L_26 = List_1_get_Item_m88260DD29DD6AB178C173727E99D2DD7F90EB81D(L_22, ((int32_t)((uint32_t)(int32_t)L_23%(uint32_t)(int32_t)L_25)), List_1_get_Item_m88260DD29DD6AB178C173727E99D2DD7F90EB81D_RuntimeMethod_var);
 		V_5 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:594>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_27 = V_5;
 		il2cpp_codegen_initobj((&V_6), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_28 = V_4;
@@ -14890,6 +15912,7 @@ IL_001e:
 		AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_32 = V_6;
 		NullCheck(L_27);
 		List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_27, L_32, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:595>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_33 = V_5;
 		il2cpp_codegen_initobj((&V_6), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_34 = V_4;
@@ -14904,6 +15927,7 @@ IL_001e:
 		AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_38 = V_6;
 		NullCheck(L_33);
 		List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_33, L_38, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:596>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_39 = V_5;
 		il2cpp_codegen_initobj((&V_6), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_40 = ___0_mesh;
@@ -14920,6 +15944,7 @@ IL_001e:
 		AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_44 = V_6;
 		NullCheck(L_39);
 		List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_39, L_44, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:597>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_45 = V_5;
 		il2cpp_codegen_initobj((&V_6), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_46 = ___0_mesh;
@@ -14936,7 +15961,9 @@ IL_001e:
 		AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_50 = V_6;
 		NullCheck(L_45);
 		List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_45, L_50, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:599>
 		(&V_4)->___allocTime = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:600>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_51 = V_3;
 		int32_t L_52 = V_2;
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_53 = V_4;
@@ -14947,6 +15974,7 @@ IL_001e:
 
 IL_017f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:602>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_54 = ___0_mesh;
 		NullCheck(L_54);
 		uint32_t L_55 = L_54->___allocTime;
@@ -14959,12 +15987,14 @@ IL_017f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:604>
 		uint32_t L_58 = __this->___m_FrameIndex;
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_59 = __this->___m_DeferredFrees;
 		NullCheck(L_59);
 		int32_t L_60;
 		L_60 = List_1_get_Count_mD1630ED758CCFBB1F2E87A74A9C73C8EAE62C341_inline(L_59, List_1_get_Count_mD1630ED758CCFBB1F2E87A74A9C73C8EAE62C341_RuntimeMethod_var);
 		V_8 = ((int32_t)((uint32_t)(int32_t)L_58%(uint32_t)(int32_t)L_60));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:605>
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_61 = __this->___m_DeferredFrees;
 		int32_t L_62 = V_8;
 		NullCheck(L_61);
@@ -14985,6 +16015,7 @@ IL_017f:
 		AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_68 = V_6;
 		NullCheck(L_63);
 		List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_63, L_68, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:606>
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_69 = __this->___m_DeferredFrees;
 		int32_t L_70 = V_8;
 		NullCheck(L_69);
@@ -15010,6 +16041,7 @@ IL_017f:
 
 IL_022f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:611>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_77 = ___0_mesh;
 		NullCheck(L_77);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_78 = L_77->___allocPage;
@@ -15022,6 +16054,7 @@ IL_022f:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_82 = L_81->___allocVerts;
 		NullCheck(L_80);
 		GPUBufferAllocator_Free_m6DA2A5389DCC4834A6814B0BA893F7C10AB27215(L_80, L_82, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:612>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_83 = ___0_mesh;
 		NullCheck(L_83);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_84 = L_83->___allocPage;
@@ -15038,21 +16071,26 @@ IL_022f:
 
 IL_0269:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:615>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_89 = ___0_mesh;
 		NullCheck(L_89);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_90 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_89->___allocVerts);
 		il2cpp_codegen_initobj(L_90, sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:616>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_91 = ___0_mesh;
 		NullCheck(L_91);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_92 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_91->___allocIndices);
 		il2cpp_codegen_initobj(L_92, sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:617>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_93 = ___0_mesh;
 		NullCheck(L_93);
 		L_93->___allocPage = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_93->___allocPage), (void*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:618>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_94 = ___0_mesh;
 		NullCheck(L_94);
 		L_94->___updateAllocID = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:619>
 		LinkedPool_1_tD8A175EE023C8220138E51E722F4A20ACE9CA851* L_95 = __this->___m_MeshHandles;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_96 = ___0_mesh;
 		NullCheck(L_95);
@@ -15061,9 +16099,11 @@ IL_0269:
 
 IL_029c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:626>
 		return;
 	}
 }
+// Method Definition Index: 23057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_OnFrameRenderingBegin_mED35CD0220B6DC106B63532E9D9850F5A7E55B0D (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15077,14 +16117,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_OnFrameRenderingBegin_mED
 	Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:630>
 		__this->___m_RenderingInProgress = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:632>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_0 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		il2cpp_codegen_initobj(L_0, sizeof(DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:633>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_1 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t L_2 = __this->___m_FrameIndex;
 		L_1->___currentFrameIndex = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:635>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerBeforeDraw), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:638>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_3 = __this->___m_FirstPage;
 		V_0 = L_3;
 		goto IL_005a;
@@ -15092,16 +16137,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_OnFrameRenderingBegin_mED
 
 IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:641>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_4 = V_0;
 		NullCheck(L_4);
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_5 = L_4->___vertices;
 		NullCheck(L_5);
 		DataSet_1_SendUpdates_m54AC68C6CC27A8E17D832740AF1818D548F8FC16(L_5, DataSet_1_SendUpdates_m54AC68C6CC27A8E17D832740AF1818D548F8FC16_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:642>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_6 = V_0;
 		NullCheck(L_6);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_7 = L_6->___indices;
 		NullCheck(L_7);
 		DataSet_1_SendUpdates_mA2707FFFFEEA7BADB5F7EBD5102913D14AB9ED78(L_7, DataSet_1_SendUpdates_mA2707FFFFEEA7BADB5F7EBD5102913D14AB9ED78_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:643>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_8 = V_0;
 		NullCheck(L_8);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_9 = L_8->___next;
@@ -15110,6 +16158,7 @@ IL_0039:
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:639>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_10 = V_0;
 		V_1 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_10) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_11 = V_1;
@@ -15119,12 +16168,16 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:645>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerBeforeDraw), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:651>
 		UIRenderDevice_UpdateFenceValue_m2978F0D972BFFDA9056F0CC42EB800170E2B37BF(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:652>
 		return;
 	}
 }
+// Method Definition Index: 23059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UIRenderDevice_FlagsToTextureSlotCount_mDC73DB6C01E323B498992FD930232A16DDD26A5B (int32_t ___0_flags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15136,8 +16189,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UIRenderDevice_FlagsToTextureSlotCoun
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:700>
 		int32_t L_0 = ___0_flags;
 		V_0 = ((int32_t)(((int32_t)((int32_t)L_0&((int32_t)448)))>>6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:701>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_EvaluationFlagsToTextureSlotCount;
 		int32_t L_2 = V_0;
@@ -15150,10 +16205,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UIRenderDevice_FlagsToTextureSlotCoun
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:702>
 		int32_t L_5 = V_1;
 		return L_5;
 	}
 }
+// Method Definition Index: 23060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UIRenderDevice_TextureSlotCountToFlags_mF0486030F0A975E54C033A926AE602349B687875 (int32_t ___0_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15164,6 +16221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UIRenderDevice_TextureSlotCountToFlag
 	}
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:707>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_TextureSlotCountToEvaluationFlags;
 		int32_t L_1 = ___0_count;
@@ -15176,10 +16234,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UIRenderDevice_TextureSlotCountToFlag
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:708>
 		int32_t L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 23061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawCommandState_mE6B7C573747BEC3E91B632BB6E3037DD669BFC02 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_cmd, int32_t ___1_textureSlot, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___2_newMat, bool ___3_newMatDiffers, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___4_userProps, int32_t ___5_defaultTextureSlotCountFlags, bool ___6_kickRanges, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___7_gradientSettings, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___8_shaderInfo, EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* ___9_st, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15199,6 +16259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawCommandState_mE6
 	bool V_7 = false;
 	bool V_8 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:728>
 		bool L_0 = ___3_newMatDiffers;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -15208,24 +16269,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawCommandState_mE6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:730>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_2 = ___9_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_3 = ___2_newMat;
 		L_2->___material = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___material), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:731>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_4 = ___9_st;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_5 = ___4_userProps;
 		L_4->___userProps = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___userProps), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:732>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_6 = ___9_st;
 		int32_t* L_7 = (int32_t*)(&L_6->___flags);
 		int32_t* L_8 = L_7;
 		int32_t L_9 = *((int32_t*)L_8);
 		*((int32_t*)L_8) = (int32_t)((int32_t)(L_9|1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:734>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_10 = ___9_st;
 		int32_t* L_11 = (int32_t*)(&L_10->___flags);
 		int32_t* L_12 = L_11;
 		int32_t L_13 = *((int32_t*)L_12);
 		*((int32_t*)L_12) = (int32_t)((int32_t)(L_13&((int32_t)-449)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:735>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_14 = ___0_cmd;
 		NullCheck(L_14);
 		int32_t L_15 = L_14->___flags;
@@ -15237,6 +16303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawCommandState_mE6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:736>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_17 = ___9_st;
 		int32_t* L_18 = (int32_t*)(&L_17->___flags);
 		int32_t* L_19 = L_18;
@@ -15247,6 +16314,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawCommandState_mE6
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:738>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_21 = ___9_st;
 		int32_t* L_22 = (int32_t*)(&L_21->___flags);
 		int32_t* L_23 = L_22;
@@ -15257,11 +16325,13 @@ IL_0057:
 
 IL_0064:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:740>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_26 = ___9_st;
 		int32_t* L_27 = (int32_t*)(&L_26->___flags);
 		int32_t* L_28 = L_27;
 		int32_t L_29 = *((int32_t*)L_28);
 		*((int32_t*)L_28) = (int32_t)((int32_t)(L_29&((int32_t)-57)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:741>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_30 = ___0_cmd;
 		NullCheck(L_30);
 		int32_t L_31 = L_30->___flags;
@@ -15273,10 +16343,12 @@ IL_0064:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:743>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_33 = ___0_cmd;
 		NullCheck(L_33);
 		int32_t L_34 = L_33->___flags;
 		V_3 = ((int32_t)((uint32_t)((int32_t)((int32_t)L_34&((int32_t)14)))>>1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:744>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_35 = ___9_st;
 		int32_t* L_36 = (int32_t*)(&L_35->___flags);
 		int32_t* L_37 = L_36;
@@ -15287,6 +16359,7 @@ IL_0064:
 
 IL_009d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:748>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_40 = ___9_st;
 		int32_t L_41 = L_40->___flags;
 		V_4 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_41&((int32_t)512)))) <= ((uint32_t)0)))? 1 : 0);
@@ -15297,6 +16370,7 @@ IL_009d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:749>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_43 = ___9_st;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_44 = ___7_gradientSettings;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_45 = ___8_shaderInfo;
@@ -15312,6 +16386,7 @@ IL_00c6:
 
 IL_00c7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:752>
 		bool L_48 = ___6_kickRanges;
 		V_5 = L_48;
 		bool L_49 = V_5;
@@ -15321,6 +16396,7 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:754>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_50 = __this->___m_TextureSlotManager;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_51 = ___9_st;
 		int32_t L_52 = L_51->___flags;
@@ -15333,6 +16409,7 @@ IL_00c7:
 
 IL_00e7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:756>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_54 = ___9_st;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_55 = ___0_cmd;
 		NullCheck(L_55);
@@ -15341,6 +16418,7 @@ IL_00e7:
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_57 = L_56->___allocPage;
 		L_54->___curPage = L_57;
 		Il2CppCodeGenWriteBarrier((void**)(&L_54->___curPage), (void*)L_57);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:758>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_58 = ___0_cmd;
 		NullCheck(L_58);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_59 = L_58->___texture;
@@ -15356,6 +16434,7 @@ IL_00e7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:760>
 		int32_t L_63 = ___1_textureSlot;
 		V_7 = (bool)((((int32_t)L_63) < ((int32_t)0))? 1 : 0);
 		bool L_64 = V_7;
@@ -15365,11 +16444,13 @@ IL_00e7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:762>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_65 = __this->___m_TextureSlotManager;
 		NullCheck(L_65);
 		int32_t L_66;
 		L_66 = TextureSlotManager_FindOldestSlot_m671207D54F6A42A0D547BBDC3E4FBC584E38C597(L_65, NULL);
 		___1_textureSlot = L_66;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:763>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_67 = __this->___m_TextureSlotManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_68 = ___0_cmd;
 		NullCheck(L_68);
@@ -15390,6 +16471,7 @@ IL_00e7:
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_80 = L_79->___activeCommandList;
 		NullCheck(L_67);
 		TextureSlotManager_Bind_m0A7A788F8503F1701B5506047D775A2C83108E1E(L_67, L_69, L_71, L_73, (bool)((!(((uint32_t)((int32_t)((int32_t)L_75&1))) <= ((uint32_t)0)))? 1 : 0), L_76, L_78, L_80, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:764>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_81 = ___9_st;
 		int32_t* L_82 = (int32_t*)(&L_81->___flags);
 		int32_t* L_83 = L_82;
@@ -15400,6 +16482,7 @@ IL_00e7:
 
 IL_016f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:767>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_85 = __this->___m_TextureSlotManager;
 		int32_t L_86 = ___1_textureSlot;
 		NullCheck(L_85);
@@ -15412,6 +16495,7 @@ IL_017c:
 
 IL_017d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:770>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_87 = ___0_cmd;
 		NullCheck(L_87);
 		int32_t L_88 = L_87->___stencilRef;
@@ -15425,11 +16509,13 @@ IL_017d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:772>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_92 = ___9_st;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_93 = ___0_cmd;
 		NullCheck(L_93);
 		int32_t L_94 = L_93->___stencilRef;
 		L_92->___stencilRef = L_94;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:773>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_95 = ___9_st;
 		int32_t* L_96 = (int32_t*)(&L_95->___flags);
 		int32_t* L_97 = L_96;
@@ -15439,9 +16525,11 @@ IL_017d:
 
 IL_01b0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:775>
 		return;
 	}
 }
+// Method Definition Index: 23062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyBatchState_m31D708083A0E5865E70ADAF4A19046DBCCABE9C1 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* ___0_st, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15470,6 +16558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyBatchState_m31D70808
 	bool V_14 = false;
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:781>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_0 = ___0_st;
 		int32_t L_1 = L_0->___flags;
 		V_0 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_1&1))) <= ((uint32_t)0)))? 1 : 0);
@@ -15480,11 +16569,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyBatchState_m31D70808
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:783>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_3 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_4 = (uint32_t*)(&L_3->___materialSetCount);
 		uint32_t* L_5 = L_4;
 		int32_t L_6 = *((uint32_t*)L_5);
 		*((int32_t*)L_5) = (int32_t)((int32_t)il2cpp_codegen_add(L_6, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:785>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_7 = ___0_st;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_8 = L_7->___activeCommandList;
 		V_1 = (bool)((((RuntimeObject*)(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)L_8) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
@@ -15495,6 +16586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyBatchState_m31D70808
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:789>
 		bool L_10;
 		L_10 = UIRenderDevice_get_isFlat_mA4769C3F0E08C0FCD4BF72AFBD779355BE23C632_inline(__this, NULL);
 		if (L_10)
@@ -15518,7 +16610,9 @@ IL_0053:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B5_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:791>
 		V_2 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:795>
 		bool L_13;
 		L_13 = UIRenderDevice_get_forceGammaRendering_m8570E2DCFCD8CA33956BCC45807CCAF84B23FF4B_inline(__this, NULL);
 		V_3 = L_13;
@@ -15529,18 +16623,21 @@ IL_0053:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:797>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_15 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_16 = L_15->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_17 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceGammaKeyword;
 		NullCheck(L_16);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_16, L_17, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:798>
 		V_2 = (bool)1;
 		goto IL_008d;
 	}
 
 IL_007c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:801>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_18 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_19 = L_18->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
@@ -15551,6 +16648,7 @@ IL_007c:
 
 IL_008d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:803>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_21 = ___0_st;
 		int32_t L_22 = L_21->___flags;
 		V_5 = ((int32_t)((int32_t)L_22&((int32_t)448)));
@@ -15611,93 +16709,113 @@ IL_00cf:
 
 IL_00dd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:806>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_29 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_30 = L_29->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_31 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount1;
 		NullCheck(L_30);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_30, L_31, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:807>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_32 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_33 = L_32->___material;
 		String_t* L_34 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount2;
 		NullCheck(L_33);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_33, L_34, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:808>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_35 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_36 = L_35->___material;
 		String_t* L_37 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount4;
 		NullCheck(L_36);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_36, L_37, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:809>
 		goto IL_01c5;
 	}
 
 IL_0115:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:811>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_38 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_39 = L_38->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_40 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount1;
 		NullCheck(L_39);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_39, L_40, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:812>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_41 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_42 = L_41->___material;
 		String_t* L_43 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount2;
 		NullCheck(L_42);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_42, L_43, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:813>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_44 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_45 = L_44->___material;
 		String_t* L_46 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount4;
 		NullCheck(L_45);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_45, L_46, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:814>
 		V_2 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:815>
 		goto IL_01c5;
 	}
 
 IL_014c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:817>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_47 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_48 = L_47->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_49 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount1;
 		NullCheck(L_48);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_48, L_49, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:818>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_50 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_51 = L_50->___material;
 		String_t* L_52 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount2;
 		NullCheck(L_51);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_51, L_52, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:819>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_53 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_54 = L_53->___material;
 		String_t* L_55 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount4;
 		NullCheck(L_54);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_54, L_55, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:820>
 		V_2 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:821>
 		goto IL_01c5;
 	}
 
 IL_0183:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:823>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_56 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_57 = L_56->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_58 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount1;
 		NullCheck(L_57);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_57, L_58, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:824>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_59 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_60 = L_59->___material;
 		String_t* L_61 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount2;
 		NullCheck(L_60);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_60, L_61, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:825>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_62 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_63 = L_62->___material;
 		String_t* L_64 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount4;
 		NullCheck(L_63);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_63, L_64, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:826>
 		V_2 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:827>
 		goto IL_01c5;
 	}
 
 IL_01ba:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:829>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_65 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_65, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5CA0B89AC68F5AE0995F99D74D92751B13C40DC1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_65, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&UIRenderDevice_ApplyBatchState_m31D708083A0E5865E70ADAF4A19046DBCCABE9C1_RuntimeMethod_var)));
@@ -15705,6 +16823,7 @@ IL_01ba:
 
 IL_01c5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:832>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_66 = ___0_st;
 		int32_t L_67 = L_66->___flags;
 		V_7 = ((int32_t)((int32_t)L_67&((int32_t)56)));
@@ -15765,140 +16884,170 @@ IL_01f7:
 
 IL_0205:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:835>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_74 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_75 = L_74->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_76 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSolid;
 		NullCheck(L_75);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_75, L_76, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:836>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_77 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_78 = L_77->___material;
 		String_t* L_79 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeTextured;
 		NullCheck(L_78);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_78, L_79, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:837>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_80 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_81 = L_80->___material;
 		String_t* L_82 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeText;
 		NullCheck(L_81);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_81, L_82, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:838>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_83 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_84 = L_83->___material;
 		String_t* L_85 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSvgGradient;
 		NullCheck(L_84);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_84, L_85, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:839>
 		V_2 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:840>
 		goto IL_0374;
 	}
 
 IL_0250:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:842>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_86 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_87 = L_86->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_88 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSolid;
 		NullCheck(L_87);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_87, L_88, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:843>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_89 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_90 = L_89->___material;
 		String_t* L_91 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeTextured;
 		NullCheck(L_90);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_90, L_91, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:844>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_92 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_93 = L_92->___material;
 		String_t* L_94 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeText;
 		NullCheck(L_93);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_93, L_94, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:845>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_95 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_96 = L_95->___material;
 		String_t* L_97 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSvgGradient;
 		NullCheck(L_96);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_96, L_97, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:846>
 		V_2 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:847>
 		goto IL_0374;
 	}
 
 IL_029b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:849>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_98 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_99 = L_98->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_100 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSolid;
 		NullCheck(L_99);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_99, L_100, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:850>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_101 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_102 = L_101->___material;
 		String_t* L_103 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeTextured;
 		NullCheck(L_102);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_102, L_103, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:851>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_104 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_105 = L_104->___material;
 		String_t* L_106 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeText;
 		NullCheck(L_105);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_105, L_106, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:852>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_107 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_108 = L_107->___material;
 		String_t* L_109 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSvgGradient;
 		NullCheck(L_108);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_108, L_109, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:853>
 		V_2 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:854>
 		goto IL_0374;
 	}
 
 IL_02e6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:856>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_110 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_111 = L_110->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_112 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSolid;
 		NullCheck(L_111);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_111, L_112, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:857>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_113 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_114 = L_113->___material;
 		String_t* L_115 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeTextured;
 		NullCheck(L_114);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_114, L_115, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:858>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_116 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_117 = L_116->___material;
 		String_t* L_118 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeText;
 		NullCheck(L_117);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_117, L_118, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:859>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_119 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_120 = L_119->___material;
 		String_t* L_121 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSvgGradient;
 		NullCheck(L_120);
 		Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC(L_120, L_121, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:860>
 		V_2 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:861>
 		goto IL_0374;
 	}
 
 IL_032e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:863>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_122 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_123 = L_122->___material;
 		il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 		String_t* L_124 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSolid;
 		NullCheck(L_123);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_123, L_124, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:864>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_125 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_126 = L_125->___material;
 		String_t* L_127 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeTextured;
 		NullCheck(L_126);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_126, L_127, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:865>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_128 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_129 = L_128->___material;
 		String_t* L_130 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeText;
 		NullCheck(L_129);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_129, L_130, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:866>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_131 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_132 = L_131->___material;
 		String_t* L_133 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSvgGradient;
 		NullCheck(L_132);
 		Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_132, L_133, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:867>
 		goto IL_0374;
 	}
 
 IL_0374:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:870>
 		bool L_134 = V_2;
 		V_8 = L_134;
 		bool L_135 = V_8;
@@ -15908,6 +17057,7 @@ IL_0374:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:871>
 		HashSet_1_t4F9A3293A1900B4644ABD68CB0C220E392C709DE* L_136 = __this->___m_ScreenSpaceAlteredMaterials;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_137 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_138 = L_137->___material;
@@ -15918,15 +17068,18 @@ IL_0374:
 
 IL_038d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:873>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_140 = ___0_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_141 = L_140->___material;
 		NullCheck(L_141);
 		bool L_142;
 		L_142 = Material_SetPass_mBB03542DFF4FAEADFCED332009F9D61B6DED75FE(L_141, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:874>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_143 = ___0_st;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_144 = L_143->___constantProps;
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_SetPropertyBlock_m59F944B121081657B00046BF83A82615A7E8C044(L_144, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:876>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_145 = ___0_st;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_146 = L_145->___userProps;
 		V_9 = (bool)((!(((RuntimeObject*)(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)L_146) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -15937,6 +17090,7 @@ IL_038d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:877>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_148 = ___0_st;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_149 = L_148->___userProps;
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
@@ -15945,6 +17099,7 @@ IL_038d:
 
 IL_03c1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:879>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_150 = ___0_st;
 		int32_t* L_151 = (int32_t*)(&L_150->___flags);
 		int32_t* L_152 = L_151;
@@ -15955,6 +17110,7 @@ IL_03c1:
 
 IL_03cf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:883>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_154 = ___0_st;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_155 = L_154->___userProps;
 		V_10 = (bool)((!(((RuntimeObject*)(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)L_155) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -15965,6 +17121,7 @@ IL_03cf:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:884>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_157 = ___0_st;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_158 = L_157->___activeCommandList;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_159 = ___0_st;
@@ -15983,6 +17140,7 @@ IL_03f2:
 
 IL_03f3:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:888>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_161 = ___0_st;
 		int32_t L_162 = L_161->___flags;
 		V_11 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_162&2))) <= ((uint32_t)0)))? 1 : 0);
@@ -15993,6 +17151,7 @@ IL_03f3:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:890>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_164 = ___0_st;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_165 = L_164->___activeCommandList;
 		V_12 = (bool)((((RuntimeObject*)(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)L_165) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
@@ -16003,6 +17162,7 @@ IL_03f3:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:891>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_167 = ___0_st;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_168 = L_167->___batchProps;
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
@@ -16012,6 +17172,7 @@ IL_03f3:
 
 IL_0422:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:893>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_169 = ___0_st;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_170 = L_169->___activeCommandList;
 		NullCheck(L_170);
@@ -16024,6 +17185,7 @@ IL_042e:
 
 IL_042f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:896>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_171 = ___0_st;
 		int32_t L_172 = L_171->___flags;
 		V_13 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_172&4))) <= ((uint32_t)0)))? 1 : 0);
@@ -16034,11 +17196,13 @@ IL_042f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:898>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_174 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_175 = (uint32_t*)(&L_174->___stencilRefChanges);
 		uint32_t* L_176 = L_175;
 		int32_t L_177 = *((uint32_t*)L_176);
 		*((int32_t*)L_176) = (int32_t)((int32_t)il2cpp_codegen_add(L_177, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:899>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_178 = ___0_st;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_179 = L_178->___activeCommandList;
 		V_14 = (bool)((((RuntimeObject*)(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)L_179) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
@@ -16049,6 +17213,7 @@ IL_042f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:900>
 		intptr_t L_181 = __this->___m_DefaultStencilState;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_182 = ___0_st;
 		int32_t L_183 = L_182->___stencilRef;
@@ -16062,14 +17227,17 @@ IL_0472:
 
 IL_0473:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:904>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_184 = ___0_st;
 		int32_t* L_185 = (int32_t*)(&L_184->___flags);
 		int32_t* L_186 = L_185;
 		int32_t L_187 = *((int32_t*)L_186);
 		*((int32_t*)L_186) = (int32_t)((int32_t)(L_187&((int32_t)-8)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:905>
 		return;
 	}
 }
+// Method Definition Index: 23063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_EvaluateChain_m7F4495FC9BC6C935620DDBAA4812C9129BEA2F5B (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_head, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_defaultMat, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___2_gradientSettings, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___3_shaderInfo, Nullable_1_t13F9968C978BAF968F02BA5B41ABB481321A5440 ___4_scissor, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___5_boundsMin, float ___6_pixelsPerPoint, bool ___7_isSerializing, int32_t ___8_defaultTextureSlotCount, bool ___9_isRenderingNestedTreeRT, Exception_t** ___10_immediateException, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16203,12 +17371,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_EvaluateChain_m7F4495FC9B
 	int32_t G_B91_0 = 0;
 	int32_t G_B98_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:920>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_ProfileDrawChainBegin_m42BC73E0DD6B079EE54E10AF168D2590750E785F(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:922>
 		bool L_0;
 		L_0 = UIRenderDevice_get_breakBatches_mE0089CEE906C7B9747D0EAFD0BF0594749EFBE20_inline(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:924>
 		V_1 = ((int32_t)1024);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:925>
 		int32_t L_1 = V_1;
 		uint32_t L_2 = sizeof(DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5);
 		if ((uintptr_t)((uintptr_t)L_1) * (uintptr_t)L_2 > (uintptr_t)kIl2CppUIntPtrMax)
@@ -16217,18 +17389,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_EvaluateChain_m7F4495FC9B
 		int8_t* L_4 = (int8_t*) (L_3 ? alloca(L_3) : NULL);
 		memset(L_4, 0, L_3);
 		V_2 = (DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5*)(L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:926>
 		int32_t L_5 = V_1;
 		V_3 = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:927>
 		V_4 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:928>
 		V_5 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:929>
 		il2cpp_codegen_initobj((&V_6), sizeof(DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:930>
 		V_7 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:931>
 		V_8 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:933>
 		int32_t L_6 = ___8_defaultTextureSlotCount;
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		int32_t L_7;
 		L_7 = UIRenderDevice_TextureSlotCountToFlags_mF0486030F0A975E54C033A926AE602349B687875_inline(L_6, NULL);
 		V_9 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:934>
 		bool L_8 = ___9_isRenderingNestedTreeRT;
 		if (L_8)
 		{
@@ -16248,12 +17428,14 @@ IL_0048:
 IL_004d:
 	{
 		V_10 = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:936>
 		il2cpp_codegen_initobj((&V_14), sizeof(EvaluationState_t91A908747DD184A56AA6402529B965E07E555567));
 		int32_t L_9 = V_9;
 		int32_t L_10 = V_10;
 		(&V_14)->___flags = ((int32_t)(((int32_t)(6|(int32_t)L_9))|(int32_t)L_10));
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_11 = V_14;
 		V_11 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:941>
 		bool L_12 = ___7_isSerializing;
 		V_15 = L_12;
 		bool L_13 = V_15;
@@ -16263,16 +17445,19 @@ IL_004d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:943>
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_14 = __this->___m_CommandListManager;
 		int32_t L_15 = ___8_defaultTextureSlotCount;
 		NullCheck(L_14);
 		CommandListManager_BeginSerialize_m7E6779A4F9DC3624DB645AC597E166C53D4669C2(L_14, L_15, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:944>
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_16 = __this->___m_CommandListManager;
 		NullCheck(L_16);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_17;
 		L_17 = CommandListManager_get_defaultCommandList_mDC52F67C1EE366A2BA2C34374BCCD54BA719BFBD_inline(L_16, NULL);
 		(&V_11)->___activeCommandList = L_17;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_11)->___activeCommandList), (void*)L_17);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:945>
 		int32_t* L_18 = (int32_t*)(&(&V_11)->___flags);
 		int32_t* L_19 = L_18;
 		int32_t L_20 = *((int32_t*)L_19);
@@ -16282,17 +17467,21 @@ IL_004d:
 
 IL_00a5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:949>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_21 = __this->___m_ConstantProps;
 		(&V_11)->___constantProps = L_21;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_11)->___constantProps), (void*)L_21);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:950>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_22 = V_11;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_23 = L_22.___constantProps;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_24 = ___2_gradientSettings;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_25 = ___3_shaderInfo;
 		UIRenderDevice_InitializeConstantProperties_mEBDCD544EFF9060848E3F31FF52906673625DA94(__this, L_23, L_24, L_25, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:951>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_26 = __this->___m_BatchProps;
 		(&V_11)->___batchProps = L_26;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_11)->___batchProps), (void*)L_26);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:952>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_27 = V_11;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_28 = L_27.___batchProps;
 		NullCheck(L_28);
@@ -16301,15 +17490,19 @@ IL_00a5:
 
 IL_00df:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:955>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_29 = __this->___m_DrawParams;
 		V_12 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:956>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_30 = V_12;
 		NullCheck(L_30);
 		DrawParams_Reset_m235ECFB0268B9DCA813D86AC4F4E183B86A23AA8(L_30, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:957>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_31 = V_12;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32 = ___5_boundsMin;
 		NullCheck(L_31);
 		L_31->___boundsMin = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:959>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_33 = V_12;
 		Nullable_1_t13F9968C978BAF968F02BA5B41ABB481321A5440 L_34 = ___4_scissor;
 		V_16 = L_34;
@@ -16343,19 +17536,23 @@ IL_0115:
 		float L_38 = ___6_pixelsPerPoint;
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		RenderChainCommand_PushScissor_mAB1EEEAA694D2F0A5496CE814553A11E7A9DA835(G_B9_1, G_B9_0, L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:961>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_39 = __this->___m_TextureSlotManager;
 		NullCheck(L_39);
 		TextureSlotManager_Reset_m43FECB6D32D307D151C8173B6223C7E2BF4484F2(L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:962>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_40 = __this->___m_TextureSlotManager;
 		int32_t L_41 = ___8_defaultTextureSlotCount;
 		NullCheck(L_40);
 		TextureSlotManager_StartNewBatch_m94EC1F2BDCE70256AAE996D3FD56A18B1590C51C(L_40, L_41, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:964>
 		V_13 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)NULL;
 		goto IL_07ee;
 	}
 
 IL_013f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:968>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_42 = ___0_head;
 		NullCheck(L_42);
 		int32_t L_43 = L_42->___type;
@@ -16367,22 +17564,27 @@ IL_013f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:970>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_45 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_46 = (uint32_t*)(&L_45->___commandCount);
 		uint32_t* L_47 = L_46;
 		int32_t L_48 = *((uint32_t*)L_47);
 		*((int32_t*)L_47) = (int32_t)((int32_t)il2cpp_codegen_add(L_48, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:971>
 		int32_t L_49 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_49, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:972>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_50 = ___0_head;
 		NullCheck(L_50);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_51 = L_50->___next;
 		___0_head = L_51;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:973>
 		goto IL_07ee;
 	}
 
 IL_0174:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:976>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_52 = ___0_head;
 		NullCheck(L_52);
 		int32_t L_53 = L_52->___type;
@@ -16394,22 +17596,27 @@ IL_0174:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:978>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_55 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_56 = (uint32_t*)(&L_55->___commandCount);
 		uint32_t* L_57 = L_56;
 		int32_t L_58 = *((uint32_t*)L_57);
 		*((int32_t*)L_57) = (int32_t)((int32_t)il2cpp_codegen_add(L_58, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:979>
 		int32_t L_59 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_subtract(L_59, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:980>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_60 = ___0_head;
 		NullCheck(L_60);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_61 = L_60->___next;
 		___0_head = L_61;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:981>
 		goto IL_07ee;
 	}
 
 IL_01a8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:984>
 		int32_t L_62 = V_8;
 		V_26 = (bool)((((int32_t)L_62) > ((int32_t)0))? 1 : 0);
 		bool L_63 = V_26;
@@ -16419,20 +17626,24 @@ IL_01a8:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:986>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_64 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_65 = (uint32_t*)(&L_64->___skippedCommandCount);
 		uint32_t* L_66 = L_65;
 		int32_t L_67 = *((uint32_t*)L_66);
 		*((int32_t*)L_66) = (int32_t)((int32_t)il2cpp_codegen_add(L_67, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:987>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_68 = ___0_head;
 		NullCheck(L_68);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_69 = L_68->___next;
 		___0_head = L_69;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:988>
 		goto IL_07ee;
 	}
 
 IL_01d1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:991>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_70 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_71 = (uint32_t*)(&L_70->___drawCommandCount);
 		uint32_t* L_72 = L_71;
@@ -16466,6 +17677,7 @@ IL_01e9:
 IL_01ea:
 	{
 		*((int32_t*)G_B19_2) = (int32_t)((int32_t)il2cpp_codegen_add(G_B19_1, G_B19_0));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:993>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_76 = V_6;
 		int32_t L_77 = L_76.___indexCount;
 		if ((((int32_t)L_77) <= ((int32_t)0)))
@@ -16488,12 +17700,19 @@ IL_01ff:
 IL_0200:
 	{
 		V_17 = (bool)G_B22_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:994>
 		V_18 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:995>
 		V_19 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:999>
 		V_20 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1000>
 		V_21 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1001>
 		V_22 = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1002>
 		V_23 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1006>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_80 = ___0_head;
 		NullCheck(L_80);
 		int32_t L_81 = L_80->___type;
@@ -16505,20 +17724,25 @@ IL_0200:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1009>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_83 = V_11;
 		int32_t L_84 = L_83.___flags;
 		V_28 = ((int32_t)((uint32_t)((int32_t)((int32_t)L_84&((int32_t)56)))>>3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1010>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_85 = ___0_head;
 		NullCheck(L_85);
 		int32_t L_86 = L_85->___flags;
 		V_29 = ((int32_t)((uint32_t)((int32_t)((int32_t)L_86&((int32_t)14)))>>1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1013>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_87 = ___0_head;
 		NullCheck(L_87);
 		int32_t L_88 = L_87->___flags;
 		V_30 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_88&((int32_t)16)))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1014>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_89 = V_11;
 		int32_t L_90 = L_89.___flags;
 		V_31 = ((int32_t)((int32_t)L_90&((int32_t)448)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1015>
 		bool L_91 = V_30;
 		if (L_91)
 		{
@@ -16539,6 +17763,7 @@ IL_0267:
 IL_0269:
 	{
 		V_32 = G_B26_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1018>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_93 = ___0_head;
 		NullCheck(L_93);
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_94 = L_93->___material;
@@ -16567,6 +17792,7 @@ IL_027c:
 IL_0282:
 	{
 		V_22 = G_B29_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1020>
 		uint32_t L_99 = V_28;
 		uint32_t L_100 = V_29;
 		if ((!(((uint32_t)L_99) == ((uint32_t)L_100))))
@@ -16608,15 +17834,20 @@ IL_02a1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1022>
 		V_20 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1023>
 		V_23 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1024>
 		V_18 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1025>
 		V_19 = (bool)1;
 		goto IL_0395;
 	}
 
 IL_02ba:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1029>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_108 = ___0_head;
 		NullCheck(L_108);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_109 = L_108->___mesh;
@@ -16632,14 +17863,18 @@ IL_02ba:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1031>
 		V_20 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1032>
 		V_18 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1033>
 		V_19 = (bool)1;
 		goto IL_030f;
 	}
 
 IL_02e5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1035>
 		int32_t L_114 = V_7;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_115 = ___0_head;
 		NullCheck(L_115);
@@ -16658,11 +17893,13 @@ IL_02e5:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1036>
 		V_18 = (bool)1;
 	}
 
 IL_030f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1038>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_122 = ___0_head;
 		NullCheck(L_122);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_123 = L_122->___texture;
@@ -16678,7 +17915,9 @@ IL_030f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1040>
 		V_20 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1041>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_127 = __this->___m_TextureSlotManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_128 = ___0_head;
 		NullCheck(L_128);
@@ -16687,6 +17926,7 @@ IL_030f:
 		int32_t L_130;
 		L_130 = TextureSlotManager_IndexOf_m53C156E4C78E731B3035E593E64C2AF517BC9091(L_127, L_129, NULL);
 		V_21 = L_130;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1042>
 		int32_t L_131 = V_21;
 		if ((((int32_t)L_131) >= ((int32_t)0)))
 		{
@@ -16717,7 +17957,9 @@ IL_0352:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1044>
 		V_18 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1045>
 		V_19 = (bool)1;
 	}
 
@@ -16727,6 +17969,7 @@ IL_0360:
 
 IL_0361:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1049>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_135 = ___0_head;
 		NullCheck(L_135);
 		int32_t L_136 = L_135->___stencilRef;
@@ -16740,13 +17983,17 @@ IL_0361:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1051>
 		V_20 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1052>
 		V_18 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1053>
 		V_19 = (bool)1;
 	}
 
 IL_0384:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1056>
 		bool L_140 = V_18;
 		bool L_141 = V_17;
 		V_39 = (bool)((int32_t)((int32_t)L_140&(int32_t)L_141));
@@ -16757,6 +18004,7 @@ IL_0384:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1063>
 		V_19 = (bool)1;
 	}
 
@@ -16771,6 +18019,7 @@ IL_0395:
 
 IL_0398:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1070>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_143 = ___0_head;
 		NullCheck(L_143);
 		int32_t L_144 = L_143->___type;
@@ -16899,23 +18148,28 @@ IL_03ec:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1075>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_161 = ___0_head;
 		NullCheck(L_161);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_162 = L_161->___next;
 		NullCheck(L_162);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_163 = L_162->___next;
 		___0_head = L_163;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1076>
 		goto IL_07ee;
 	}
 
 IL_0405:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1079>
 		V_18 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1080>
 		V_19 = (bool)1;
 	}
 
 IL_040c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1083>
 		bool L_164 = V_0;
 		V_41 = L_164;
 		bool L_165 = V_41;
@@ -16925,12 +18179,15 @@ IL_040c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1085>
 		V_18 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1086>
 		V_19 = (bool)1;
 	}
 
 IL_041b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1089>
 		bool L_166 = V_18;
 		V_42 = L_166;
 		bool L_167 = V_42;
@@ -16940,6 +18197,7 @@ IL_041b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1092>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_168 = V_6;
 		int32_t L_169 = L_168.___indexCount;
 		V_43 = (bool)((((int32_t)L_169) > ((int32_t)0))? 1 : 0);
@@ -16950,23 +18208,28 @@ IL_041b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1094>
 		int32_t L_171 = V_4;
 		int32_t L_172 = V_5;
 		int32_t L_173 = L_172;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_173, 1));
 		int32_t L_174 = V_3;
 		V_44 = ((int32_t)(((int32_t)il2cpp_codegen_add(L_171, L_173))&L_174));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1095>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5* L_175 = V_2;
 		int32_t L_176 = V_44;
 		uint32_t L_177 = sizeof(DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5);
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_178 = V_6;
 		*(DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5*)((DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5*)il2cpp_codegen_add((intptr_t)L_175, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_176), (int32_t)L_177)))) = L_178;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1096>
 		int32_t L_179 = V_5;
 		int32_t L_180 = V_1;
 		bool L_181 = V_19;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((int32_t)(((((int32_t)L_179) < ((int32_t)L_180))? 1 : 0)|(int32_t)L_181)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1097>
 		il2cpp_codegen_initobj((&V_6), sizeof(DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1098>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_182 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_183 = (uint32_t*)(&L_182->___drawRangeCount);
 		uint32_t* L_184 = L_183;
@@ -16976,6 +18239,7 @@ IL_041b:
 
 IL_0480:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1101>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_186 = ___0_head;
 		NullCheck(L_186);
 		int32_t L_187 = L_186->___type;
@@ -16987,6 +18251,7 @@ IL_0480:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1103>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_189 = ___0_head;
 		NullCheck(L_189);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_190 = L_189->___mesh;
@@ -16997,10 +18262,12 @@ IL_0480:
 		NullCheck(L_193);
 		int32_t L_194 = L_193->___indexOffset;
 		(&V_6)->___firstIndex = ((int32_t)il2cpp_codegen_add((int32_t)L_192, L_194));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1104>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_195 = ___0_head;
 		NullCheck(L_195);
 		int32_t L_196 = L_195->___indexCount;
 		(&V_6)->___indexCount = L_196;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1105>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_197 = ___0_head;
 		NullCheck(L_197);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_198 = L_197->___mesh;
@@ -17008,6 +18275,7 @@ IL_0480:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_199 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_198->___allocVerts);
 		uint32_t L_200 = L_199->___size;
 		(&V_6)->___vertsReferenced = L_200;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1106>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_201 = ___0_head;
 		NullCheck(L_201);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_202 = L_201->___mesh;
@@ -17015,12 +18283,14 @@ IL_0480:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_203 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_202->___allocVerts);
 		uint32_t L_204 = L_203->___start;
 		(&V_6)->___minIndexVal = L_204;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1107>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_205 = V_6;
 		int32_t L_206 = L_205.___firstIndex;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_207 = ___0_head;
 		NullCheck(L_207);
 		int32_t L_208 = L_207->___indexCount;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_206, L_208));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1108>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_209 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_210 = (uint32_t*)(&L_209->___totalIndices);
 		uint32_t* L_211 = L_210;
@@ -17038,6 +18308,7 @@ IL_0512:
 
 IL_0518:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1114>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_215 = V_6;
 		int32_t L_216 = L_215.___indexCount;
 		V_50 = (bool)((((int32_t)L_216) == ((int32_t)0))? 1 : 0);
@@ -17048,6 +18319,7 @@ IL_0518:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1115>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_218 = ___0_head;
 		NullCheck(L_218);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_219 = L_218->___mesh;
@@ -17066,6 +18338,7 @@ IL_0518:
 
 IL_054e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1116>
 		int32_t* L_226 = (int32_t*)(&(&V_6)->___indexCount);
 		int32_t* L_227 = L_226;
 		int32_t L_228 = *((int32_t*)L_227);
@@ -17073,9 +18346,11 @@ IL_054e:
 		NullCheck(L_229);
 		int32_t L_230 = L_229->___indexCount;
 		*((int32_t*)L_227) = (int32_t)((int32_t)il2cpp_codegen_add(L_228, L_230));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1117>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_231 = V_6;
 		int32_t L_232 = L_231.___minIndexVal;
 		V_46 = L_232;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1118>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_233 = ___0_head;
 		NullCheck(L_233);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_234 = L_233->___mesh;
@@ -17083,11 +18358,13 @@ IL_054e:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_235 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_234->___allocVerts);
 		uint32_t L_236 = L_235->___start;
 		V_47 = L_236;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1119>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_237 = V_6;
 		int32_t L_238 = L_237.___minIndexVal;
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_239 = V_6;
 		int32_t L_240 = L_239.___vertsReferenced;
 		V_48 = ((int32_t)il2cpp_codegen_add(L_238, L_240));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1120>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_241 = ___0_head;
 		NullCheck(L_241);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_242 = L_241->___mesh;
@@ -17101,11 +18378,13 @@ IL_054e:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_247 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_246->___allocVerts);
 		uint32_t L_248 = L_247->___size;
 		V_49 = ((int32_t)il2cpp_codegen_add((int32_t)L_244, (int32_t)L_248));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1121>
 		int32_t L_249 = V_46;
 		int32_t L_250 = V_47;
 		int32_t L_251;
 		L_251 = Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline(L_249, L_250, NULL);
 		(&V_6)->___minIndexVal = L_251;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1122>
 		int32_t L_252 = V_48;
 		int32_t L_253 = V_49;
 		int32_t L_254;
@@ -17113,11 +18392,13 @@ IL_054e:
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_255 = V_6;
 		int32_t L_256 = L_255.___minIndexVal;
 		(&V_6)->___vertsReferenced = ((int32_t)il2cpp_codegen_subtract(L_254, L_256));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1123>
 		int32_t L_257 = V_7;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_258 = ___0_head;
 		NullCheck(L_258);
 		int32_t L_259 = L_258->___indexCount;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_257, L_259));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1124>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_260 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_261 = (uint32_t*)(&L_260->___totalIndices);
 		uint32_t* L_262 = L_261;
@@ -17126,6 +18407,7 @@ IL_054e:
 		NullCheck(L_264);
 		int32_t L_265 = L_264->___indexCount;
 		*((int32_t*)L_262) = (int32_t)((int32_t)il2cpp_codegen_add(L_263, L_265));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1126>
 		bool L_266 = V_20;
 		V_52 = L_266;
 		bool L_267 = V_52;
@@ -17135,6 +18417,7 @@ IL_054e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1127>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_268 = ___0_head;
 		int32_t L_269 = V_21;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_270 = V_22;
@@ -17149,15 +18432,18 @@ IL_054e:
 
 IL_0617:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1128>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_277 = ___0_head;
 		NullCheck(L_277);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_278 = L_277->___next;
 		___0_head = L_278;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1129>
 		goto IL_07ee;
 	}
 
 IL_0624:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1133>
 		bool L_279 = V_19;
 		V_53 = L_279;
 		bool L_280 = V_53;
@@ -17167,6 +18453,7 @@ IL_0624:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1135>
 		int32_t L_281 = V_5;
 		V_54 = (bool)((((int32_t)L_281) > ((int32_t)0))? 1 : 0);
 		bool L_282 = V_54;
@@ -17176,7 +18463,9 @@ IL_0624:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1137>
 		UIRenderDevice_ApplyBatchState_m31D708083A0E5865E70ADAF4A19046DBCCABE9C1(__this, (&V_11), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1138>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5* L_283 = V_2;
 		int32_t L_284 = V_1;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_285 = V_11;
@@ -17188,6 +18477,7 @@ IL_0624:
 
 IL_0661:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1141>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_289 = ___0_head;
 		NullCheck(L_289);
 		int32_t L_290 = L_289->___type;
@@ -17199,6 +18489,7 @@ IL_0661:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1143>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_292 = ___0_head;
 		NullCheck(L_292);
 		int32_t L_293 = L_292->___type;
@@ -17210,8 +18501,10 @@ IL_0661:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1145>
 		(&V_11)->___material = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_11)->___material), (void*)(Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1146>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_295 = ___0_head;
 		NullCheck(L_295);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_296 = L_295->___owner;
@@ -17223,6 +18516,7 @@ IL_0661:
 
 IL_06a0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1149>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_298 = ___0_head;
 		NullCheck(L_298);
 		int32_t L_299 = L_298->___type;
@@ -17254,17 +18548,20 @@ IL_06b5:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1150>
 		UIRenderDevice_ResetScreenSpaceMaterials_m2350B483563EEAF43669EC5023E2CABB552637B3(__this, NULL);
 	}
 
 IL_06c2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1152>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_303 = ___0_head;
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_304 = V_12;
 		float L_305 = ___6_pixelsPerPoint;
 		Exception_t** L_306 = ___10_immediateException;
 		NullCheck(L_303);
 		RenderChainCommand_ExecuteNonDrawMesh_m8E3516241CAAC2AAD86E4C72A3CDBD1B5DED19CE(L_303, L_304, L_305, L_306, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1153>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_307 = ___0_head;
 		NullCheck(L_307);
 		int32_t L_308 = L_307->___type;
@@ -17314,17 +18611,21 @@ IL_06f6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1155>
 		(&V_11)->___material = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_11)->___material), (void*)(Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1156>
 		int32_t* L_316 = (int32_t*)(&(&V_11)->___flags);
 		int32_t* L_317 = L_316;
 		int32_t L_318 = *((int32_t*)L_317);
 		*((int32_t*)L_317) = (int32_t)((int32_t)(L_318&((int32_t)-2)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1157>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_319 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_320 = (uint32_t*)(&L_319->___immediateDraws);
 		uint32_t* L_321 = L_320;
 		int32_t L_322 = *((uint32_t*)L_321);
 		*((int32_t*)L_321) = (int32_t)((int32_t)il2cpp_codegen_add(L_322, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1159>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_323 = ___0_head;
 		NullCheck(L_323);
 		int32_t L_324 = L_323->___type;
@@ -17336,6 +18637,7 @@ IL_06f6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1161>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_326 = V_12;
 		NullCheck(L_326);
 		List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B* L_327 = L_326->___defaultMaterial;
@@ -17343,6 +18645,7 @@ IL_06f6:
 		int32_t L_328;
 		L_328 = List_1_get_Count_m48BBB83C5F748E6E6FF0731C3682092DEA6A7173_inline(L_327, List_1_get_Count_m48BBB83C5F748E6E6FF0731C3682092DEA6A7173_RuntimeMethod_var);
 		V_60 = ((int32_t)il2cpp_codegen_subtract(L_328, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1162>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_329 = V_12;
 		NullCheck(L_329);
 		List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B* L_330 = L_329->___defaultMaterial;
@@ -17351,6 +18654,7 @@ IL_06f6:
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_332;
 		L_332 = List_1_get_Item_m70F5CFC2DEA9332B78C5ADC0EE1CE1B7465B1456(L_330, L_331, List_1_get_Item_m70F5CFC2DEA9332B78C5ADC0EE1CE1B7465B1456_RuntimeMethod_var);
 		___1_defaultMat = L_332;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1163>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_333 = V_12;
 		NullCheck(L_333);
 		List_1_tAFCDB9CCBAF11013AA7B0EC7BB51B10127AB467C* L_334 = L_333->___props;
@@ -17359,6 +18663,7 @@ IL_06f6:
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_336;
 		L_336 = List_1_get_Item_mB318C18E80F7E7C0AD043EF701E9D1A1A65E97FD(L_334, L_335, List_1_get_Item_mB318C18E80F7E7C0AD043EF701E9D1A1A65E97FD_RuntimeMethod_var);
 		V_13 = L_336;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1164>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_337 = V_12;
 		NullCheck(L_337);
 		List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B* L_338 = L_337->___defaultMaterial;
@@ -17369,6 +18674,7 @@ IL_06f6:
 
 IL_0775:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1166>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_340 = ___0_head;
 		NullCheck(L_340);
 		int32_t L_341 = L_340->___type;
@@ -17380,12 +18686,14 @@ IL_0775:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1168>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_343 = V_12;
 		NullCheck(L_343);
 		List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B* L_344 = L_343->___defaultMaterial;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_345 = ___1_defaultMat;
 		NullCheck(L_344);
 		List_1_Add_m5F62EE992DBCC5323267265794235C9EEE07997B_inline(L_344, L_345, List_1_Add_m5F62EE992DBCC5323267265794235C9EEE07997B_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1169>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_346 = V_12;
 		NullCheck(L_346);
 		List_1_tAFCDB9CCBAF11013AA7B0EC7BB51B10127AB467C* L_347 = L_346->___props;
@@ -17394,10 +18702,12 @@ IL_0775:
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_349 = L_348->___userProps;
 		NullCheck(L_347);
 		List_1_Add_m03B29C69F9974D985EFCE1B1D91AC7AC4F578723_inline(L_347, L_349, List_1_Add_m03B29C69F9974D985EFCE1B1D91AC7AC4F578723_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1170>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_350 = ___0_head;
 		NullCheck(L_350);
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_351 = L_350->___material;
 		___1_defaultMat = L_351;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1171>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_352 = ___0_head;
 		NullCheck(L_352);
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_353 = L_352->___userProps;
@@ -17418,6 +18728,7 @@ IL_07b9:
 
 IL_07ba:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1177>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_354 = ___0_head;
 		NullCheck(L_354);
 		int32_t L_355 = L_354->___type;
@@ -17430,6 +18741,7 @@ IL_07ba:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1178>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_358 = ___0_head;
 		int32_t L_359 = V_21;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_360 = V_22;
@@ -17444,6 +18756,7 @@ IL_07ba:
 
 IL_07e5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1180>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_367 = ___0_head;
 		NullCheck(L_367);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_368 = L_367->___next;
@@ -17452,6 +18765,7 @@ IL_07e5:
 
 IL_07ee:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:966>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_369 = ___0_head;
 		V_63 = (bool)((!(((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_369) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_370 = V_63;
@@ -17461,6 +18775,7 @@ IL_07ee:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1184>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5 L_371 = V_6;
 		int32_t L_372 = L_371.___indexCount;
 		V_64 = (bool)((((int32_t)L_372) > ((int32_t)0))? 1 : 0);
@@ -17471,12 +18786,14 @@ IL_07ee:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1186>
 		int32_t L_374 = V_4;
 		int32_t L_375 = V_5;
 		int32_t L_376 = L_375;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_376, 1));
 		int32_t L_377 = V_3;
 		V_65 = ((int32_t)(((int32_t)il2cpp_codegen_add(L_374, L_376))&L_377));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1187>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5* L_378 = V_2;
 		int32_t L_379 = V_65;
 		uint32_t L_380 = sizeof(DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5);
@@ -17486,6 +18803,7 @@ IL_07ee:
 
 IL_082e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1190>
 		int32_t L_382 = V_5;
 		V_66 = (bool)((((int32_t)L_382) > ((int32_t)0))? 1 : 0);
 		bool L_383 = V_66;
@@ -17495,7 +18813,9 @@ IL_082e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1192>
 		UIRenderDevice_ApplyBatchState_m31D708083A0E5865E70ADAF4A19046DBCCABE9C1(__this, (&V_11), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1193>
 		DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5* L_384 = V_2;
 		int32_t L_385 = V_1;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_386 = V_11;
@@ -17507,16 +18827,21 @@ IL_082e:
 
 IL_085f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1196>
 		int32_t L_390 = V_8;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6((bool)((((int32_t)L_390) == ((int32_t)0))? 1 : 0), _stringLiteral8E88EAE6809232519A25A679E7D9AF3B5C5BED04, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1198>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_391 = V_12;
 		float L_392 = ___6_pixelsPerPoint;
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		RenderChainCommand_PopScissor_m11D536CBA6E11344F7FE85D507EDE425927DB64D(L_391, L_392, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1200>
 		UIRenderDevice_UpdateFenceValue_m2978F0D972BFFDA9056F0CC42EB800170E2B37BF(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1202>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_ProfileDrawChainEnd_mDF146B63B37F9B56198B19EC6B9D97B8952D7599(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1208>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567 L_393 = V_11;
 		int32_t L_394 = L_393.___flags;
 		V_67 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_394&((int32_t)512)))) <= ((uint32_t)0)))? 1 : 0);
@@ -17527,6 +18852,7 @@ IL_085f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1209>
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_396 = __this->___m_CommandListManager;
 		NullCheck(L_396);
 		CommandListManager_EndSerialize_m15A5236C4223B9A546BF1F013644AE47A8C24D5E(L_396, NULL);
@@ -17534,10 +18860,13 @@ IL_085f:
 
 IL_08a8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1211>
 		UIRenderDevice_ResetScreenSpaceMaterials_m2350B483563EEAF43669EC5023E2CABB552637B3(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1212>
 		return;
 	}
 }
+// Method Definition Index: 23064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ResetScreenSpaceMaterials_m2350B483563EEAF43669EC5023E2CABB552637B3 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17557,6 +18886,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ResetScreenSpaceMaterials
 	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* V_1 = NULL;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1216>
 		HashSet_1_t4F9A3293A1900B4644ABD68CB0C220E392C709DE* L_0 = __this->___m_ScreenSpaceAlteredMaterials;
 		NullCheck(L_0);
 		Enumerator_t95038FA8AFDBB5AB0B1D9737B35A5BE6455F8A3B L_1;
@@ -17581,9 +18911,11 @@ FINALLY_0092:
 
 IL_0010_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1216>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_2;
 				L_2 = Enumerator_get_Current_m8BC8654AFCE9BD55A7FE20157BA4D07004EEA839_inline((&V_0), Enumerator_get_Current_m8BC8654AFCE9BD55A7FE20157BA4D07004EEA839_RuntimeMethod_var);
 				V_1 = L_2;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1218>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_3 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 				bool L_4;
@@ -17596,40 +18928,49 @@ IL_0010_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1219>
 				goto IL_0087_1;
 			}
 
 IL_0026_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1221>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_6 = V_1;
 				il2cpp_codegen_runtime_class_init_inline(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var);
 				String_t* L_7 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceGammaKeyword;
 				NullCheck(L_6);
 				Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_6, L_7, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1222>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_8 = V_1;
 				String_t* L_9 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount1;
 				NullCheck(L_8);
 				Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_8, L_9, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1223>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_10 = V_1;
 				String_t* L_11 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount2;
 				NullCheck(L_10);
 				Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_10, L_11, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1224>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_12 = V_1;
 				String_t* L_13 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_TextureSlotCount4;
 				NullCheck(L_12);
 				Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_12, L_13, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1225>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_14 = V_1;
 				String_t* L_15 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSolid;
 				NullCheck(L_14);
 				Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_14, L_15, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1226>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_16 = V_1;
 				String_t* L_17 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeTextured;
 				NullCheck(L_16);
 				Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_16, L_17, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1227>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_18 = V_1;
 				String_t* L_19 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeText;
 				NullCheck(L_18);
 				Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C(L_18, L_19, NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1228>
 				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_20 = V_1;
 				String_t* L_21 = ((Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_StaticFields*)il2cpp_codegen_static_fields_for(Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var))->___k_ForceRenderTypeSvgGradient;
 				NullCheck(L_20);
@@ -17638,6 +18979,7 @@ IL_0026_1:
 
 IL_0087_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1216>
 				bool L_22;
 				L_22 = Enumerator_MoveNext_m550798DB62DDB8581509E9D6FA38466839B2D6E6((&V_0), Enumerator_MoveNext_m550798DB62DDB8581509E9D6FA38466839B2D6E6_RuntimeMethod_var);
 				if (L_22)
@@ -17657,12 +18999,15 @@ IL_0087_1:
 
 IL_00a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1231>
 		HashSet_1_t4F9A3293A1900B4644ABD68CB0C220E392C709DE* L_23 = __this->___m_ScreenSpaceAlteredMaterials;
 		NullCheck(L_23);
 		HashSet_1_Clear_mB0E808D9463ABB089D6CFDE395DF07F3A4D60586(L_23, HashSet_1_Clear_mB0E808D9463ABB089D6CFDE395DF07F3A4D60586_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1232>
 		return;
 	}
 }
+// Method Definition Index: 23065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_InitializeConstantProperties_mEBDCD544EFF9060848E3F31FF52906673625DA94 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_constantProps, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_gradientSettings, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___2_shaderInfo, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17675,6 +19020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_InitializeConstantPropert
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1236>
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_0 = ___1_gradientSettings;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -17687,6 +19033,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_InitializeConstantPropert
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1237>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_3 = ___0_constantProps;
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		int32_t L_4 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_GradientSettingsTexID;
@@ -17697,6 +19044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_InitializeConstantPropert
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1238>
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_6 = ___2_shaderInfo;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_7;
@@ -17709,6 +19057,7 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1239>
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_9 = ___0_constantProps;
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		int32_t L_10 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_ShaderInfoTexID;
@@ -17719,14 +19068,17 @@ IL_0019:
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1240>
 		return;
 	}
 }
+// Method Definition Index: 23066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_SetupCommandList_mA03B4BA6BAECF8F824072B35E67A209D17A4C1E8 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* ___0_st, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_gradientSettings, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___2_shaderInfo, int32_t ___3_commandFlags, const RuntimeMethod* method) 
 {
 	CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1244>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_0 = ___0_st;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = L_0->___commandListOwner;
 		V_1 = (bool)((((RuntimeObject*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)L_1) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
@@ -17737,11 +19089,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_SetupCommandList_mA03B4BA
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1246>
 		goto IL_0065;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1248>
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_3 = __this->___m_CommandListManager;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_4 = ___0_st;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_5 = L_4->___commandListOwner;
@@ -17752,27 +19106,33 @@ IL_0010:
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_9;
 		L_9 = CommandListManager_GetOrCreateCommandList_mFE9C7AA622533990447CF9C0816FAC67F185B16E(L_3, L_5, L_7, L_8, NULL);
 		V_0 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1249>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_10 = V_0;
 		NullCheck(L_10);
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_11 = L_10->___constantProps;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_12 = ___1_gradientSettings;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_13 = ___2_shaderInfo;
 		UIRenderDevice_InitializeConstantProperties_mEBDCD544EFF9060848E3F31FF52906673625DA94(__this, L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1251>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_14 = ___0_st;
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_15 = V_0;
 		L_14->___activeCommandList = L_15;
 		Il2CppCodeGenWriteBarrier((void**)(&L_14->___activeCommandList), (void*)L_15);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1255>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_16 = ___0_st;
 		L_16->___constantProps = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_16->___constantProps), (void*)(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1256>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_17 = ___0_st;
 		L_17->___batchProps = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_17->___batchProps), (void*)(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1258>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_18 = ___0_st;
 		int32_t* L_19 = (int32_t*)(&L_18->___flags);
 		int32_t* L_20 = L_19;
 		int32_t L_21 = *((int32_t*)L_20);
 		*((int32_t*)L_20) = (int32_t)((int32_t)(L_21|6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1260>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_22 = __this->___m_TextureSlotManager;
 		NullCheck(L_22);
 		TextureSlotManager_Reset_m43FECB6D32D307D151C8173B6223C7E2BF4484F2(L_22, NULL);
@@ -17780,9 +19140,11 @@ IL_0010:
 
 IL_0065:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1261>
 		return;
 	}
 }
+// Method Definition Index: 23067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateFenceValue_m2978F0D972BFFDA9056F0CC42EB800170E2B37BF (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17799,6 +19161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateFenceValue_m2978F0D
 	bool V_5 = false;
 	bool V_6 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1265>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		uint32_t L_0;
 		L_0 = Utility_InsertCPUFence_m73801C667023D5D9B4D60773B5F52EB1F86C10A1(NULL);
@@ -17809,6 +19172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateFenceValue_m2978F0D
 		NullCheck(L_3);
 		NullCheck(L_1);
 		V_2 = ((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)((int64_t)(((int64_t)(uint64_t)((uint32_t)L_2))%((int64_t)((int32_t)(((RuntimeArray*)L_3)->max_length)))))))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1266>
 		uint32_t* L_4 = V_2;
 		V_1 = (uint32_t*)((uintptr_t)L_4);
 		goto IL_005a;
@@ -17816,9 +19180,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_UpdateFenceValue_m2978F0D
 
 IL_002b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1270>
 		uint32_t* L_5 = V_1;
 		int32_t L_6 = (*(L_5));
 		V_3 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1271>
 		uint32_t L_7 = V_0;
 		uint32_t L_8 = V_3;
 		V_5 = (bool)((((int32_t)((((int32_t)((int32_t)il2cpp_codegen_subtract((int32_t)L_7, (int32_t)L_8))) > ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -17829,17 +19195,20 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1272>
 		goto IL_005c;
 	}
 
 IL_0040:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1273>
 		uint32_t* L_10 = V_1;
 		uint32_t L_11 = V_0;
 		uint32_t L_12 = V_3;
 		int32_t L_13;
 		L_13 = Interlocked_CompareExchange_mB06E8737D3DA41F9FFBC38A6D0583D515EFB5717((int32_t*)L_10, L_11, L_12, NULL);
 		V_4 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1274>
 		int32_t L_14 = V_4;
 		uint32_t L_15 = V_3;
 		V_6 = (bool)((((int64_t)((int64_t)L_14)) == ((int64_t)((int64_t)(uint64_t)((uint32_t)L_15))))? 1 : 0);
@@ -17850,6 +19219,7 @@ IL_0040:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1275>
 		goto IL_005c;
 	}
 
@@ -17865,9 +19235,11 @@ IL_005a:
 IL_005c:
 	{
 		V_2 = (uint32_t*)((uintptr_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1278>
 		return;
 	}
 }
+// Method Definition Index: 23068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_KickRanges_mC8486BBA2991364489D0AF256BF8B6DC49CAB2E8 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5* ___0_ranges, int32_t* ___1_rangesReady, int32_t* ___2_rangesStart, int32_t ___3_rangesCount, Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* ___4_curPage, CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* ___5_commandList, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17882,10 +19254,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_KickRanges_mC8486BBA29913
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1282>
 		int32_t* L_0 = ___1_rangesReady;
 		int32_t L_1 = *((int32_t*)L_0);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_1) > ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1284>
 		int32_t* L_2 = ___2_rangesStart;
 		int32_t L_3 = *((int32_t*)L_2);
 		int32_t* L_4 = ___1_rangesReady;
@@ -17899,6 +19273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_KickRanges_mC8486BBA29913
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1286>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_8 = ___4_curPage;
 		NullCheck(L_8);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_9 = L_8->___indices;
@@ -17920,6 +19295,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_KickRanges_mC8486BBA29913
 		L_20 = UIRenderDevice_PtrToSlice_TisDrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5_m20C19BF747A2227A3768D7BD296212B0D90EB03C((void*)((DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5*)il2cpp_codegen_add((intptr_t)L_14, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_16), (int32_t)L_17)))), L_19, UIRenderDevice_PtrToSlice_TisDrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5_m20C19BF747A2227A3768D7BD296212B0D90EB03C_RuntimeMethod_var);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_21 = ___5_commandList;
 		UIRenderDevice_DrawRanges_mA2565FACDF321E57C807E44B7284375E9A7E5B79(__this, L_10, L_13, L_20, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1287>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_22 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_23 = (uint32_t*)(&L_22->___drawRangeCallCount);
 		uint32_t* L_24 = L_23;
@@ -17930,14 +19306,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_KickRanges_mC8486BBA29913
 
 IL_0064:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1292>
 		int32_t L_26 = ___3_rangesCount;
 		int32_t* L_27 = ___2_rangesStart;
 		int32_t L_28 = *((int32_t*)L_27);
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_26, L_28));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1293>
 		int32_t* L_29 = ___1_rangesReady;
 		int32_t L_30 = *((int32_t*)L_29);
 		int32_t L_31 = V_1;
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_30, L_31));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1294>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_32 = ___4_curPage;
 		NullCheck(L_32);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_33 = L_32->___indices;
@@ -17958,6 +19337,7 @@ IL_0064:
 		L_43 = UIRenderDevice_PtrToSlice_TisDrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5_m20C19BF747A2227A3768D7BD296212B0D90EB03C((void*)((DrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5*)il2cpp_codegen_add((intptr_t)L_38, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_40), (int32_t)L_41)))), L_42, UIRenderDevice_PtrToSlice_TisDrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5_m20C19BF747A2227A3768D7BD296212B0D90EB03C_RuntimeMethod_var);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_44 = ___5_commandList;
 		UIRenderDevice_DrawRanges_mA2565FACDF321E57C807E44B7284375E9A7E5B79(__this, L_34, L_37, L_43, L_44, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1295>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_45 = ___4_curPage;
 		NullCheck(L_45);
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_46 = L_45->___indices;
@@ -17974,6 +19354,7 @@ IL_0064:
 		L_53 = UIRenderDevice_PtrToSlice_TisDrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5_m20C19BF747A2227A3768D7BD296212B0D90EB03C((void*)L_51, L_52, UIRenderDevice_PtrToSlice_TisDrawBufferRange_t289089F19A7539FDA77D3E63416BAFBA0955E2D5_m20C19BF747A2227A3768D7BD296212B0D90EB03C_RuntimeMethod_var);
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_54 = ___5_commandList;
 		UIRenderDevice_DrawRanges_mA2565FACDF321E57C807E44B7284375E9A7E5B79(__this, L_47, L_50, L_53, L_54, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1297>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_55 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t* L_56 = (uint32_t*)(&L_55->___drawRangeCallCount);
 		uint32_t* L_57 = L_56;
@@ -17983,6 +19364,7 @@ IL_0064:
 
 IL_00dc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1300>
 		int32_t* L_59 = ___2_rangesStart;
 		int32_t* L_60 = ___2_rangesStart;
 		int32_t L_61 = *((int32_t*)L_60);
@@ -17990,11 +19372,14 @@ IL_00dc:
 		int32_t L_63 = *((int32_t*)L_62);
 		int32_t L_64 = ___3_rangesCount;
 		*((int32_t*)L_59) = (int32_t)((int32_t)(((int32_t)il2cpp_codegen_add(L_61, L_63))&((int32_t)il2cpp_codegen_subtract(L_64, 1))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1301>
 		int32_t* L_65 = ___1_rangesReady;
 		*((int32_t*)L_65) = (int32_t)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1302>
 		return;
 	}
 }
+// Method Definition Index: 23069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_DrawRanges_mA2565FACDF321E57C807E44B7284375E9A7E5B79 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, GPUBuffer_1_tB27A42EE52EA38FD7117C4EC0B1E42703FFE4C36* ___0_ib, GPUBuffer_1_tA6A8BA754BA691383F7FA4302803FC11DA7373F3* ___1_vb, NativeSlice_1_tAF349534A3BD2A4AC09D9555714E39314906CB3F ___2_ranges, CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* ___3_commandList, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18011,6 +19396,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_DrawRanges_mA2565FACDF321
 	bool V_0 = false;
 	intptr_t* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1306>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_0 = ___3_commandList;
 		V_0 = (bool)((!(((RuntimeObject*)(CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_1 = V_0;
@@ -18020,6 +19406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_DrawRanges_mA2565FACDF321
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1308>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_2 = ___3_commandList;
 		GPUBuffer_1_tB27A42EE52EA38FD7117C4EC0B1E42703FFE4C36* L_3 = ___0_ib;
 		GPUBuffer_1_tA6A8BA754BA691383F7FA4302803FC11DA7373F3* L_4 = ___1_vb;
@@ -18031,6 +19418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_DrawRanges_mA2565FACDF321
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1312>
 		uint32_t L_6 = sizeof(intptr_t);
 		if ((uintptr_t)((uintptr_t)1) * (uintptr_t)L_6 > (uintptr_t)kIl2CppUIntPtrMax)
 			IL2CPP_RAISE_MANAGED_EXCEPTION(il2cpp_codegen_get_overflow_exception(), UIRenderDevice_DrawRanges_mA2565FACDF321E57C807E44B7284375E9A7E5B79_RuntimeMethod_var);
@@ -18038,12 +19426,14 @@ IL_0019:
 		int8_t* L_8 = (int8_t*) (L_7 ? alloca(L_7) : NULL);
 		memset(L_8, 0, L_7);
 		V_1 = (intptr_t*)(L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1313>
 		intptr_t* L_9 = V_1;
 		GPUBuffer_1_tA6A8BA754BA691383F7FA4302803FC11DA7373F3* L_10 = ___1_vb;
 		NullCheck(L_10);
 		intptr_t L_11;
 		L_11 = GPUBuffer_1_get_BufferPointer_m89BF9A41FB0439A7EBDC05380AD6480F048EA4B3(L_10, GPUBuffer_1_get_BufferPointer_m89BF9A41FB0439A7EBDC05380AD6480F048EA4B3_RuntimeMethod_var);
 		*((intptr_t*)L_9) = (intptr_t)L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1314>
 		GPUBuffer_1_tB27A42EE52EA38FD7117C4EC0B1E42703FFE4C36* L_12 = ___0_ib;
 		NullCheck(L_12);
 		intptr_t L_13;
@@ -18064,9 +19454,11 @@ IL_0019:
 
 IL_0055:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1316>
 		return;
 	}
 }
+// Method Definition Index: 23070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_WaitOnCpuFence_m0DB3EE0093D36EB4C664CB7B3C616B30F1300F9C (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, uint32_t ___0_fence, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18079,6 +19471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_WaitOnCpuFence_m0DB3EE009
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1327>
 		uint32_t L_0 = ___0_fence;
 		if (!L_0)
 		{
@@ -18109,19 +19502,24 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1329>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerFence), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1330>
 		uint32_t L_4 = ___0_fence;
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_WaitForCPUFencePassed_m1491039AF04849420BCF7AB822080F2BFF655C68(L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1331>
 		ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerFence), NULL);
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1333>
 		return;
 	}
 }
+// Method Definition Index: 23071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_AdvanceFrame_mB7A835C08F4B797A6F1847F24A5F4DA684F6C328 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18191,34 +19589,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_AdvanceFrame_mB7A835C08F4
 	MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* V_21 = NULL;
 	int32_t G_B14_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1337>
 		__this->___m_RenderingInProgress = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1339>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerAdvanceFrame), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1341>
 		uint32_t L_0 = __this->___m_FrameIndex;
 		__this->___m_FrameIndex = ((int32_t)il2cpp_codegen_add((int32_t)L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1343>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F* L_1 = (DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F*)(&__this->___m_DrawStats);
 		uint32_t L_2 = __this->___m_FrameIndex;
 		L_1->___currentFrameIndex = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1346>
 		uint32_t L_3 = __this->___m_FrameIndex;
 		UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* L_4 = __this->___m_Fences;
 		NullCheck(L_4);
 		V_2 = ((int32_t)((int64_t)(((int64_t)(uint64_t)((uint32_t)L_3))%((int64_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1347>
 		UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* L_5 = __this->___m_Fences;
 		int32_t L_6 = V_2;
 		NullCheck(L_5);
 		int32_t L_7 = L_6;
 		uint32_t L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		V_3 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1348>
 		uint32_t L_9 = V_3;
 		UIRenderDevice_WaitOnCpuFence_m0DB3EE0093D36EB4C664CB7B3C616B30F1300F9C(__this, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1349>
 		UInt32U5BU5D_t02FBD658AD156A17574ECE6106CF1FBFCC9807FA* L_10 = __this->___m_Fences;
 		int32_t L_11 = V_2;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (uint32_t)0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1352>
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_12 = __this->___m_CommandListManager;
 		NullCheck(L_12);
 		CommandListManager_AdvanceFrame_m1EE66587BCD025B1C1FA317FF458793DA28E94EE(L_12, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1354>
 		__this->___m_NextUpdateID = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1355>
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_13 = __this->___m_DeferredFrees;
 		uint32_t L_14 = __this->___m_FrameIndex;
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_15 = __this->___m_DeferredFrees;
@@ -18229,6 +19638,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_AdvanceFrame_mB7A835C08F4
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_17;
 		L_17 = List_1_get_Item_m88260DD29DD6AB178C173727E99D2DD7F90EB81D(L_13, ((int32_t)((uint32_t)(int32_t)L_14%(uint32_t)(int32_t)L_16)), List_1_get_Item_m88260DD29DD6AB178C173727E99D2DD7F90EB81D_RuntimeMethod_var);
 		V_0 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1356>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_18 = V_0;
 		NullCheck(L_18);
 		Enumerator_tCC38BAB78CBC68B7067B37FA9ACFA5DA74C432CE L_19;
@@ -18253,9 +19663,11 @@ FINALLY_00fe:
 
 IL_009d_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1356>
 				AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_20;
 				L_20 = Enumerator_get_Current_m92270EB265E83DD324AFA6D33426C759A6767D5F_inline((&V_4), Enumerator_get_Current_m92270EB265E83DD324AFA6D33426C759A6767D5F_RuntimeMethod_var);
 				V_5 = L_20;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1358>
 				AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_21 = V_5;
 				bool L_22 = L_21.___vertices;
 				V_6 = L_22;
@@ -18266,6 +19678,7 @@ IL_009d_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1359>
 				AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_24 = V_5;
 				Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_25 = L_24.___page;
 				NullCheck(L_25);
@@ -18281,6 +19694,7 @@ IL_009d_1:
 
 IL_00d4_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1360>
 				AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_30 = V_5;
 				Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_31 = L_30.___page;
 				NullCheck(L_31);
@@ -18299,6 +19713,7 @@ IL_00f2_1:
 
 IL_00f3_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1356>
 				bool L_36;
 				L_36 = Enumerator_MoveNext_mC17753213EA86CEA1876F4F2068B850BAA515146((&V_4), Enumerator_MoveNext_mC17753213EA86CEA1876F4F2068B850BAA515146_RuntimeMethod_var);
 				if (L_36)
@@ -18318,9 +19733,11 @@ IL_00f3_1:
 
 IL_010d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1363>
 		List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_37 = V_0;
 		NullCheck(L_37);
 		List_1_Clear_mB4041E3E2B33AFB7A9448B50FEE815DD58084106_inline(L_37, List_1_Clear_mB4041E3E2B33AFB7A9448B50FEE815DD58084106_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1365>
 		List_1_tA79C35FB5E50135962B53960CB758B9262700632* L_38 = __this->___m_Updates;
 		uint32_t L_39 = __this->___m_FrameIndex;
 		List_1_tB86898E2E533634C35EC58EC5DAE3353038A9210* L_40 = __this->___m_DeferredFrees;
@@ -18331,6 +19748,7 @@ IL_010d:
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_42;
 		L_42 = List_1_get_Item_mCE554C02FDE30698BC0627CE297319055E9DA0E4(L_38, ((int32_t)((uint32_t)(int32_t)L_39%(uint32_t)(int32_t)L_41)), List_1_get_Item_mCE554C02FDE30698BC0627CE297319055E9DA0E4_RuntimeMethod_var);
 		V_1 = L_42;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1366>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_43 = V_1;
 		NullCheck(L_43);
 		Enumerator_tD1DF711FBC6D61B92AA993EA1E6D75FD20CA726F L_44;
@@ -18355,9 +19773,11 @@ FINALLY_040e:
 
 IL_0140_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1366>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_45;
 				L_45 = Enumerator_get_Current_m11E3E45D6B485C396D61DA752A6DD01C6FB5EC46_inline((&V_7), Enumerator_get_Current_m11E3E45D6B485C396D61DA752A6DD01C6FB5EC46_RuntimeMethod_var);
 				V_8 = L_45;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1368>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_46 = V_8;
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_47 = L_46.___meshHandle;
 				NullCheck(L_47);
@@ -18395,6 +19815,7 @@ IL_0177_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1370>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_57 = V_8;
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_58 = L_57.___meshHandle;
 				NullCheck(L_58);
@@ -18414,6 +19835,7 @@ IL_0177_1:
 				Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_68 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_67->___allocVerts);
 				uint32_t L_69 = L_68->___size;
 				NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C((&V_10), L_61, L_65, L_69, NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1371>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_70 = V_8;
 				Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_71 = L_70.___permPage;
 				NullCheck(L_71);
@@ -18429,8 +19851,10 @@ IL_0177_1:
 				Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_79 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_78->___allocVerts);
 				uint32_t L_80 = L_79->___size;
 				NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C((&V_11), L_73, L_76, L_80, NativeSlice_1__ctor_m05A3D6C62D3EF51EBE50158889E9C6B1D214588C_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1372>
 				NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_81 = V_10;
 				NativeSlice_1_CopyFrom_m38E9712B6EF119AD79272E5745EE11675BE5D582((&V_11), L_81, NativeSlice_1_CopyFrom_m38E9712B6EF119AD79272E5745EE11675BE5D582_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1373>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_82 = V_8;
 				Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_83 = L_82.___permPage;
 				NullCheck(L_83);
@@ -18445,6 +19869,7 @@ IL_0177_1:
 				uint32_t L_91 = L_90->___size;
 				NullCheck(L_84);
 				DataSet_1_RegisterUpdate_mA4D1CC618747094CDCA3CE176693E52901898085(L_84, L_87, L_91, DataSet_1_RegisterUpdate_mA4D1CC618747094CDCA3CE176693E52901898085_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1375>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_92 = V_8;
 				bool L_93 = L_92.___copyBackIndices;
 				V_12 = L_93;
@@ -18455,6 +19880,7 @@ IL_0177_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1377>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_95 = V_8;
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_96 = L_95.___meshHandle;
 				NullCheck(L_96);
@@ -18474,6 +19900,7 @@ IL_0177_1:
 				Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_106 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_105->___allocIndices);
 				uint32_t L_107 = L_106->___size;
 				NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28((&V_13), L_99, L_103, L_107, NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1378>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_108 = V_8;
 				Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_109 = L_108.___permPage;
 				NullCheck(L_109);
@@ -18489,9 +19916,11 @@ IL_0177_1:
 				Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_117 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_116->___allocIndices);
 				uint32_t L_118 = L_117->___size;
 				NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28((&V_14), L_111, L_114, L_118, NativeSlice_1__ctor_m665194100AB694EC232EEFDAC3C87C7647CEBE28_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1381>
 				int32_t L_119;
 				L_119 = NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F((&V_14), NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F_RuntimeMethod_var);
 				V_15 = L_119;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1382>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_120 = V_8;
 				Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_121 = L_120.___permAllocVerts;
 				uint32_t L_122 = L_121.___start;
@@ -18501,24 +19930,28 @@ IL_0177_1:
 				Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_125 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_124->___allocVerts);
 				uint32_t L_126 = L_125->___start;
 				V_16 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_122, (int32_t)L_126));
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1383>
 				V_17 = 0;
 				goto IL_02fe_1;
 			}
 
 IL_02e1_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1384>
 				int32_t L_127 = V_17;
 				int32_t L_128 = V_17;
 				uint16_t L_129;
 				L_129 = NativeSlice_1_get_Item_m68B26E5D2BA77AD2C22D55743D46D2CFC1C8935D((&V_13), L_128, NativeSlice_1_get_Item_m68B26E5D2BA77AD2C22D55743D46D2CFC1C8935D_RuntimeMethod_var);
 				int32_t L_130 = V_16;
 				NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29((&V_14), L_127, (uint16_t)((int32_t)(uint16_t)((int32_t)il2cpp_codegen_add((int32_t)L_129, L_130))), NativeSlice_1_set_Item_m4025885DCD245D3315FE1D5E0ABF84004032DF29_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1383>
 				int32_t L_131 = V_17;
 				V_17 = ((int32_t)il2cpp_codegen_add(L_131, 1));
 			}
 
 IL_02fe_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1383>
 				int32_t L_132 = V_17;
 				int32_t L_133 = V_15;
 				V_18 = (bool)((((int32_t)L_132) < ((int32_t)L_133))? 1 : 0);
@@ -18529,6 +19962,7 @@ IL_02fe_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1386>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_135 = V_8;
 				Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_136 = L_135.___permPage;
 				NullCheck(L_136);
@@ -18547,6 +19981,7 @@ IL_02fe_1:
 
 IL_033a_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1388>
 				List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_145 = V_0;
 				il2cpp_codegen_initobj((&V_19), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_146 = V_8;
@@ -18565,6 +20000,7 @@ IL_033a_1:
 				AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_152 = V_19;
 				NullCheck(L_145);
 				List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_145, L_152, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1389>
 				List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* L_153 = V_0;
 				il2cpp_codegen_initobj((&V_19), sizeof(AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8));
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_154 = V_8;
@@ -18583,6 +20019,7 @@ IL_033a_1:
 				AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_160 = V_19;
 				NullCheck(L_153);
 				List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_inline(L_153, L_160, List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1391>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_161 = V_8;
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_162 = L_161.___meshHandle;
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_163 = V_8;
@@ -18590,6 +20027,7 @@ IL_033a_1:
 				NullCheck(L_162);
 				L_162->___allocVerts = L_164;
 				Il2CppCodeGenWriteBarrier((void**)&(((&L_162->___allocVerts))->___handle), (void*)NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1392>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_165 = V_8;
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_166 = L_165.___meshHandle;
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_167 = V_8;
@@ -18597,6 +20035,7 @@ IL_033a_1:
 				NullCheck(L_166);
 				L_166->___allocIndices = L_168;
 				Il2CppCodeGenWriteBarrier((void**)&(((&L_166->___allocIndices))->___handle), (void*)NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1393>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_169 = V_8;
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_170 = L_169.___meshHandle;
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_171 = V_8;
@@ -18604,6 +20043,7 @@ IL_033a_1:
 				NullCheck(L_170);
 				L_170->___allocPage = L_172;
 				Il2CppCodeGenWriteBarrier((void**)(&L_170->___allocPage), (void*)L_172);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1394>
 				AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_173 = V_8;
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_174 = L_173.___meshHandle;
 				NullCheck(L_174);
@@ -18616,6 +20056,7 @@ IL_03ff_1:
 
 IL_0400_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1366>
 				bool L_175;
 				L_175 = Enumerator_MoveNext_m7AAB0ACE9DE436BBDC53873B62FFD6680CB2BDC7((&V_7), Enumerator_MoveNext_m7AAB0ACE9DE436BBDC53873B62FFD6680CB2BDC7_RuntimeMethod_var);
 				if (L_175)
@@ -18635,9 +20076,11 @@ IL_0400_1:
 
 IL_041d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1397>
 		List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* L_176 = V_1;
 		NullCheck(L_176);
 		List_1_Clear_m03ACED6607341CC98EE05208FEF3A149F467DCEC_inline(L_176, List_1_Clear_m03ACED6607341CC98EE05208FEF3A149F467DCEC_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1399>
 		List_1_t5C642E497E84A11D96D7387A1B546577D1804D43* L_177 = __this->___m_MeshesPendingFree;
 		NullCheck(L_177);
 		Enumerator_t4306018EEC18CC9C565164598AD3EC127AF74F96 L_178;
@@ -18662,15 +20105,18 @@ FINALLY_0453:
 
 IL_0434_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1399>
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_179;
 				L_179 = Enumerator_get_Current_mA26FEBE169DC147F6796C4D87371237894448C3C_inline((&V_20), Enumerator_get_Current_mA26FEBE169DC147F6796C4D87371237894448C3C_RuntimeMethod_var);
 				V_21 = L_179;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1401>
 				MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_180 = V_21;
 				UIRenderDevice_Free_mA976972C22FC00FA5CABBDEAD053A1390F4BDB92(__this, L_180, NULL);
 			}
 
 IL_0448_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1399>
 				bool L_181;
 				L_181 = Enumerator_MoveNext_mA0D65A6F711225FB71A3E579749F5CCD571F1ECB((&V_20), Enumerator_MoveNext_mA0D65A6F711225FB71A3E579749F5CCD571F1ECB_RuntimeMethod_var);
 				if (L_181)
@@ -18690,15 +20136,20 @@ IL_0448_1:
 
 IL_0462:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1404>
 		List_1_t5C642E497E84A11D96D7387A1B546577D1804D43* L_182 = __this->___m_MeshesPendingFree;
 		NullCheck(L_182);
 		List_1_Clear_m7336E0755BECFDEAF5D11465EF86E8742A18D3D3_inline(L_182, List_1_Clear_m7336E0755BECFDEAF5D11465EF86E8742A18D3D3_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1406>
 		UIRenderDevice_PruneUnusedPages_mECA0A6134811FE8EBFBAE3955037C9132D29BACA(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1408>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerAdvanceFrame), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1409>
 		return;
 	}
 }
+// Method Definition Index: 23072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_PruneUnusedPages_mECA0A6134811FE8EBFBAE3955037C9132D29BACA (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* V_0 = NULL;
@@ -18715,10 +20166,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_PruneUnusedPages_mECA0A61
 	Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* V_11 = NULL;
 	bool V_12 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1414>
 		V_4 = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
 		V_3 = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
 		V_2 = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
 		V_1 = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1417>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_0 = __this->___m_FirstPage;
 		V_0 = L_0;
 		goto IL_0096;
@@ -18726,6 +20179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_PruneUnusedPages_mECA0A61
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1420>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_1 = V_0;
 		NullCheck(L_1);
 		bool L_2;
@@ -18738,6 +20192,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1421>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_4 = V_0;
 		NullCheck(L_4);
 		L_4->___framesEmpty = 0;
@@ -18746,6 +20201,7 @@ IL_0016:
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1423>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_5 = V_0;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_6 = L_5;
 		NullCheck(L_6);
@@ -18756,6 +20212,7 @@ IL_002f:
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1425>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_8 = V_0;
 		NullCheck(L_8);
 		int32_t L_9 = L_8->___framesEmpty;
@@ -18767,6 +20224,7 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1427>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_11 = V_1;
 		V_8 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_11) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_12 = V_8;
@@ -18776,6 +20234,7 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1428>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_13 = V_2;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_14 = V_0;
 		NullCheck(L_13);
@@ -18786,12 +20245,14 @@ IL_003d:
 
 IL_0061:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1430>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_15 = V_0;
 		V_1 = L_15;
 	}
 
 IL_0063:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1431>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_16 = V_0;
 		V_2 = L_16;
 		goto IL_0083;
@@ -18799,6 +20260,7 @@ IL_0063:
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1435>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_17 = V_3;
 		V_9 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_17) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_18 = V_9;
@@ -18808,6 +20270,7 @@ IL_0068:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1436>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_19 = V_4;
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_20 = V_0;
 		NullCheck(L_19);
@@ -18818,32 +20281,38 @@ IL_0068:
 
 IL_007d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1438>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_21 = V_0;
 		V_3 = L_21;
 	}
 
 IL_007f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1439>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_22 = V_0;
 		V_4 = L_22;
 	}
 
 IL_0083:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1442>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_23 = V_0;
 		NullCheck(L_23);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_24 = L_23->___next;
 		V_5 = L_24;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1443>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_25 = V_0;
 		NullCheck(L_25);
 		L_25->___next = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_25->___next), (void*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1444>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_26 = V_5;
 		V_0 = L_26;
 	}
 
 IL_0096:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1418>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_27 = V_0;
 		V_10 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_27) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_28 = V_10;
@@ -18853,9 +20322,11 @@ IL_0096:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1447>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_29 = V_1;
 		__this->___m_FirstPage = L_29;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstPage), (void*)L_29);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1450>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_30 = V_3;
 		V_0 = L_30;
 		goto IL_00c9;
@@ -18863,23 +20334,28 @@ IL_0096:
 
 IL_00ae:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1453>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_31 = V_0;
 		NullCheck(L_31);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_32 = L_31->___next;
 		V_11 = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1454>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_33 = V_0;
 		NullCheck(L_33);
 		L_33->___next = (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_33->___next), (void*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1455>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_34 = V_0;
 		NullCheck(L_34);
 		Page_Dispose_mB00D0535E4ADD98CC764DD9FF43C99E33E3C4B41(L_34, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1456>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_35 = V_11;
 		V_0 = L_35;
 	}
 
 IL_00c9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1451>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_36 = V_0;
 		V_12 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_36) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_37 = V_12;
@@ -18889,9 +20365,11 @@ IL_00c9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1458>
 		return;
 	}
 }
+// Method Definition Index: 23073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_PrepareForGfxDeviceRecreate_m8C5A266A0A9DEE740D76E245019A1EFABC599009 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18901,12 +20379,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_PrepareForGfxDeviceRecrea
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1462>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		int32_t L_0 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount;
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1463>
 		return;
 	}
 }
+// Method Definition Index: 23074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_WrapUpGfxDeviceRecreate_m8CE1E440B635FF979A71FF8FFF1A733FDEC80669 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18916,12 +20397,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_WrapUpGfxDeviceRecreate_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1465>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		int32_t L_0 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount;
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1465>
 		return;
 	}
 }
+// Method Definition Index: 23075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_FlushAllPendingDeviceDisposes_m107AC28642A355CDFF2FD1ECA580F588FF5253F0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18932,18 +20416,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_FlushAllPendingDeviceDisp
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1468>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_SyncRenderThread_m61A9565A54A57B9A9569DD2F0AB020D9ED44DD24(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1469>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		UIRenderDevice_ProcessDeviceFreeQueue_mAE86D31E256DEB4C438ECCD949C61FD305700A21(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1470>
 		return;
 	}
 }
+// Method Definition Index: 23076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F UIRenderDevice_GatherDrawStatistics_mB2E2E4EEC9AF2E24442E8B18C9FC36AF547A5B48 (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1518>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F L_0 = __this->___m_DrawStats;
 		V_0 = L_0;
 		goto IL_000a;
@@ -18951,10 +20440,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE9
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1518>
 		DrawStatistics_t4AF06C67CEC7B97509EBAD48E3EE908301598E6F L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 23077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ProcessDeviceFreeQueue_mAE86D31E256DEB4C438ECCD949C61FD305700A21 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18979,8 +20470,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ProcessDeviceFreeQueue_mA
 	int32_t G_B10_0 = 0;
 	int32_t G_B13_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1525>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerFree), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1527>
 		bool L_0 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SynchronousFree;
 		V_1 = L_0;
 		bool L_1 = V_1;
@@ -18990,12 +20483,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_ProcessDeviceFreeQueue_mA
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1528>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_SyncRenderThread_m61A9565A54A57B9A9569DD2F0AB020D9ED44DD24(NULL);
 	}
 
 IL_001b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1530>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7* L_2 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_DeviceFreeQueue;
 		NullCheck(L_2);
@@ -19007,6 +20502,7 @@ IL_001b:
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1533>
 		LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* L_4 = V_0;
 		NullCheck(L_4);
 		DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B L_5;
@@ -19023,21 +20519,25 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1534>
 		goto IL_0072;
 	}
 
 IL_0042:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1535>
 		LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* L_9 = V_0;
 		NullCheck(L_9);
 		DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B L_10;
 		L_10 = LinkedListNode_1_get_Value_m0C19C4C9A383610892992EC1C047C4DC9C887D71_inline(L_9, LinkedListNode_1_get_Value_m0C19C4C9A383610892992EC1C047C4DC9C887D71_RuntimeMethod_var);
 		V_3 = L_10;
 		DeviceToFree_Dispose_m77269878F0DABBDED05EC935FEAC958DD5444DDE((&V_3), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1536>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7* L_11 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_DeviceFreeQueue;
 		NullCheck(L_11);
 		LinkedList_1_RemoveFirst_m2B0F066574A1979FD6D4732549A6FD1F23023D62(L_11, LinkedList_1_RemoveFirst_m2B0F066574A1979FD6D4732549A6FD1F23023D62_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1537>
 		LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7* L_12 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_DeviceFreeQueue;
 		NullCheck(L_12);
 		LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* L_13;
@@ -19047,6 +20547,7 @@ IL_0042:
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1531>
 		LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* L_14 = V_0;
 		V_4 = (bool)((!(((RuntimeObject*)(LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1*)L_14) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_15 = V_4;
@@ -19058,6 +20559,7 @@ IL_0068:
 
 IL_0072:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1541>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		bool L_16 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SynchronousFree;
 		if (!L_16)
@@ -19084,6 +20586,7 @@ IL_0089:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B10_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1543>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		int32_t L_19 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_ActiveDeviceCount;
 		if (L_19)
@@ -19113,19 +20616,24 @@ IL_009e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1545>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_NotifyOfUIREvents_m7E36EF779B8717DAA31CA61918934FE836C47CB0((bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1546>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SubscribedToNotifications = (bool)0;
 	}
 
 IL_00b3:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1549>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline((&((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_MarkerFree), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1550>
 		return;
 	}
 }
+// Method Definition Index: 23078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_OnEngineUpdateGlobal_m2A6A033AD59809CD1A9FC44EF3ACFCB81A1760B9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19135,11 +20643,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_OnEngineUpdateGlobal_m2A6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1554>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		UIRenderDevice_ProcessDeviceFreeQueue_mAE86D31E256DEB4C438ECCD949C61FD305700A21(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1555>
 		return;
 	}
 }
+// Method Definition Index: 23079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_OnFlushPendingResources_mDD4D89EFCE82EBCFFB1CE69E6CBA291B2A63316B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19149,9 +20660,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIRenderDevice_OnFlushPendingResources_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1559>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___m_SynchronousFree = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1560>
 		UIRenderDevice_ProcessDeviceFreeQueue_mAE86D31E256DEB4C438ECCD949C61FD305700A21(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:1561>
 		return;
 	}
 }
@@ -19353,6 +20867,7 @@ IL2CPP_EXTERN_C void DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B_mars
 IL2CPP_EXTERN_C void DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B_marshal_com_cleanup(DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 23080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeviceToFree_Dispose_m77269878F0DABBDED05EC935FEAC958DD5444DDE (DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B* __this, const RuntimeMethod* method) 
 {
 	Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* V_0 = NULL;
@@ -19363,13 +20878,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeviceToFree_Dispose_m77269878F0DABBDED0
 
 IL_0003:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:70>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_0 = __this->___page;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:71>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_1 = __this->___page;
 		NullCheck(L_1);
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_2 = L_1->___next;
 		__this->___page = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___page), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:72>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_3 = V_0;
 		NullCheck(L_3);
 		Page_Dispose_mB00D0535E4ADD98CC764DD9FF43C99E33E3C4B41(L_3, NULL);
@@ -19377,6 +20895,7 @@ IL_0003:
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:68>
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_4 = __this->___page;
 		V_1 = (bool)((!(((RuntimeObject*)(Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_5 = V_1;
@@ -19386,9 +20905,11 @@ IL_0024:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:75>
 		CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* L_6 = __this->___commandListManager;
 		NullCheck(L_6);
 		CommandListManager_Dispose_m915C6D1F1F2C2DBC7FDCD2B2764261D3C90FC002(L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:76>
 		return;
 	}
 }
@@ -19485,6 +21006,7 @@ IL2CPP_EXTERN_C void EvaluationState_t91A908747DD184A56AA6402529B965E07E555567_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m7609878CD1E5C5A097E06BF7F2A497CADC96E90A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19493,6 +21015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m7609878CD1E5C5A097E06BF7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA* L_0 = (U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA*)il2cpp_codegen_object_new(U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA_il2cpp_TypeInfo_var);
 		U3CU3Ec__ctor_m51C86170A6E15FD67E6A4C2CCA63D56F7EC231F3(L_0, NULL);
@@ -19501,13 +21024,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m7609878CD1E5C5A097E06BF7
 		return;
 	}
 }
+// Method Definition Index: 23082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m51C86170A6E15FD67E6A4C2CCA63D56F7EC231F3 (U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 23083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* U3CU3Ec_U3C_ctorU3Eb__53_0_mC2389465CFCE5C41315A4AA2704C899557663346 (U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19517,14 +21043,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:100>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_0 = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)il2cpp_codegen_object_new(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E_il2cpp_TypeInfo_var);
 		MeshHandle__ctor_m000E1D4AFFFF44FB73C577EBACEAFE307D563BDE(L_0, NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 23084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_ctorU3Eb__53_1_mF3B926FA90689F29BABABE543D5AD255AC12DCB4 (U3CU3Ec_tDA9CB20CD341498E664D2FFD3DB25C9328DE72CA* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mh, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:100>
 		return;
 	}
 }
@@ -19670,6 +21199,7 @@ IL2CPP_EXTERN_C void Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE_marshal_com
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator__ctor_m7DF0BF6C825993EC0FE08B9A0B59594A9CC45480 (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, uint32_t ___0_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19681,13 +21211,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator__ctor_m7DF0BF6C825993EC
 	}
 	Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:266>
 		BlockPool_t2122FBCA9477E112DB16942F9F85F9FA11C76878* L_0 = (BlockPool_t2122FBCA9477E112DB16942F9F85F9FA11C76878*)il2cpp_codegen_object_new(BlockPool_t2122FBCA9477E112DB16942F9F85F9FA11C76878_il2cpp_TypeInfo_var);
 		BlockPool__ctor_m6692A8FE6D052C519D3C60E69427BCD3FBED3F6A(L_0, NULL);
 		__this->___m_BlockPool = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_BlockPool), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:41>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:43>
 		uint32_t L_1 = ___0_size;
 		__this->___U3CtotalSizeU3Ek__BackingField = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:44>
 		BlockPool_t2122FBCA9477E112DB16942F9F85F9FA11C76878* L_2 = __this->___m_BlockPool;
 		NullCheck(L_2);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_3;
@@ -19699,24 +21233,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator__ctor_m7DF0BF6C825993EC
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_5 = V_0;
 		__this->___m_FirstBlock = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstBlock), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:45>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_6 = __this->___m_FirstAvailableBlock;
 		uint32_t L_7 = ___0_size;
 		NullCheck(L_6);
 		L_6->___end = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:46>
 		return;
 	}
 }
+// Method Definition Index: 23086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BestFitAllocator_get_totalSize_mCBA39078AE7200F14A3D2F474A8523CDCCFF3F73 (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:48>
 		uint32_t L_0 = __this->___U3CtotalSizeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BestFitAllocator_get_highWatermark_mBA19D9590AE4C496C942C8DF8095FA44F6382B78 (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:49>
 		uint32_t L_0 = __this->___m_HighWatermark;
 		V_0 = L_0;
 		goto IL_000a;
@@ -19724,10 +21264,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t BestFitAllocator_get_highWatermark_m
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:49>
 		uint32_t L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 23088
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE BestFitAllocator_Allocate_mA91E886990BE3F2C7B704F8BF83A8ABEFD00BBA4 (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, uint32_t ___0_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19749,10 +21291,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8
 	bool V_8 = false;
 	Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* V_9 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:55>
 		uint32_t L_0 = ___0_size;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_1;
 		L_1 = BestFitAllocator_BestFitFindAvailableBlock_mD62D1F1276CD0306BD7A880B800956F449BFC152(__this, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:56>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_2 = V_0;
 		V_1 = (bool)((((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_3 = V_1;
@@ -19762,6 +21306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:57>
 		il2cpp_codegen_initobj((&V_2), sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_4 = V_2;
 		V_3 = L_4;
@@ -19770,6 +21315,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:59>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_5 = V_0;
 		NullCheck(L_5);
 		uint32_t L_6;
@@ -19777,10 +21323,12 @@ IL_0020:
 		uint32_t L_7 = ___0_size;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((!(((uint32_t)L_6) >= ((uint32_t)L_7)))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:60>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_8 = V_0;
 		NullCheck(L_8);
 		bool L_9 = L_8->___allocated;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_9) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:62>
 		uint32_t L_10 = ___0_size;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_11 = V_0;
 		NullCheck(L_11);
@@ -19794,6 +21342,7 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:63>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_14 = V_0;
 		uint32_t L_15 = ___0_size;
 		BestFitAllocator_SplitBlock_m248D4E5BCA1AFDDA83CD6BE9BF410B8F87DAECAB(__this, L_14, L_15, NULL);
@@ -19801,6 +21350,7 @@ IL_0020:
 
 IL_005c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:65>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_16 = V_0;
 		NullCheck(L_16);
 		uint32_t L_17;
@@ -19808,6 +21358,7 @@ IL_005c:
 		uint32_t L_18 = ___0_size;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_17) == ((int32_t)L_18))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:67>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_19 = V_0;
 		NullCheck(L_19);
 		uint32_t L_20 = L_19->___end;
@@ -19820,6 +21371,7 @@ IL_005c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:68>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_23 = V_0;
 		NullCheck(L_23);
 		uint32_t L_24 = L_23->___end;
@@ -19828,6 +21380,7 @@ IL_005c:
 
 IL_008b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:71>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_25 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_26 = __this->___m_FirstAvailableBlock;
 		V_6 = (bool)((((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_25) == ((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_26))? 1 : 0);
@@ -19838,6 +21391,7 @@ IL_008b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:72>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_28 = __this->___m_FirstAvailableBlock;
 		NullCheck(L_28);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_29 = L_28->___nextAvailable;
@@ -19847,6 +21401,7 @@ IL_008b:
 
 IL_00ab:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:73>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_30 = V_0;
 		NullCheck(L_30);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_31 = L_30->___prevAvailable;
@@ -19858,6 +21413,7 @@ IL_00ab:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:74>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_33 = V_0;
 		NullCheck(L_33);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_34 = L_33->___prevAvailable;
@@ -19871,6 +21427,7 @@ IL_00ab:
 
 IL_00cb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:75>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_37 = V_0;
 		NullCheck(L_37);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_38 = L_37->___nextAvailable;
@@ -19882,6 +21439,7 @@ IL_00cb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:76>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_40 = V_0;
 		NullCheck(L_40);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_41 = L_40->___nextAvailable;
@@ -19895,9 +21453,11 @@ IL_00cb:
 
 IL_00eb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:78>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_44 = V_0;
 		NullCheck(L_44);
 		L_44->___allocated = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:79>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_45 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_46 = V_0;
 		V_9 = (Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)NULL;
@@ -19908,6 +21468,7 @@ IL_00eb:
 		NullCheck(L_45);
 		L_45->___prevAvailable = L_47;
 		Il2CppCodeGenWriteBarrier((void**)(&L_45->___prevAvailable), (void*)L_47);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:81>
 		il2cpp_codegen_initobj((&V_2), sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_48 = V_0;
 		NullCheck(L_48);
@@ -19928,10 +21489,12 @@ IL_00eb:
 
 IL_0132:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:82>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_54 = V_3;
 		return L_54;
 	}
 }
+// Method Definition Index: 23089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_Free_mB44B05995E04B7B5CF693DA646FA84218F15B08B (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE ___0_alloc, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19961,9 +21524,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_Free_mB44B05995E04B7B5C
 	int32_t G_B24_0 = 0;
 	int32_t G_B29_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:86>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_0 = ___0_alloc;
 		RuntimeObject* L_1 = L_0.___handle;
 		V_0 = ((Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)CastclassClass((RuntimeObject*)L_1, Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698_il2cpp_TypeInfo_var));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:88>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_2 = V_0;
 		NullCheck(L_2);
 		bool L_3 = L_2->___allocated;
@@ -19975,24 +21540,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_Free_mB44B05995E04B7B5C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:90>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6((bool)0, _stringLiteral15076573CABF632046535FC56EDEDC9393AC84E6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:91>
 		goto IL_01ac;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:94>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_5 = V_0;
 		NullCheck(L_5);
 		bool L_6 = L_5->___allocated;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D(L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:95>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_7 = V_0;
 		NullCheck(L_7);
 		uint32_t L_8 = L_7->___start;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_9 = ___0_alloc;
 		uint32_t L_10 = L_9.___start;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_8) == ((int32_t)L_10))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:96>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_11 = V_0;
 		NullCheck(L_11);
 		uint32_t L_12;
@@ -20000,6 +21570,7 @@ IL_002c:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_13 = ___0_alloc;
 		uint32_t L_14 = L_13.___size;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_12) == ((int32_t)L_14))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:98>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_15 = V_0;
 		NullCheck(L_15);
 		uint32_t L_16 = L_15->___end;
@@ -20012,6 +21583,7 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:100>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_19 = V_0;
 		NullCheck(L_19);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_20 = L_19->___prev;
@@ -20023,6 +21595,7 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:101>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_22 = V_0;
 		NullCheck(L_22);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_23 = L_22->___prev;
@@ -20066,6 +21639,7 @@ IL_00aa:
 
 IL_00b1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:102>
 		__this->___m_HighWatermark = 0;
 	}
 
@@ -20075,19 +21649,24 @@ IL_00b8:
 
 IL_00b9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:105>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_31 = V_0;
 		NullCheck(L_31);
 		L_31->___allocated = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:109>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_32 = __this->___m_FirstAvailableBlock;
 		V_1 = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:109>
 		V_2 = (Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)NULL;
 		goto IL_00d6;
 	}
 
 IL_00cb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:112>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_33 = V_1;
 		V_2 = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:113>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_34 = V_1;
 		NullCheck(L_34);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_35 = L_34->___nextAvailable;
@@ -20096,6 +21675,7 @@ IL_00cb:
 
 IL_00d6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:110>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_36 = V_1;
 		if (!L_36)
 		{
@@ -20128,6 +21708,7 @@ IL_00ea:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:116>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_42 = V_2;
 		V_7 = (bool)((((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_42) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_43 = V_7;
@@ -20137,16 +21718,19 @@ IL_00ea:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:118>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_44 = V_0;
 		NullCheck(L_44);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_45 = L_44->___prevAvailable;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_45) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:119>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_46 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_47 = __this->___m_FirstAvailableBlock;
 		NullCheck(L_46);
 		L_46->___nextAvailable = L_47;
 		Il2CppCodeGenWriteBarrier((void**)(&L_46->___nextAvailable), (void*)L_47);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:120>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_48 = V_0;
 		__this->___m_FirstAvailableBlock = L_48;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstAvailableBlock), (void*)L_48);
@@ -20155,11 +21739,13 @@ IL_00ea:
 
 IL_0120:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:124>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_49 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_50 = V_2;
 		NullCheck(L_49);
 		L_49->___prevAvailable = L_50;
 		Il2CppCodeGenWriteBarrier((void**)(&L_49->___prevAvailable), (void*)L_50);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:125>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_51 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_52 = V_2;
 		NullCheck(L_52);
@@ -20167,6 +21753,7 @@ IL_0120:
 		NullCheck(L_51);
 		L_51->___nextAvailable = L_53;
 		Il2CppCodeGenWriteBarrier((void**)(&L_51->___nextAvailable), (void*)L_53);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:126>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_54 = V_2;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_55 = V_0;
 		NullCheck(L_54);
@@ -20176,6 +21763,7 @@ IL_0120:
 
 IL_013c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:128>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_56 = V_0;
 		NullCheck(L_56);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_57 = L_56->___nextAvailable;
@@ -20187,6 +21775,7 @@ IL_013c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:129>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_59 = V_0;
 		NullCheck(L_59);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_60 = L_59->___nextAvailable;
@@ -20198,6 +21787,7 @@ IL_013c:
 
 IL_0157:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:132>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_62 = V_0;
 		NullCheck(L_62);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_63 = L_62->___prevAvailable;
@@ -20232,6 +21822,7 @@ IL_0171:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:133>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_69 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_70;
 		L_70 = BestFitAllocator_CoalesceBlockWithPrevious_m6344BE70D0922D9A7D5687D0E0AD1B3B140FE8D2(__this, L_69, NULL);
@@ -20240,6 +21831,7 @@ IL_0171:
 
 IL_017f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:134>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_71 = V_0;
 		NullCheck(L_71);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_72 = L_71->___nextAvailable;
@@ -20274,6 +21866,7 @@ IL_0199:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:135>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_78 = V_0;
 		NullCheck(L_78);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_79 = L_78->___next;
@@ -20284,9 +21877,11 @@ IL_0199:
 
 IL_01ac:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:136>
 		return;
 	}
 }
+// Method Definition Index: 23090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* BestFitAllocator_CoalesceBlockWithPrevious_m6344BE70D0922D9A7D5687D0E0AD1B3B140FE8D2 (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* ___0_block, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20301,6 +21896,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 	bool V_2 = false;
 	Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* V_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:148>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_0 = ___0_block;
 		NullCheck(L_0);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_1 = L_0->___prevAvailable;
@@ -20311,6 +21907,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 		uint32_t L_4 = L_3->___start;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_2) == ((int32_t)L_4))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:149>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_5 = ___0_block;
 		NullCheck(L_5);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_6 = L_5->___prev;
@@ -20318,10 +21915,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_7 = L_6->___nextAvailable;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_8 = ___0_block;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_7) == ((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_8))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:150>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_9 = ___0_block;
 		NullCheck(L_9);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_10 = L_9->___prev;
 		V_0 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:151>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_11 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_12 = ___0_block;
 		NullCheck(L_12);
@@ -20329,6 +21928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 		NullCheck(L_11);
 		L_11->___next = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&L_11->___next), (void*)L_13);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:152>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_14 = ___0_block;
 		NullCheck(L_14);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_15 = L_14->___next;
@@ -20340,6 +21940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:153>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_17 = ___0_block;
 		NullCheck(L_17);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_18 = L_17->___next;
@@ -20351,6 +21952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:155>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_20 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_21 = ___0_block;
 		NullCheck(L_21);
@@ -20358,6 +21960,7 @@ IL_005a:
 		NullCheck(L_20);
 		L_20->___nextAvailable = L_22;
 		Il2CppCodeGenWriteBarrier((void**)(&L_20->___nextAvailable), (void*)L_22);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:156>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_23 = ___0_block;
 		NullCheck(L_23);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_24 = L_23->___nextAvailable;
@@ -20369,6 +21972,7 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:157>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_26 = ___0_block;
 		NullCheck(L_26);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_27 = L_26->___nextAvailable;
@@ -20382,16 +21986,19 @@ IL_005a:
 
 IL_0084:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:158>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_30 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_31 = ___0_block;
 		NullCheck(L_31);
 		uint32_t L_32 = L_31->___end;
 		NullCheck(L_30);
 		L_30->___end = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:159>
 		BlockPool_t2122FBCA9477E112DB16942F9F85F9FA11C76878* L_33 = __this->___m_BlockPool;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_34 = ___0_block;
 		NullCheck(L_33);
 		LinkedPool_1_Return_mDC0CD455E41DAF53F9CE0C8BB549BDBADB3D8F67(L_33, L_34, LinkedPool_1_Return_mDC0CD455E41DAF53F9CE0C8BB549BDBADB3D8F67_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:160>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_35 = V_0;
 		V_3 = L_35;
 		goto IL_00a1;
@@ -20399,10 +22006,12 @@ IL_0084:
 
 IL_00a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:161>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_36 = V_3;
 		return L_36;
 	}
 }
+// Method Definition Index: 23091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* BestFitAllocator_BestFitFindAvailableBlock_mD62D1F1276CD0306BD7A880B800956F449BFC152 (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, uint32_t ___0_size, const RuntimeMethod* method) 
 {
 	Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* V_0 = NULL;
@@ -20413,15 +22022,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 	Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* V_5 = NULL;
 	int32_t G_B4_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:195>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_0 = __this->___m_FirstAvailableBlock;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:196>
 		V_1 = (Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:197>
 		V_2 = (-1);
 		goto IL_003b;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:200>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_1 = V_0;
 		NullCheck(L_1);
 		uint32_t L_2;
@@ -20457,8 +22070,10 @@ IL_0024:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:202>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_8 = V_0;
 		V_1 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:203>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_9 = V_0;
 		NullCheck(L_9);
 		uint32_t L_10;
@@ -20468,6 +22083,7 @@ IL_0024:
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:205>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_11 = V_0;
 		NullCheck(L_11);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_12 = L_11->___nextAvailable;
@@ -20476,6 +22092,7 @@ IL_0033:
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:198>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_13 = V_0;
 		V_4 = (bool)((!(((RuntimeObject*)(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)L_13) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_14 = V_4;
@@ -20485,6 +22102,7 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:207>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_15 = V_1;
 		V_5 = L_15;
 		goto IL_004a;
@@ -20492,10 +22110,12 @@ IL_003b:
 
 IL_004a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:208>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_16 = V_5;
 		return L_16;
 	}
 }
+// Method Definition Index: 23092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1AFDDA83CD6BE9BF410B8F87DAECAB (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* ___0_block, uint32_t ___1_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20509,6 +22129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:214>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_0 = ___0_block;
 		NullCheck(L_0);
 		uint32_t L_1;
@@ -20516,11 +22137,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1
 		uint32_t L_2 = ___1_size;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((!(((uint32_t)L_1) <= ((uint32_t)L_2)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:216>
 		BlockPool_t2122FBCA9477E112DB16942F9F85F9FA11C76878* L_3 = __this->___m_BlockPool;
 		NullCheck(L_3);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_4;
 		L_4 = LinkedPool_1_Get_m37EA59EB524E47E3630D57A5B1C13EA54FB514EF(L_3, LinkedPool_1_Get_m37EA59EB524E47E3630D57A5B1C13EA54FB514EF_RuntimeMethod_var);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:223>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_5 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_6 = ___0_block;
 		NullCheck(L_6);
@@ -20528,6 +22151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1
 		NullCheck(L_5);
 		L_5->___next = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&L_5->___next), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:224>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_8 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_9 = ___0_block;
 		NullCheck(L_9);
@@ -20535,16 +22159,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1
 		NullCheck(L_8);
 		L_8->___nextAvailable = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&L_8->___nextAvailable), (void*)L_10);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:225>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_11 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_12 = ___0_block;
 		NullCheck(L_11);
 		L_11->___prev = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&L_11->___prev), (void*)L_12);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:226>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_13 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_14 = ___0_block;
 		NullCheck(L_13);
 		L_13->___prevAvailable = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&L_13->___prevAvailable), (void*)L_14);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:227>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_15 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_16 = ___0_block;
 		NullCheck(L_16);
@@ -20552,12 +22179,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1
 		uint32_t L_18 = ___1_size;
 		NullCheck(L_15);
 		L_15->___start = ((int32_t)il2cpp_codegen_add((int32_t)L_17, (int32_t)L_18));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:228>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_19 = V_0;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_20 = ___0_block;
 		NullCheck(L_20);
 		uint32_t L_21 = L_20->___end;
 		NullCheck(L_19);
 		L_19->___end = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:230>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_22 = V_0;
 		NullCheck(L_22);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_23 = L_22->___next;
@@ -20569,6 +22198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:231>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_25 = V_0;
 		NullCheck(L_25);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_26 = L_25->___next;
@@ -20580,6 +22210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BestFitAllocator_SplitBlock_m248D4E5BCA1
 
 IL_0075:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:232>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_28 = V_0;
 		NullCheck(L_28);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_29 = L_28->___nextAvailable;
@@ -20591,6 +22222,7 @@ IL_0075:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:233>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_31 = V_0;
 		NullCheck(L_31);
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_32 = L_31->___nextAvailable;
@@ -20602,22 +22234,26 @@ IL_0075:
 
 IL_008e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:235>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_34 = ___0_block;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_35 = V_0;
 		NullCheck(L_34);
 		L_34->___next = L_35;
 		Il2CppCodeGenWriteBarrier((void**)(&L_34->___next), (void*)L_35);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:236>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_36 = ___0_block;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_37 = V_0;
 		NullCheck(L_36);
 		L_36->___nextAvailable = L_37;
 		Il2CppCodeGenWriteBarrier((void**)(&L_36->___nextAvailable), (void*)L_37);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:237>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_38 = ___0_block;
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_39 = V_0;
 		NullCheck(L_39);
 		uint32_t L_40 = L_39->___start;
 		NullCheck(L_38);
 		L_38->___end = L_40;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:238>
 		return;
 	}
 }
@@ -20629,6 +22265,7 @@ IL_008e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* BlockPool_CreateBlock_m0E23B13A365D07CB9A8D1FB2B27F8D97CCD1EC0B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20639,6 +22276,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 	}
 	Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:245>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_0 = (Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698*)il2cpp_codegen_object_new(Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698_il2cpp_TypeInfo_var);
 		Block__ctor_m63E8975B0F59FF5EE83E9D95AB86C9AB78823AEF(L_0, NULL);
 		V_0 = L_0;
@@ -20647,16 +22285,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA6
 
 IL_0009:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:246>
 		Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* L_1 = V_0;
 		return L_1;
 	}
 }
+// Method Definition Index: 23094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockPool_ResetBlock_m7A4C3973EC94BB8C20CB724F4BA12041941E7C82 (Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* ___0_block, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:250>
 		return;
 	}
 }
+// Method Definition Index: 23095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockPool__ctor_m6692A8FE6D052C519D3C60E69427BCD3FBED3F6A (BlockPool_t2122FBCA9477E112DB16942F9F85F9FA11C76878* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20670,11 +22312,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockPool__ctor_m6692A8FE6D052C519D3C60E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:253>
 		Func_1_t4AC33020F32B9919AFABC2E593B16A92E4DEEEE5* L_0 = (Func_1_t4AC33020F32B9919AFABC2E593B16A92E4DEEEE5*)il2cpp_codegen_object_new(Func_1_t4AC33020F32B9919AFABC2E593B16A92E4DEEEE5_il2cpp_TypeInfo_var);
 		Func_1__ctor_mB91C598BF4B2FC0922F88920C97D3302B39C4E96(L_0, NULL, (intptr_t)((void*)BlockPool_CreateBlock_m0E23B13A365D07CB9A8D1FB2B27F8D97CCD1EC0B_RuntimeMethod_var), NULL);
 		Action_1_tA37ECB651C08AD5DDFF46DF8996415A5FB132ED5* L_1 = (Action_1_tA37ECB651C08AD5DDFF46DF8996415A5FB132ED5*)il2cpp_codegen_object_new(Action_1_tA37ECB651C08AD5DDFF46DF8996415A5FB132ED5_il2cpp_TypeInfo_var);
 		Action_1__ctor_mF9B88F224502C968F8174D7D2FBE668DD77CBB8B(L_1, NULL, (intptr_t)((void*)BlockPool_ResetBlock_m7A4C3973EC94BB8C20CB724F4BA12041941E7C82_RuntimeMethod_var), NULL);
 		LinkedPool_1__ctor_m05E838E336E1D92A161559B1B8055E2BC1C54DC2(__this, L_0, L_1, ((int32_t)10000), LinkedPool_1__ctor_m05E838E336E1D92A161559B1B8055E2BC1C54DC2_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:253>
 		return;
 	}
 }
@@ -20686,10 +22330,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockPool__ctor_m6692A8FE6D052C519D3C60E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Block_get_size_mAA4F0F88023DA4FF93727B8BD1F72B7544AF47BD (Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* __this, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:258>
 		uint32_t L_0 = __this->___end;
 		uint32_t L_1 = __this->___start;
 		V_0 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_0, (int32_t)L_1));
@@ -20698,10 +22344,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Block_get_size_mAA4F0F88023DA4FF9372
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:258>
 		uint32_t L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 23097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Block__ctor_m63E8975B0F59FF5EE83E9D95AB86C9AB78823AEF (Block_tC16ED855DBC82D8C78C1F89B766EA18B563EA698* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20710,6 +22358,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Block__ctor_m63E8975B0F59FF5EE83E9D95AB8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LinkedPoolItem_1__ctor_m7F110DA1F7E20E77FC671D179EDC80D82A6FC5DA_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		LinkedPoolItem_1__ctor_m7F110DA1F7E20E77FC671D179EDC80D82A6FC5DA(__this, LinkedPoolItem_1__ctor_m7F110DA1F7E20E77FC671D179EDC80D82A6FC5DA_RuntimeMethod_var);
 		return;
@@ -20723,6 +22372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Block__ctor_m63E8975B0F59FF5EE83E9D95AB8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GPUBufferAllocator__ctor_m989E13DFCA8CAA59F399FAD27F7F5E0253C2E62E (GPUBufferAllocator_tF80B451375FD15F0C2A169E686269C5312DE9C48* __this, uint32_t ___0_maxSize, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20732,20 +22382,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GPUBufferAllocator__ctor_m989E13DFCA8CAA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:276>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:278>
 		uint32_t L_0 = ___0_maxSize;
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_1 = (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7*)il2cpp_codegen_object_new(BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7_il2cpp_TypeInfo_var);
 		BestFitAllocator__ctor_m7DF0BF6C825993EC0FE08B9A0B59594A9CC45480(L_1, L_0, NULL);
 		__this->___m_Low = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Low), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:279>
 		uint32_t L_2 = ___0_maxSize;
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_3 = (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7*)il2cpp_codegen_object_new(BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7_il2cpp_TypeInfo_var);
 		BestFitAllocator__ctor_m7DF0BF6C825993EC0FE08B9A0B59594A9CC45480(L_3, L_2, NULL);
 		__this->___m_High = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_High), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:280>
 		return;
 	}
 }
+// Method Definition Index: 23099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE GPUBufferAllocator_Allocate_mBA523C4FA94503D884280F3D3E4E34754CD7E13B (GPUBufferAllocator_tF80B451375FD15F0C2A169E686269C5312DE9C48* __this, uint32_t ___0_size, bool ___1_shortLived, const RuntimeMethod* method) 
 {
 	Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE V_0;
@@ -20758,6 +22413,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:285>
 		bool L_0 = ___1_shortLived;
 		V_1 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 		bool L_1 = V_1;
@@ -20767,6 +22423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:286>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_2 = __this->___m_Low;
 		uint32_t L_3 = ___0_size;
 		NullCheck(L_2);
@@ -20778,12 +22435,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:289>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_5 = __this->___m_High;
 		uint32_t L_6 = ___0_size;
 		NullCheck(L_5);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_7;
 		L_7 = BestFitAllocator_Allocate_mA91E886990BE3F2C7B704F8BF83A8ABEFD00BBA4(L_5, L_6, NULL);
 		V_0 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:290>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_8 = __this->___m_High;
 		NullCheck(L_8);
 		uint32_t L_9;
@@ -20797,8 +22456,10 @@ IL_0018:
 
 IL_0047:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:293>
 		bool L_14 = ___1_shortLived;
 		(&V_0)->___shortLived = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:295>
 		bool L_15;
 		L_15 = GPUBufferAllocator_HighLowCollide_mF242CDB10E03C2947A159CA82A86DD0E039A6406(__this, NULL);
 		if (!L_15)
@@ -20828,8 +22489,10 @@ IL_0063:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:297>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_19 = V_0;
 		GPUBufferAllocator_Free_m6DA2A5389DCC4834A6814B0BA893F7C10AB27215(__this, L_19, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:298>
 		il2cpp_codegen_initobj((&V_3), sizeof(Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE));
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_20 = V_3;
 		V_4 = L_20;
@@ -20838,6 +22501,7 @@ IL_0063:
 
 IL_007d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:301>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_21 = V_0;
 		V_4 = L_21;
 		goto IL_0082;
@@ -20845,14 +22509,17 @@ IL_007d:
 
 IL_0082:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:302>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_22 = V_4;
 		return L_22;
 	}
 }
+// Method Definition Index: 23100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GPUBufferAllocator_Free_m6DA2A5389DCC4834A6814B0BA893F7C10AB27215 (GPUBufferAllocator_tF80B451375FD15F0C2A169E686269C5312DE9C48* __this, Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE ___0_alloc, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:306>
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_0 = ___0_alloc;
 		bool L_1 = L_0.___shortLived;
 		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
@@ -20863,6 +22530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GPUBufferAllocator_Free_m6DA2A5389DCC483
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:307>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_3 = __this->___m_Low;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_4 = ___0_alloc;
 		NullCheck(L_3);
@@ -20872,6 +22540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GPUBufferAllocator_Free_m6DA2A5389DCC483
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:310>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_5 = __this->___m_High;
 		NullCheck(L_5);
 		uint32_t L_6;
@@ -20881,6 +22550,7 @@ IL_001d:
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_9 = ___0_alloc;
 		uint32_t L_10 = L_9.___size;
 		(&___0_alloc)->___start = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract((int32_t)L_6, (int32_t)L_8)), (int32_t)L_10));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:311>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_11 = __this->___m_High;
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE L_12 = ___0_alloc;
 		NullCheck(L_11);
@@ -20889,14 +22559,17 @@ IL_001d:
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:313>
 		return;
 	}
 }
+// Method Definition Index: 23101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GPUBufferAllocator_get_isEmpty_m5D8F554F1F77B48F6C6EBE6C8F1BBE4C674F42FA (GPUBufferAllocator_tF80B451375FD15F0C2A169E686269C5312DE9C48* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:315>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_0 = __this->___m_Low;
 		NullCheck(L_0);
 		uint32_t L_1;
@@ -20928,14 +22601,17 @@ IL_001f:
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:315>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 23102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GPUBufferAllocator_HighLowCollide_mF242CDB10E03C2947A159CA82A86DD0E039A6406 (GPUBufferAllocator_tF80B451375FD15F0C2A169E686269C5312DE9C48* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:340>
 		BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* L_0 = __this->___m_Low;
 		NullCheck(L_0);
 		uint32_t L_1;
@@ -20954,6 +22630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GPUBufferAllocator_HighLowCollide_mF242C
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:341>
 		bool L_6 = V_0;
 		return L_6;
 	}
@@ -20966,6 +22643,7 @@ IL_0028:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page__ctor_mB4A44C18D08B63C9B006A249972F766195E17375 (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, uint32_t ___0_vertexMaxCount, uint32_t ___1_indexMaxCount, uint32_t ___2_maxQueuedFrameCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20979,42 +22657,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page__ctor_mB4A44C18D08B63C9B006A249972F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:346>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:351>
 		uint32_t L_0 = ___0_vertexMaxCount;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		uint32_t L_1;
 		L_1 = Math_Min_m66781C8F3800C6682369B449FFDB62FAD5E87121(L_0, ((int32_t)65536), NULL);
 		___0_vertexMaxCount = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:352>
 		uint32_t L_2 = ___0_vertexMaxCount;
 		uint32_t L_3 = ___2_maxQueuedFrameCount;
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_4 = (DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A*)il2cpp_codegen_object_new(DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A_il2cpp_TypeInfo_var);
 		DataSet_1__ctor_mE92786B05E4200B1EBF0C534E6C3C95100C16797(L_4, 0, L_2, L_3, ((int32_t)32), DataSet_1__ctor_mE92786B05E4200B1EBF0C534E6C3C95100C16797_RuntimeMethod_var);
 		__this->___vertices = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___vertices), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:353>
 		uint32_t L_5 = ___1_indexMaxCount;
 		uint32_t L_6 = ___2_maxQueuedFrameCount;
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_7 = (DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB*)il2cpp_codegen_object_new(DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB_il2cpp_TypeInfo_var);
 		DataSet_1__ctor_m0480AFE7A3A981502D60F38968F0354DBC7A8213(L_7, 1, L_5, L_6, ((int32_t)32), DataSet_1__ctor_m0480AFE7A3A981502D60F38968F0354DBC7A8213_RuntimeMethod_var);
 		__this->___indices = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___indices), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:354>
 		return;
 	}
 }
+// Method Definition Index: 23104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Page_get_disposed_mB9D5389FA3CAE94F52E70CF443512732D099E09B (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:358>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page_set_disposed_m6AAC6283536E280359ADC7BEB63E8FDC89B58E26 (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:358>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 23106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page_Dispose_mB00D0535E4ADD98CC764DD9FF43C99E33E3C4B41 (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21024,12 +22712,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page_Dispose_mB00D0535E4ADD98CC764DD9FF4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:370>
 		VirtualActionInvoker1< bool >::Invoke(5, __this, (bool)1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:371>
 		il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:372>
 		return;
 	}
 }
+// Method Definition Index: 23107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page_Dispose_m1733FAAA27E4D61B72880033EC45D4A209F22090 (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21042,6 +22734,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page_Dispose_m1733FAAA27E4D61B72880033EC
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:376>
 		bool L_0;
 		L_0 = Page_get_disposed_mB9D5389FA3CAE94F52E70CF443512732D099E09B_inline(__this, NULL);
 		V_0 = L_0;
@@ -21052,11 +22745,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Page_Dispose_m1733FAAA27E4D61B72880033EC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:377>
 		goto IL_0036;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:379>
 		bool L_2 = ___0_disposing;
 		V_1 = L_2;
 		bool L_3 = V_1;
@@ -21066,9 +22761,11 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:381>
 		DataSet_1_t06E945F9181593E5AF1D52C4F01F64705D0EE1FB* L_4 = __this->___indices;
 		NullCheck(L_4);
 		DataSet_1_Dispose_mE9997AB02B091EDA67677B46C117C46B57E2BC01(L_4, DataSet_1_Dispose_mE9997AB02B091EDA67677B46C117C46B57E2BC01_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:382>
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_5 = __this->___vertices;
 		NullCheck(L_5);
 		DataSet_1_Dispose_mD12AA80FA56001813C547DECAE9061F84CE98807(L_5, DataSet_1_Dispose_mD12AA80FA56001813C547DECAE9061F84CE98807_RuntimeMethod_var);
@@ -21077,19 +22774,23 @@ IL_000d:
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:387>
 		Page_set_disposed_m6AAC6283536E280359ADC7BEB63E8FDC89B58E26_inline(__this, (bool)1, NULL);
 	}
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:388>
 		return;
 	}
 }
+// Method Definition Index: 23108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Page_get_isEmpty_m7BD1CAECC7987EC66956E270C4F3C7F8839B975D (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:392>
 		DataSet_1_t7AB6378C4975B89560B35C7854DF838C507AD25A* L_0 = __this->___vertices;
 		NullCheck(L_0);
 		GPUBufferAllocator_tF80B451375FD15F0C2A169E686269C5312DE9C48* L_1 = L_0->___allocator;
@@ -21125,6 +22826,7 @@ IL_0026:
 
 IL_0029:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:392>
 		bool L_6 = V_0;
 		return L_6;
 	}
@@ -21161,6 +22863,7 @@ IL_0029:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams_Reset_m235ECFB0268B9DCA813D86AC4F4E183B86A23AA8 (DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21175,31 +22878,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams_Reset_m235ECFB0268B9DCA813D86
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:55>
 		Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E* L_0 = __this->___view;
 		NullCheck(L_0);
 		Stack_1_Clear_mE760938D1ADEAF722C519115D86462EF392D5F8E(L_0, Stack_1_Clear_mE760938D1ADEAF722C519115D86462EF392D5F8E_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:56>
 		Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E* L_1 = __this->___view;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_2;
 		L_2 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
 		NullCheck(L_1);
 		Stack_1_Push_m4D734379CC958AED5ED7FF36A9467EDCE6AFDF56(L_1, L_2, Stack_1_Push_m4D734379CC958AED5ED7FF36A9467EDCE6AFDF56_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:57>
 		Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA* L_3 = __this->___scissor;
 		NullCheck(L_3);
 		Stack_1_Clear_mD2D3759CB5BA49536707C59755691DDAA6C21960(L_3, Stack_1_Clear_mD2D3759CB5BA49536707C59755691DDAA6C21960_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:58>
 		Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA* L_4 = __this->___scissor;
 		il2cpp_codegen_runtime_class_init_inline(DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_il2cpp_TypeInfo_var);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_5 = ((DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_StaticFields*)il2cpp_codegen_static_fields_for(DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_il2cpp_TypeInfo_var))->___k_UnlimitedRect;
 		NullCheck(L_4);
 		Stack_1_Push_mE3EEAE2C77DEA8C3F932C6074FAFCFDA80E6D86F(L_4, L_5, Stack_1_Push_mE3EEAE2C77DEA8C3F932C6074FAFCFDA80E6D86F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:59>
 		List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B* L_6 = __this->___defaultMaterial;
 		NullCheck(L_6);
 		List_1_Clear_mB542E879C436E98D901D3068C891582A25F85711_inline(L_6, List_1_Clear_mB542E879C436E98D901D3068C891582A25F85711_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:60>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
 		L_7 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		__this->___boundsMin = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:61>
 		return;
 	}
 }
+// Method Definition Index: 23122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams__ctor_mB32E5A17EE38E8D728A265460BC709DDE4BE95B0 (DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21216,18 +22927,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams__ctor_mB32E5A17EE38E8D728A265
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:63>
 		Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E* L_0 = (Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E*)il2cpp_codegen_object_new(Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E_il2cpp_TypeInfo_var);
 		Stack_1__ctor_mEA234C0CB558E2C38137325D097689FD7EBFFFF2(L_0, 8, Stack_1__ctor_mEA234C0CB558E2C38137325D097689FD7EBFFFF2_RuntimeMethod_var);
 		__this->___view = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___view), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:64>
 		Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA* L_1 = (Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA*)il2cpp_codegen_object_new(Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA_il2cpp_TypeInfo_var);
 		Stack_1__ctor_mFF546E1DE2E2F989C809B6F382BDF89D49AD1BB3(L_1, 8, Stack_1__ctor_mFF546E1DE2E2F989C809B6F382BDF89D49AD1BB3_RuntimeMethod_var);
 		__this->___scissor = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___scissor), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:65>
 		List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B* L_2 = (List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B*)il2cpp_codegen_object_new(List_1_t386E09F4F22DDE4D2AC41A8567FFF283C254537B_il2cpp_TypeInfo_var);
 		List_1__ctor_m05332107DA4D8C8D747D79BDFC45DBE8FCEF8C23(L_2, 8, List_1__ctor_m05332107DA4D8C8D747D79BDFC45DBE8FCEF8C23_RuntimeMethod_var);
 		__this->___defaultMaterial = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___defaultMaterial), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:66>
 		List_1_tAFCDB9CCBAF11013AA7B0EC7BB51B10127AB467C* L_3 = (List_1_tAFCDB9CCBAF11013AA7B0EC7BB51B10127AB467C*)il2cpp_codegen_object_new(List_1_tAFCDB9CCBAF11013AA7B0EC7BB51B10127AB467C_il2cpp_TypeInfo_var);
 		List_1__ctor_m8F9CC98E3453F0E405E4B372E8E7470FE3AA030E(L_3, 8, List_1__ctor_m8F9CC98E3453F0E405E4B372E8E7470FE3AA030E_RuntimeMethod_var);
 		__this->___props = L_3;
@@ -21236,6 +22951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams__ctor_mB32E5A17EE38E8D728A265
 		return;
 	}
 }
+// Method Definition Index: 23123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams__cctor_mE9FAF1F7B82954EB5B4362A861339875410655E0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21245,10 +22961,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams__cctor_mE9FAF1F7B82954EB5B436
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:49>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_0), (-100000.0f), (-100000.0f), (200000.0f), (200000.0f), NULL);
 		((DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_StaticFields*)il2cpp_codegen_static_fields_for(DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_il2cpp_TypeInfo_var))->___k_UnlimitedRect = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:50>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_1), (-1.0f), (-1.0f), (2.0f), (2.0f), NULL);
@@ -21264,6 +22982,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DrawParams__cctor_mE9FAF1F7B82954EB5B436
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand__ctor_m305982AFE24A773C052036C022B909ABC9FC6A1E (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21273,11 +22992,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand__ctor_m305982AFE24A77
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:90>
 		LinkedPoolItem_1__ctor_mE7EFB14ABCC96D329AAD2A735FE76413EBA739FE(__this, LinkedPoolItem_1__ctor_mE7EFB14ABCC96D329AAD2A735FE76413EBA739FE_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:92>
 		RenderChainCommand_Reset_mD99E7F5D4C20AA2FD2DB328F5F86D46270D31C19(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:93>
 		return;
 	}
 }
+// Method Definition Index: 23125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_Reset_mD99E7F5D4C20AA2FD2DB328F5F86D46270D31C19 (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21289,38 +23012,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_Reset_mD99E7F5D4C20AA
 	RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:97>
 		__this->___owner = (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___owner), (void*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:98>
 		V_0 = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		__this->___next = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___next), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = V_0;
 		__this->___prev = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___prev), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:99>
 		__this->___type = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:100>
 		__this->___flags = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:101>
 		__this->___material = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___material), (void*)(Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:102>
 		__this->___userProps = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___userProps), (void*)(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:103>
 		il2cpp_codegen_runtime_class_init_inline(TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_1 = ((TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_StaticFields*)il2cpp_codegen_static_fields_for(TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var))->___invalid;
 		__this->___texture = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:104>
 		__this->___stencilRef = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:105>
 		__this->___sdfScale = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:106>
 		__this->___sharpness = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:107>
 		__this->___mesh = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mesh), (void*)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:108>
 		int32_t L_2 = 0;
 		V_1 = L_2;
 		__this->___indexCount = L_2;
 		int32_t L_3 = V_1;
 		__this->___indexOffset = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:109>
 		__this->___callback = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___callback), (void*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:110>
 		return;
 	}
 }
+// Method Definition Index: 23126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_ExecuteNonDrawMesh_m8E3516241CAAC2AAD86E4C72A3CDBD1B5DED19CE (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* __this, DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* ___0_drawParams, float ___1_pixelsPerPoint, Exception_t** ___2_immediateException, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21358,6 +23096,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_ExecuteNonDrawMesh_m8
 	bool V_14 = false;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:114>
 		int32_t L_0 = __this->___type;
 		V_1 = L_0;
 		int32_t L_1 = V_1;
@@ -21405,6 +23144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_ExecuteNonDrawMesh_m8
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:119>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = __this->___owner;
 		NullCheck(L_3);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = L_3->___owner;
@@ -21419,6 +23159,7 @@ IL_0037:
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_9;
 		L_9 = RenderChainCommand_RectPointsToPixelsAndFlipYAxis_m29977034BC1A44D54FFB846316EACE3BC1BD3C41(L_5, L_7, L_8, NULL);
 		V_2 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:120>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_10;
 		L_10 = Utility_GetActiveViewport_mBD15484BBD5C3FC53D138D775E6DBA1857290C7E(NULL);
@@ -21433,16 +23174,19 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:121>
 		goto IL_0204;
 	}
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:124>
 		goto IL_006f;
 	}
 
 IL_006f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:128>
 		Exception_t** L_13 = ___2_immediateException;
 		Exception_t* L_14 = *((Exception_t**)L_13);
 		V_8 = (bool)((!(((RuntimeObject*)(Exception_t*)L_14) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -21453,13 +23197,16 @@ IL_006f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:129>
 		goto IL_0204;
 	}
 
 IL_0080:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:131>
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline((&((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_StaticFields*)il2cpp_codegen_static_fields_for(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var))->___s_ImmediateOverheadMarker), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:133>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_16 = __this->___owner;
 		NullCheck(L_16);
 		float L_17 = L_16->___compositeOpacity;
@@ -21471,26 +23218,33 @@ IL_0080:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:134>
 		goto IL_0204;
 	}
 
 IL_00a8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:136>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_19;
 		L_19 = Utility_GetUnityProjectionMatrix_m8A3811628DD34AEB8F339749F579FB6B8A562200(NULL);
 		V_4 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:137>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_20;
 		L_20 = Camera_get_current_m25217A02CB09E3BD50E3E0327879E870AD58C6C3(NULL);
 		V_5 = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:138>
 		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_21;
 		L_21 = RenderTexture_get_active_mA4434B3E79DEF2C01CAE0A53061598B16443C9E7(NULL);
 		V_6 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:140>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_22 = __this->___owner;
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		UIRUtility_ComputeMatrixRelativeToRenderTree_m5F3A2B67746A3195F04D5AE990F89187236DF82A(L_22, (&V_7), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:141>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_23 = V_7;
 		GL_set_modelview_mCAE007CC5BE38316397954370950EB43991FBBD4(L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:143>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_24 = ___0_drawParams;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_25 = __this->___owner;
 		NullCheck(L_25);
@@ -21499,10 +23253,12 @@ IL_00a8:
 		float L_27 = ___1_pixelsPerPoint;
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		RenderChainCommand_PushScissor_mAB1EEEAA694D2F0A5496CE814553A11E7A9DA835(L_24, L_26, L_27, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:145>
 		ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline((&((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_StaticFields*)il2cpp_codegen_static_fields_for(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var))->___s_ImmediateOverheadMarker), NULL);
 	}
 	try
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:148>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_28 = __this->___callback;
 		NullCheck(L_28);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_28, NULL);
@@ -21521,7 +23277,9 @@ IL_00a8:
 CATCH_0101:
 	{
 		Exception_t* L_29 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:150>
 		V_10 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:152>
 		Exception_t** L_30 = ___2_immediateException;
 		Exception_t* L_31 = V_10;
 		*((Exception_t**)L_30) = (Exception_t*)L_31;
@@ -21532,15 +23290,20 @@ CATCH_0101:
 
 IL_010b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:154>
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline((&((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_StaticFields*)il2cpp_codegen_static_fields_for(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var))->___s_ImmediateOverheadMarker), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:156>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_32 = ___0_drawParams;
 		float L_33 = ___1_pixelsPerPoint;
 		RenderChainCommand_PopScissor_m11D536CBA6E11344F7FE85D507EDE425927DB64D(L_32, L_33, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:158>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_34 = V_5;
 		Camera_SetupCurrent_m564B3A5A985E2DF0C7CE924FD93CD9545002C515(L_34, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:159>
 		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_35 = V_6;
 		RenderTexture_set_active_m5EE8E2327EF9B306C1425014CC34C41A8384E7AB(L_35, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:160>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_36 = ___0_drawParams;
 		NullCheck(L_36);
 		Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E* L_37 = L_36->___view;
@@ -21548,30 +23311,39 @@ IL_010b:
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_38;
 		L_38 = Stack_1_Peek_m4C71DF7964D5892AE0F074981907CC29E354C498(L_37, Stack_1_Peek_m4C71DF7964D5892AE0F074981907CC29E354C498_RuntimeMethod_var);
 		GL_set_modelview_mCAE007CC5BE38316397954370950EB43991FBBD4(L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:161>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_39 = V_4;
 		GL_LoadProjectionMatrix_m4310EBD83BF1858124306A227C18FF52152718BD(L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:162>
 		GL_set_invertCulling_m832ECFBD8944553346CE28B729756E3815FE7B85((bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:164>
 		ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline((&((RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_StaticFields*)il2cpp_codegen_static_fields_for(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var))->___s_ImmediateOverheadMarker), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:165>
 		goto IL_0204;
 	}
 
 IL_015e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:172>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_40 = __this->___owner;
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		UIRUtility_ComputeMatrixRelativeToRenderTree_m5F3A2B67746A3195F04D5AE990F89187236DF82A(L_40, (&V_11), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:173>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_41 = ___0_drawParams;
 		NullCheck(L_41);
 		Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E* L_42 = L_41->___view;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_43 = V_11;
 		NullCheck(L_42);
 		Stack_1_Push_m4D734379CC958AED5ED7FF36A9467EDCE6AFDF56(L_42, L_43, Stack_1_Push_m4D734379CC958AED5ED7FF36A9467EDCE6AFDF56_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:174>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_44 = V_11;
 		GL_set_modelview_mCAE007CC5BE38316397954370950EB43991FBBD4(L_44, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:177>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_45 = __this->___owner;
 		NullCheck(L_45);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_46 = L_45->___parent;
 		V_13 = L_46;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:178>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_47 = V_13;
 		V_14 = (bool)((!(((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_47) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_48 = V_14;
@@ -21581,6 +23353,7 @@ IL_015e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:179>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_49 = V_13;
 		NullCheck(L_49);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_50;
@@ -21591,6 +23364,7 @@ IL_015e:
 
 IL_01a6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:181>
 		il2cpp_codegen_runtime_class_init_inline(DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_il2cpp_TypeInfo_var);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_51 = ((DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_StaticFields*)il2cpp_codegen_static_fields_for(DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443_il2cpp_TypeInfo_var))->___k_FullNormalizedRect;
 		V_12 = L_51;
@@ -21598,22 +23372,26 @@ IL_01a6:
 
 IL_01ad:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:182>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_52 = ___0_drawParams;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_53 = V_12;
 		float L_54 = ___1_pixelsPerPoint;
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		RenderChainCommand_PushScissor_mAB1EEEAA694D2F0A5496CE814553A11E7A9DA835(L_52, L_53, L_54, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:183>
 		goto IL_0204;
 	}
 
 IL_01b9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:188>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_55 = ___0_drawParams;
 		NullCheck(L_55);
 		Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E* L_56 = L_55->___view;
 		NullCheck(L_56);
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_57;
 		L_57 = Stack_1_Pop_m682D32993E1CB092C642F495A93915B11F401A7F(L_56, Stack_1_Pop_m682D32993E1CB092C642F495A93915B11F401A7F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:189>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_58 = ___0_drawParams;
 		NullCheck(L_58);
 		Stack_1_t8A661B4E11F715EF60608DE57485D9956E00C72E* L_59 = L_58->___view;
@@ -21621,15 +23399,18 @@ IL_01b9:
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_60;
 		L_60 = Stack_1_Peek_m4C71DF7964D5892AE0F074981907CC29E354C498(L_59, Stack_1_Peek_m4C71DF7964D5892AE0F074981907CC29E354C498_RuntimeMethod_var);
 		GL_set_modelview_mCAE007CC5BE38316397954370950EB43991FBBD4(L_60, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:191>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_61 = ___0_drawParams;
 		float L_62 = ___1_pixelsPerPoint;
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		RenderChainCommand_PopScissor_m11D536CBA6E11344F7FE85D507EDE425927DB64D(L_61, L_62, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:192>
 		goto IL_0204;
 	}
 
 IL_01e1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:196>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_63 = ___0_drawParams;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_64 = __this->___owner;
 		NullCheck(L_64);
@@ -21638,28 +23419,34 @@ IL_01e1:
 		float L_66 = ___1_pixelsPerPoint;
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		RenderChainCommand_PushScissor_mAB1EEEAA694D2F0A5496CE814553A11E7A9DA835(L_63, L_65, L_66, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:197>
 		goto IL_0204;
 	}
 
 IL_01f7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:201>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_67 = ___0_drawParams;
 		float L_68 = ___1_pixelsPerPoint;
 		il2cpp_codegen_runtime_class_init_inline(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727_il2cpp_TypeInfo_var);
 		RenderChainCommand_PopScissor_m11D536CBA6E11344F7FE85D507EDE425927DB64D(L_67, L_68, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:202>
 		goto IL_0204;
 	}
 
 IL_0202:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:208>
 		goto IL_0204;
 	}
 
 IL_0204:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:210>
 		return;
 	}
 }
+// Method Definition Index: 23127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PushScissor_mAB1EEEAA694D2F0A5496CE814553A11E7A9DA835 (DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* ___0_drawParams, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_scissor, float ___2_pixelsPerPoint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21674,6 +23461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PushScissor_mAB1EEEAA
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:214>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0 = ___1_scissor;
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_1 = ___0_drawParams;
 		NullCheck(L_1);
@@ -21685,12 +23473,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PushScissor_mAB1EEEAA
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_4;
 		L_4 = RenderChainCommand_CombineScissorRects_m93A2693B6CCEF47E79FF969265EB01CBF8C68498(L_0, L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:215>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_5 = ___0_drawParams;
 		NullCheck(L_5);
 		Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA* L_6 = L_5->___scissor;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_7 = V_0;
 		NullCheck(L_6);
 		Stack_1_Push_mE3EEAE2C77DEA8C3F932C6074FAFCFDA80E6D86F(L_6, L_7, Stack_1_Push_mE3EEAE2C77DEA8C3F932C6074FAFCFDA80E6D86F_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:216>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_8 = V_0;
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_9 = ___0_drawParams;
 		NullCheck(L_9);
@@ -21700,9 +23490,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PushScissor_mAB1EEEAA
 		L_12 = RenderChainCommand_RectPointsToPixelsAndFlipYAxis_m29977034BC1A44D54FFB846316EACE3BC1BD3C41(L_8, L_10, L_11, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_SetScissorRect_m663CB0AA5510907C659DC9D6AF9799B74AABA92E(L_12, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:217>
 		return;
 	}
 }
+// Method Definition Index: 23128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PopScissor_m11D536CBA6E11344F7FE85D507EDE425927DB64D (DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* ___0_drawParams, float ___1_pixelsPerPoint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21720,12 +23512,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PopScissor_m11D536CBA
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:221>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_0 = ___0_drawParams;
 		NullCheck(L_0);
 		Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA* L_1 = L_0->___scissor;
 		NullCheck(L_1);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_2;
 		L_2 = Stack_1_Pop_mBABC10C3A66167B8C5202740BEED900AB0FF3516(L_1, Stack_1_Pop_mBABC10C3A66167B8C5202740BEED900AB0FF3516_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:222>
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_3 = ___0_drawParams;
 		NullCheck(L_3);
 		Stack_1_tEEC1F6968B6388E4800894946805617A2E7EDFDA* L_4 = L_3->___scissor;
@@ -21733,6 +23527,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PopScissor_m11D536CBA
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_5;
 		L_5 = Stack_1_Peek_mB2B555E4E7CE625B69E74DA48FC6E95B192A62C2(L_4, Stack_1_Peek_mB2B555E4E7CE625B69E74DA48FC6E95B192A62C2_RuntimeMethod_var);
 		V_0 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:223>
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
 		float L_6;
 		L_6 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline((&V_0), NULL);
@@ -21747,6 +23542,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PopScissor_m11D536CBA
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:224>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		Utility_DisableScissor_mBBB317D30B26224F4B85D15AAE82588E91206562(NULL);
 		goto IL_004b;
@@ -21754,6 +23550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand_PopScissor_m11D536CBA
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:226>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_9 = V_0;
 		DrawParams_t523864F415D78BD8BB14E8B7BD349594D6187443* L_10 = ___0_drawParams;
 		NullCheck(L_10);
@@ -21768,9 +23565,11 @@ IL_0038:
 
 IL_004b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:227>
 		return;
 	}
 }
+// Method Definition Index: 23129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D RenderChainCommand_CombineScissorRects_m93A2693B6CCEF47E79FF969265EB01CBF8C68498 (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_r0, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_r1, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21785,8 +23584,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:231>
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&V_0), (0.0f), (0.0f), (0.0f), (0.0f), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:232>
 		float L_0;
 		L_0 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline((&___0_r0), NULL);
 		float L_1;
@@ -21795,6 +23596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		float L_2;
 		L_2 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA(L_0, L_1, NULL);
 		Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406_inline((&V_0), L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:233>
 		float L_3;
 		L_3 = Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline((&___0_r0), NULL);
 		float L_4;
@@ -21802,6 +23604,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		float L_5;
 		L_5 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA(L_3, L_4, NULL);
 		Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629_inline((&V_0), L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:234>
 		float L_6;
 		L_6 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline((&V_0), NULL);
 		float L_7;
@@ -21813,6 +23616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		float L_10;
 		L_10 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA(L_6, L_9, NULL);
 		Rect_set_xMax_m97C28D468455A6D19325D0D862E80A093240D49D_inline((&V_0), L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:235>
 		float L_11;
 		L_11 = Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline((&V_0), NULL);
 		float L_12;
@@ -21824,6 +23628,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		float L_15;
 		L_15 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA(L_11, L_14, NULL);
 		Rect_set_yMax_mCF452040E0068A4B3CB15994C0B4B6AD4D78E04B_inline((&V_0), L_15, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:236>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_16 = V_0;
 		V_1 = L_16;
 		goto IL_00a4;
@@ -21831,10 +23636,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 
 IL_00a4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:237>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_17 = V_1;
 		return L_17;
 	}
 }
+// Method Definition Index: 23130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 RenderChainCommand_RectPointsToPixelsAndFlipYAxis_m29977034BC1A44D54FFB846316EACE3BC1BD3C41 (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_rect, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_boundsMin, float ___2_pixelsPerPoint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21852,12 +23659,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectInt_t1744D10E1063135DA9D574F95205B98DAC60
 	RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:243>
 		il2cpp_codegen_runtime_class_init_inline(Utility_t8CE21DCF1C28EAB31D71109C60BE5319271612D9_il2cpp_TypeInfo_var);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_0;
 		L_0 = Utility_GetActiveViewport_mBD15484BBD5C3FC53D138D775E6DBA1857290C7E(NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:244>
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
 		RectInt__ctor_m6E8B3A6C7EE11257A6B438E36274116FE39B5B42_inline((&V_1), 0, 0, 0, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:245>
 		int32_t L_1;
 		L_1 = RectInt_get_x_mA1E7EF6DEAD2E900D7D56B7A3957C05081EBA9CA_inline((&V_0), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
@@ -21869,6 +23679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectInt_t1744D10E1063135DA9D574F95205B98DAC60
 		int32_t L_6;
 		L_6 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_2, L_4)), L_5)), NULL);
 		RectInt_set_x_m2D2F3A87E9899A29444DBDD0BB11CB19F13AA075_inline((&V_1), ((int32_t)il2cpp_codegen_add(L_1, L_6)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:246>
 		int32_t L_7;
 		L_7 = RectInt_get_y_m440422264E6FCAA91E01F81486A78037AC29D878_inline((&V_0), NULL);
 		int32_t L_8;
@@ -21881,18 +23692,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectInt_t1744D10E1063135DA9D574F95205B98DAC60
 		int32_t L_13;
 		L_13 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_9, L_11)), L_12)), NULL);
 		RectInt_set_y_m45D5C1D817698266BED66D41A705956A1571858D_inline((&V_1), ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_7, L_8)), L_13)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:247>
 		float L_14;
 		L_14 = Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline((&___0_rect), NULL);
 		float L_15 = ___2_pixelsPerPoint;
 		int32_t L_16;
 		L_16 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(L_14, L_15)), NULL);
 		RectInt_set_width_mCD96AA9D096114147F8411A340CE4AD3476DCD4C_inline((&V_1), L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:248>
 		float L_17;
 		L_17 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&___0_rect), NULL);
 		float L_18 = ___2_pixelsPerPoint;
 		int32_t L_19;
 		L_19 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(L_17, L_18)), NULL);
 		RectInt_set_height_m823A353A80B8B5180AEDF968A6E85B9D9B75C1C6_inline((&V_1), L_19, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:249>
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_20 = V_1;
 		V_2 = L_20;
 		goto IL_0094;
@@ -21900,10 +23714,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectInt_t1744D10E1063135DA9D574F95205B98DAC60
 
 IL_0094:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:250>
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_21 = V_2;
 		return L_21;
 	}
 }
+// Method Definition Index: 23131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand__cctor_mE23A37D624A9E72D1E2A109E57F8B2C568B46E11 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21914,6 +23730,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand__cctor_mE23A37D624A9E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderers.cs:88>
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		ProfilerMarker__ctor_mDD68B0A8B71E0301F592AF8891560150E55699C8_inline((&L_0), _stringLiteral21A71E3E4A14AB6ECDEBD98DBF9D4519619DE229, NULL);
@@ -21929,6 +23746,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderChainCommand__cctor_mE23A37D624A9E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool__ctor_m2C05E4662433987E1B9946BAB8A504906BC062F3 (EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* __this, int32_t ___0_maxCapacity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21946,13 +23764,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool__ctor_m2C05E4662433987E1B9946B
 	int32_t V_1 = 0;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:20>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:22>
 		int32_t L_0;
 		L_0 = JobsUtility_get_ThreadIndexCount_m88A954344398143540618B35943F863B92465676(NULL);
 		Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD* L_1 = (Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD*)(Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD*)SZArrayNew(Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD_il2cpp_TypeInfo_var, (uint32_t)L_0);
 		__this->___m_ThreadEntries = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ThreadEntries), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:23>
 		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:23>
 		int32_t L_2;
 		L_2 = JobsUtility_get_ThreadIndexCount_m88A954344398143540618B35943F863B92465676(NULL);
 		V_1 = L_2;
@@ -21961,6 +23783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool__ctor_m2C05E4662433987E1B9946B
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:24>
 		Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD* L_3 = __this->___m_ThreadEntries;
 		int32_t L_4 = V_0;
 		Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9* L_5 = (Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9*)il2cpp_codegen_object_new(Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9_il2cpp_TypeInfo_var);
@@ -21968,12 +23791,14 @@ IL_0022:
 		NullCheck(L_3);
 		ArrayElementTypeCheck (L_3, L_5);
 		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:23>
 		int32_t L_6 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:23>
 		int32_t L_7 = V_0;
 		int32_t L_8 = V_1;
 		V_2 = (bool)((((int32_t)L_7) < ((int32_t)L_8))? 1 : 0);
@@ -21984,6 +23809,7 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:26>
 		il2cpp_codegen_runtime_class_init_inline(EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_il2cpp_TypeInfo_var);
 		Func_1_t982CB7A062BCE4087A4D33590F111E883F594359* L_10 = ((EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_StaticFields*)il2cpp_codegen_static_fields_for(EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_il2cpp_TypeInfo_var))->___k_CreateAction;
 		Action_1_t95A460D225DC6B59FFDB8A16532DE6018F065FBA* L_11 = ((EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_StaticFields*)il2cpp_codegen_static_fields_for(EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_il2cpp_TypeInfo_var))->___k_ResetAction;
@@ -21992,9 +23818,11 @@ IL_0038:
 		ImplicitPool_1__ctor_mC4C3D32B7B444473AB97C47895BEC0E9E256AB62(L_13, L_10, L_11, ((int32_t)128), L_12, ImplicitPool_1__ctor_mC4C3D32B7B444473AB97C47895BEC0E9E256AB62_RuntimeMethod_var);
 		__this->___m_SharedPool = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SharedPool), (void*)L_13);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:27>
 		return;
 	}
 }
+// Method Definition Index: 23133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4 (EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22015,6 +23843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Entry_t475ED76E31923970E7F7A6522E570E7577C487
 	bool V_5 = false;
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_6 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:31>
 		Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD* L_0 = __this->___m_ThreadEntries;
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		int32_t L_1;
@@ -22023,6 +23852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Entry_t475ED76E31923970E7F7A6522E570E7577C487
 		int32_t L_2 = L_1;
 		Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9* L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:33>
 		Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9* L_4 = V_0;
 		NullCheck(L_4);
 		int32_t L_5;
@@ -22035,6 +23865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Entry_t475ED76E31923970E7F7A6522E570E7577C487
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:36>
 		ImplicitPool_1_t2D758386B307245014F16B331C466B9CCD02B412* L_7 = __this->___m_SharedPool;
 		V_2 = L_7;
 		V_3 = (bool)0;
@@ -22068,12 +23899,14 @@ IL_0068:
 			{
 				ImplicitPool_1_t2D758386B307245014F16B331C466B9CCD02B412* L_10 = V_2;
 				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_10, (&V_3), NULL);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:38>
 				V_4 = 0;
 				goto IL_004c_1;
 			}
 
 IL_0034_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:39>
 				Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9* L_11 = V_0;
 				ImplicitPool_1_t2D758386B307245014F16B331C466B9CCD02B412* L_12 = __this->___m_SharedPool;
 				NullCheck(L_12);
@@ -22081,12 +23914,14 @@ IL_0034_1:
 				L_13 = ImplicitPool_1_Get_m85AE112788AAAF673186F3AA802CAD0294C0CB1F(L_12, ImplicitPool_1_Get_m85AE112788AAAF673186F3AA802CAD0294C0CB1F_RuntimeMethod_var);
 				NullCheck(L_11);
 				Stack_1_Push_mDBF86E4D1EDD18644C9F2AB2D0EEE673E36CA400(L_11, L_13, Stack_1_Push_mDBF86E4D1EDD18644C9F2AB2D0EEE673E36CA400_RuntimeMethod_var);
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:38>
 				int32_t L_14 = V_4;
 				V_4 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 			}
 
 IL_004c_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:38>
 				int32_t L_15 = V_4;
 				V_5 = (bool)((((int32_t)L_15) < ((int32_t)((int32_t)128)))? 1 : 0);
 				bool L_16 = V_5;
@@ -22111,6 +23946,7 @@ IL_0069:
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:43>
 		Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9* L_17 = V_0;
 		NullCheck(L_17);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_18;
@@ -22121,10 +23957,12 @@ IL_006a:
 
 IL_0074:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:44>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_19 = V_6;
 		return L_19;
 	}
 }
+// Method Definition Index: 23134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool_ReturnAll_mD59A652BF89E1E0DC69D72A4B65B6518E09F07C8 (EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22138,7 +23976,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool_ReturnAll_mD59A652BF89E1E0DC69
 	int32_t V_1 = 0;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:48>
 		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:48>
 		Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD* L_0 = __this->___m_ThreadEntries;
 		NullCheck(L_0);
 		V_1 = ((int32_t)(((RuntimeArray*)L_0)->max_length));
@@ -22147,6 +23987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool_ReturnAll_mD59A652BF89E1E0DC69
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:49>
 		Stack_1U5BU5D_tB8C0B9FA7DE6675E82033977E5A45FEDB414BDCD* L_1 = __this->___m_ThreadEntries;
 		int32_t L_2 = V_0;
 		NullCheck(L_1);
@@ -22154,12 +23995,14 @@ IL_000e:
 		Stack_1_tF342DC06D5F3F8538A227D51E54B593CEA69F7D9* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		NullCheck(L_4);
 		Stack_1_Clear_m6C106A5B813386999C4368FEA8408C9A1C84DE95(L_4, Stack_1_Clear_m6C106A5B813386999C4368FEA8408C9A1C84DE95_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:48>
 		int32_t L_5 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:48>
 		int32_t L_6 = V_0;
 		int32_t L_7 = V_1;
 		V_2 = (bool)((((int32_t)L_6) < ((int32_t)L_7))? 1 : 0);
@@ -22170,12 +24013,15 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:51>
 		ImplicitPool_1_t2D758386B307245014F16B331C466B9CCD02B412* L_9 = __this->___m_SharedPool;
 		NullCheck(L_9);
 		ImplicitPool_1_ReturnAll_m6BD0ED778140E04DA1A0D375D343D76E311EEE67(L_9, ImplicitPool_1_ReturnAll_m6BD0ED778140E04DA1A0D375D343D76E311EEE67_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:52>
 		return;
 	}
 }
+// Method Definition Index: 23135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool__cctor_m62C2BEED84F585226D7FEF73F788E4D91E48E60F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22190,12 +24036,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool__cctor_m62C2BEED84F585226D7FEF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:17>
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1_il2cpp_TypeInfo_var);
 		U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1* L_0 = ((U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1_il2cpp_TypeInfo_var))->___U3CU3E9;
 		Func_1_t982CB7A062BCE4087A4D33590F111E883F594359* L_1 = (Func_1_t982CB7A062BCE4087A4D33590F111E883F594359*)il2cpp_codegen_object_new(Func_1_t982CB7A062BCE4087A4D33590F111E883F594359_il2cpp_TypeInfo_var);
 		Func_1__ctor_m558C36349018B75ED03DA7C7285AC06C1D4A4E4D(L_1, L_0, (intptr_t)((void*)U3CU3Ec_U3C_cctorU3Eb__8_0_m2A456017C00F9E5F985ED54151D3B47109166132_RuntimeMethod_var), NULL);
 		((EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_StaticFields*)il2cpp_codegen_static_fields_for(EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_il2cpp_TypeInfo_var))->___k_CreateAction = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_StaticFields*)il2cpp_codegen_static_fields_for(EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951_il2cpp_TypeInfo_var))->___k_CreateAction), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:18>
 		U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1* L_2 = ((U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1_il2cpp_TypeInfo_var))->___U3CU3E9;
 		Action_1_t95A460D225DC6B59FFDB8A16532DE6018F065FBA* L_3 = (Action_1_t95A460D225DC6B59FFDB8A16532DE6018F065FBA*)il2cpp_codegen_object_new(Action_1_t95A460D225DC6B59FFDB8A16532DE6018F065FBA_il2cpp_TypeInfo_var);
 		Action_1__ctor_m0FEAE0E4832156DC30A3768EDD77ACD093800BD7(L_3, L_2, (intptr_t)((void*)U3CU3Ec_U3C_cctorU3Eb__8_1_m214A8C8B7B02523134470C61875DB969AAF075EE_RuntimeMethod_var), NULL);
@@ -22212,6 +24060,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPool__cctor_m62C2BEED84F585226D7FEF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m8D6539EFE84EF1D51A48B5967A6C447D5153CAA9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22220,6 +24069,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m8D6539EFE84EF1D51A48B596
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1* L_0 = (U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1*)il2cpp_codegen_object_new(U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1_il2cpp_TypeInfo_var);
 		U3CU3Ec__ctor_m48B13A5F425AC044F3901D8E9FB88E51F4CA25EF(L_0, NULL);
@@ -22228,13 +24078,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m8D6539EFE84EF1D51A48B596
 		return;
 	}
 }
+// Method Definition Index: 23137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m48B13A5F425AC044F3901D8E9FB88E51F4CA25EF (U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 23138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* U3CU3Ec_U3C_cctorU3Eb__8_0_m2A456017C00F9E5F985ED54151D3B47109166132 (U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22244,14 +24097,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Entry_t475ED76E31923970E7F7A6522E570E7577C487
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:17>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_0 = (Entry_t475ED76E31923970E7F7A6522E570E7577C487B9*)il2cpp_codegen_object_new(Entry_t475ED76E31923970E7F7A6522E570E7577C487B9_il2cpp_TypeInfo_var);
 		Entry__ctor_m2EF86B00D2AEDE80147617D0499E5C6768ED23AC(L_0, NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 23139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_cctorU3Eb__8_1_m214A8C8B7B02523134470C61875DB969AAF075EE (U3CU3Ec_t04B2618A0FA9D71C76BBC4A53B38568C648ACAC1* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_e, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPool.cs:18>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_0 = ___0_e;
 		NullCheck(L_0);
 		Entry_Reset_m9A4AFCC8A579ED818FE2E1D6B34F5EB42A978675(L_0, NULL);
@@ -22266,34 +24122,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_cctorU3Eb__8_1_m214A8C8B7B02
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EntryPreProcessor_get_childrenIndex_m34DE5797C9193E6D87B1E0E47C3E6B69035AA512 (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:15>
 		int32_t L_0 = __this->___m_ChildrenIndex;
 		return L_0;
 	}
 }
+// Method Definition Index: 23141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tCF065800FF47BB709E407B98E405036C6C82A151* EntryPreProcessor_get_headAllocs_m7AE8890DC2EB294571B6371C9E0D3301148E5E18 (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:16>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_0 = __this->___m_HeadAllocs;
 		return L_0;
 	}
 }
+// Method Definition Index: 23142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tCF065800FF47BB709E407B98E405036C6C82A151* EntryPreProcessor_get_tailAllocs_m9AECF1AEBD3C2A666617DCC897E6E62D20CFB52A (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:17>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_0 = __this->___m_TailAllocs;
 		return L_0;
 	}
 }
+// Method Definition Index: 23143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* EntryPreProcessor_get_flattenedEntries_m9CAA092B86D2D53B86C61C3F07C2730D4A23F94F (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:19>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_0 = __this->___m_FlattenedEntries;
 		return L_0;
 	}
 }
+// Method Definition Index: 23144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_PreProcess_mDE17D36C20EFCE7C50FEDF76810647759D6F7921 (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_root, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22306,35 +24171,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_PreProcess_mDE17D36C20
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:35>
 		__this->___m_ChildrenIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:36>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_0 = __this->___m_FlattenedEntries;
 		NullCheck(L_0);
 		List_1_Clear_mB002209F8C208D13868EEDE08C3D0728C1007742_inline(L_0, List_1_Clear_mB002209F8C208D13868EEDE08C3D0728C1007742_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:37>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_1 = __this->___m_HeadAllocs;
 		NullCheck(L_1);
 		List_1_Clear_mC950C39A65682F4327F10809D80F8EAF654D4210_inline(L_1, List_1_Clear_mC950C39A65682F4327F10809D80F8EAF654D4210_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:38>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_2 = __this->___m_TailAllocs;
 		NullCheck(L_2);
 		List_1_Clear_mC950C39A65682F4327F10809D80F8EAF654D4210_inline(L_2, List_1_Clear_mC950C39A65682F4327F10809D80F8EAF654D4210_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:40>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_3 = __this->___m_HeadAllocs;
 		__this->___m_Allocs = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Allocs), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:41>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = ___0_root;
 		EntryPreProcessor_DoEvaluate_mC737A76C7F4482FE699DEAD81D947A10C8BBD695(__this, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:42>
 		EntryPreProcessor_Flush_m35C7445D4CDFEFCB4B1289161025F9D6643A6EC1_inline(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:45>
 		bool L_5 = __this->___m_IsPushingMask;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:46>
 		Stack_1_t90AD4B4BDD857A86CDEC55130FE1BAB9871F0CFE* L_6 = __this->___m_Mask;
 		NullCheck(L_6);
 		int32_t L_7;
 		L_7 = Stack_1_get_Count_m1A5ADCCCA1C0F37BAFE79F920C0A23EF9C3C793B_inline(L_6, Stack_1_get_Count_m1A5ADCCCA1C0F37BAFE79F920C0A23EF9C3C793B_RuntimeMethod_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_7) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:47>
 		int32_t L_8 = __this->___m_ChildrenIndex;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((((int32_t)L_8) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:48>
 		return;
 	}
 }
+// Method Definition Index: 23145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_ClearReferences_mF449FCAD2899EB12652343DA77E9BFD52909C8B6 (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22344,12 +24221,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_ClearReferences_mF449F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:53>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_0 = __this->___m_FlattenedEntries;
 		NullCheck(L_0);
 		List_1_Clear_mB002209F8C208D13868EEDE08C3D0728C1007742_inline(L_0, List_1_Clear_mB002209F8C208D13868EEDE08C3D0728C1007742_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:54>
 		return;
 	}
 }
+// Method Definition Index: 23146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_DoEvaluate_mC737A76C7F4482FE699DEAD81D947A10C8BBD695 (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_entry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22378,6 +24258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_DoEvaluate_mC737A76C7F
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:60>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_0 = ___0_entry;
 		NullCheck(L_0);
 		uint16_t L_1 = L_0->___type;
@@ -22389,6 +24270,7 @@ IL_0006:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:61>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_3 = __this->___m_FlattenedEntries;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = ___0_entry;
 		NullCheck(L_3);
@@ -22397,6 +24279,7 @@ IL_0006:
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:63>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_5 = ___0_entry;
 		NullCheck(L_5);
 		uint16_t L_6 = L_5->___type;
@@ -22498,6 +24381,7 @@ IL_0025:
 
 IL_008d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:70>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_9 = ___0_entry;
 		NullCheck(L_9);
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_10 = (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)(&L_9->___vertices);
@@ -22508,6 +24392,7 @@ IL_008d:
 		L_12 = UIRenderDevice_get_maxVerticesPerPage_mAEF2D856352CFBCDBF341E76DC05FC15D86EE66F(NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((((int64_t)((int64_t)L_11)) > ((int64_t)((int64_t)(uint64_t)((uint32_t)L_12))))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:71>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_13 = ___0_entry;
 		NullCheck(L_13);
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_14 = (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)(&L_13->___vertices);
@@ -22519,49 +24404,63 @@ IL_008d:
 		int32_t L_18;
 		L_18 = NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F(L_17, NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F_RuntimeMethod_var);
 		EntryPreProcessor_Add_m795DAC107A1867F9C64F8F4FDDDEE9D923C8C4BF(__this, L_15, L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:72>
 		goto IL_0171;
 	}
 
 IL_00cc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:74>
 		bool L_19 = __this->___m_IsPushingMask;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_19) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:75>
 		int32_t L_20 = __this->___m_ChildrenIndex;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_20) == ((int32_t)(-1)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:76>
 		EntryPreProcessor_Flush_m35C7445D4CDFEFCB4B1289161025F9D6643A6EC1_inline(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:77>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_21 = __this->___m_FlattenedEntries;
 		NullCheck(L_21);
 		int32_t L_22;
 		L_22 = List_1_get_Count_mFFDD3DEDFA58ADCD13897BB6550FE0B082F168FD_inline(L_21, List_1_get_Count_mFFDD3DEDFA58ADCD13897BB6550FE0B082F168FD_RuntimeMethod_var);
 		__this->___m_ChildrenIndex = ((int32_t)il2cpp_codegen_subtract(L_22, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:78>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_23;
 		L_23 = EntryPreProcessor_get_tailAllocs_m9AECF1AEBD3C2A666617DCC897E6E62D20CFB52A_inline(__this, NULL);
 		__this->___m_Allocs = L_23;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Allocs), (void*)L_23);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:79>
 		goto IL_0171;
 	}
 
 IL_0112:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:81>
 		bool L_24 = __this->___m_IsPushingMask;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_24) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:82>
 		__this->___m_IsPushingMask = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:83>
 		goto IL_0171;
 	}
 
 IL_012a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:85>
 		bool L_25 = __this->___m_IsPushingMask;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D(L_25, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:86>
 		__this->___m_IsPushingMask = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:87>
 		goto IL_0171;
 	}
 
 IL_013f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:89>
 		Stack_1_t90AD4B4BDD857A86CDEC55130FE1BAB9871F0CFE* L_26 = __this->___m_Mask;
 		NullCheck(L_26);
 		bool L_27;
@@ -22574,6 +24473,7 @@ IL_013f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:90>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_29 = V_3;
 		int32_t L_30 = L_29.___vertexCount;
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_31 = V_3;
@@ -22584,16 +24484,19 @@ IL_013f:
 
 IL_0167:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:91>
 		goto IL_0171;
 	}
 
 IL_0169:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:104>
 		goto IL_0171;
 	}
 
 IL_016b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:106>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_33 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_33, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_33, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EntryPreProcessor_DoEvaluate_mC737A76C7F4482FE699DEAD81D947A10C8BBD695_RuntimeMethod_var)));
@@ -22601,6 +24504,7 @@ IL_016b:
 
 IL_0171:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:110>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_34 = ___0_entry;
 		NullCheck(L_34);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_35 = L_34->___firstChild;
@@ -22612,6 +24516,7 @@ IL_0171:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:111>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_37 = ___0_entry;
 		NullCheck(L_37);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_38 = L_37->___firstChild;
@@ -22620,6 +24525,7 @@ IL_0171:
 
 IL_018d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:112>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_39 = ___0_entry;
 		NullCheck(L_39);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_40 = L_39->___nextSibling;
@@ -22628,6 +24534,7 @@ IL_018d:
 
 IL_0196:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:58>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_41 = ___0_entry;
 		V_6 = (bool)((!(((RuntimeObject*)(Entry_t475ED76E31923970E7F7A6522E570E7577C487B9*)L_41) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_42 = V_6;
@@ -22637,9 +24544,11 @@ IL_0196:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:114>
 		return;
 	}
 }
+// Method Definition Index: 23147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_Add_m795DAC107A1867F9C64F8F4FDDDEE9D923C8C4BF (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, int32_t ___0_vertexCount, int32_t ___1_indexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22657,6 +24566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_Add_m795DAC107A1867F9C
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:118>
 		int32_t L_0 = ___0_vertexCount;
 		if (!L_0)
 		{
@@ -22684,15 +24594,18 @@ IL_000b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:119>
 		goto IL_00a6;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:121>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_3 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		int32_t L_4 = L_3->___vertexCount;
 		int32_t L_5 = ___0_vertexCount;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_4, L_5));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:122>
 		int32_t L_6 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		uint32_t L_7;
@@ -22705,9 +24618,11 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:125>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_9 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		int32_t L_10 = V_0;
 		L_9->___vertexCount = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:126>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_11 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		int32_t* L_12 = (int32_t*)(&L_11->___indexCount);
 		int32_t* L_13 = L_12;
@@ -22719,10 +24634,13 @@ IL_0014:
 
 IL_0053:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:131>
 		EntryPreProcessor_Flush_m35C7445D4CDFEFCB4B1289161025F9D6643A6EC1_inline(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:132>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_16 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		int32_t L_17 = ___0_vertexCount;
 		L_16->___vertexCount = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:133>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_18 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		int32_t L_19 = ___1_indexCount;
 		L_18->___indexCount = L_19;
@@ -22730,6 +24648,7 @@ IL_0053:
 
 IL_0074:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:136>
 		bool L_20 = __this->___m_IsPushingMask;
 		V_3 = L_20;
 		bool L_21 = V_3;
@@ -22739,6 +24658,7 @@ IL_0074:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:138>
 		Stack_1_t90AD4B4BDD857A86CDEC55130FE1BAB9871F0CFE* L_22 = __this->___m_Mask;
 		il2cpp_codegen_initobj((&V_4), sizeof(AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C));
 		int32_t L_23 = ___0_vertexCount;
@@ -22752,9 +24672,11 @@ IL_0074:
 
 IL_00a6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:144>
 		return;
 	}
 }
+// Method Definition Index: 23148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_Flush_m35C7445D4CDFEFCB4B1289161025F9D6643A6EC1 (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22765,6 +24687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_Flush_m35C7445D4CDFEFC
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:149>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_0 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		int32_t L_1 = L_0->___vertexCount;
 		V_0 = (bool)((((int32_t)L_1) > ((int32_t)0))? 1 : 0);
@@ -22775,19 +24698,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor_Flush_m35C7445D4CDFEFC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:151>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_3 = __this->___m_Allocs;
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_4 = __this->___m_Pending;
 		NullCheck(L_3);
 		List_1_Add_mEFB91623BF601822442CB81C6E9DD70B97C8751D_inline(L_3, L_4, List_1_Add_mEFB91623BF601822442CB81C6E9DD70B97C8751D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:152>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_5 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		il2cpp_codegen_initobj(L_5, sizeof(AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C));
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:154>
 		return;
 	}
 }
+// Method Definition Index: 23149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor__ctor_mC9F66325C7C577C763300E59F0E00196432E6405 (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22802,18 +24729,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor__ctor_mC9F66325C7C577C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:24>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_0 = (List_1_tCF065800FF47BB709E407B98E405036C6C82A151*)il2cpp_codegen_object_new(List_1_tCF065800FF47BB709E407B98E405036C6C82A151_il2cpp_TypeInfo_var);
 		List_1__ctor_m4C1B634836A6AD039A135E2AFAF17B09E97E3958(L_0, 1, List_1__ctor_m4C1B634836A6AD039A135E2AFAF17B09E97E3958_RuntimeMethod_var);
 		__this->___m_HeadAllocs = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HeadAllocs), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:25>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_1 = (List_1_tCF065800FF47BB709E407B98E405036C6C82A151*)il2cpp_codegen_object_new(List_1_tCF065800FF47BB709E407B98E405036C6C82A151_il2cpp_TypeInfo_var);
 		List_1__ctor_m4C1B634836A6AD039A135E2AFAF17B09E97E3958(L_1, 1, List_1__ctor_m4C1B634836A6AD039A135E2AFAF17B09E97E3958_RuntimeMethod_var);
 		__this->___m_TailAllocs = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TailAllocs), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:27>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_2 = (List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F*)il2cpp_codegen_object_new(List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F_il2cpp_TypeInfo_var);
 		List_1__ctor_m0BFC03A4ED5890195C10B8308A908F10B13FA1DA(L_2, 8, List_1__ctor_m0BFC03A4ED5890195C10B8308A908F10B13FA1DA_RuntimeMethod_var);
 		__this->___m_FlattenedEntries = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FlattenedEntries), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:30>
 		Stack_1_t90AD4B4BDD857A86CDEC55130FE1BAB9871F0CFE* L_3 = (Stack_1_t90AD4B4BDD857A86CDEC55130FE1BAB9871F0CFE*)il2cpp_codegen_object_new(Stack_1_t90AD4B4BDD857A86CDEC55130FE1BAB9871F0CFE_il2cpp_TypeInfo_var);
 		Stack_1__ctor_m926E7695A4304CE6339322C2C24794FAEF8F3BC6(L_3, 1, Stack_1__ctor_m926E7695A4304CE6339322C2C24794FAEF8F3BC6_RuntimeMethod_var);
 		__this->___m_Mask = L_3;
@@ -22838,70 +24769,87 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPreProcessor__ctor_mC9F66325C7C577C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 23150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_firstHeadCommand_m5530A1FD175E72353F73DED826380CFD69473C6A (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:70>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3CfirstHeadCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_set_firstHeadCommand_mBE104E8C906F5FA965B9D0507EE01020395EF89A (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:70>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3CfirstHeadCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfirstHeadCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_lastHeadCommand_m932EC33A1691EAF1AA3698ED7BCD4F3CCAA7BFF9 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:71>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3ClastHeadCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_set_lastHeadCommand_m088C5FC5037309F7BDAB270EDBDB4EF7BDC0593E (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:71>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3ClastHeadCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClastHeadCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_firstTailCommand_m0A84A496538AB6B42C8D277DA8596379B2DCF564 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:72>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3CfirstTailCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_set_firstTailCommand_m398CD7397CA43A58357445F4CA2BB7C89CFC3922 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:72>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3CfirstTailCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfirstTailCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_lastTailCommand_mE89219C4E51155E46FDC6D566F30E2DEBA8DC79F (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:73>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3ClastTailCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_set_lastTailCommand_m08E9498996AFCE23F1F485A484140DD3FFC88E98 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:73>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3ClastTailCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClastTailCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_Init_m69F92144A8F958A1CB176F2B83991D3753FD0F41 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_root, RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* ___1_renderTreeManager, RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* ___2_renderData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22927,21 +24875,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_Init_m69F92144A8F958A1CB1
 	memset((&G_B16_0), 0, sizeof(G_B16_0));
 	EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* G_B16_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:77>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_0 = ___1_renderTreeManager;
 		NullCheck(L_0);
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_1;
 		L_1 = RenderTreeManager_get_device_m35110EF1CEF0E13FABFEFD579CABDA81D5335310_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:78>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_2 = ___1_renderTreeManager;
 		__this->___m_RenderTreeManager = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RenderTreeManager), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:79>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_3 = ___2_renderData;
 		__this->___m_CurrentRenderData = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentRenderData), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:81>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_4 = __this->___m_PreProcessor;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_5 = ___0_root;
 		NullCheck(L_4);
 		EntryPreProcessor_PreProcess_mDE17D36C20EFCE7C50FEDF76810647759D6F7921(L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:84>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_6 = __this->___m_PreProcessor;
 		NullCheck(L_6);
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_7;
@@ -22977,12 +24930,14 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:86>
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_12 = V_0;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_13 = ___2_renderData;
 		NullCheck(L_13);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_14 = L_13->___headMesh;
 		NullCheck(L_12);
 		UIRenderDevice_Free_mA976972C22FC00FA5CABBDEAD053A1390F4BDB92(L_12, L_14, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:87>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_15 = ___2_renderData;
 		NullCheck(L_15);
 		L_15->___headMesh = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL;
@@ -22991,6 +24946,7 @@ IL_0041:
 
 IL_005b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:90>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_16 = __this->___m_PreProcessor;
 		NullCheck(L_16);
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_17;
@@ -23026,12 +24982,14 @@ IL_0079:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:92>
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_22 = V_0;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_23 = ___2_renderData;
 		NullCheck(L_23);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_24 = L_23->___tailMesh;
 		NullCheck(L_22);
 		UIRenderDevice_Free_mA976972C22FC00FA5CABBDEAD053A1390F4BDB92(L_22, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:93>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_25 = ___2_renderData;
 		NullCheck(L_25);
 		L_25->___tailMesh = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL;
@@ -23040,6 +24998,7 @@ IL_0079:
 
 IL_0095:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:96>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_26 = ___2_renderData;
 		NullCheck(L_26);
 		bool L_27;
@@ -23052,6 +25011,7 @@ IL_0095:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:97>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_29 = ___1_renderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_30 = ___2_renderData;
 		NullCheck(L_29);
@@ -23060,19 +25020,23 @@ IL_0095:
 
 IL_00a9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:99>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_31 = ___1_renderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_32 = ___2_renderData;
 		NullCheck(L_31);
 		RenderTreeManager_ResetGraphicEntries_m3344D81F9100E93C1B0F1BE5B4DCC16113659C67(L_31, L_32, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:101>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_33 = ___2_renderData;
 		NullCheck(L_33);
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_34 = L_33->___parent;
 		V_1 = L_34;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:102>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_35 = ___2_renderData;
 		NullCheck(L_35);
 		bool L_36;
 		L_36 = RenderData_get_isGroupTransform_m6468EE90AFB0A8428B7303E799083782E8B42835_inline(L_35, NULL);
 		V_2 = L_36;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:104>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_37 = V_1;
 		V_6 = (bool)((!(((RuntimeObject*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)L_37) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		bool L_38 = V_6;
@@ -23082,14 +25046,17 @@ IL_00a9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:106>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_39 = V_1;
 		NullCheck(L_39);
 		int32_t L_40 = L_39->___childrenMaskDepth;
 		__this->___m_MaskDepthPopped = L_40;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:107>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_41 = V_1;
 		NullCheck(L_41);
 		int32_t L_42 = L_41->___childrenStencilRef;
 		__this->___m_StencilRefPopped = L_42;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:108>
 		bool L_43 = V_2;
 		if (L_43)
 		{
@@ -23124,8 +25091,11 @@ IL_00f3:
 
 IL_00fb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:112>
 		__this->___m_MaskDepthPopped = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:113>
 		__this->___m_StencilRefPopped = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:114>
 		il2cpp_codegen_runtime_class_init_inline(UIRVEShaderInfoAllocator_t7A9BCF1924EA027462B8DBBAC7B15BCBCB5CC3BF_il2cpp_TypeInfo_var);
 		BMPAlloc_t29DA9D09157B8BAD2D5643711A53A5F11D216D30 L_47 = ((UIRVEShaderInfoAllocator_t7A9BCF1924EA027462B8DBBAC7B15BCBCB5CC3BF_StaticFields*)il2cpp_codegen_static_fields_for(UIRVEShaderInfoAllocator_t7A9BCF1924EA027462B8DBBAC7B15BCBCB5CC3BF_il2cpp_TypeInfo_var))->___infiniteClipRect;
 		__this->___m_ClipRectIdPopped = L_47;
@@ -23133,62 +25103,89 @@ IL_00fb:
 
 IL_0116:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:117>
 		int32_t L_48 = __this->___m_MaskDepthPopped;
 		__this->___m_MaskDepthPushed = ((int32_t)il2cpp_codegen_add(L_48, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:118>
 		int32_t L_49 = __this->___m_MaskDepthPopped;
 		__this->___m_StencilRefPushed = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:119>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_50 = ___2_renderData;
 		NullCheck(L_50);
 		BMPAlloc_t29DA9D09157B8BAD2D5643711A53A5F11D216D30 L_51 = L_50->___clipRectID;
 		__this->___m_ClipRectIdPushed = L_51;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:121>
 		int32_t L_52 = __this->___m_MaskDepthPopped;
 		__this->___m_MaskDepth = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:122>
 		int32_t L_53 = __this->___m_StencilRefPopped;
 		__this->___m_StencilRef = L_53;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:123>
 		BMPAlloc_t29DA9D09157B8BAD2D5643711A53A5F11D216D30 L_54 = __this->___m_ClipRectIdPopped;
 		__this->___m_ClipRectId = L_54;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:126>
 		__this->___m_VertexDataComputed = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:127>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_55;
 		L_55 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
 		__this->___m_Transform = L_55;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:128>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_56;
 		memset((&L_56), 0, sizeof(L_56));
 		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&L_56), (uint8_t)0, (uint8_t)0, (uint8_t)0, (uint8_t)0, NULL);
 		__this->___m_TextCoreSettingsPage = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:130>
 		Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631* L_57 = __this->___m_MaskMeshes;
 		NullCheck(L_57);
 		Stack_1_Clear_m53824BE509EAD11B4398248C21F27E87F5860640(L_57, Stack_1_Clear_m53824BE509EAD11B4398248C21F27E87F5860640_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:131>
 		__this->___m_IsDrawingMask = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:132>
 		return;
 	}
 }
+// Method Definition Index: 23159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ClearReferences_m798684C3E28BE01F37AD4F856423A08484703236 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:137>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_0 = __this->___m_PreProcessor;
 		NullCheck(L_0);
 		EntryPreProcessor_ClearReferences_mF449FCAD2899EB12652343DA77E9BFD52909C8B6(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:139>
 		__this->___m_RenderTreeManager = (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RenderTreeManager), (void*)(RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:140>
 		__this->___m_CurrentRenderData = (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentRenderData), (void*)(RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:141>
 		__this->___m_Mesh = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Mesh), (void*)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:143>
 		__this->___m_FirstCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:144>
 		__this->___m_LastCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LastCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:145>
 		EntryProcessor_set_firstHeadCommand_mBE104E8C906F5FA965B9D0507EE01020395EF89A_inline(__this, (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:146>
 		EntryProcessor_set_lastHeadCommand_m088C5FC5037309F7BDAB270EDBDB4EF7BDC0593E_inline(__this, (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:147>
 		EntryProcessor_set_firstTailCommand_m398CD7397CA43A58357445F4CA2BB7C89CFC3922_inline(__this, (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:148>
 		EntryProcessor_set_lastTailCommand_m08E9498996AFCE23F1F485A484140DD3FFC88E98_inline(__this, (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:149>
 		return;
 	}
 }
+// Method Definition Index: 23160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessHead_m1FF76D062963F833AC9AC13FDBBD191B1150B085 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:153>
 		__this->___m_IsTail = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:155>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_0 = __this->___m_PreProcessor;
 		NullCheck(L_0);
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_1;
@@ -23197,22 +25194,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessHead_m1FF76D062963
 		NullCheck(L_2);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_3 = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)(&L_2->___headMesh);
 		EntryProcessor_ProcessFirstAlloc_m6DE39BC922047D750296D27B394840A174E900C7(__this, L_1, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:157>
 		__this->___m_FirstCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:158>
 		__this->___m_LastCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LastCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:160>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_4 = __this->___m_PreProcessor;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = EntryPreProcessor_get_childrenIndex_m34DE5797C9193E6D87B1E0E47C3E6B69035AA512_inline(L_4, NULL);
 		EntryProcessor_ProcessRange_mB1186D4289A90A30288BEC8B50272D74F0993B4D(__this, 0, ((int32_t)il2cpp_codegen_subtract(L_5, 1)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:162>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = __this->___m_FirstCommand;
 		EntryProcessor_set_firstHeadCommand_mBE104E8C906F5FA965B9D0507EE01020395EF89A_inline(__this, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:163>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = __this->___m_LastCommand;
 		EntryProcessor_set_lastHeadCommand_m088C5FC5037309F7BDAB270EDBDB4EF7BDC0593E_inline(__this, L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:164>
 		return;
 	}
 }
+// Method Definition Index: 23161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessTail_m892ABA28607211F2AE4D24670F1AC14A280E03B6 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23224,7 +25228,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessTail_m892ABA286072
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:168>
 		__this->___m_IsTail = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:170>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_0 = __this->___m_PreProcessor;
 		NullCheck(L_0);
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_1;
@@ -23233,10 +25239,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessTail_m892ABA286072
 		NullCheck(L_2);
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_3 = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)(&L_2->___tailMesh);
 		EntryProcessor_ProcessFirstAlloc_m6DE39BC922047D750296D27B394840A174E900C7(__this, L_1, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:172>
 		__this->___m_FirstCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:173>
 		__this->___m_LastCommand = (RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LastCommand), (void*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:175>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_4 = __this->___m_PreProcessor;
 		NullCheck(L_4);
 		int32_t L_5;
@@ -23249,24 +25258,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessTail_m892ABA286072
 		int32_t L_8;
 		L_8 = List_1_get_Count_mFFDD3DEDFA58ADCD13897BB6550FE0B082F168FD_inline(L_7, List_1_get_Count_mFFDD3DEDFA58ADCD13897BB6550FE0B082F168FD_RuntimeMethod_var);
 		EntryProcessor_ProcessRange_mB1186D4289A90A30288BEC8B50272D74F0993B4D(__this, ((int32_t)il2cpp_codegen_add(L_5, 1)), ((int32_t)il2cpp_codegen_subtract(L_8, 1)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:177>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_9 = __this->___m_FirstCommand;
 		EntryProcessor_set_firstTailCommand_m398CD7397CA43A58357445F4CA2BB7C89CFC3922_inline(__this, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:178>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_10 = __this->___m_LastCommand;
 		EntryProcessor_set_lastTailCommand_m08E9498996AFCE23F1F485A484140DD3FFC88E98_inline(__this, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:180>
 		int32_t L_11 = __this->___m_MaskDepth;
 		int32_t L_12 = __this->___m_MaskDepthPopped;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_11) == ((int32_t)L_12))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:181>
 		Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631* L_13 = __this->___m_MaskMeshes;
 		NullCheck(L_13);
 		int32_t L_14;
 		L_14 = Stack_1_get_Count_m8CFD098826101B6EE31CC6BFB50D54375723459A_inline(L_13, Stack_1_get_Count_m8CFD098826101B6EE31CC6BFB50D54375723459A_RuntimeMethod_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_14) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:182>
 		bool L_15 = __this->___m_IsDrawingMask;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_15) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:183>
 		return;
 	}
 }
+// Method Definition Index: 23162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessRange_mB1186D4289A90A30288BEC8B50272D74F0993B4D (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, int32_t ___0_first, int32_t ___1_last, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23312,11 +25328,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessRange_mB1186D4289A
 	bool V_24 = false;
 	int32_t G_B9_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:187>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_0 = __this->___m_PreProcessor;
 		NullCheck(L_0);
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_1;
 		L_1 = EntryPreProcessor_get_flattenedEntries_m9CAA092B86D2D53B86C61C3F07C2730D4A23F94F_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:188>
 		int32_t L_2 = ___0_first;
 		V_1 = L_2;
 		goto IL_05a0;
@@ -23324,12 +25342,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessRange_mB1186D4289A
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:190>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_5;
 		L_5 = List_1_get_Item_mBFF504097D352A9C3488B9148BA7E429827E7F44(L_3, L_4, List_1_get_Item_mBFF504097D352A9C3488B9148BA7E429827E7F44_RuntimeMethod_var);
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:191>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_6 = V_2;
 		NullCheck(L_6);
 		uint16_t L_7 = L_6->___type;
@@ -23431,23 +25451,29 @@ IL_0014:
 
 IL_0087:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:195>
 		__this->___m_RenderType = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:196>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_10 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_11 = ((TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_StaticFields*)il2cpp_codegen_static_fields_for(TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var))->___invalid;
 		EntryProcessor_ProcessMeshEntry_mC5C43FF5A6AAD4B6E2DC5891EC3057B21E115F47(__this, L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:197>
 		goto IL_059b;
 	}
 
 IL_00a1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:201>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_12 = V_2;
 		NullCheck(L_12);
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_13 = L_12->___texture;
 		V_5 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:202>
 		il2cpp_codegen_runtime_class_init_inline(TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_14 = ((TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_StaticFields*)il2cpp_codegen_static_fields_for(TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var))->___invalid;
 		V_6 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:203>
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_15 = V_5;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_16;
@@ -23460,10 +25486,12 @@ IL_00a1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:206>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_18 = V_2;
 		NullCheck(L_18);
 		uint16_t L_19 = L_18->___flags;
 		V_8 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_19&6))) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:207>
 		bool L_20 = V_8;
 		if (L_20)
 		{
@@ -23511,7 +25539,9 @@ IL_010a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:209>
 		__this->___m_RenderType = 3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:210>
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
 		int32_t L_30;
 		L_30 = RectInt_get_x_mA1E7EF6DEAD2E900D7D56B7A3957C05081EBA9CA_inline((&V_9), NULL);
@@ -23525,7 +25555,9 @@ IL_010a:
 		memset((&L_34), 0, sizeof(L_34));
 		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_34), ((float)L_30), ((float)L_31), ((float)L_32), ((float)L_33), NULL);
 		__this->___m_AtlasRect = L_34;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:211>
 		__this->___m_RemapUVs = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:212>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_35 = __this->___m_RenderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_36 = __this->___m_CurrentRenderData;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_37 = V_5;
@@ -23537,7 +25569,9 @@ IL_010a:
 
 IL_0164:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:216>
 		__this->___m_RenderType = 2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:217>
 		il2cpp_codegen_runtime_class_init_inline(TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_il2cpp_TypeInfo_var);
 		TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B* L_39;
 		L_39 = TextureRegistry_get_instance_m4E974FC5F20C8DD77920F121ECD4F26FAC01385F_inline(NULL);
@@ -23546,6 +25580,7 @@ IL_0164:
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_41;
 		L_41 = TextureRegistry_Acquire_m01619423C02D5352BBFE67A299A6A972DBBA14D5(L_39, L_40, NULL);
 		V_6 = L_41;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:218>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_42 = __this->___m_RenderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_43 = __this->___m_CurrentRenderData;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_44 = V_5;
@@ -23561,32 +25596,41 @@ IL_0192:
 
 IL_0195:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:222>
 		__this->___m_RenderType = 0;
 	}
 
 IL_019c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:224>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_46 = V_2;
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_47 = V_6;
 		EntryProcessor_ProcessMeshEntry_mC5C43FF5A6AAD4B6E2DC5891EC3057B21E115F47(__this, L_46, L_47, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:225>
 		__this->___m_RemapUVs = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:226>
 		goto IL_059b;
 	}
 
 IL_01b2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:230>
 		__this->___m_RenderType = 2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:231>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_48 = V_2;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_49 = V_2;
 		NullCheck(L_49);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_50 = L_49->___textureId;
 		EntryProcessor_ProcessMeshEntry_mC5C43FF5A6AAD4B6E2DC5891EC3057B21E115F47(__this, L_48, L_50, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:232>
 		goto IL_059b;
 	}
 
 IL_01cd:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:236>
 		__this->___m_RenderType = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:237>
 		il2cpp_codegen_runtime_class_init_inline(TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_il2cpp_TypeInfo_var);
 		TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B* L_51;
 		L_51 = TextureRegistry_get_instance_m4E974FC5F20C8DD77920F121ECD4F26FAC01385F_inline(NULL);
@@ -23597,6 +25641,7 @@ IL_01cd:
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_54;
 		L_54 = TextureRegistry_Acquire_m01619423C02D5352BBFE67A299A6A972DBBA14D5(L_51, L_53, NULL);
 		V_11 = L_54;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:238>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_55 = __this->___m_RenderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_56 = __this->___m_CurrentRenderData;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_57 = V_2;
@@ -23605,15 +25650,19 @@ IL_01cd:
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_59 = V_11;
 		NullCheck(L_55);
 		RenderTreeManager_InsertTexture_m67F98B57A42F3508AAE72EDED83DAEA642E41578(L_55, L_56, L_58, L_59, (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:239>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_60 = V_2;
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_61 = V_11;
 		EntryProcessor_ProcessMeshEntry_mC5C43FF5A6AAD4B6E2DC5891EC3057B21E115F47(__this, L_60, L_61, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:240>
 		goto IL_059b;
 	}
 
 IL_0211:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:244>
 		__this->___m_RenderType = 4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:249>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_62 = __this->___m_RenderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_63 = __this->___m_CurrentRenderData;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_64 = V_2;
@@ -23621,6 +25670,7 @@ IL_0211:
 		VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC* L_65 = L_64->___gradientsOwner;
 		NullCheck(L_62);
 		RenderTreeManager_InsertVectorImage_mAF481E8497330D35390E2047C16DFAA1C29B837D(L_62, L_63, L_65, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:250>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_66 = __this->___m_RenderTreeManager;
 		NullCheck(L_66);
 		VectorImageManager_tBABA8290D62F9BDB5DCE3CC8FDA877915D1DBFED* L_67;
@@ -23635,10 +25685,12 @@ IL_0211:
 		GradientRemap_t74470C9887918BD4AFA8BB25818F21AFB414F307* L_72;
 		L_72 = VectorImageManager_AddUser_m3F4161820F0F85C7A51782F28D7BDD6DEF6281F3(L_67, L_69, L_71, NULL);
 		V_13 = L_72;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:251>
 		GradientRemap_t74470C9887918BD4AFA8BB25818F21AFB414F307* L_73 = V_13;
 		NullCheck(L_73);
 		int32_t L_74 = L_73->___destIndex;
 		__this->___m_GradientSettingIndexOffset = L_74;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:252>
 		GradientRemap_t74470C9887918BD4AFA8BB25818F21AFB414F307* L_75 = V_13;
 		NullCheck(L_75);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_76 = L_75->___atlas;
@@ -23654,6 +25706,7 @@ IL_0211:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:255>
 		GradientRemap_t74470C9887918BD4AFA8BB25818F21AFB414F307* L_80 = V_13;
 		NullCheck(L_80);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_81 = L_80->___atlas;
@@ -23663,6 +25716,7 @@ IL_0211:
 
 IL_0283:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:259>
 		il2cpp_codegen_runtime_class_init_inline(TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_il2cpp_TypeInfo_var);
 		TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B* L_82;
 		L_82 = TextureRegistry_get_instance_m4E974FC5F20C8DD77920F121ECD4F26FAC01385F_inline(NULL);
@@ -23675,6 +25729,7 @@ IL_0283:
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_86;
 		L_86 = TextureRegistry_Acquire_m01619423C02D5352BBFE67A299A6A972DBBA14D5(L_82, L_85, NULL);
 		V_12 = L_86;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:260>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_87 = __this->___m_RenderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_88 = __this->___m_CurrentRenderData;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_89 = V_2;
@@ -23689,28 +25744,35 @@ IL_0283:
 
 IL_02bc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:263>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_93 = V_2;
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_94 = V_12;
 		EntryProcessor_ProcessMeshEntry_mC5C43FF5A6AAD4B6E2DC5891EC3057B21E115F47(__this, L_93, L_94, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:264>
 		__this->___m_GradientSettingIndexOffset = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:265>
 		goto IL_059b;
 	}
 
 IL_02d2:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:269>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_95 = __this->___m_RenderTreeManager;
 		NullCheck(L_95);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_96;
 		L_96 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_95, NULL);
 		V_15 = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:270>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_97 = V_15;
 		NullCheck(L_97);
 		L_97->___type = 2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:271>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_98 = V_15;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_99 = __this->___m_CurrentRenderData;
 		NullCheck(L_98);
 		L_98->___owner = L_99;
 		Il2CppCodeGenWriteBarrier((void**)(&L_98->___owner), (void*)L_99);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:272>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_100 = V_15;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_101 = V_2;
 		NullCheck(L_101);
@@ -23718,26 +25780,32 @@ IL_02d2:
 		NullCheck(L_100);
 		L_100->___callback = L_102;
 		Il2CppCodeGenWriteBarrier((void**)(&L_100->___callback), (void*)L_102);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:273>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_103 = V_15;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_103, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:274>
 		goto IL_059b;
 	}
 
 IL_0310:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:278>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_104 = __this->___m_RenderTreeManager;
 		NullCheck(L_104);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_105;
 		L_105 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_104, NULL);
 		V_16 = L_105;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:279>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_106 = V_16;
 		NullCheck(L_106);
 		L_106->___type = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:280>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_107 = V_16;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_108 = __this->___m_CurrentRenderData;
 		NullCheck(L_107);
 		L_107->___owner = L_108;
 		Il2CppCodeGenWriteBarrier((void**)(&L_107->___owner), (void*)L_108);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:281>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_109 = V_16;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_110 = V_2;
 		NullCheck(L_110);
@@ -23745,169 +25813,216 @@ IL_0310:
 		NullCheck(L_109);
 		L_109->___callback = L_111;
 		Il2CppCodeGenWriteBarrier((void**)(&L_109->___callback), (void*)L_111);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:282>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_112 = V_16;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_112, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:283>
 		goto IL_059b;
 	}
 
 IL_034e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:287>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:288>
 		goto IL_059b;
 	}
 
 IL_035a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:291>
 		int32_t L_113 = __this->___m_MaskDepth;
 		int32_t L_114 = __this->___m_MaskDepthPopped;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_113) == ((int32_t)L_114))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:292>
 		bool L_115 = __this->___m_IsDrawingMask;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_115) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:293>
 		__this->___m_IsDrawingMask = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:296>
 		int32_t L_116 = __this->___m_StencilRefPushed;
 		__this->___m_StencilRef = L_116;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:299>
 		int32_t L_117 = __this->___m_MaskDepth;
 		int32_t L_118 = __this->___m_StencilRef;
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_117) == ((int32_t)L_118))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:300>
 		goto IL_059b;
 	}
 
 IL_03aa:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:304>
 		bool L_119 = __this->___m_IsDrawingMask;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D(L_119, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:305>
 		__this->___m_IsDrawingMask = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:306>
 		int32_t L_120 = __this->___m_MaskDepthPushed;
 		__this->___m_MaskDepth = L_120;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:307>
 		goto IL_059b;
 	}
 
 IL_03cf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:312>
 		int32_t L_121 = __this->___m_MaskDepth;
 		int32_t L_122 = __this->___m_StencilRef;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_121) == ((int32_t)((int32_t)il2cpp_codegen_add(L_122, 1))))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:313>
 		EntryProcessor_DrawReverseMask_m5C12D6218832AE35EE676823A4ECF62E3F13899C(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:314>
 		int32_t L_123 = __this->___m_MaskDepthPopped;
 		__this->___m_MaskDepth = L_123;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:315>
 		int32_t L_124 = __this->___m_StencilRefPopped;
 		__this->___m_StencilRef = L_124;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:316>
 		goto IL_059b;
 	}
 
 IL_040a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:319>
 		BMPAlloc_t29DA9D09157B8BAD2D5643711A53A5F11D216D30 L_125 = __this->___m_ClipRectIdPushed;
 		__this->___m_ClipRectId = L_125;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:320>
 		goto IL_059b;
 	}
 
 IL_041b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:322>
 		BMPAlloc_t29DA9D09157B8BAD2D5643711A53A5F11D216D30 L_126 = __this->___m_ClipRectIdPopped;
 		__this->___m_ClipRectId = L_126;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:323>
 		goto IL_059b;
 	}
 
 IL_042c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:326>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_127 = __this->___m_RenderTreeManager;
 		NullCheck(L_127);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_128;
 		L_128 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_127, NULL);
 		V_17 = L_128;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:327>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_129 = V_17;
 		NullCheck(L_129);
 		L_129->___type = 5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:328>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_130 = V_17;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_131 = __this->___m_CurrentRenderData;
 		NullCheck(L_130);
 		L_130->___owner = L_131;
 		Il2CppCodeGenWriteBarrier((void**)(&L_130->___owner), (void*)L_131);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:329>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_132 = V_17;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_132, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:330>
 		goto IL_059b;
 	}
 
 IL_045d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:334>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_133 = __this->___m_RenderTreeManager;
 		NullCheck(L_133);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_134;
 		L_134 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_133, NULL);
 		V_18 = L_134;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:335>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_135 = V_18;
 		NullCheck(L_135);
 		L_135->___type = 6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:336>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_136 = V_18;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_137 = __this->___m_CurrentRenderData;
 		NullCheck(L_136);
 		L_136->___owner = L_137;
 		Il2CppCodeGenWriteBarrier((void**)(&L_136->___owner), (void*)L_137);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:337>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_138 = V_18;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_138, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:338>
 		goto IL_059b;
 	}
 
 IL_048e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:342>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_139 = __this->___m_RenderTreeManager;
 		NullCheck(L_139);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_140;
 		L_140 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_139, NULL);
 		V_19 = L_140;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:343>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_141 = V_19;
 		NullCheck(L_141);
 		L_141->___type = 3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:344>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_142 = V_19;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_143 = __this->___m_CurrentRenderData;
 		NullCheck(L_142);
 		L_142->___owner = L_143;
 		Il2CppCodeGenWriteBarrier((void**)(&L_142->___owner), (void*)L_143);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:345>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_144 = V_19;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_144, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:346>
 		goto IL_059b;
 	}
 
 IL_04bf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:350>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_145 = __this->___m_RenderTreeManager;
 		NullCheck(L_145);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_146;
 		L_146 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_145, NULL);
 		V_20 = L_146;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:351>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_147 = V_20;
 		NullCheck(L_147);
 		L_147->___type = 4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:352>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_148 = V_20;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_149 = __this->___m_CurrentRenderData;
 		NullCheck(L_148);
 		L_148->___owner = L_149;
 		Il2CppCodeGenWriteBarrier((void**)(&L_148->___owner), (void*)L_149);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:353>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_150 = V_20;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_150, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:354>
 		goto IL_059b;
 	}
 
 IL_04f0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:358>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_151 = __this->___m_RenderTreeManager;
 		NullCheck(L_151);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_152;
 		L_152 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_151, NULL);
 		V_21 = L_152;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:359>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_153 = V_21;
 		NullCheck(L_153);
 		L_153->___type = 7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:360>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_154 = V_21;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_155 = __this->___m_CurrentRenderData;
 		NullCheck(L_154);
 		L_154->___owner = L_155;
 		Il2CppCodeGenWriteBarrier((void**)(&L_154->___owner), (void*)L_155);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:361>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_156 = V_21;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_157 = V_2;
 		NullCheck(L_157);
@@ -23915,6 +26030,7 @@ IL_04f0:
 		NullCheck(L_156);
 		L_156->___material = L_158;
 		Il2CppCodeGenWriteBarrier((void**)(&L_156->___material), (void*)L_158);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:362>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_159 = V_21;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_160 = V_2;
 		NullCheck(L_160);
@@ -23922,53 +26038,66 @@ IL_04f0:
 		NullCheck(L_159);
 		L_159->___userProps = L_161;
 		Il2CppCodeGenWriteBarrier((void**)(&L_159->___userProps), (void*)L_161);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:363>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_162 = V_21;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_162, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:364>
 		goto IL_059b;
 	}
 
 IL_0538:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:368>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_163 = __this->___m_RenderTreeManager;
 		NullCheck(L_163);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_164;
 		L_164 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_163, NULL);
 		V_22 = L_164;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:369>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_165 = V_22;
 		NullCheck(L_165);
 		L_165->___type = 8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:370>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_166 = V_22;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_167 = __this->___m_CurrentRenderData;
 		NullCheck(L_166);
 		L_166->___owner = L_167;
 		Il2CppCodeGenWriteBarrier((void**)(&L_166->___owner), (void*)L_167);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:371>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_168 = V_22;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_168, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:372>
 		goto IL_059b;
 	}
 
 IL_0566:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:376>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_169 = __this->___m_RenderTreeManager;
 		NullCheck(L_169);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_170;
 		L_170 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_169, NULL);
 		V_23 = L_170;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:377>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_171 = V_23;
 		NullCheck(L_171);
 		L_171->___type = ((int32_t)11);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:378>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_172 = V_23;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_173 = __this->___m_CurrentRenderData;
 		NullCheck(L_172);
 		L_172->___owner = L_173;
 		Il2CppCodeGenWriteBarrier((void**)(&L_172->___owner), (void*)L_173);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:379>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_174 = V_23;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_174, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:380>
 		goto IL_059b;
 	}
 
 IL_0595:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:383>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_175 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_175, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_175, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EntryProcessor_ProcessRange_mB1186D4289A90A30288BEC8B50272D74F0993B4D_RuntimeMethod_var)));
@@ -23976,12 +26105,14 @@ IL_0595:
 
 IL_059b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:188>
 		int32_t L_176 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_176, 1));
 	}
 
 IL_05a0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:188>
 		int32_t L_177 = V_1;
 		int32_t L_178 = ___1_last;
 		V_24 = (bool)((((int32_t)((((int32_t)L_177) > ((int32_t)L_178))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -23992,9 +26123,11 @@ IL_05a0:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:386>
 		return;
 	}
 }
+// Method Definition Index: 23163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessMeshEntry_mC5C43FF5A6AAD4B6E2DC5891EC3057B21E115F47 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_entry, TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___1_textureId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24080,22 +26213,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessMeshEntry_mC5C43FF
 	memset((&G_B31_0), 0, sizeof(G_B31_0));
 	ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1* G_B31_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:390>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_0 = ___0_entry;
 		NullCheck(L_0);
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_1 = (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)(&L_0->___vertices);
 		int32_t L_2;
 		L_2 = NativeSlice_1_get_Length_m1D81D3247A86590A8FAE91D1E30F47BA2E3037C2(L_1, NativeSlice_1_get_Length_m1D81D3247A86590A8FAE91D1E30F47BA2E3037C2_RuntimeMethod_var);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:391>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_entry;
 		NullCheck(L_3);
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_4 = (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)(&L_3->___indices);
 		int32_t L_5;
 		L_5 = NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F(L_4, NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F_RuntimeMethod_var);
 		V_1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:393>
 		int32_t L_6 = V_0;
 		int32_t L_7 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((((int32_t)L_6) > ((int32_t)0))? 1 : 0)) == ((int32_t)((((int32_t)L_7) > ((int32_t)0))? 1 : 0)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:394>
 		int32_t L_8 = V_0;
 		if ((((int32_t)L_8) <= ((int32_t)0)))
 		{
@@ -24123,6 +26260,7 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:396>
 		int32_t L_11 = __this->___m_VertsFilled;
 		int32_t L_12 = V_0;
 		int32_t L_13 = __this->___m_AllocVertexCount;
@@ -24134,7 +26272,9 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:398>
 		EntryProcessor_ProcessNextAlloc_mED9B7C12714E2576C5543C809BC6605D786F5B04(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:399>
 		int32_t L_15 = __this->___m_VertsFilled;
 		int32_t L_16 = V_0;
 		int32_t L_17 = __this->___m_AllocVertexCount;
@@ -24144,6 +26284,7 @@ IL_0034:
 
 IL_0074:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:402>
 		bool L_18 = __this->___m_VertexDataComputed;
 		V_17 = (bool)((((int32_t)L_18) == ((int32_t)0))? 1 : 0);
 		bool L_19 = V_17;
@@ -24153,14 +26294,17 @@ IL_0074:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:404>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_20 = __this->___m_CurrentRenderData;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* L_21 = (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6*)(&__this->___m_Transform);
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		UIRUtility_GetVerticesTransformInfo_m2832F7F7AA59C6AC1573E5E531E7AA05CD83C88D(L_20, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:405>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_22 = __this->___m_CurrentRenderData;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_23 = __this->___m_Transform;
 		NullCheck(L_22);
 		L_22->___verticesSpace = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:406>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_24 = __this->___m_RenderTreeManager;
 		NullCheck(L_24);
 		UIRVEShaderInfoAllocator_t7A9BCF1924EA027462B8DBBAC7B15BCBCB5CC3BF* L_25 = L_24->___shaderInfoAllocator;
@@ -24171,6 +26315,7 @@ IL_0074:
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_28;
 		L_28 = UIRVEShaderInfoAllocator_TransformAllocToVertexData_mA501441EEC35219275B901619A2E9D87E27EE7F1(L_25, L_27, NULL);
 		__this->___m_TransformData = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:407>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_29 = __this->___m_RenderTreeManager;
 		NullCheck(L_29);
 		UIRVEShaderInfoAllocator_t7A9BCF1924EA027462B8DBBAC7B15BCBCB5CC3BF* L_30 = L_29->___shaderInfoAllocator;
@@ -24181,16 +26326,19 @@ IL_0074:
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_33;
 		L_33 = UIRVEShaderInfoAllocator_OpacityAllocToVertexData_m14FCA91E0E796F39CDF302BAC3581D08CB96890B(L_30, L_32, NULL);
 		__this->___m_OpacityData = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:408>
 		__this->___m_VertexDataComputed = (bool)1;
 	}
 
 IL_00f1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:411>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_34 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_OpacityData);
 		uint8_t L_35 = L_34->___r;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_36 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_OpacityData);
 		uint8_t L_37 = L_36->___g;
 		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&V_3), L_35, L_37, (uint8_t)0, (uint8_t)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:412>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_38 = __this->___m_RenderTreeManager;
 		NullCheck(L_38);
 		UIRVEShaderInfoAllocator_t7A9BCF1924EA027462B8DBBAC7B15BCBCB5CC3BF* L_39 = L_38->___shaderInfoAllocator;
@@ -24199,6 +26347,7 @@ IL_00f1:
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_41;
 		L_41 = UIRVEShaderInfoAllocator_ClipRectAllocToVertexData_mB42291850FD7AE690F956FA91D7CE96D1E4786DA(L_39, L_40, NULL);
 		V_4 = L_41;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:413>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_42 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_TransformData);
 		uint8_t L_43 = L_42->___b;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_44 = V_4;
@@ -24206,6 +26355,7 @@ IL_00f1:
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_46 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_OpacityData);
 		uint8_t L_47 = L_46->___b;
 		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&V_5), L_43, L_45, L_47, (uint8_t)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:414>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_48 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_TransformData);
 		uint8_t L_49 = L_48->___r;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_50 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_TransformData);
@@ -24215,8 +26365,10 @@ IL_00f1:
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_54 = V_4;
 		uint8_t L_55 = L_54.___g;
 		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&V_6), L_49, L_51, L_53, L_55, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:415>
 		int32_t L_56 = __this->___m_RenderType;
 		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&V_7), (uint8_t)((int32_t)(uint8_t)L_56), (uint8_t)0, (uint8_t)0, (uint8_t)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:417>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_57 = ___0_entry;
 		NullCheck(L_57);
 		uint16_t L_58 = L_57->___flags;
@@ -24228,6 +26380,7 @@ IL_00f1:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:422>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_60 = __this->___m_RenderTreeManager;
 		NullCheck(L_60);
 		UIRVEShaderInfoAllocator_t7A9BCF1924EA027462B8DBBAC7B15BCBCB5CC3BF* L_61 = L_60->___shaderInfoAllocator;
@@ -24238,14 +26391,17 @@ IL_00f1:
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_64;
 		L_64 = UIRVEShaderInfoAllocator_TextCoreSettingsToVertexData_mEEEBCF0C0D4021E4D18AF919FFC1B7C7D0D3973A(L_61, L_63, NULL);
 		V_19 = L_64;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:423>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_65 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_TextCoreSettingsPage);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_66 = V_19;
 		uint8_t L_67 = L_66.___r;
 		L_65->___r = L_67;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:424>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_68 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)(&__this->___m_TextCoreSettingsPage);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_69 = V_19;
 		uint8_t L_70 = L_69.___g;
 		L_68->___g = L_70;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:425>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_71 = V_19;
 		uint8_t L_72 = L_71.___b;
 		(&V_5)->___a = L_72;
@@ -24253,32 +26409,39 @@ IL_00f1:
 
 IL_01eb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:429>
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_73 = __this->___m_Verts;
 		int32_t L_74 = __this->___m_VertsFilled;
 		int32_t L_75 = V_0;
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_76;
 		L_76 = NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_mC340C2ABEA2EC5CF29A25C4305EBA75B0A7A6EA8(L_73, L_74, L_75, NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_mC340C2ABEA2EC5CF29A25C4305EBA75B0A7A6EA8_RuntimeMethod_var);
 		V_8 = L_76;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:431>
 		int32_t L_77 = __this->___m_VertsFilled;
 		uint16_t L_78 = __this->___m_IndexOffset;
 		V_9 = ((int32_t)il2cpp_codegen_add(L_77, (int32_t)L_78));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:432>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A L_79 = __this->___m_Indices;
 		int32_t L_80 = __this->___m_IndicesFilled;
 		int32_t L_81 = V_1;
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A L_82;
 		L_82 = NativeSliceExtensions_Slice_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_m8C003428C63E7D5CEFE423856A5C7DBAB9C048F0(L_79, L_80, L_81, NativeSliceExtensions_Slice_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_m8C003428C63E7D5CEFE423856A5C7DBAB9C048F0_RuntimeMethod_var);
 		V_10 = L_82;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:433>
 		int32_t L_83 = __this->___m_MaskDepth;
 		int32_t L_84 = __this->___m_StencilRef;
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		bool L_85;
 		L_85 = UIRUtility_ShapeWindingIsClockwise_mCB54BE4682881EE9A1EDC154E0C9C655FB8883DF_inline(L_83, L_84, NULL);
 		V_11 = L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:434>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_86 = __this->___m_CurrentRenderData;
 		NullCheck(L_86);
 		bool L_87 = L_86->___worldFlipsWinding;
 		V_12 = L_87;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:436>
 		V_13 = (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:437>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_88 = ___0_entry;
 		NullCheck(L_88);
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_89 = L_88->___material;
@@ -24293,6 +26456,7 @@ IL_01eb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:439>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_92 = ___0_entry;
 		NullCheck(L_92);
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_93 = L_92->___material;
@@ -24302,6 +26466,7 @@ IL_01eb:
 
 IL_0263:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:443>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_94 = __this->___m_CurrentRenderData;
 		NullCheck(L_94);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_95 = L_94->___owner;
@@ -24319,6 +26484,7 @@ IL_0263:
 
 IL_0285:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:446>
 		il2cpp_codegen_initobj((&V_22), sizeof(ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1));
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_99 = ___0_entry;
 		NullCheck(L_99);
@@ -24533,12 +26699,14 @@ IL_03fe:
 		G_B31_1->___layoutSize = G_B31_0;
 		ConvertMeshJobData_t35F3B601671C4880929BC30A858410B14459E3B1 L_139 = V_22;
 		V_14 = L_139;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:474>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_140 = __this->___m_RenderTreeManager;
 		NullCheck(L_140);
 		JobManager_tC139532E48436E2DCB0FB9EB8C75E1EA244C6530* L_141;
 		L_141 = RenderTreeManager_get_jobManager_mCFD0DB0F9AD9E6F232B8A11087BEEFC9AD773ABD_inline(L_140, NULL);
 		NullCheck(L_141);
 		JobManager_Add_m67E5C5C0D9AD911FDA18CB3407E7D52A63F238FD(L_141, (&V_14), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:476>
 		bool L_142 = __this->___m_IsDrawingMask;
 		V_23 = L_142;
 		bool L_143 = V_23;
@@ -24548,6 +26716,7 @@ IL_03fe:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:478>
 		Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631* L_144 = __this->___m_MaskMeshes;
 		il2cpp_codegen_initobj((&V_24), sizeof(MaskMesh_tBA4A29153655DB02C99D6BF624A64795A084806B));
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_145 = V_8;
@@ -24563,6 +26732,7 @@ IL_03fe:
 
 IL_0459:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:486>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_149 = __this->___m_Mesh;
 		int32_t L_150 = V_1;
 		int32_t L_151 = __this->___m_IndicesFilled;
@@ -24573,8 +26743,10 @@ IL_0459:
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_155;
 		L_155 = EntryProcessor_CreateMeshDrawCommand_m7D4E592F3A0F48CD7EF1701A404FC6279E479B14(__this, L_149, L_150, L_151, L_153, L_154, NULL);
 		V_15 = L_155;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:487>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_156 = V_15;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_156, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:489>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_157 = ___0_entry;
 		NullCheck(L_157);
 		uint16_t L_158 = L_157->___type;
@@ -24586,12 +26758,14 @@ IL_0459:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:492>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_160 = V_15;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_161 = ___0_entry;
 		NullCheck(L_161);
 		float L_162 = L_161->___textScale;
 		NullCheck(L_160);
 		L_160->___sdfScale = L_162;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:493>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_163 = V_15;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_164 = ___0_entry;
 		NullCheck(L_164);
@@ -24602,6 +26776,7 @@ IL_0459:
 
 IL_04a9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:496>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_166 = ___0_entry;
 		NullCheck(L_166);
 		uint16_t L_167 = L_166->___flags;
@@ -24613,6 +26788,7 @@ IL_04a9:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:497>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_169 = V_15;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_170 = L_169;
 		NullCheck(L_170);
@@ -24623,9 +26799,11 @@ IL_04a9:
 
 IL_04c9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:499>
 		int32_t L_172 = __this->___m_VertsFilled;
 		int32_t L_173 = V_0;
 		__this->___m_VertsFilled = ((int32_t)il2cpp_codegen_add(L_172, L_173));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:500>
 		int32_t L_174 = __this->___m_IndicesFilled;
 		int32_t L_175 = V_1;
 		__this->___m_IndicesFilled = ((int32_t)il2cpp_codegen_add(L_174, L_175));
@@ -24633,9 +26811,11 @@ IL_04c9:
 
 IL_04e6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:502>
 		return;
 	}
 }
+// Method Definition Index: 23164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_DrawReverseMask_m5C12D6218832AE35EE676823A4ECF62E3F13899C (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24671,6 +26851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_DrawReverseMask_m5C12D621
 
 IL_0001:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:506>
 		Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631* L_0 = __this->___m_MaskMeshes;
 		NullCheck(L_0);
 		bool L_1;
@@ -24683,6 +26864,7 @@ IL_0001:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:508>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_3 = (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)(&(&V_0)->___indices);
 		int32_t L_4;
 		L_4 = NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F(L_3, NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F_RuntimeMethod_var);
@@ -24691,6 +26873,7 @@ IL_0001:
 		L_6 = NativeSlice_1_get_Length_m1D81D3247A86590A8FAE91D1E30F47BA2E3037C2(L_5, NativeSlice_1_get_Length_m1D81D3247A86590A8FAE91D1E30F47BA2E3037C2_RuntimeMethod_var);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)((((int32_t)L_4) > ((int32_t)0))? 1 : 0)) == ((int32_t)((((int32_t)L_6) > ((int32_t)0))? 1 : 0)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:509>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_7 = (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)(&(&V_0)->___indices);
 		int32_t L_8;
 		L_8 = NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F(L_7, NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F_RuntimeMethod_var);
@@ -24722,6 +26905,7 @@ IL_005d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:513>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_12 = __this->___m_Mesh;
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_13 = (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)(&(&V_0)->___indices);
 		int32_t L_14;
@@ -24732,8 +26916,10 @@ IL_005d:
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_17;
 		L_17 = EntryProcessor_CreateMeshDrawCommand_m7D4E592F3A0F48CD7EF1701A404FC6279E479B14(__this, L_12, L_14, L_15, (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*)NULL, L_16, NULL);
 		V_3 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:514>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_18 = V_3;
 		EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline(__this, L_18, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:519>
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_19 = __this->___m_Verts;
 		int32_t L_20 = __this->___m_VertsFilled;
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_21 = (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)(&(&V_0)->___vertices);
@@ -24742,6 +26928,7 @@ IL_005d:
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_23;
 		L_23 = NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_mC340C2ABEA2EC5CF29A25C4305EBA75B0A7A6EA8(L_19, L_20, L_22, NativeSliceExtensions_Slice_TisVertex_t016AC68A2E6C62576E65412BEC71544AFC01AFC7_mC340C2ABEA2EC5CF29A25C4305EBA75B0A7A6EA8_RuntimeMethod_var);
 		V_4 = L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:520>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A L_24 = __this->___m_Indices;
 		int32_t L_25 = __this->___m_IndicesFilled;
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_26 = (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)(&(&V_0)->___indices);
@@ -24750,6 +26937,7 @@ IL_005d:
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A L_28;
 		L_28 = NativeSliceExtensions_Slice_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_m8C003428C63E7D5CEFE423856A5C7DBAB9C048F0(L_24, L_25, L_27, NativeSliceExtensions_Slice_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_m8C003428C63E7D5CEFE423856A5C7DBAB9C048F0_RuntimeMethod_var);
 		V_5 = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:522>
 		il2cpp_codegen_initobj((&V_7), sizeof(CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8));
 		MaskMesh_tBA4A29153655DB02C99D6BF624A64795A084806B L_29 = V_0;
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 L_30 = L_29.___vertices;
@@ -24792,17 +26980,20 @@ IL_005d:
 		(&V_7)->___indexOffset = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add((int32_t)L_47, L_48)), L_50));
 		CopyMeshJobData_t8A9A7785E58E23442500E07C72C0C00E91B2BAF8 L_51 = V_7;
 		V_6 = L_51;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:532>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_52 = __this->___m_RenderTreeManager;
 		NullCheck(L_52);
 		JobManager_tC139532E48436E2DCB0FB9EB8C75E1EA244C6530* L_53;
 		L_53 = RenderTreeManager_get_jobManager_mCFD0DB0F9AD9E6F232B8A11087BEEFC9AD773ABD_inline(L_52, NULL);
 		NullCheck(L_53);
 		JobManager_Add_m7C7A8BA3BAD7E045640D438875D98910B73E2070(L_53, (&V_6), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:535>
 		int32_t L_54 = __this->___m_IndicesFilled;
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_55 = (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)(&(&V_0)->___indices);
 		int32_t L_56;
 		L_56 = NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F(L_55, NativeSlice_1_get_Length_m420F85C71480DC99C551B9188D5BDD7A6B8A8C2F_RuntimeMethod_var);
 		__this->___m_IndicesFilled = ((int32_t)il2cpp_codegen_add(L_54, L_56));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:536>
 		int32_t L_57 = __this->___m_VertsFilled;
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_58 = (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)(&(&V_0)->___vertices);
 		int32_t L_59;
@@ -24817,9 +27008,11 @@ IL_01b9:
 
 IL_01bf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:539>
 		return;
 	}
 }
+// Method Definition Index: 23165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_CreateMeshDrawCommand_m7D4E592F3A0F48CD7EF1701A404FC6279E479B14 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* ___0_mesh, int32_t ___1_indexCount, int32_t ___2_indexOffset, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___3_material, TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___4_texture, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24836,45 +27029,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B
 	int32_t V_3 = 0;
 	RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* V_4 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:543>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_0 = __this->___m_RenderTreeManager;
 		NullCheck(L_0);
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_1;
 		L_1 = RenderTreeManager_AllocCommand_m68DA6598A943C3E26D21C2AF0369872567935625(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:544>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:545>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_3 = V_0;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_4 = ___3_material;
 		NullCheck(L_3);
 		L_3->___material = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___material), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:546>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_5 = V_0;
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_6 = ___4_texture;
 		NullCheck(L_5);
 		L_5->___texture = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:547>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = V_0;
 		int32_t L_8 = __this->___m_StencilRef;
 		NullCheck(L_7);
 		L_7->___stencilRef = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:548>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_9 = V_0;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_10 = ___0_mesh;
 		NullCheck(L_9);
 		L_9->___mesh = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&L_9->___mesh), (void*)L_10);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:549>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_11 = V_0;
 		int32_t L_12 = ___2_indexOffset;
 		NullCheck(L_11);
 		L_11->___indexOffset = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:550>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_13 = V_0;
 		int32_t L_14 = ___1_indexCount;
 		NullCheck(L_13);
 		L_13->___indexCount = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:551>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_15 = V_0;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_16 = __this->___m_CurrentRenderData;
 		NullCheck(L_15);
 		L_15->___owner = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&L_15->___owner), (void*)L_16);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:553>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_17 = __this->___m_CurrentRenderData;
 		NullCheck(L_17);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_18 = L_17->___owner;
@@ -24889,6 +27092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:555>
 		int32_t L_21 = __this->___m_RenderType;
 		V_3 = L_21;
 		int32_t L_22 = V_3;
@@ -24924,50 +27128,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B
 
 IL_0094:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:558>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_24 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_25 = L_24;
 		NullCheck(L_25);
 		int32_t L_26 = L_25->___flags;
 		NullCheck(L_25);
 		L_25->___flags = ((int32_t)((int32_t)L_26|2));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:559>
 		goto IL_00f1;
 	}
 
 IL_00a4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:561>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_27 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_28 = L_27;
 		NullCheck(L_28);
 		int32_t L_29 = L_28->___flags;
 		NullCheck(L_28);
 		L_28->___flags = ((int32_t)((int32_t)L_29|6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:562>
 		goto IL_00f1;
 	}
 
 IL_00b4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:565>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_30 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_31 = L_30;
 		NullCheck(L_31);
 		int32_t L_32 = L_31->___flags;
 		NullCheck(L_31);
 		L_31->___flags = ((int32_t)((int32_t)L_32|4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:566>
 		goto IL_00f1;
 	}
 
 IL_00c4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:568>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_33 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_34 = L_33;
 		NullCheck(L_34);
 		int32_t L_35 = L_34->___flags;
 		NullCheck(L_34);
 		L_34->___flags = ((int32_t)((int32_t)L_35|8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:569>
 		goto IL_00f1;
 	}
 
 IL_00d4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:571>
 		int32_t L_36 = __this->___m_RenderType;
 		int32_t L_37 = L_36;
 		RuntimeObject* L_38 = Box(VertexFlags_tDC60142536F477FF72F8D0E14C41679078949D3D_il2cpp_TypeInfo_var, &L_37);
@@ -24975,11 +27188,13 @@ IL_00d4:
 		L_39 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralD8381840F98A383994F24F787E75CE8229D72751, L_38, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:572>
 		goto IL_00f1;
 	}
 
 IL_00f1:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:575>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_40 = V_0;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_41 = L_40;
 		NullCheck(L_41);
@@ -24990,6 +27205,7 @@ IL_00f1:
 
 IL_0101:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:578>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_43 = V_0;
 		V_4 = L_43;
 		goto IL_0106;
@@ -24997,14 +27213,17 @@ IL_0101:
 
 IL_0106:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:579>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_44 = V_4;
 		return L_44;
 	}
 }
+// Method Definition Index: 23166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_next, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:584>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___m_FirstCommand;
 		V_0 = (bool)((((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -25014,9 +27233,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_AppendCommand_mECFD075EBE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:586>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_2 = ___0_next;
 		__this->___m_FirstCommand = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstCommand), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:587>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_3 = ___0_next;
 		__this->___m_LastCommand = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LastCommand), (void*)L_3);
@@ -25025,16 +27246,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_AppendCommand_mECFD075EBE
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:591>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4 = ___0_next;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_5 = __this->___m_LastCommand;
 		NullCheck(L_4);
 		L_4->___prev = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___prev), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:592>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = __this->___m_LastCommand;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = ___0_next;
 		NullCheck(L_6);
 		L_6->___next = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&L_6->___next), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:593>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_8 = ___0_next;
 		__this->___m_LastCommand = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LastCommand), (void*)L_8);
@@ -25042,9 +27266,11 @@ IL_0020:
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:595>
 		return;
 	}
 }
+// Method Definition Index: 23167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessFirstAlloc_m6DE39BC922047D750296D27B394840A174E900C7 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, List_1_tCF065800FF47BB709E407B98E405036C6C82A151* ___0_allocList, MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** ___1_mesh, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25059,6 +27285,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessFirstAlloc_m6DE39B
 	AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:599>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_0 = ___0_allocList;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -25071,11 +27298,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessFirstAlloc_m6DE39B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:601>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_3 = ___0_allocList;
 		NullCheck(L_3);
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_4;
 		L_4 = List_1_get_Item_mB10AD6372D0EE9C4AA96F31842BBDEC64782EEA7(L_3, 0, List_1_get_Item_mB10AD6372D0EE9C4AA96F31842BBDEC64782EEA7_RuntimeMethod_var);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:602>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_5 = ___1_mesh;
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_6 = V_1;
 		int32_t L_7 = L_6.___vertexCount;
@@ -25093,6 +27322,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessFirstAlloc_m6DE39B
 		ChainBuilderStats_t6E755490CE0B312AE16FEBC6734C7F2836A8067C* L_16;
 		L_16 = RenderTreeManager_get_statsByRef_m8EF071157397B9D3C84F269DF5714E680FA46F58(L_15, NULL);
 		EntryProcessor_UpdateOrAllocate_m60176BFF61ED2A6CDBD2000EB22E68E00647DDAA(L_5, L_7, L_9, L_11, L_12, L_13, L_14, L_16, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:603>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_17 = ___1_mesh;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_18 = *((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_17);
 		NullCheck(L_18);
@@ -25104,30 +27334,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessFirstAlloc_m6DE39B
 
 IL_0067:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:607>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_21 = ___1_mesh;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_22 = *((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_21);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)L_22) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:608>
 		NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* L_23 = (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2*)(&__this->___m_Verts);
 		il2cpp_codegen_initobj(L_23, sizeof(NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:609>
 		NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* L_24 = (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A*)(&__this->___m_Indices);
 		il2cpp_codegen_initobj(L_24, sizeof(NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:610>
 		__this->___m_IndexOffset = (uint16_t)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:611>
 		__this->___m_AllocVertexCount = 0;
 	}
 
 IL_009a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:614>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_25 = ___1_mesh;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_26 = *((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_25);
 		__this->___m_Mesh = L_26;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Mesh), (void*)L_26);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:615>
 		__this->___m_VertsFilled = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:616>
 		__this->___m_IndicesFilled = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:617>
 		__this->___m_AllocIndex = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:618>
 		return;
 	}
 }
+// Method Definition Index: 23168
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessNextAlloc_mED9B7C12714E2576C5543C809BC6605D786F5B04 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25144,6 +27385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_ProcessNextAlloc_mED9B7C1
 	int32_t V_2 = 0;
 	List_1_tCF065800FF47BB709E407B98E405036C6C82A151* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:624>
 		bool L_0 = __this->___m_IsTail;
 		if (L_0)
 		{
@@ -25171,6 +27413,7 @@ IL_0016:
 IL_0021:
 	{
 		V_0 = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:625>
 		int32_t L_5 = __this->___m_AllocIndex;
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_6 = V_0;
 		NullCheck(L_6);
@@ -25178,6 +27421,7 @@ IL_0021:
 		L_7 = List_1_get_Count_mDD42C8ABD60BA0598641BB17D1D5C59CD7AA468F_inline(L_6, List_1_get_Count_mDD42C8ABD60BA0598641BB17D1D5C59CD7AA468F_RuntimeMethod_var);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_5) < ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1))))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:627>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_8 = V_0;
 		int32_t L_9 = __this->___m_AllocIndex;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_9, 1));
@@ -25188,8 +27432,10 @@ IL_0021:
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_12;
 		L_12 = List_1_get_Item_mB10AD6372D0EE9C4AA96F31842BBDEC64782EEA7(L_8, L_11, List_1_get_Item_mB10AD6372D0EE9C4AA96F31842BBDEC64782EEA7_RuntimeMethod_var);
 		V_1 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:628>
 		__this->___m_Mesh = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Mesh), (void*)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:629>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_13 = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)(&__this->___m_Mesh);
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_14 = V_1;
 		int32_t L_15 = L_14.___vertexCount;
@@ -25207,27 +27453,34 @@ IL_0021:
 		ChainBuilderStats_t6E755490CE0B312AE16FEBC6734C7F2836A8067C* L_24;
 		L_24 = RenderTreeManager_get_statsByRef_m8EF071157397B9D3C84F269DF5714E680FA46F58(L_23, NULL);
 		EntryProcessor_UpdateOrAllocate_m60176BFF61ED2A6CDBD2000EB22E68E00647DDAA(L_13, L_15, L_17, L_19, L_20, L_21, L_22, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:630>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_25 = __this->___m_Mesh;
 		NullCheck(L_25);
 		Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE* L_26 = (Alloc_t78312CFE58F38082281E80E297AE6176BD2BD8AE*)(&L_25->___allocVerts);
 		uint32_t L_27 = L_26->___size;
 		__this->___m_AllocVertexCount = L_27;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:632>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_28 = __this->___m_RenderTreeManager;
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_29 = __this->___m_CurrentRenderData;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_30 = __this->___m_Mesh;
 		NullCheck(L_28);
 		RenderTreeManager_InsertExtraMesh_m06E31CEF21342DBB09ECDC91351B3B12A7801032(L_28, L_29, L_30, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:634>
 		__this->___m_VertsFilled = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:635>
 		__this->___m_IndicesFilled = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:636>
 		return;
 	}
 }
+// Method Definition Index: 23169
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_UpdateOrAllocate_m60176BFF61ED2A6CDBD2000EB22E68E00647DDAA (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** ___0_data, int32_t ___1_vertexCount, int32_t ___2_indexCount, UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* ___3_device, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2* ___4_verts, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A* ___5_indices, uint16_t* ___6_indexOffset, ChainBuilderStats_t6E755490CE0B312AE16FEBC6734C7F2836A8067C* ___7_stats, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	bool V_1 = false;
 	int32_t G_B4_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:640>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_0 = ___0_data;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_1 = *((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_0);
 		V_0 = (bool)((!(((RuntimeObject*)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)L_1) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
@@ -25238,6 +27491,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor_UpdateOrAllocate_m60176BF
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:644>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_3 = ___0_data;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_4 = *((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_3);
 		NullCheck(L_4);
@@ -25275,6 +27529,7 @@ IL_0033:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:646>
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_14 = ___3_device;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_15 = ___0_data;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_16 = *((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_15);
@@ -25285,6 +27540,7 @@ IL_0033:
 		uint16_t* L_21 = ___6_indexOffset;
 		NullCheck(L_14);
 		UIRenderDevice_Update_mDB382A6F3934ACA5E30A204F9749B1B29738F7D6(L_14, L_16, L_17, L_18, L_19, L_20, L_21, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:647>
 		ChainBuilderStats_t6E755490CE0B312AE16FEBC6734C7F2836A8067C* L_22 = ___7_stats;
 		uint32_t* L_23 = (uint32_t*)(&L_22->___updatedMeshAllocations);
 		uint32_t* L_24 = L_23;
@@ -25295,11 +27551,13 @@ IL_0033:
 
 IL_0058:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:652>
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_26 = ___3_device;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_27 = ___0_data;
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E* L_28 = *((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_27);
 		NullCheck(L_26);
 		UIRenderDevice_Free_mA976972C22FC00FA5CABBDEAD053A1390F4BDB92(L_26, L_28, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:653>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_29 = ___0_data;
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_30 = ___3_device;
 		int32_t L_31 = ___1_vertexCount;
@@ -25312,6 +27570,7 @@ IL_0058:
 		L_36 = UIRenderDevice_Allocate_m0504064141D6EA7F692319462FB0C70C572357FC(L_30, L_31, L_32, L_33, L_34, L_35, NULL);
 		*((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_29) = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)L_36;
 		Il2CppCodeGenWriteBarrier((void**)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_29, (void*)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)L_36);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:654>
 		ChainBuilderStats_t6E755490CE0B312AE16FEBC6734C7F2836A8067C* L_37 = ___7_stats;
 		uint32_t* L_38 = (uint32_t*)(&L_37->___newMeshAllocations);
 		uint32_t* L_39 = L_38;
@@ -25326,6 +27585,7 @@ IL_007f:
 
 IL_0082:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:659>
 		MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E** L_41 = ___0_data;
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_42 = ___3_device;
 		int32_t L_43 = ___1_vertexCount;
@@ -25338,6 +27598,7 @@ IL_0082:
 		L_48 = UIRenderDevice_Allocate_m0504064141D6EA7F692319462FB0C70C572357FC(L_42, L_43, L_44, L_45, L_46, L_47, NULL);
 		*((MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_41) = (MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)L_48;
 		Il2CppCodeGenWriteBarrier((void**)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E**)L_41, (void*)(MeshHandle_tC1E9A7ECCFDAEFDE064B8D58B35B9CEE5A70A22E*)L_48);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:660>
 		ChainBuilderStats_t6E755490CE0B312AE16FEBC6734C7F2836A8067C* L_49 = ___7_stats;
 		uint32_t* L_50 = (uint32_t*)(&L_49->___newMeshAllocations);
 		uint32_t* L_51 = L_50;
@@ -25347,9 +27608,11 @@ IL_0082:
 
 IL_00a0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:662>
 		return;
 	}
 }
+// Method Definition Index: 23170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor__ctor_mF4859708661D54B2D4F3C17A479EA57A698F8EB8 (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25361,10 +27624,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor__ctor_mF4859708661D54B2D4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:20>
 		EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* L_0 = (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D*)il2cpp_codegen_object_new(EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D_il2cpp_TypeInfo_var);
 		EntryPreProcessor__ctor_mC9F66325C7C577C763300E59F0E00196432E6405(L_0, NULL);
 		__this->___m_PreProcessor = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PreProcessor), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:38>
 		Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631* L_1 = (Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631*)il2cpp_codegen_object_new(Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631_il2cpp_TypeInfo_var);
 		Stack_1__ctor_mD407A708B955AD8874E4D824A2BF9D920C56E5F6(L_1, 1, Stack_1__ctor_mD407A708B955AD8874E4D824A2BF9D920C56E5F6_RuntimeMethod_var);
 		__this->___m_MaskMeshes = L_1;
@@ -25376,25 +27641,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryProcessor__ctor_mF4859708661D54B2D4
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 69297
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:20>
 		int32_t L_0 = __this->___m_X;
 		return L_0;
 	}
 }
+// Method Definition Index: 69299
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:30>
 		int32_t L_0 = __this->___m_Y;
 		return L_0;
 	}
 }
+// Method Definition Index: 69223
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:171>
 		int32_t L_0 = ___0_a;
 		int32_t L_1 = ___1_b;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -25422,27 +27693,34 @@ IL_0009:
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:171>
 		int32_t L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 68321
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_width_m6B7B2FB764EAE83B7F63E7F77FA33973606761A7_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:54>
 		int32_t L_0 = __this->___m_Width;
 		return L_0;
 	}
 }
+// Method Definition Index: 68323
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_height_mE25FB938714942D7A3BA0B3C21BC5CB913D5709C_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:61>
 		int32_t L_0 = __this->___m_Height;
 		return L_0;
 	}
 }
+// Method Definition Index: 68325
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_xMin_mA5FB5AF1133380E080CF750D21327DE27EADEE1B_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:67>
 		int32_t L_0 = __this->___m_XMin;
 		int32_t L_1 = __this->___m_XMin;
 		int32_t L_2 = __this->___m_Width;
@@ -25451,9 +27729,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_xMin_mA5FB5AF
 		return L_3;
 	}
 }
+// Method Definition Index: 68326
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_yMin_m6914C2254158DF797E20E381626DC08A2700147B_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:72>
 		int32_t L_0 = __this->___m_YMin;
 		int32_t L_1 = __this->___m_YMin;
 		int32_t L_2 = __this->___m_Height;
@@ -25462,25 +27742,33 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_yMin_m6914C22
 		return L_3;
 	}
 }
+// Method Definition Index: 68329
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RectInt__ctor_m6E8B3A6C7EE11257A6B438E36274116FE39B5B42_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, int32_t ___0_xMin, int32_t ___1_yMin, int32_t ___2_width, int32_t ___3_height, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:114>
 		int32_t L_0 = ___0_xMin;
 		__this->___m_XMin = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:115>
 		int32_t L_1 = ___1_yMin;
 		__this->___m_YMin = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:116>
 		int32_t L_2 = ___2_width;
 		__this->___m_Width = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:117>
 		int32_t L_3 = ___3_height;
 		__this->___m_Height = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:118>
 		return;
 	}
 }
+// Method Definition Index: 69220
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:125>
 		int32_t L_0 = ___0_a;
 		int32_t L_1 = ___1_b;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -25508,27 +27796,35 @@ IL_0009:
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:125>
 		int32_t L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 69301
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:42>
 		int32_t L_0 = ___0_x;
 		__this->___m_X = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:43>
 		int32_t L_1 = ___1_y;
 		__this->___m_Y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:44>
 		return;
 	}
 }
+// Method Definition Index: 16863
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* UIDocumentRootElement_get_uiRenderer_m29A2BF8624EEECD876604277A0958E0AFD4D9153_inline (UIDocumentRootElement_t4BF84EDFF075AB09BDCCE2D6E401D2EF1B4AB328* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/GameObjects/UIDocument.cs:105>
 		UIRenderer_t92C2C36451BAD524541C4C548B02D0EAC798644E* L_0 = __this->___U3CuiRendererU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69340
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_get_zero_m3D61F5FA9483CD9C08977D9D8852FB448B4CE6D1_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25538,27 +27834,34 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:337>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_0 = ((Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_StaticFields*)il2cpp_codegen_static_fields_for(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }
+// Method Definition Index: 3927
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IntPtr__ctor_m4F9A9B80F01996B610D5AE4797F20B98ECD0A3D9_inline (intptr_t* __this, void* ___0_value, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		void* L_0 = ___0_value;
 		*__this = ((intptr_t)L_0);
 		return;
 	}
 }
+// Method Definition Index: 22987
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool CommandList_get_disposed_mA78E54ACCDC51D9BF2E52B38C850295F41A064F1_inline (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:187>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 8215
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843_inline (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		intptr_t L_0 = __this->___handle;
 		bool L_1;
@@ -25566,85 +27869,108 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_get_IsAllocated_m24
 		return L_1;
 	}
 }
+// Method Definition Index: 22988
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandList_set_disposed_mEB5BF4CB35829CD158060996C2F5EAD680FCCCDB_inline (CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandList.cs:187>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 22998
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool CommandListManager_get_disposed_m48867A61204DCECCC832473AFA817D66F3A75CAF_inline (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:112>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 22999
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandListManager_set_disposed_m795D5DD46224473D09840B0EC058A908D795A5CC_inline (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:112>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 23150
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_firstHeadCommand_m5530A1FD175E72353F73DED826380CFD69473C6A_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:70>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3CfirstHeadCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23152
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_lastHeadCommand_m932EC33A1691EAF1AA3698ED7BCD4F3CCAA7BFF9_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:71>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3ClastHeadCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23154
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_firstTailCommand_m0A84A496538AB6B42C8D277DA8596379B2DCF564_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:72>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3CfirstTailCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23156
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* EntryProcessor_get_lastTailCommand_mE89219C4E51155E46FDC6D566F30E2DEBA8DC79F_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:73>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___U3ClastTailCommandU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23399
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* RenderTree_get_renderTreeManager_m8D9B0F2FFD8F60541A13FD783468EAEF1D2A14DB_inline (RenderTree_t605515B72AF7767FA30297BEA8C5240A81E123F8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderTree.cs:107>
 		RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* L_0 = __this->___m_RenderTreeManager;
 		return L_0;
 	}
 }
+// Method Definition Index: 17394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* MeshGenerationContext_get_renderData_m9AB9D0080F42A314BCB2B5C057A8CE3714DCBD5F_inline (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRMeshGenerationContext.cs:306>
 		RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* L_0 = __this->___U3CrenderDataU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23353
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RenderData_get_isSubTreeQuad_m19B0DEF4B5AB5D3BBADC3014B99942FEF8B5A27D_inline (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderData.cs:206>
 		int32_t L_0 = __this->___flags;
 		return (bool)((((int32_t)((int32_t)((int32_t)L_0&((int32_t)16)))) == ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
+// Method Definition Index: 17392
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* MeshGenerationContext_get_visualElement_m5BD62AB93701F205885266F97A216B7E0EE7BC31_inline (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRMeshGenerationContext.cs:305>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___U3CvisualElementU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 68330
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 RectInt_get_zero_m810B452FF8BC27016B84281C1AE943FE8A61EDD8_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25654,11 +27980,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectInt_t1744D10E1063135DA9D574F9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:143>
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_0 = ((RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_StaticFields*)il2cpp_codegen_static_fields_for(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var))->___kZero;
 		return L_0;
 	}
 }
+// Method Definition Index: 68334
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RectInt_op_Inequality_mB43C3A5E6A1E9B4784F00D3E9D76D4F278ABDBA1_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___0_lhs, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___1_rhs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25668,6 +27996,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RectInt_op_Inequality_mB43C3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:224>
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_0 = ___0_lhs;
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_1 = ___1_rhs;
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
@@ -25676,18 +28005,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RectInt_op_Inequality_mB43C3
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 69043
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:1014>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (1.0f), (1.0f), (1.0f), NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 68328
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_yMax_mAE5D758A1241F7722F8FB9B46861583F76C8FE44_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:82>
 		int32_t L_0 = __this->___m_YMin;
 		int32_t L_1 = __this->___m_YMin;
 		int32_t L_2 = __this->___m_Height;
@@ -25696,23 +28029,30 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_yMax_mAE5D758
 		return L_3;
 	}
 }
+// Method Definition Index: 69113
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:330>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:330>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:330>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:330>
 		return;
 	}
 }
+// Method Definition Index: 69046
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) 
 {
 	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:46>
 		il2cpp_codegen_initobj((&V_0), sizeof(Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B));
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = ___0_c;
 		float L_1 = L_0.___r;
@@ -25746,41 +28086,53 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D
 		return L_16;
 	}
 }
+// Method Definition Index: 68294
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:146>
 		float L_0 = __this->___m_XMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 68296
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:151>
 		float L_0 = __this->___m_YMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 69258
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		return;
 	}
 }
+// Method Definition Index: 68300
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:161>
 		float L_0 = __this->___m_Height;
 		float L_1 = __this->___m_YMin;
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
+// Method Definition Index: 68327
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_xMax_mBA05CE52847E3D3CB8295055706B3E0D4350E9F0_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:77>
 		int32_t L_0 = __this->___m_XMin;
 		int32_t L_1 = __this->___m_XMin;
 		int32_t L_2 = __this->___m_Width;
@@ -25789,288 +28141,366 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_xMax_mBA05CE5
 		return L_3;
 	}
 }
+// Method Definition Index: 68298
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:156>
 		float L_0 = __this->___m_Width;
 		float L_1 = __this->___m_XMin;
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
+// Method Definition Index: 17400
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* MeshGenerationContext_get_entryRecorder_m0AE5D8E72A6B3046981F33DC0C18BB6CD458BE14_inline (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRMeshGenerationContext.cs:338>
 		EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* L_0 = __this->___U3CentryRecorderU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 17402
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* MeshGenerationContext_get_parentEntry_m3268F4013D059959D8D269C0093B604D74B22313_inline (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRMeshGenerationContext.cs:339>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_0 = __this->___U3CparentEntryU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23180
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_DrawChildren_m491DC7298B6E48B30D75D95F8026AB0083CE63CB_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:185>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:186>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = 7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:187>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:188>
 		return;
 	}
 }
+// Method Definition Index: 19219
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool VisualElement_get_isWorldSpaceRootUIDocument_mF61074A337763A92971D6B0E840CCC85D338562B_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1416>
 		int32_t L_0 = __this->___m_Flags;
 		return (bool)((((int32_t)((int32_t)((int32_t)L_0&((int32_t)1048576)))) == ((int32_t)((int32_t)1048576)))? 1 : 0);
 	}
 }
+// Method Definition Index: 23192
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_CutRenderChain_m43FA7487DE60C8C39B42A79971D6B55C52864A96_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:283>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:284>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)19);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:285>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:286>
 		return;
 	}
 }
+// Method Definition Index: 23349
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RenderData_get_isGroupTransform_m6468EE90AFB0A8428B7303E799083782E8B42835_inline (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderData.cs:182>
 		int32_t L_0 = __this->___flags;
 		return (bool)((((int32_t)((int32_t)((int32_t)L_0&1))) == ((int32_t)1))? 1 : 0);
 	}
 }
+// Method Definition Index: 23188
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PushGroupMatrix_m20A7682F814D571FD4CF0152A513731AAD97A7B1_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:249>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:250>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)15);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:251>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:252>
 		return;
 	}
 }
+// Method Definition Index: 23190
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PushDefaultMaterial_m61F997926EA49EB2DFB0F650324943BAB9E8589D_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD ___1_matDef, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:265>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:266>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)17);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:267>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = V_0;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_4;
 		L_4 = MaterialDefinition_get_material_mCED08D5D5953280A579C98C91C4C085237AC7E8B((&___1_matDef), NULL);
 		NullCheck(L_3);
 		L_3->___material = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___material), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:268>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_5 = V_0;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_6;
 		L_6 = MaterialDefinition_BuildPropertyBlock_m3B314A82CE6C69C7F945B184D56254B420C682DB((&___1_matDef), NULL);
 		NullCheck(L_5);
 		L_5->___userProps = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&L_5->___userProps), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:269>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_7 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_8 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_7, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:270>
 		return;
 	}
 }
+// Method Definition Index: 23191
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PopDefaultMaterial_m2A4D9FDC045AA57B507079A651B36DA9C2630ECE_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:275>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:276>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)18);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:277>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:278>
 		return;
 	}
 }
+// Method Definition Index: 23189
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PopGroupMatrix_m9BC5CFD8662746E88DF88D63F626D5A91D48518A_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:257>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:258>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)16);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:259>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:260>
 		return;
 	}
 }
+// Method Definition Index: 23186
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PushScissors_mC9373F26E354C24760D36AC90624F9FBEBABD600_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:233>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:234>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)13);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:235>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:236>
 		return;
 	}
 }
+// Method Definition Index: 23181
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_BeginStencilMask_m85530E539AE187A4CBA03393D5C4CBFA55415FD9_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:193>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:194>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = 8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:195>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:196>
 		return;
 	}
 }
+// Method Definition Index: 23182
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_EndStencilMask_m7B32543086D4AC1117D25E83B96C03303A283376_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:201>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:202>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:203>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:204>
 		return;
 	}
 }
+// Method Definition Index: 23184
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PushClippingRect_m616AA9E86D959B594749E2F0104425B71D91497A_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:217>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:218>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)11);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:219>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:220>
 		return;
 	}
 }
+// Method Definition Index: 23185
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PopClippingRect_m3A08A776F7007F80F9B9D1AFE7A8F4043FB30E3C_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:225>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:226>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)12);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:227>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:228>
 		return;
 	}
 }
+// Method Definition Index: 23187
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PopScissors_m35CB9BD401E35CD5E18087F82AA985439CCD446E_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:241>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:242>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)14);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:243>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:244>
 		return;
 	}
 }
+// Method Definition Index: 23183
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_PopStencilMask_m817D051B69E5382684C41C948114FDD42F7F959D_inline (EntryRecorder_t25B9D6C51380164248BFC90C2520F5A7F738FA71* __this, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, const RuntimeMethod* method) 
 {
 	Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:209>
 		EntryPool_tA3C5BA5AF7ABD15DF12312C1C7F232CD705F3951* L_0 = __this->___m_EntryPool;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1;
 		L_1 = EntryPool_Get_mD20A653A2B9D8DF5D91DA5F7985A71842EF362E4(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:210>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_2 = V_0;
 		NullCheck(L_2);
 		L_2->___type = ((int32_t)10);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:211>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = V_0;
 		EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline(L_3, L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:212>
 		return;
 	}
 }
+// Method Definition Index: 17451
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Painter2D_set_isPainterActive_m9A5949AFDCA7EDA52F1244D8594EB72688D4F6B5_inline (bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26080,12 +28510,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Painter2D_set_isPainterActiv
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRPainter2D.cs:472>
 		bool L_0 = ___0_value;
 		il2cpp_codegen_runtime_class_init_inline(Painter2D_t537467DC4761991243516EDAC5DA2949FEC24837_il2cpp_TypeInfo_var);
 		((Painter2D_t537467DC4761991243516EDAC5DA2949FEC24837_StaticFields*)il2cpp_codegen_static_fields_for(Painter2D_t537467DC4761991243516EDAC5DA2949FEC24837_il2cpp_TypeInfo_var))->___U3CisPainterActiveU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 17524
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRUtility_IsRoundRect_m60294350FB23984A9E98C77E75DF243EA9FE6D8A_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26098,11 +28530,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRUtility_IsRoundRect_m6029
 	bool V_1 = false;
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:192>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
 		L_1 = VisualElement_get_resolvedStyle_m3885B7534A94E0BCE024A9621465A0F273DA0AEB(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:193>
 		RuntimeObject* L_2 = V_0;
 		NullCheck(L_2);
 		float L_3;
@@ -26154,10 +28588,12 @@ IL_0042:
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:197>
 		bool L_10 = V_1;
 		return L_10;
 	}
 }
+// Method Definition Index: 17525
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRUtility_IsVectorImageBackground_mEE91CC7739188D6ABCDAFA8DA8FA501BD9C1E3E0_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26170,6 +28606,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRUtility_IsVectorImageBack
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:214>
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
 		NullCheck(L_0);
 		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_1;
@@ -26188,15 +28625,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRUtility_IsVectorImageBack
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:215>
 		bool L_5 = V_1;
 		return L_5;
 	}
 }
+// Method Definition Index: 19217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 VisualElement_get_layoutSize_m9BD5E3873E98B8D66582571A7F62F890FE970F70_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1393>
 		LayoutNode_tADF081B0F16F76B66459DE38F3AD8EC098F22CBE* L_0;
 		L_0 = VisualElement_get_layoutNode_mDEB89DEE452812FE70D90C54203C03DC216A66CB(__this, NULL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
@@ -26207,45 +28647,61 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1394>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 68272
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:29>
 		float L_0 = ___0_x;
 		__this->___m_XMin = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:30>
 		float L_1 = ___1_y;
 		__this->___m_YMin = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:31>
 		float L_2 = ___2_width;
 		__this->___m_Width = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:32>
 		float L_3 = ___3_height;
 		__this->___m_Height = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:33>
 		return;
 	}
 }
+// Method Definition Index: 17398
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* MeshGenerationContext_get_meshGenerator_mE55DD243FD6910668CBB83BE931C714222306384_inline (MeshGenerationContext_tD1BD8DB52C7126A7987DE5DF1A4AF47A906EAF62* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRMeshGenerationContext.cs:336>
 		RuntimeObject* L_0 = __this->___U3CmeshGeneratorU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69330
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:65>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:65>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:65>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:65>
 		float L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:65>
 		return;
 	}
 }
+// Method Definition Index: 69233
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26256,6 +28712,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66
 	}
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:254>
 		float L_0 = ___0_f;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		double L_1;
@@ -26266,27 +28723,34 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:254>
 		int32_t L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 68288
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:128>
 		float L_0 = __this->___m_Width;
 		return L_0;
 	}
 }
+// Method Definition Index: 68290
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:134>
 		float L_0 = __this->___m_Height;
 		return L_0;
 	}
 }
+// Method Definition Index: 69343
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Inequality_mD6A1C6E862F3EFB1B222A2DDCB7A7237042DE142_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_lhs, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:394>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_0 = ___0_lhs;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_1 = ___1_rhs;
 		bool L_2;
@@ -26294,6 +28758,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Inequality_mD6A1C
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 19216
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D VisualElement_get_rect_m07659FED0F69F3DDE74DBC5A2F694FA22139E087_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -26301,9 +28766,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1378>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
 		L_0 = VisualElement_get_layoutSize_m9BD5E3873E98B8D66582571A7F62F890FE970F70_inline(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1379>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = V_0;
 		float L_2 = L_1.___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = V_0;
@@ -26317,10 +28784,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/VisualElement.cs:1380>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_6 = V_1;
 		return L_6;
 	}
 }
+// Method Definition Index: 69289
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26330,15 +28799,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:657>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }
+// Method Definition Index: 69278
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:561>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -26354,11 +28826,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
+// Method Definition Index: 69276
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_Max_m1E906743ECA6478A2EDCCFECD9D509898F66152B_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:416>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
@@ -26378,67 +28852,84 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_10;
 	}
 }
+// Method Definition Index: 68277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:92>
 		float L_0 = __this->___m_XMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 68278
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:93>
 		float L_0 = ___0_value;
 		__this->___m_XMin = L_0;
 		return;
 	}
 }
+// Method Definition Index: 68279
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:98>
 		float L_0 = __this->___m_YMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 68280
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:99>
 		float L_0 = ___0_value;
 		__this->___m_YMin = L_0;
 		return;
 	}
 }
+// Method Definition Index: 68289
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_width_m93B6217CF3EFF89F9B0C81F34D7345DE90B93E5A_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:129>
 		float L_0 = ___0_value;
 		__this->___m_Width = L_0;
 		return;
 	}
 }
+// Method Definition Index: 68291
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_height_mD00038E6E06637137A5626CA8CD421924005BF03_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:135>
 		float L_0 = ___0_value;
 		__this->___m_Height = L_0;
 		return;
 	}
 }
+// Method Definition Index: 67726
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_mDD68B0A8B71E0301F592AF8891560150E55699C8_inline (ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:30>
 		String_t* L_0 = ___0_name;
 		intptr_t L_1;
 		L_1 = ProfilerUnsafeUtility_CreateMarker_mC5E1AAB8CC1F0342065DF85BA3334445ED754E64(L_0, (uint16_t)1, 0, 0, NULL);
 		__this->___m_Ptr = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:31>
 		return;
 	}
 }
+// Method Definition Index: 69221
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	float G_B3_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -26466,41 +28957,53 @@ IL_0009:
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 23044
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRenderDevice_get_disposed_mDC422B67D86477F49BB442FB27941FC3D5E04A1F_inline (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:239>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23045
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UIRenderDevice_set_disposed_mCA915754987CCF0C5BFB214CEE51BD1345B91151_inline (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:239>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 67728
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_mD07DB736ADA7D8BAF9D969CC7F3C55848A218C6E_inline (ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:80>
 		intptr_t L_0 = __this->___m_Ptr;
 		ProfilerUnsafeUtility_BeginSample_mB5106F4E7ECEF54906545665ED23928D14F5FCA7(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:81>
 		return;
 	}
 }
+// Method Definition Index: 67729
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_End_m025AE3EF0F96F6DADC53489A53FC6EE65073DE60_inline (ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:95>
 		intptr_t L_0 = __this->___m_Ptr;
 		ProfilerUnsafeUtility_EndSample_mFDB4EFB160A9CB817D2F8ED21B88693616B27409(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:96>
 		return;
 	}
 }
+// Method Definition Index: 23059
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRenderDevice_FlagsToTextureSlotCount_mDC73DB6C01E323B498992FD930232A16DDD26A5B_inline (int32_t ___0_flags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26512,8 +29015,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRenderDevice_FlagsToTex
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:700>
 		int32_t L_0 = ___0_flags;
 		V_0 = ((int32_t)(((int32_t)((int32_t)L_0&((int32_t)448)))>>6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:701>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_EvaluationFlagsToTextureSlotCount;
 		int32_t L_2 = V_0;
@@ -26526,10 +29031,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRenderDevice_FlagsToTex
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:702>
 		int32_t L_5 = V_1;
 		return L_5;
 	}
 }
+// Method Definition Index: 17502
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextureId_op_Inequality_m875B4887888A51A70E2CCEFC9CE6AE40A383EFF3_inline (TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___0_left, TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___1_right, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26540,6 +29047,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextureId_op_Inequality_m875
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureRegistry.cs:60>
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_0 = ___0_left;
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_1 = ___1_right;
 		il2cpp_codegen_runtime_class_init_inline(TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var);
@@ -26551,22 +29059,26 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextureId_op_Inequality_m875
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureRegistry.cs:61>
 		bool L_3 = V_0;
 		return L_3;
 	}
 }
+// Method Definition Index: 23623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextureSlotManager_MarkUsed_m6012C3110EBDC75E7B970C814CAA7147D9378126_inline (TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* __this, int32_t ___0_slotIndex, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureSlotManager.cs:91>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = __this->___m_LastUseTime;
 		int32_t L_1 = ___0_slotIndex;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		int32_t L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureSlotManager.cs:92>
 		int32_t L_4 = V_0;
 		int32_t L_5 = __this->___m_BatchTime;
 		V_1 = (bool)((((int32_t)L_4) < ((int32_t)L_5))? 1 : 0);
@@ -26577,6 +29089,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextureSlotManager_MarkUsed_
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureSlotManager.cs:93>
 		int32_t L_7;
 		L_7 = TextureSlotManager_get_FreeSlots_m07D624EAB6ED9D3B1F4B4EF33DB2FAB1545871D2_inline(__this, NULL);
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_7, 1));
@@ -26586,6 +29099,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextureSlotManager_MarkUsed_
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureSlotManager.cs:94>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_9 = __this->___m_LastUseTime;
 		int32_t L_10 = ___0_slotIndex;
 		int32_t L_11 = __this->___m_CurrentTime;
@@ -26595,30 +29109,38 @@ IL_0028:
 		int32_t L_13 = V_2;
 		NullCheck(L_9);
 		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(L_10), (int32_t)L_13);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureSlotManager.cs:95>
 		return;
 	}
 }
+// Method Definition Index: 23039
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRenderDevice_get_isFlat_mA4769C3F0E08C0FCD4BF72AFBD779355BE23C632_inline (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:119>
 		bool L_0 = __this->___U3CisFlatU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23040
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRenderDevice_get_forceGammaRendering_m8570E2DCFCD8CA33956BCC45807CCAF84B23FF4B_inline (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:120>
 		bool L_0 = __this->___U3CforceGammaRenderingU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23037
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRenderDevice_get_breakBatches_mE0089CEE906C7B9747D0EAFD0BF0594749EFBE20_inline (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:118>
 		bool L_0 = __this->___U3CbreakBatchesU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23060
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRenderDevice_TextureSlotCountToFlags_mF0486030F0A975E54C033A926AE602349B687875_inline (int32_t ___0_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26629,6 +29151,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRenderDevice_TextureSlo
 	}
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:707>
 		il2cpp_codegen_runtime_class_init_inline(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = ((UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_StaticFields*)il2cpp_codegen_static_fields_for(UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302_il2cpp_TypeInfo_var))->___s_TextureSlotCountToEvaluationFlags;
 		int32_t L_1 = ___0_count;
@@ -26641,24 +29164,30 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRenderDevice_TextureSlo
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:708>
 		int32_t L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 22993
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* CommandListManager_get_defaultCommandList_mDC52F67C1EE366A2BA2C34374BCCD54BA719BFBD_inline (CommandListManager_tE51C77834C44250F2CB8B9505F24D75EB559A764* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRCommandListManager.cs:37>
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_0 = __this->___m_DefaultCommandList;
 		return L_0;
 	}
 }
+// Method Definition Index: 23624
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TextureSlotManager_get_FreeSlots_m07D624EAB6ED9D3B1F4B4EF33DB2FAB1545871D2_inline (TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureSlotManager.cs:98>
 		int32_t L_0 = __this->___U3CFreeSlotsU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawCommandState_mE6B7C573747BEC3E91B632BB6E3037DD669BFC02_inline (UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_cmd, int32_t ___1_textureSlot, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___2_newMat, bool ___3_newMatDiffers, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___4_userProps, int32_t ___5_defaultTextureSlotCountFlags, bool ___6_kickRanges, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___7_gradientSettings, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___8_shaderInfo, EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* ___9_st, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26678,6 +29207,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawComm
 	bool V_7 = false;
 	bool V_8 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:728>
 		bool L_0 = ___3_newMatDiffers;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -26687,24 +29217,29 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawComm
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:730>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_2 = ___9_st;
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_3 = ___2_newMat;
 		L_2->___material = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___material), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:731>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_4 = ___9_st;
 		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_5 = ___4_userProps;
 		L_4->___userProps = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___userProps), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:732>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_6 = ___9_st;
 		int32_t* L_7 = (int32_t*)(&L_6->___flags);
 		int32_t* L_8 = L_7;
 		int32_t L_9 = *((int32_t*)L_8);
 		*((int32_t*)L_8) = (int32_t)((int32_t)(L_9|1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:734>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_10 = ___9_st;
 		int32_t* L_11 = (int32_t*)(&L_10->___flags);
 		int32_t* L_12 = L_11;
 		int32_t L_13 = *((int32_t*)L_12);
 		*((int32_t*)L_12) = (int32_t)((int32_t)(L_13&((int32_t)-449)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:735>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_14 = ___0_cmd;
 		NullCheck(L_14);
 		int32_t L_15 = L_14->___flags;
@@ -26716,6 +29251,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawComm
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:736>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_17 = ___9_st;
 		int32_t* L_18 = (int32_t*)(&L_17->___flags);
 		int32_t* L_19 = L_18;
@@ -26726,6 +29262,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UIRenderDevice_ApplyDrawComm
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:738>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_21 = ___9_st;
 		int32_t* L_22 = (int32_t*)(&L_21->___flags);
 		int32_t* L_23 = L_22;
@@ -26736,11 +29273,13 @@ IL_0057:
 
 IL_0064:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:740>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_26 = ___9_st;
 		int32_t* L_27 = (int32_t*)(&L_26->___flags);
 		int32_t* L_28 = L_27;
 		int32_t L_29 = *((int32_t*)L_28);
 		*((int32_t*)L_28) = (int32_t)((int32_t)(L_29&((int32_t)-57)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:741>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_30 = ___0_cmd;
 		NullCheck(L_30);
 		int32_t L_31 = L_30->___flags;
@@ -26752,10 +29291,12 @@ IL_0064:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:743>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_33 = ___0_cmd;
 		NullCheck(L_33);
 		int32_t L_34 = L_33->___flags;
 		V_3 = ((int32_t)((uint32_t)((int32_t)((int32_t)L_34&((int32_t)14)))>>1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:744>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_35 = ___9_st;
 		int32_t* L_36 = (int32_t*)(&L_35->___flags);
 		int32_t* L_37 = L_36;
@@ -26766,6 +29307,7 @@ IL_0064:
 
 IL_009d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:748>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_40 = ___9_st;
 		int32_t L_41 = L_40->___flags;
 		V_4 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_41&((int32_t)512)))) <= ((uint32_t)0)))? 1 : 0);
@@ -26776,6 +29318,7 @@ IL_009d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:749>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_43 = ___9_st;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_44 = ___7_gradientSettings;
 		Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* L_45 = ___8_shaderInfo;
@@ -26791,6 +29334,7 @@ IL_00c6:
 
 IL_00c7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:752>
 		bool L_48 = ___6_kickRanges;
 		V_5 = L_48;
 		bool L_49 = V_5;
@@ -26800,6 +29344,7 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:754>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_50 = __this->___m_TextureSlotManager;
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_51 = ___9_st;
 		int32_t L_52 = L_51->___flags;
@@ -26812,6 +29357,7 @@ IL_00c7:
 
 IL_00e7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:756>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_54 = ___9_st;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_55 = ___0_cmd;
 		NullCheck(L_55);
@@ -26820,6 +29366,7 @@ IL_00e7:
 		Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* L_57 = L_56->___allocPage;
 		L_54->___curPage = L_57;
 		Il2CppCodeGenWriteBarrier((void**)(&L_54->___curPage), (void*)L_57);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:758>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_58 = ___0_cmd;
 		NullCheck(L_58);
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_59 = L_58->___texture;
@@ -26835,6 +29382,7 @@ IL_00e7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:760>
 		int32_t L_63 = ___1_textureSlot;
 		V_7 = (bool)((((int32_t)L_63) < ((int32_t)0))? 1 : 0);
 		bool L_64 = V_7;
@@ -26844,11 +29392,13 @@ IL_00e7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:762>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_65 = __this->___m_TextureSlotManager;
 		NullCheck(L_65);
 		int32_t L_66;
 		L_66 = TextureSlotManager_FindOldestSlot_m671207D54F6A42A0D547BBDC3E4FBC584E38C597(L_65, NULL);
 		___1_textureSlot = L_66;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:763>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_67 = __this->___m_TextureSlotManager;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_68 = ___0_cmd;
 		NullCheck(L_68);
@@ -26869,6 +29419,7 @@ IL_00e7:
 		CommandList_t8553A361F36DBF9C304D626BE58FC5AEC0ED38B0* L_80 = L_79->___activeCommandList;
 		NullCheck(L_67);
 		TextureSlotManager_Bind_m0A7A788F8503F1701B5506047D775A2C83108E1E(L_67, L_69, L_71, L_73, (bool)((!(((uint32_t)((int32_t)((int32_t)L_75&1))) <= ((uint32_t)0)))? 1 : 0), L_76, L_78, L_80, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:764>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_81 = ___9_st;
 		int32_t* L_82 = (int32_t*)(&L_81->___flags);
 		int32_t* L_83 = L_82;
@@ -26879,6 +29430,7 @@ IL_00e7:
 
 IL_016f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:767>
 		TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* L_85 = __this->___m_TextureSlotManager;
 		int32_t L_86 = ___1_textureSlot;
 		NullCheck(L_85);
@@ -26891,6 +29443,7 @@ IL_017c:
 
 IL_017d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:770>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_87 = ___0_cmd;
 		NullCheck(L_87);
 		int32_t L_88 = L_87->___stencilRef;
@@ -26904,11 +29457,13 @@ IL_017d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:772>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_92 = ___9_st;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_93 = ___0_cmd;
 		NullCheck(L_93);
 		int32_t L_94 = L_93->___stencilRef;
 		L_92->___stencilRef = L_94;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:773>
 		EvaluationState_t91A908747DD184A56AA6402529B965E07E555567* L_95 = ___9_st;
 		int32_t* L_96 = (int32_t*)(&L_95->___flags);
 		int32_t* L_97 = L_96;
@@ -26918,31 +29473,39 @@ IL_017d:
 
 IL_01b0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDevice.cs:775>
 		return;
 	}
 }
+// Method Definition Index: 23086
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t BestFitAllocator_get_totalSize_mCBA39078AE7200F14A3D2F474A8523CDCCFF3F73_inline (BestFitAllocator_t92B43D0CAA763D9109779450069EBB389A57ECC7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:48>
 		uint32_t L_0 = __this->___U3CtotalSizeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23104
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Page_get_disposed_mB9D5389FA3CAE94F52E70CF443512732D099E09B_inline (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:358>
 		bool L_0 = __this->___U3CdisposedU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23105
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Page_set_disposed_m6AAC6283536E280359ADC7BEB63E8FDC89B58E26_inline (Page_tB4EA8095DF85BAF22AB8FCA71400121E721B57C9* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRenderer/UIRenderDeviceAllocator.cs:358>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposedU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 69096
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26952,10 +29515,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:586>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = ((Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_StaticFields*)il2cpp_codegen_static_fields_for(Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_il2cpp_TypeInfo_var))->___identityMatrix;
 		return L_0;
 	}
 }
+// Method Definition Index: 68331
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RectInt_Overlaps_m9E82E1C8BFDA3297221E5FDC8B8773AD3F50C4EE_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26966,6 +29531,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RectInt_Overlaps_m9E82E1C8BF
 	}
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:197>
 		il2cpp_codegen_runtime_class_init_inline(RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_il2cpp_TypeInfo_var);
 		int32_t L_0;
 		L_0 = RectInt_get_xMin_mA5FB5AF1133380E080CF750D21327DE27EADEE1B_inline((&___0_other), NULL);
@@ -27018,75 +29584,94 @@ IL_003f:
 		return (bool)G_B5_0;
 	}
 }
+// Method Definition Index: 883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 68299
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_xMax_m97C28D468455A6D19325D0D862E80A093240D49D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:157>
 		float L_0 = ___0_value;
 		float L_1 = __this->___m_XMin;
 		__this->___m_Width = ((float)il2cpp_codegen_subtract(L_0, L_1));
 		return;
 	}
 }
+// Method Definition Index: 68301
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect_set_yMax_mCF452040E0068A4B3CB15994C0B4B6AD4D78E04B_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:162>
 		float L_0 = ___0_value;
 		float L_1 = __this->___m_YMin;
 		__this->___m_Height = ((float)il2cpp_codegen_subtract(L_0, L_1));
 		return;
 	}
 }
+// Method Definition Index: 68317
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_x_mA1E7EF6DEAD2E900D7D56B7A3957C05081EBA9CA_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:20>
 		int32_t L_0 = __this->___m_XMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 68318
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RectInt_set_x_m2D2F3A87E9899A29444DBDD0BB11CB19F13AA075_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:21>
 		int32_t L_0 = ___0_value;
 		__this->___m_XMin = L_0;
 		return;
 	}
 }
+// Method Definition Index: 68319
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RectInt_get_y_m440422264E6FCAA91E01F81486A78037AC29D878_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:27>
 		int32_t L_0 = __this->___m_YMin;
 		return L_0;
 	}
 }
+// Method Definition Index: 68320
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RectInt_set_y_m45D5C1D817698266BED66D41A705956A1571858D_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:28>
 		int32_t L_0 = ___0_value;
 		__this->___m_YMin = L_0;
 		return;
 	}
 }
+// Method Definition Index: 68322
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RectInt_set_width_mCD96AA9D096114147F8411A340CE4AD3476DCD4C_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:55>
 		int32_t L_0 = ___0_value;
 		__this->___m_Width = L_0;
 		return;
 	}
 }
+// Method Definition Index: 68324
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RectInt_set_height_m823A353A80B8B5180AEDF968A6E85B9D9B75C1C6_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:62>
 		int32_t L_0 = ___0_value;
 		__this->___m_Height = L_0;
 		return;
 	}
 }
+// Method Definition Index: 17530
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRUtility_GetThreadIndex_m1079EE74D7D8108D57CBF42D7AD36CB7707A11C2_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27104,9 +29689,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRUtility_GetThreadIndex
 	bool V_2 = false;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:273>
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_0 = ((UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var))->___s_ThreadIndex;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:274>
 		bool L_1;
 		L_1 = Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_inline((&V_0), Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_RuntimeMethod_var);
 		V_2 = L_1;
@@ -27117,6 +29704,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRUtility_GetThreadIndex
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:275>
 		int32_t L_3;
 		L_3 = Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA((&V_0), Nullable_1_get_Value_m0DF3B826A745419D26A168689AEB4BE6F8698ECA_RuntimeMethod_var);
 		V_3 = L_3;
@@ -27125,15 +29713,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UIRUtility_GetThreadIndex
 
 IL_001c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:277>
 		int32_t L_4;
 		L_4 = JobsUtility_get_ThreadIndex_m39774EEE2F8D257787DD3217CBABD0DCD6E9703E(NULL);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:278>
 		int32_t L_5 = V_1;
 		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 L_6;
 		memset((&L_6), 0, sizeof(L_6));
 		Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703((&L_6), L_5, Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
 		il2cpp_codegen_runtime_class_init_inline(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var);
 		((UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(UIRUtility_tBBCA94052EAE57F0A59876553C582FFCF52E706C_il2cpp_TypeInfo_var))->___s_ThreadIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:279>
 		int32_t L_7 = V_1;
 		V_3 = L_7;
 		goto IL_0031;
@@ -27141,10 +29732,12 @@ IL_001c:
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:280>
 		int32_t L_8 = V_3;
 		return L_8;
 	}
 }
+// Method Definition Index: 23148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryPreProcessor_Flush_m35C7445D4CDFEFCB4B1289161025F9D6643A6EC1_inline (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27155,6 +29748,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryPreProcessor_Flush_m35C
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:149>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_0 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		int32_t L_1 = L_0->___vertexCount;
 		V_0 = (bool)((((int32_t)L_1) > ((int32_t)0))? 1 : 0);
@@ -27165,119 +29759,152 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryPreProcessor_Flush_m35C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:151>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_3 = __this->___m_Allocs;
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C L_4 = __this->___m_Pending;
 		NullCheck(L_3);
 		List_1_Add_mEFB91623BF601822442CB81C6E9DD70B97C8751D_inline(L_3, L_4, List_1_Add_mEFB91623BF601822442CB81C6E9DD70B97C8751D_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:152>
 		AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C* L_5 = (AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C*)(&__this->___m_Pending);
 		il2cpp_codegen_initobj(L_5, sizeof(AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C));
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:154>
 		return;
 	}
 }
+// Method Definition Index: 23142
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tCF065800FF47BB709E407B98E405036C6C82A151* EntryPreProcessor_get_tailAllocs_m9AECF1AEBD3C2A666617DCC897E6E62D20CFB52A_inline (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:17>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_0 = __this->___m_TailAllocs;
 		return L_0;
 	}
 }
+// Method Definition Index: 23498
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* RenderTreeManager_get_device_m35110EF1CEF0E13FABFEFD579CABDA81D5335310_inline (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderTreeManager.cs:609>
 		UIRenderDevice_t59628CBA89B4617E832C2B270E1C1A3931D01302* L_0 = __this->___U3CdeviceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23141
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tCF065800FF47BB709E407B98E405036C6C82A151* EntryPreProcessor_get_headAllocs_m7AE8890DC2EB294571B6371C9E0D3301148E5E18_inline (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:16>
 		List_1_tCF065800FF47BB709E407B98E405036C6C82A151* L_0 = __this->___m_HeadAllocs;
 		return L_0;
 	}
 }
+// Method Definition Index: 23352
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RenderData_get_hasExtraMeshes_m5C633F6BAC7B522BB278D8C6BB0C0FEAC9B950BD_inline (RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderData.cs:200>
 		int32_t L_0 = __this->___flags;
 		return (bool)((((int32_t)((int32_t)((int32_t)L_0&8))) == ((int32_t)8))? 1 : 0);
 	}
 }
+// Method Definition Index: 69045
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, uint8_t ___0_r, uint8_t ___1_g, uint8_t ___2_b, uint8_t ___3_a, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:39>
 		__this->___rgba = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:39>
 		uint8_t L_0 = ___0_r;
 		__this->___r = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:39>
 		uint8_t L_1 = ___1_g;
 		__this->___g = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:39>
 		uint8_t L_2 = ___2_b;
 		__this->___b = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:39>
 		uint8_t L_3 = ___3_a;
 		__this->___a = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:40>
 		return;
 	}
 }
+// Method Definition Index: 23151
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryProcessor_set_firstHeadCommand_mBE104E8C906F5FA965B9D0507EE01020395EF89A_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:70>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3CfirstHeadCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfirstHeadCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23153
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryProcessor_set_lastHeadCommand_m088C5FC5037309F7BDAB270EDBDB4EF7BDC0593E_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:71>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3ClastHeadCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClastHeadCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23155
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryProcessor_set_firstTailCommand_m398CD7397CA43A58357445F4CA2BB7C89CFC3922_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:72>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3CfirstTailCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfirstTailCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23157
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryProcessor_set_lastTailCommand_m08E9498996AFCE23F1F485A484140DD3FFC88E98_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:73>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = ___0_value;
 		__this->___U3ClastTailCommandU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClastTailCommandU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
+// Method Definition Index: 23140
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t EntryPreProcessor_get_childrenIndex_m34DE5797C9193E6D87B1E0E47C3E6B69035AA512_inline (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:15>
 		int32_t L_0 = __this->___m_ChildrenIndex;
 		return L_0;
 	}
 }
+// Method Definition Index: 23143
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* EntryPreProcessor_get_flattenedEntries_m9CAA092B86D2D53B86C61C3F07C2730D4A23F94F_inline (EntryPreProcessor_t5185B320A01563FA2265B9E43F20C4E89B45605D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryPreProcessor.cs:19>
 		List_1_tD4DE7383DCBA71E4C585C41E2F6FD2F66DA6B99F* L_0 = __this->___m_FlattenedEntries;
 		return L_0;
 	}
 }
+// Method Definition Index: 23501
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AtlasBase_t196C45243F41C19DC6258965057BBAA150D278BC* RenderTreeManager_get_atlas_m1F4883A7FBB1B14BD27D4D6C29F85BCD1841BC13_inline (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderTreeManager.cs:611>
 		AtlasBase_t196C45243F41C19DC6258965057BBAA150D278BC* L_0 = __this->___U3CatlasU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 17504
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B* TextureRegistry_get_instance_m4E974FC5F20C8DD77920F121ECD4F26FAC01385F_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27287,22 +29914,27 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextureRegistry_t888D6D4688072286
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureRegistry.cs:80>
 		il2cpp_codegen_runtime_class_init_inline(TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_il2cpp_TypeInfo_var);
 		TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B* L_0 = ((TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_StaticFields*)il2cpp_codegen_static_fields_for(TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_il2cpp_TypeInfo_var))->___U3CinstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23503
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR VectorImageManager_tBABA8290D62F9BDB5DCE3CC8FDA877915D1DBFED* RenderTreeManager_get_vectorImageManager_mB11BA851B05B0256E9C075960F8C9BF0FD02B246_inline (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderTreeManager.cs:612>
 		VectorImageManager_tBABA8290D62F9BDB5DCE3CC8FDA877915D1DBFED* L_0 = __this->___U3CvectorImageManagerU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23166
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryProcessor_AppendCommand_mECFD075EBE89C383707E733B456814446EF29F70_inline (EntryProcessor_t9FF21D7C004D95D3BD631DD8DF810707C8D15AC4* __this, RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* ___0_next, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:584>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_0 = __this->___m_FirstCommand;
 		V_0 = (bool)((((RuntimeObject*)(RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -27312,9 +29944,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryProcessor_AppendCommand
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:586>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_2 = ___0_next;
 		__this->___m_FirstCommand = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FirstCommand), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:587>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_3 = ___0_next;
 		__this->___m_LastCommand = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LastCommand), (void*)L_3);
@@ -27323,16 +29957,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryProcessor_AppendCommand
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:591>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_4 = ___0_next;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_5 = __this->___m_LastCommand;
 		NullCheck(L_4);
 		L_4->___prev = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___prev), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:592>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_6 = __this->___m_LastCommand;
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_7 = ___0_next;
 		NullCheck(L_6);
 		L_6->___next = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&L_6->___next), (void*)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:593>
 		RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727* L_8 = ___0_next;
 		__this->___m_LastCommand = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LastCommand), (void*)L_8);
@@ -27340,9 +29977,11 @@ IL_0020:
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryProcessor.cs:595>
 		return;
 	}
 }
+// Method Definition Index: 17513
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRUtility_ShapeWindingIsClockwise_mCB54BE4682881EE9A1EDC154E0C9C655FB8883DF_inline (int32_t ___0_maskDepth, int32_t ___1_stencilRef, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27354,6 +29993,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UIRUtility_ShapeWindingIsClo
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:33>
 		int32_t L_0 = ___0_maskDepth;
 		int32_t L_1 = ___1_stencilRef;
 		if ((((int32_t)L_0) == ((int32_t)L_1)))
@@ -27377,6 +30017,7 @@ IL_000e:
 	{
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)G_B3_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:34>
 		int32_t L_4 = ___0_maskDepth;
 		int32_t L_5 = ___1_stencilRef;
 		V_0 = (bool)((((int32_t)L_4) == ((int32_t)L_5))? 1 : 0);
@@ -27385,33 +30026,42 @@ IL_000e:
 
 IL_001b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRUtility.cs:35>
 		bool L_6 = V_0;
 		return L_6;
 	}
 }
+// Method Definition Index: 23517
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RenderTreeManager_get_isFlat_mBEF4B1D5E0BAC4606D60130DBC23EFC07A2515B5_inline (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderTreeManager.cs:623>
 		bool L_0 = __this->___U3CisFlatU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 23512
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR JobManager_tC139532E48436E2DCB0FB9EB8C75E1EA244C6530* RenderTreeManager_get_jobManager_mCFD0DB0F9AD9E6F232B8A11087BEEFC9AD773ABD_inline (RenderTreeManager_tC48E33C23CCD40D5EFFF3CCA3D822893AD1C016E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRRenderTreeManager.cs:619>
 		JobManager_tC139532E48436E2DCB0FB9EB8C75E1EA244C6530* L_0 = __this->___U3CjobManagerU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 11375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -27447,8 +30097,10 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 11394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m21715021B02C254E47950F5A93901B42EECBD039_gshared_inline (List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		int32_t L_0 = __this->____version;
@@ -27476,18 +30128,22 @@ IL_003c:
 		return;
 	}
 }
+// Method Definition Index: 11375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m5F8724656EB58F633FF0689799F605176F9D22E5_gshared_inline (List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 69852
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_MarshalNotNull_TisRuntimeObject_mEB1AA6B672D00242BB9DCE007056EC0E9C8DB075_gshared_inline (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1000>
 		RuntimeObject* L_0 = ___0_obj;
 		NullCheck(L_0);
 		intptr_t L_1 = ((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0)->___m_CachedPtr;
@@ -27497,12 +30153,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_Ma
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1002>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m8D1A09FF9E2864F351522BB65C7EA3310AD488E0_gshared_inline (List_1_tDF5E35A2A72039E94F93EB7FEC22A16411CFB289* __this, SerializedCommand_tC29E0C661BDD3D6C4B4EAEE095AADFCDF5CE97AB ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	SerializedCommandU5BU5D_t183F8FF69C08B11837490ED3E5EC331D56797BD6* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -27538,22 +30197,28 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 23315
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Count_mB6039230A7FD799D73B2C76D65E6CFBAC9C79D86_gshared_inline (NativeList_1_t1B805E63EEFAEE25FC3DFD11B6D334CD187B1A6C* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRNativeList.cs:65>
 		int32_t L_0 = __this->___m_Count;
 		return L_0;
 	}
 }
+// Method Definition Index: 11506
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Stack_1_get_Count_mD08AE71D49787D30DDD9D484BCD323D646744D2E_gshared_inline (Stack_1_tAD790A47551563636908E21E4F08C54C0C323EB5* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 11394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		int32_t L_0 = __this->____version;
@@ -27581,15 +30246,19 @@ IL_003c:
 		return;
 	}
 }
+// Method Definition Index: 11436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		RuntimeObject* L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m89153E089F70ADC5E476C33D08531C4989BAA943_gshared_inline (List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* __this, AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	AllocToFreeU5BU5D_tABB7AF052966F0E8DFAA88DF107B682ED5411788* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -27625,8 +30294,10 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m104238356C938EAB72AC1CF2B72B2929B954A70E_gshared_inline (List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* __this, AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	AllocToUpdateU5BU5D_tC52656BA0214FA47884361867D3ED2D23CE612C3* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -27662,36 +30333,46 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 2217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m019CCA9A09B03CC54CED3CDE1DBC685A2AC82D67_gshared_inline (Nullable_1_t13F9968C978BAF968F02BA5B41ABB481321A5440* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		bool L_0 = __this->___hasValue;
 		return L_0;
 	}
 }
+// Method Definition Index: 2219
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D Nullable_1_GetValueOrDefault_m7F5F8F58707B510BE84EABC92C28D79E04DEB51D_gshared_inline (Nullable_1_t13F9968C978BAF968F02BA5B41ABB481321A5440* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0 = __this->___value;
 		return L_0;
 	}
 }
+// Method Definition Index: 77721
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m139A176CD271A0532D75BE08DA7831C8C45CE28F_gshared_inline (Enumerator_t72556E98D7DDBE118A973D782D523D15A96461C8* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		RuntimeObject* L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 Enumerator_get_Current_m92270EB265E83DD324AFA6D33426C759A6767D5F_gshared_inline (Enumerator_tCC38BAB78CBC68B7067B37FA9ACFA5DA74C432CE* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		AllocToFree_tC46982856CB8220A92BB724F5FB75CCCD09C67D8 L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mB4041E3E2B33AFB7A9448B50FEE815DD58084106_gshared_inline (List_1_t558C941DC24A59973D98EDA0C9C3EFDFF486AC15* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		int32_t L_0 = __this->____version;
@@ -27719,15 +30400,19 @@ IL_003c:
 		return;
 	}
 }
+// Method Definition Index: 11436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 Enumerator_get_Current_m11E3E45D6B485C396D61DA752A6DD01C6FB5EC46_gshared_inline (Enumerator_tD1DF711FBC6D61B92AA993EA1E6D75FD20CA726F* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		AllocToUpdate_tD0221D0ABC5378DDE5AAB1DAA219C337E562B512 L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 11394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m03ACED6607341CC98EE05208FEF3A149F467DCEC_gshared_inline (List_1_t5C1C55636F11C4FEC3CCBC415FE4529B01D406D2* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		int32_t L_0 = __this->____version;
@@ -27755,29 +30440,37 @@ IL_003c:
 		return;
 	}
 }
+// Method Definition Index: 40377
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* LinkedList_1_get_First_mEE920FDB7A2B024EA52F8681FBFF088117A6D4A8_gshared_inline (LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* L_0 = __this->___head;
 		return L_0;
 	}
 }
+// Method Definition Index: 40418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B LinkedListNode_1_get_Value_m0C19C4C9A383610892992EC1C047C4DC9C887D71_gshared_inline (LinkedListNode_1_t67D23132699BD5AA974F03A53E11E94CB77B8EB1* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		DeviceToFree_tF2AD2D5F5C1936F25516AEF0736CF4BCA1B3052B L_0 = __this->___item;
 		return L_0;
 	}
 }
+// Method Definition Index: 40376
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LinkedList_1_get_Count_m3AA55D20D258A7BF6A95309F71C5F7FF7907215C_gshared_inline (LinkedList_1_t09F6FB09C766455615BBF59716D285304C49E0E7* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->___count;
 		return L_0;
 	}
 }
+// Method Definition Index: 11394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mC950C39A65682F4327F10809D80F8EAF654D4210_gshared_inline (List_1_tCF065800FF47BB709E407B98E405036C6C82A151* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		int32_t L_0 = __this->____version;
@@ -27795,15 +30488,19 @@ IL_003c:
 		return;
 	}
 }
+// Method Definition Index: 11506
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Stack_1_get_Count_m1A5ADCCCA1C0F37BAFE79F920C0A23EF9C3C793B_gshared_inline (Stack_1_t90AD4B4BDD857A86CDEC55130FE1BAB9871F0CFE* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEFB91623BF601822442CB81C6E9DD70B97C8751D_gshared_inline (List_1_tCF065800FF47BB709E407B98E405036C6C82A151* __this, AllocSize_t906784497648EDC3F45F4EA656C6858238BA2F7C ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	AllocSizeU5BU5D_tD7D6854D89AE82553F2200BC3B1F1A2D5455D9D8* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -27839,32 +30536,40 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 11375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mDD42C8ABD60BA0598641BB17D1D5C59CD7AA468F_gshared_inline (List_1_tCF065800FF47BB709E407B98E405036C6C82A151* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 11506
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Stack_1_get_Count_m8CFD098826101B6EE31CC6BFB50D54375723459A_gshared_inline (Stack_1_tAE809352224B7904D166288D1476FD4C2ED0D631* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 3939
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		intptr_t L_0 = ___0_value1;
 		intptr_t L_1 = ___1_value2;
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 68335
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool RectInt_op_Equality_m39D5E6301E32B21B1C307A5116843A828A7010B2_inline (RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___0_lhs, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___1_rhs, const RuntimeMethod* method) 
 {
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/RectInt.cs:228>
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___m_XMin;
 		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 L_2 = ___1_rhs;
@@ -27913,26 +30618,34 @@ IL_003b:
 		return (bool)G_B5_0;
 	}
 }
+// Method Definition Index: 69019
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:38>
 		float L_0 = ___0_r;
 		__this->___r = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:38>
 		float L_1 = ___1_g;
 		__this->___g = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:38>
 		float L_2 = ___2_b;
 		__this->___b = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:38>
 		float L_3 = ___3_a;
 		__this->___a = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		return;
 	}
 }
+// Method Definition Index: 69237
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	float V_1 = 0.0f;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:318>
 		float L_0 = ___0_value;
 		V_0 = (bool)((((float)L_0) < ((float)(0.0f)))? 1 : 0);
 		bool L_1 = V_0;
@@ -27942,12 +30655,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA83
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:319>
 		V_1 = (0.0f);
 		goto IL_002d;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:320>
 		float L_2 = ___0_value;
 		V_2 = (bool)((((float)L_2) > ((float)(1.0f)))? 1 : 0);
 		bool L_3 = V_2;
@@ -27957,12 +30672,14 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:321>
 		V_1 = (1.0f);
 		goto IL_002d;
 	}
 
 IL_0029:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:323>
 		float L_4 = ___0_value;
 		V_1 = L_4;
 		goto IL_002d;
@@ -27970,10 +30687,12 @@ IL_0029:
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:324>
 		float L_5 = V_1;
 		return L_5;
 	}
 }
+// Method Definition Index: 23195
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_Append_mBC4934FC6FDD693A2379F3ECC43E931AC32F7A80_inline (Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___0_parentEntry, Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* ___1_entry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27984,6 +30703,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_Append_mBC4934
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:326>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_0 = ___0_parentEntry;
 		NullCheck(L_0);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_1 = L_0->___lastChild;
@@ -27995,16 +30715,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_Append_mBC4934
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:328>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_3 = ___0_parentEntry;
 		NullCheck(L_3);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_4 = L_3->___firstChild;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((RuntimeObject*)(Entry_t475ED76E31923970E7F7A6522E570E7577C487B9*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:329>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_5 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_6 = ___1_entry;
 		NullCheck(L_5);
 		L_5->___firstChild = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&L_5->___firstChild), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:330>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_7 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_8 = ___1_entry;
 		NullCheck(L_7);
@@ -28015,6 +30738,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntryRecorder_Append_mBC4934
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:334>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_9 = ___0_parentEntry;
 		NullCheck(L_9);
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_10 = L_9->___lastChild;
@@ -28022,6 +30746,7 @@ IL_002f:
 		NullCheck(L_10);
 		L_10->___nextSibling = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&L_10->___nextSibling), (void*)L_11);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:335>
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_12 = ___0_parentEntry;
 		Entry_t475ED76E31923970E7F7A6522E570E7577C487B9* L_13 = ___1_entry;
 		NullCheck(L_12);
@@ -28031,9 +30756,11 @@ IL_002f:
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIREntryRecorder.cs:337>
 		return;
 	}
 }
+// Method Definition Index: 23754
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 LayoutNode_GetLayoutSize_m9DD2A25D8C470FF99CF5CD4072986F190E5DDFF6_inline (LayoutNode_tADF081B0F16F76B66459DE38F3AD8EC098F22CBE* __this, const RuntimeMethod* method) 
 {
 	LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1 V_0;
@@ -28042,6 +30769,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:34>
 		bool L_0;
 		L_0 = LayoutNode_get_IsUndefined_m665915BF5E18265221ECD4DA8AFC287BBB217A42(__this, NULL);
 		V_1 = L_0;
@@ -28052,6 +30780,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:36>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_2), (std::numeric_limits<float>::quiet_NaN()), (std::numeric_limits<float>::quiet_NaN()), NULL);
@@ -28061,10 +30790,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:39>
 		LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1* L_3;
 		L_3 = LayoutNode_get_Layout_m9F093131CB0361F4C75858AF3F3F0CA1DFBC55F5(__this, NULL);
 		LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1 L_4 = (*(LayoutComputedData_t37CD62B9A6B59283679F1126AD9C4BB9FD15B9C1*)L_3);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:40>
 		U3CDimensionsU3Ee__FixedBuffer_tD2708ED4F2A6D227404834E91D6359AB4B954457* L_5 = (U3CDimensionsU3Ee__FixedBuffer_tD2708ED4F2A6D227404834E91D6359AB4B954457*)(&(&V_0)->___Dimensions);
 		float* L_6 = (float*)(&L_5->___FixedElementField);
 		float L_7 = *((float*)L_6);
@@ -28080,10 +30811,12 @@ IL_001e:
 
 IL_004e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Layout/LayoutNode+Computed.cs:42>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = V_2;
 		return L_12;
 	}
 }
+// Method Definition Index: 69342
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Equality_mCEA0E5F229F4AE8C55152F7A8F84345F24F52DC6_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_lhs, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -28093,26 +30826,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Equality_mCEA0E5F
 	float V_4 = 0.0f;
 	bool V_5 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:382>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_2 = ___1_rhs;
 		float L_3 = L_2.___x;
 		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:383>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_4 = ___0_lhs;
 		float L_5 = L_4.___y;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_6 = ___1_rhs;
 		float L_7 = L_6.___y;
 		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:384>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_8 = ___0_lhs;
 		float L_9 = L_8.___z;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_10 = ___1_rhs;
 		float L_11 = L_10.___z;
 		V_2 = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:385>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_12 = ___0_lhs;
 		float L_13 = L_12.___w;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_14 = ___1_rhs;
 		float L_15 = L_14.___w;
 		V_3 = ((float)il2cpp_codegen_subtract(L_13, L_15));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:386>
 		float L_16 = V_0;
 		float L_17 = V_0;
 		float L_18 = V_1;
@@ -28122,6 +30860,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Equality_mCEA0E5F
 		float L_22 = V_3;
 		float L_23 = V_3;
 		V_4 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_16, L_17)), ((float)il2cpp_codegen_multiply(L_18, L_19)))), ((float)il2cpp_codegen_multiply(L_20, L_21)))), ((float)il2cpp_codegen_multiply(L_22, L_23))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:387>
 		float L_24 = V_4;
 		V_5 = (bool)((((float)L_24) < ((float)(9.99999944E-11f)))? 1 : 0);
 		goto IL_0057;
@@ -28129,14 +30868,17 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector4_op_Equality_mCEA0E5F
 
 IL_0057:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:388>
 		bool L_25 = V_5;
 		return L_25;
 	}
 }
+// Method Definition Index: 17501
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextureId_op_Equality_mAAAC3B0A2A6F8C3A3D3F55FF521780B93273B29A_inline (TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___0_left, TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___1_right, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureRegistry.cs:54>
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_0 = ___0_left;
 		int32_t L_1 = L_0.___m_Index;
 		TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 L_2 = ___1_right;
@@ -28147,20 +30889,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextureId_op_Equality_mAAAC3
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureRegistry.cs:55>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 23625
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextureSlotManager_set_FreeSlots_m7400CBFEF9DC81345E311C521163C76973DC4255_inline (TextureSlotManager_tB1F8E620AE296DE3728FAAFBE3CC85D2A176928D* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UIElements/Core/Renderer/UIRTextureSlotManager.cs:98>
 		int32_t L_0 = ___0_value;
 		__this->___U3CFreeSlotsU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 2217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mCF2FD8B3055FA87FC9C504F2122B3B0FAEDE3EC9_gshared_inline (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		bool L_0 = __this->___hasValue;
 		return L_0;

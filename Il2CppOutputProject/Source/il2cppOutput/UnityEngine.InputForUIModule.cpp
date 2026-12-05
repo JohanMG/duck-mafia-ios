@@ -97,6 +97,7 @@ struct TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3;
 struct RegistrationU5BU5D_t271BF69399E0872E50E104AB16B3284A59056D09;
 struct IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8;
 struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F;
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
 struct Delegate_t;
 struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
 struct Display_t06A3B0F5169CA3C02A4D5171F27499A23D3581D1;
@@ -104,6 +105,7 @@ struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
 struct Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB;
 struct Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215;
 struct EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3;
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
 struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
 struct IEventProperties_t6C5B8997F8C79157B7C03C1A566F17CE2BBE8D53;
@@ -2187,9 +2189,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DiscreteTime__ctor_m5DF0E73E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandEvent_set_timestamp_m62E4D17DC8DDC56E6A98D5904AE2C24C5E0E0D7C (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:53>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
@@ -2202,9 +2206,11 @@ IL2CPP_EXTERN_C  void CommandEvent_set_timestamp_m62E4D17DC8DDC56E6A98D5904AE2C2
 	_thisAdjusted = reinterpret_cast<CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F*>(__this + _offset);
 	CommandEvent_set_timestamp_m62E4D17DC8DDC56E6A98D5904AE2C24C5E0E0D7C_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CommandEvent_get_eventSource_mAE9F153B7FBCF387F82996F35E9A181673800CDB (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:54>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
@@ -2218,9 +2224,11 @@ IL2CPP_EXTERN_C  int32_t CommandEvent_get_eventSource_mAE9F153B7FBCF387F82996F35
 	_returnValue = CommandEvent_get_eventSource_mAE9F153B7FBCF387F82996F35E9A181673800CDB_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandEvent_set_eventSource_m05EB34E98BDAC88C0C63DAEBFB12E0B9D797644C (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:54>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
@@ -2233,9 +2241,11 @@ IL2CPP_EXTERN_C  void CommandEvent_set_eventSource_m05EB34E98BDAC88C0C63DAEBFB12
 	_thisAdjusted = reinterpret_cast<CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F*>(__this + _offset);
 	CommandEvent_set_eventSource_m05EB34E98BDAC88C0C63DAEBFB12E0B9D797644C_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandEvent_set_playerId_mB59C516FBF8583564870DE3644754B4CA7DF3FDF (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:55>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
@@ -2248,9 +2258,11 @@ IL2CPP_EXTERN_C  void CommandEvent_set_playerId_mB59C516FBF8583564870DE3644754B4
 	_thisAdjusted = reinterpret_cast<CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F*>(__this + _offset);
 	CommandEvent_set_playerId_mB59C516FBF8583564870DE3644754B4CA7DF3FDF_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD CommandEvent_get_eventModifiers_mDE813197A28BFBB82027157E446A56BDA43E8AD8 (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:56>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
@@ -2264,9 +2276,11 @@ IL2CPP_EXTERN_C  EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD Comman
 	_returnValue = CommandEvent_get_eventModifiers_mDE813197A28BFBB82027157E446A56BDA43E8AD8_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandEvent_set_eventModifiers_m3BA5ECFBD39DCB518239F2063DAA8BA1DCDF8AF4 (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:56>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
@@ -2279,6 +2293,7 @@ IL2CPP_EXTERN_C  void CommandEvent_set_eventModifiers_m3BA5ECFBD39DCB518239F2063
 	_thisAdjusted = reinterpret_cast<CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F*>(__this + _offset);
 	CommandEvent_set_eventModifiers_m3BA5ECFBD39DCB518239F2063DAA8BA1DCDF8AF4_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CommandEvent_ToString_mDD56EB15CDB87552F3E1E7D9A7A1231DED00794D (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2291,6 +2306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CommandEvent_ToString_mDD56EB15CDB8
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:60>
 		int32_t L_0 = __this->___type;
 		int32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(Type_t978C0427FF2CB3DE1CC7BB6CC19BAC9005EC519D_il2cpp_TypeInfo_var, &L_1);
@@ -2305,6 +2321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CommandEvent_ToString_mDD56EB15CDB8
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:61>
 		String_t* L_7 = V_0;
 		return L_7;
 	}
@@ -2520,6 +2537,7 @@ IL2CPP_EXTERN_C void Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_marshal_com
 	TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_marshal_com_cleanup(marshaled.____textInputEvent);
 	NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_marshal_com_cleanup(marshaled.____navigationEvent);
 }
+// Method Definition Index: 93561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Event_CompareType_m784A14AADCBE77F60A81ACD18822B34E808094D9 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 ___0_a, Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2536,6 +2554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Event_CompareType_m784A14AADCBE77F60A
 	int32_t V_5 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:36>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		int32_t L_0;
 		L_0 = Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45_inline((&___0_a), NULL);
@@ -2567,13 +2586,16 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:38>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		int32_t L_3;
 		L_3 = Event_get_eventSource_m3AB10031C9E651873EF4456C93F2FE5EF93FEC63((&___0_a), NULL);
 		V_3 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:39>
 		int32_t L_4;
 		L_4 = Event_get_eventSource_m3AB10031C9E651873EF4456C93F2FE5EF93FEC63((&___1_b), NULL);
 		V_4 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:40>
 		int32_t L_5 = V_3;
 		int32_t L_6;
 		L_6 = Int32_CompareTo_mFA011811D4447442ED442B4A507BD4267621C586((&V_4), L_5, NULL);
@@ -2583,13 +2605,16 @@ IL_0018:
 
 IL_003a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:43>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		int32_t L_7;
 		L_7 = Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45_inline((&___0_a), NULL);
 		V_0 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:44>
 		int32_t L_8;
 		L_8 = Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45_inline((&___1_b), NULL);
 		V_1 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:45>
 		int32_t L_9 = V_1;
 		int32_t L_10;
 		L_10 = Int32_CompareTo_mFA011811D4447442ED442B4A507BD4267621C586((&V_0), L_9, NULL);
@@ -2599,13 +2624,16 @@ IL_003a:
 
 IL_0056:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:46>
 		int32_t L_11 = V_5;
 		return L_11;
 	}
 }
+// Method Definition Index: 93562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:71>
 		int32_t L_0 = __this->____type;
 		return L_0;
 	}
@@ -2619,6 +2647,7 @@ IL2CPP_EXTERN_C  int32_t Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D4
 	_returnValue = Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Event_get_asObject_m305BBFAF86E3918584403DABC85E04BBEACF6DAF (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2629,6 +2658,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Event_get_asObject_m305BBFAF86
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:77>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Event_Map_TisIEventProperties_t6C5B8997F8C79157B7C03C1A566F17CE2BBE8D53_TisMapAsObject_t3A424A3C0B860D6EF6990AC34989BAAB7335DF23_m2B9B8657F8EF672DB6E66BA4FBB8B26BD93BABDC(__this, Event_Map_TisIEventProperties_t6C5B8997F8C79157B7C03C1A566F17CE2BBE8D53_TisMapAsObject_t3A424A3C0B860D6EF6990AC34989BAAB7335DF23_m2B9B8657F8EF672DB6E66BA4FBB8B26BD93BABDC_RuntimeMethod_var);
@@ -2644,6 +2674,7 @@ IL2CPP_EXTERN_C  RuntimeObject* Event_get_asObject_m305BBFAF86E3918584403DABC85E
 	_returnValue = Event_get_asObject_m305BBFAF86E3918584403DABC85E04BBEACF6DAF(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Event_get_eventSource_m3AB10031C9E651873EF4456C93F2FE5EF93FEC63 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2654,6 +2685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Event_get_eventSource_m3AB10031C9E651
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:87>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		int32_t L_0;
 		L_0 = Event_Map_TisEventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_TisMapAsEventSource_tF3B0B67D1398F73BE53FCA44ABAA4ABD49FDAA00_mFE00469D98CD0C8DD2889BEFFC3891E7E33FB0D7(__this, Event_Map_TisEventSource_t395F7AD9932CE73777C8DB122DE6638A61AAA07E_TisMapAsEventSource_tF3B0B67D1398F73BE53FCA44ABAA4ABD49FDAA00_mFE00469D98CD0C8DD2889BEFFC3891E7E33FB0D7_RuntimeMethod_var);
@@ -2669,6 +2701,7 @@ IL2CPP_EXTERN_C  int32_t Event_get_eventSource_m3AB10031C9E651873EF4456C93F2FE5E
 	_returnValue = Event_get_eventSource_m3AB10031C9E651873EF4456C93F2FE5EF93FEC63(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD Event_get_eventModifiers_mE64227776B41073F39044BAA5E7DF23B81828CEF (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2679,6 +2712,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:97>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0;
 		L_0 = Event_Map_TisEventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_TisMapAsEventModifiers_tF20A8B576C4F70671CD57A0C466EC517FCED868D_m5304A3BAAEDCFBBCA828AE62B6DC18BEB78D50CF(__this, Event_Map_TisEventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD_TisMapAsEventModifiers_tF20A8B576C4F70671CD57A0C466EC517FCED868D_m5304A3BAAEDCFBBCA828AE62B6DC18BEB78D50CF_RuntimeMethod_var);
@@ -2694,6 +2728,7 @@ IL2CPP_EXTERN_C  EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD Event_
 	_returnValue = Event_get_eventModifiers_mE64227776B41073F39044BAA5E7DF23B81828CEF(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, int32_t ___0_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2704,12 +2739,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:103>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		int32_t L_0;
 		L_0 = Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45_inline(__this, NULL);
 		int32_t L_1 = ___0_t;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Assert_m6E778CACD0F440E2DEA9ACDD9330A22DAF16E96D((bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:104>
 		return;
 	}
 }
@@ -2720,6 +2757,7 @@ IL2CPP_EXTERN_C  void Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E_Adj
 	_thisAdjusted = reinterpret_cast<Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215*>(__this + _offset);
 	Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E(_thisAdjusted, ___0_t, method);
 }
+// Method Definition Index: 93567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Event_ToString_m40AE120A2A50F4A51EC650CB21E6141EECC7E0EE (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2740,6 +2778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Event_ToString_m40AE120A2A50F4A51EC
 	String_t* V_4 = NULL;
 	String_t* G_B5_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:108>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0;
 		L_0 = Event_get_eventModifiers_mE64227776B41073F39044BAA5E7DF23B81828CEF(__this, NULL);
@@ -2747,6 +2786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Event_ToString_m40AE120A2A50F4A51EC
 		String_t* L_1;
 		L_1 = EventModifiers_ToString_m039F852BFE0EE0FAD27908AB1D494B8948BA42CA((&V_1), NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:109>
 		String_t* L_2 = V_0;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
@@ -2758,6 +2798,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Event_ToString_m40AE120A2A50F4A51EC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:110>
 		String_t* L_5 = V_0;
 		String_t* L_6;
 		L_6 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral5D71EB5DC3498C394EDA293D4BE883398692A1A4, L_5, NULL);
@@ -2766,6 +2807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Event_ToString_m40AE120A2A50F4A51EC
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:112>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		int32_t L_7;
 		L_7 = Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45_inline(__this, NULL);
@@ -2804,6 +2846,7 @@ IL_0063:
 
 IL_0067:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:113>
 		String_t* L_14 = V_4;
 		return L_14;
 	}
@@ -2817,6 +2860,7 @@ IL2CPP_EXTERN_C  String_t* Event_ToString_m40AE120A2A50F4A51EC650CB21E6141EECC7E
 	_returnValue = Event_ToString_m40AE120A2A50F4A51EC650CB21E6141EECC7E0EE(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 Event_From_m809DF3C124959C488183DCE87C73501006491666 (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 ___0_keyEvent, const RuntimeMethod* method) 
 {
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_0;
@@ -2824,6 +2868,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:119>
 		il2cpp_codegen_initobj((&V_0), sizeof(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215));
 		(&V_0)->____type = 1;
 		KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 L_0 = ___0_keyEvent;
@@ -2835,10 +2880,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:124>
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_2 = V_1;
 		return L_2;
 	}
 }
+// Method Definition Index: 93569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 Event_get_asKeyEvent_mD0AA1C05803D90E0A783C9EA73529C320DA078F8 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2850,8 +2897,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyEvent_tCC737454044642F99DE2CDD2F11E792AE59
 	KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:130>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E(__this, 1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:131>
 		KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 L_0 = __this->____keyEvent;
 		V_0 = L_0;
 		goto IL_0012;
@@ -2859,6 +2908,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyEvent_tCC737454044642F99DE2CDD2F11E792AE59
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:132>
 		KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 L_1 = V_0;
 		return L_1;
 	}
@@ -2872,6 +2922,7 @@ IL2CPP_EXTERN_C  KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 Event_get_as
 	_returnValue = Event_get_asKeyEvent_mD0AA1C05803D90E0A783C9EA73529C320DA078F8(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 Event_From_m52D110CDB4E411C0CD087B16307BDE77BC23FF6D (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 ___0_pointerEvent, const RuntimeMethod* method) 
 {
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_0;
@@ -2879,6 +2930,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:139>
 		il2cpp_codegen_initobj((&V_0), sizeof(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215));
 		(&V_0)->____type = 2;
 		PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 L_0 = ___0_pointerEvent;
@@ -2890,10 +2942,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:144>
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_2 = V_1;
 		return L_2;
 	}
 }
+// Method Definition Index: 93571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 Event_get_asPointerEvent_mC75B2F3DDE603A2B3DE0C60D92B55068225644B8 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2905,8 +2959,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281
 	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:150>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E(__this, 2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:151>
 		PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 L_0 = __this->____pointerEvent;
 		V_0 = L_0;
 		goto IL_0012;
@@ -2914,6 +2970,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:152>
 		PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 L_1 = V_0;
 		return L_1;
 	}
@@ -2927,6 +2984,7 @@ IL2CPP_EXTERN_C  PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05 Event_ge
 	_returnValue = Event_get_asPointerEvent_mC75B2F3DDE603A2B3DE0C60D92B55068225644B8(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 Event_From_mF881C0D16DE11006A13C131A3C1993F5D78F6A18 (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A ___0_textInputEvent, const RuntimeMethod* method) 
 {
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_0;
@@ -2934,6 +2992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:159>
 		il2cpp_codegen_initobj((&V_0), sizeof(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215));
 		(&V_0)->____type = 3;
 		TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A L_0 = ___0_textInputEvent;
@@ -2945,10 +3004,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:164>
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_2 = V_1;
 		return L_2;
 	}
 }
+// Method Definition Index: 93573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A Event_get_asTextInputEvent_m6E628742A95EFC058021FC9AABAF585BBA30FA8A (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2960,8 +3021,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInputEvent_t178912D1FB7425ABEAA189639883A
 	TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:170>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E(__this, 3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:171>
 		TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A L_0 = __this->____textInputEvent;
 		V_0 = L_0;
 		goto IL_0012;
@@ -2969,6 +3032,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInputEvent_t178912D1FB7425ABEAA189639883A
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:172>
 		TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A L_1 = V_0;
 		return L_1;
 	}
@@ -2982,6 +3046,7 @@ IL2CPP_EXTERN_C  TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A Event_
 	_returnValue = Event_get_asTextInputEvent_m6E628742A95EFC058021FC9AABAF585BBA30FA8A(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 Event_From_m331D95D6FD35530CC6BA309CF860C2F7EEE42E09 (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 ___0_imeCompositionEvent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2995,6 +3060,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:179>
 		il2cpp_codegen_initobj((&V_0), sizeof(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215));
 		(&V_0)->____type = 4;
 		IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 L_0 = ___0_imeCompositionEvent;
@@ -3009,10 +3075,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:185>
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_4 = V_1;
 		return L_4;
 	}
 }
+// Method Definition Index: 93575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 Event_get_asIMECompositionEvent_mD5CF3917637A15EB115398E8FD9B91A7BAD369A6 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3025,8 +3093,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IMECompositionEvent_tDB878E24C29EAF63886AD297
 	IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:191>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E(__this, 4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:192>
 		RuntimeObject* L_0 = __this->____managedEvent;
 		V_0 = ((*(IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4*)UnBox(L_0, IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4_il2cpp_TypeInfo_var)));
 		goto IL_0017;
@@ -3034,6 +3104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IMECompositionEvent_tDB878E24C29EAF63886AD297
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:193>
 		IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 L_1 = V_0;
 		return L_1;
 	}
@@ -3047,6 +3118,7 @@ IL2CPP_EXTERN_C  IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 E
 	_returnValue = Event_get_asIMECompositionEvent_mD5CF3917637A15EB115398E8FD9B91A7BAD369A6(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 Event_From_m8995BB56E86E91A662538FE60FDE8C6B20574353 (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F ___0_commandEvent, const RuntimeMethod* method) 
 {
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_0;
@@ -3054,6 +3126,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:200>
 		il2cpp_codegen_initobj((&V_0), sizeof(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215));
 		(&V_0)->____type = 5;
 		CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F L_0 = ___0_commandEvent;
@@ -3065,10 +3138,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:205>
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_2 = V_1;
 		return L_2;
 	}
 }
+// Method Definition Index: 93577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F Event_get_asCommandEvent_m0217C5C5EBDA55BC07434158EF4C314D9D4367D1 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3080,8 +3155,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD2
 	CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:211>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E(__this, 5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:212>
 		CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F L_0 = __this->____commandEvent;
 		V_0 = L_0;
 		goto IL_0012;
@@ -3089,6 +3166,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD2
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:213>
 		CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F L_1 = V_0;
 		return L_1;
 	}
@@ -3102,6 +3180,7 @@ IL2CPP_EXTERN_C  CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F Event_ge
 	_returnValue = Event_get_asCommandEvent_m0217C5C5EBDA55BC07434158EF4C314D9D4367D1(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 Event_From_m417C3DF8F0CC693B7A6AB6909D21136DA6E0F531 (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD ___0_navigationEvent, const RuntimeMethod* method) 
 {
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_0;
@@ -3109,6 +3188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:220>
 		il2cpp_codegen_initobj((&V_0), sizeof(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215));
 		(&V_0)->____type = 6;
 		NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD L_0 = ___0_navigationEvent;
@@ -3120,10 +3200,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Event_tDC1CE7179A25C1AC33BD07C5B4F161045A6722
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:225>
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 L_2 = V_1;
 		return L_2;
 	}
 }
+// Method Definition Index: 93579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD Event_get_asNavigationEvent_m7514BFFC317A37EA5AC2413A4A08FF1986C84461 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3135,8 +3217,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavigationEvent_t33FC4003A394B4773A3C23C5B0C1
 	NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:231>
 		il2cpp_codegen_runtime_class_init_inline(Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215_il2cpp_TypeInfo_var);
 		Event_Ensure_m74EAA1E0AAD1FBF4C2C5E2DEDDCB678254E9299E(__this, 6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:232>
 		NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD L_0 = __this->____navigationEvent;
 		V_0 = L_0;
 		goto IL_0012;
@@ -3144,6 +3228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavigationEvent_t33FC4003A394B4773A3C23C5B0C1
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:233>
 		NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD L_1 = V_0;
 		return L_1;
 	}
@@ -3157,6 +3242,7 @@ IL2CPP_EXTERN_C  NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD Event
 	_returnValue = Event_get_asNavigationEvent_m7514BFFC317A37EA5AC2413A4A08FF1986C84461(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Event__cctor_m6107FDB5923DDD2CF006C1C873302431C98454E3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3168,6 +3254,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Event__cctor_m6107FDB5923DDD2CF006C1C873
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:48>
 		TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3* L_0 = (TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3*)(TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3*)SZArrayNew(TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3_il2cpp_TypeInfo_var, (uint32_t)3);
 		TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3* L_1 = L_0;
 		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t6B29E28CA76F0BA495BF5BCF159255818D90CA55____B6599D21CE74F24FA42D57991D6B0D0C5770322C90AF734EEB36A37F74090137_FieldInfo_var) };
@@ -3217,9 +3304,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Event__cctor_m6107FDB5923DDD2CF006C1C873
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7 (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, uint32_t ___0_mod, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:47>
 		uint32_t L_0 = __this->____state;
 		uint32_t L_1 = ___0_mod;
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) <= ((uint32_t)0)))? 1 : 0);
@@ -3234,9 +3323,11 @@ IL2CPP_EXTERN_C  bool EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C
 	_returnValue = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(_thisAdjusted, ___0_mod, method);
 	return _returnValue;
 }
+// Method Definition Index: 93588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_get_isShiftPressed_m744DB3E0E9AB1E8642ADC89753F32FBEA0CDAB75 (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:49>
 		bool L_0;
 		L_0 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, 3, NULL);
 		return L_0;
@@ -3251,9 +3342,11 @@ IL2CPP_EXTERN_C  bool EventModifiers_get_isShiftPressed_m744DB3E0E9AB1E8642ADC89
 	_returnValue = EventModifiers_get_isShiftPressed_m744DB3E0E9AB1E8642ADC89753F32FBEA0CDAB75(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_get_isCtrlPressed_mBD0F785EB48BA04709114ADEB4E2A4A13A5A35BF (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:50>
 		bool L_0;
 		L_0 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)12), NULL);
 		return L_0;
@@ -3268,9 +3361,11 @@ IL2CPP_EXTERN_C  bool EventModifiers_get_isCtrlPressed_mBD0F785EB48BA04709114ADE
 	_returnValue = EventModifiers_get_isCtrlPressed_mBD0F785EB48BA04709114ADEB4E2A4A13A5A35BF(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_get_isAltPressed_m954BB57E4F88201642B1456F6FCA0EA150DACF1A (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:51>
 		bool L_0;
 		L_0 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)48), NULL);
 		return L_0;
@@ -3285,9 +3380,11 @@ IL2CPP_EXTERN_C  bool EventModifiers_get_isAltPressed_m954BB57E4F88201642B1456F6
 	_returnValue = EventModifiers_get_isAltPressed_m954BB57E4F88201642B1456F6FCA0EA150DACF1A(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_get_isMetaPressed_m4DB2C47378F2DC78FEEC776C1BB80DBA683AD8EA (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:52>
 		bool L_0;
 		L_0 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)192), NULL);
 		return L_0;
@@ -3302,9 +3399,11 @@ IL2CPP_EXTERN_C  bool EventModifiers_get_isMetaPressed_m4DB2C47378F2DC78FEEC776C
 	_returnValue = EventModifiers_get_isMetaPressed_m4DB2C47378F2DC78FEEC776C1BB80DBA683AD8EA(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_get_isCapsLockEnabled_m9BA2B54CBA7C6B2A03C2DC5465F7E19E9484C08D (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:53>
 		bool L_0;
 		L_0 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)256), NULL);
 		return L_0;
@@ -3319,9 +3418,11 @@ IL2CPP_EXTERN_C  bool EventModifiers_get_isCapsLockEnabled_m9BA2B54CBA7C6B2A03C2
 	_returnValue = EventModifiers_get_isCapsLockEnabled_m9BA2B54CBA7C6B2A03C2DC5465F7E19E9484C08D(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_get_isFunctionKeyPressed_mD221094212B21BA36C9A930253A5C8EC7C822CEE (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:55>
 		bool L_0;
 		L_0 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)1024), NULL);
 		return L_0;
@@ -3336,9 +3437,11 @@ IL2CPP_EXTERN_C  bool EventModifiers_get_isFunctionKeyPressed_mD221094212B21BA36
 	_returnValue = EventModifiers_get_isFunctionKeyPressed_mD221094212B21BA36C9A930253A5C8EC7C822CEE(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventModifiers_get_isNumericPressed_mCEBBBA209E22E1C0DF3F6266DDD39E572189A7DC (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:56>
 		bool L_0;
 		L_0 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)2048), NULL);
 		return L_0;
@@ -3353,10 +3456,12 @@ IL2CPP_EXTERN_C  bool EventModifiers_get_isNumericPressed_mCEBBBA209E22E1C0DF3F6
 	_returnValue = EventModifiers_get_isNumericPressed_mCEBBBA209E22E1C0DF3F6266DDD39E572189A7DC(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810 (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, uint32_t ___0_modifier, bool ___1_pressed, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:61>
 		bool L_0 = ___1_pressed;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -3366,6 +3471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventModifiers_SetPressed_m33664B1E54F26
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:62>
 		uint32_t L_2 = __this->____state;
 		uint32_t L_3 = ___0_modifier;
 		__this->____state = ((int32_t)((int32_t)L_2|(int32_t)L_3));
@@ -3374,6 +3480,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventModifiers_SetPressed_m33664B1E54F26
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:64>
 		uint32_t L_4 = __this->____state;
 		uint32_t L_5 = ___0_modifier;
 		__this->____state = ((int32_t)((int32_t)L_4&((~((int32_t)L_5)))));
@@ -3381,6 +3488,7 @@ IL_0016:
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:65>
 		return;
 	}
 }
@@ -3391,10 +3499,13 @@ IL2CPP_EXTERN_C  void EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6
 	_thisAdjusted = reinterpret_cast<EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*>(__this + _offset);
 	EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(_thisAdjusted, ___0_modifier, ___1_pressed, method);
 }
+// Method Definition Index: 93596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventModifiers_Reset_mF75724904B151CFD1F05B44D8C9851698A2D54C6 (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:69>
 		__this->____state = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:70>
 		return;
 	}
 }
@@ -3405,6 +3516,7 @@ IL2CPP_EXTERN_C  void EventModifiers_Reset_mF75724904B151CFD1F05B44D8C9851698A2D
 	_thisAdjusted = reinterpret_cast<EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*>(__this + _offset);
 	EventModifiers_Reset_mF75724904B151CFD1F05B44D8C9851698A2D54C6(_thisAdjusted, method);
 }
+// Method Definition Index: 93597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239 (String_t** ___0_str, String_t* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3418,6 +3530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventModifiers_Append_m24D4F13EDAC4A80EB
 	String_t* G_B3_0 = NULL;
 	String_t** G_B3_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:74>
 		String_t** L_0 = ___0_str;
 		String_t** L_1 = ___0_str;
 		String_t* L_2 = *((String_t**)L_1);
@@ -3452,9 +3565,11 @@ IL_001b:
 	{
 		*((String_t**)G_B3_1) = (String_t*)G_B3_0;
 		Il2CppCodeGenWriteBarrier((void**)(String_t**)G_B3_1, (void*)(String_t*)G_B3_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:75>
 		return;
 	}
 }
+// Method Definition Index: 93598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EventModifiers_ToString_m039F852BFE0EE0FAD27908AB1D494B8948BA42CA (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3489,8 +3604,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EventModifiers_ToString_m039F852BFE
 	bool V_12 = false;
 	String_t* V_13 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:79>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:80>
 		bool L_1;
 		L_1 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, 1, NULL);
 		V_1 = L_1;
@@ -3501,11 +3618,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EventModifiers_ToString_m039F852BFE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:81>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteral4C5BBEBD3140DB06EC7A21BA47DFA9C7559A99F7, NULL);
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:82>
 		bool L_3;
 		L_3 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, 2, NULL);
 		V_2 = L_3;
@@ -3516,11 +3635,13 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:83>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteralD2B79C21D9B39F954A915B14F102B6F3D8975EAE, NULL);
 	}
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:84>
 		bool L_5;
 		L_5 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, 4, NULL);
 		V_3 = L_5;
@@ -3531,11 +3652,13 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:85>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteral022E90CE77A648DBD52291A635A95142626B8CF8, NULL);
 	}
 
 IL_004f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:86>
 		bool L_7;
 		L_7 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, 8, NULL);
 		V_4 = L_7;
@@ -3546,11 +3669,13 @@ IL_004f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:87>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteral81F80851868927E203568DE8A10DB3F433C4BF71, NULL);
 	}
 
 IL_0069:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:88>
 		bool L_9;
 		L_9 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)16), NULL);
 		V_5 = L_9;
@@ -3561,11 +3686,13 @@ IL_0069:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:89>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteral14C2A16B84956DC3AB541CAEE58DF9F07B574453, NULL);
 	}
 
 IL_0084:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:90>
 		bool L_11;
 		L_11 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)32), NULL);
 		V_6 = L_11;
@@ -3576,11 +3703,13 @@ IL_0084:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:91>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteral3EFE087CAA308D7436BFA8C60A33FAAD1F34CBF4, NULL);
 	}
 
 IL_009f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:92>
 		bool L_13;
 		L_13 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)64), NULL);
 		V_7 = L_13;
@@ -3591,11 +3720,13 @@ IL_009f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:93>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteral823A4980BE73C785B7F1D4722D34D2BEFCFDADD3, NULL);
 	}
 
 IL_00ba:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:94>
 		bool L_15;
 		L_15 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)128), NULL);
 		V_8 = L_15;
@@ -3606,11 +3737,13 @@ IL_00ba:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:95>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteralFC37C3EB440353C9A5ABBB14BC63DE14B1025ABF, NULL);
 	}
 
 IL_00d8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:96>
 		bool L_17;
 		L_17 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)256), NULL);
 		V_9 = L_17;
@@ -3621,11 +3754,13 @@ IL_00d8:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:97>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteralB38665C16527ED65625114692BCCCD93847BDE75, NULL);
 	}
 
 IL_00f6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:98>
 		bool L_19;
 		L_19 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)512), NULL);
 		V_10 = L_19;
@@ -3636,11 +3771,13 @@ IL_00f6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:99>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteral55719EB9AC2C46AD841AE11B3BFB2E0D8CD3FCCE, NULL);
 	}
 
 IL_0114:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:100>
 		bool L_21;
 		L_21 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)1024), NULL);
 		V_11 = L_21;
@@ -3651,11 +3788,13 @@ IL_0114:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:101>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteralE49921B82CD25BE66C75680EA655E7CB7F13ED78, NULL);
 	}
 
 IL_0132:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:102>
 		bool L_23;
 		L_23 = EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline(__this, ((int32_t)2048), NULL);
 		V_12 = L_23;
@@ -3666,11 +3805,13 @@ IL_0132:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:103>
 		EventModifiers_Append_m24D4F13EDAC4A80EBFD909692A53B37BE6D90239((&V_0), _stringLiteralF63B096164E72FB3BEEF8557B6E16334F3A72861, NULL);
 	}
 
 IL_0150:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:104>
 		String_t* L_25 = V_0;
 		V_13 = L_25;
 		goto IL_0155;
@@ -3678,6 +3819,7 @@ IL_0150:
 
 IL_0155:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:105>
 		String_t* L_26 = V_13;
 		return L_26;
 	}
@@ -3779,9 +3921,11 @@ IL2CPP_EXTERN_C void IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9F
 	il2cpp_codegen_marshal_free_bstring(marshaled.___compositionString);
 	marshaled.___compositionString = NULL;
 }
+// Method Definition Index: 93601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IMECompositionEvent_set_timestamp_mCF0C8F7EC4CFDA5B52381D5484A81EB8B4E5D1B8 (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:19>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
@@ -3794,9 +3938,11 @@ IL2CPP_EXTERN_C  void IMECompositionEvent_set_timestamp_mCF0C8F7EC4CFDA5B52381D5
 	_thisAdjusted = reinterpret_cast<IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4*>(__this + _offset);
 	IMECompositionEvent_set_timestamp_mCF0C8F7EC4CFDA5B52381D5484A81EB8B4E5D1B8_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IMECompositionEvent_get_eventSource_m5A9262ED18044F734147AB4A65263C7E455B7CAB (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:20>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
@@ -3810,9 +3956,11 @@ IL2CPP_EXTERN_C  int32_t IMECompositionEvent_get_eventSource_m5A9262ED18044F7341
 	_returnValue = IMECompositionEvent_get_eventSource_m5A9262ED18044F734147AB4A65263C7E455B7CAB_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IMECompositionEvent_set_eventSource_mFDE0BE60BC1C8AF8EFCC6437C538446E4FC45F8D (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:20>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
@@ -3825,9 +3973,11 @@ IL2CPP_EXTERN_C  void IMECompositionEvent_set_eventSource_mFDE0BE60BC1C8AF8EFCC6
 	_thisAdjusted = reinterpret_cast<IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4*>(__this + _offset);
 	IMECompositionEvent_set_eventSource_mFDE0BE60BC1C8AF8EFCC6437C538446E4FC45F8D_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IMECompositionEvent_set_playerId_mD2E85CFEC4CCD2DCB0A3A09F73A588374BE27792 (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:21>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
@@ -3840,9 +3990,11 @@ IL2CPP_EXTERN_C  void IMECompositionEvent_set_playerId_mD2E85CFEC4CCD2DCB0A3A09F
 	_thisAdjusted = reinterpret_cast<IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4*>(__this + _offset);
 	IMECompositionEvent_set_playerId_mD2E85CFEC4CCD2DCB0A3A09F73A588374BE27792_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD IMECompositionEvent_get_eventModifiers_m4B212B13B5AA27343B784C20FA77266C1D741012 (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:22>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
@@ -3856,9 +4008,11 @@ IL2CPP_EXTERN_C  EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD IMECom
 	_returnValue = IMECompositionEvent_get_eventModifiers_m4B212B13B5AA27343B784C20FA77266C1D741012_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IMECompositionEvent_set_eventModifiers_m8E58584375A5E3CB51743803911AB4F1779C3035 (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:22>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
@@ -3871,6 +4025,7 @@ IL2CPP_EXTERN_C  void IMECompositionEvent_set_eventModifiers_m8E58584375A5E3CB51
 	_thisAdjusted = reinterpret_cast<IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4*>(__this + _offset);
 	IMECompositionEvent_set_eventModifiers_m8E58584375A5E3CB51743803911AB4F1779C3035_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IMECompositionEvent_ToString_m0E99A80480D5870682A59747BAD3E63AC45FFE1E (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3882,6 +4037,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IMECompositionEvent_ToString_m0E99A
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:26>
 		String_t* L_0 = __this->___compositionString;
 		String_t* L_1;
 		L_1 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral2AC3549DAF801F338CCAB46756787D8C30FE094A, L_0, _stringLiteral42646B33B50B6AA15E22733C8900716F0FE19E1D, NULL);
@@ -3891,6 +4047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IMECompositionEvent_ToString_m0E99A
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:27>
 		String_t* L_2 = V_0;
 		return L_2;
 	}
@@ -3912,9 +4069,11 @@ IL2CPP_EXTERN_C  String_t* IMECompositionEvent_ToString_m0E99A80480D5870682A5974
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyEvent_set_timestamp_mA1AC56751009BD6C8EF3FC6D2892860D6AC03990 (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:45>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
@@ -3927,9 +4086,11 @@ IL2CPP_EXTERN_C  void KeyEvent_set_timestamp_mA1AC56751009BD6C8EF3FC6D2892860D6A
 	_thisAdjusted = reinterpret_cast<KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931*>(__this + _offset);
 	KeyEvent_set_timestamp_mA1AC56751009BD6C8EF3FC6D2892860D6AC03990_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KeyEvent_get_eventSource_m9A74264E7C276EEFA5F603C1EA12BC23034CDE0D (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:46>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
@@ -3943,9 +4104,11 @@ IL2CPP_EXTERN_C  int32_t KeyEvent_get_eventSource_m9A74264E7C276EEFA5F603C1EA12B
 	_returnValue = KeyEvent_get_eventSource_m9A74264E7C276EEFA5F603C1EA12BC23034CDE0D_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyEvent_set_eventSource_m472DC90E7A9CC0B04F163CF606ACEF997493D0C5 (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:46>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
@@ -3958,9 +4121,11 @@ IL2CPP_EXTERN_C  void KeyEvent_set_eventSource_m472DC90E7A9CC0B04F163CF606ACEF99
 	_thisAdjusted = reinterpret_cast<KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931*>(__this + _offset);
 	KeyEvent_set_eventSource_m472DC90E7A9CC0B04F163CF606ACEF997493D0C5_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyEvent_set_playerId_m013ACE8EB81283F1EA7D201C1AC7E918E422304B (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:47>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
@@ -3973,9 +4138,11 @@ IL2CPP_EXTERN_C  void KeyEvent_set_playerId_m013ACE8EB81283F1EA7D201C1AC7E918E42
 	_thisAdjusted = reinterpret_cast<KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931*>(__this + _offset);
 	KeyEvent_set_playerId_m013ACE8EB81283F1EA7D201C1AC7E918E422304B_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD KeyEvent_get_eventModifiers_mF90EB0DF537425D3D09B1E095A2B9D24EE448782 (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:48>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
@@ -3989,9 +4156,11 @@ IL2CPP_EXTERN_C  EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD KeyEve
 	_returnValue = KeyEvent_get_eventModifiers_mF90EB0DF537425D3D09B1E095A2B9D24EE448782_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyEvent_set_eventModifiers_mBD0AFAC76018A0CCCDD5338471370A4B36C740E8 (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:48>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
@@ -4004,6 +4173,7 @@ IL2CPP_EXTERN_C  void KeyEvent_set_eventModifiers_mBD0AFAC76018A0CCCDD5338471370
 	_thisAdjusted = reinterpret_cast<KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931*>(__this + _offset);
 	KeyEvent_set_eventModifiers_mBD0AFAC76018A0CCCDD5338471370A4B36C740E8_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyEvent_ToString_mE3FC37D2498578B189857DDF16061937A8BB3EE0 (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4020,6 +4190,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyEvent_ToString_mE3FC37D2498578B1
 	int32_t V_1 = 0;
 	String_t* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:52>
 		int32_t L_0 = __this->___type;
 		V_1 = L_0;
 		int32_t L_1 = V_1;
@@ -4048,6 +4219,7 @@ IL_0012:
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:57>
 		int32_t L_4 = __this->___type;
 		int32_t L_5 = L_4;
 		RuntimeObject* L_6 = Box(Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_il2cpp_TypeInfo_var, &L_5);
@@ -4062,6 +4234,7 @@ IL_0018:
 
 IL_003b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:59>
 		int32_t L_11 = __this->___type;
 		int32_t L_12 = L_11;
 		RuntimeObject* L_13 = Box(Type_tBD67F20EC8969784B5377C5DC8F261E207A14792_il2cpp_TypeInfo_var, &L_12);
@@ -4076,6 +4249,7 @@ IL_003b:
 
 IL_005e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:61>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_18 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9(L_18, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_18, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KeyEvent_ToString_mE3FC37D2498578B189857DDF16061937A8BB3EE0_RuntimeMethod_var)));
@@ -4083,6 +4257,7 @@ IL_005e:
 
 IL_0064:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:63>
 		String_t* L_19 = V_2;
 		return L_19;
 	}
@@ -4112,13 +4287,16 @@ IL2CPP_EXTERN_C  String_t* KeyEvent_ToString_mE3FC37D2498578B189857DDF16061937A8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonsState_ShouldBeProcessed_m126DA2559EADCFC30EEDA11B38CB3AEA6DEA53C9 (int32_t ___0_keyCode, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:77>
 		int32_t L_0 = ___0_keyCode;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:78>
 		uint32_t L_1 = V_0;
 		V_1 = (bool)((((int32_t)((!(((uint32_t)L_1) <= ((uint32_t)((int32_t)319))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		goto IL_0011;
@@ -4126,14 +4304,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonsState_ShouldBeProcessed_m126DA255
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:79>
 		bool L_2 = V_1;
 		return L_2;
 	}
 }
+// Method Definition Index: 93616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonsState_GetUnchecked_mC4D05E5776EC19AF70558CD43A18E50DFAEF4276 (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, uint32_t ___0_index, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:84>
 		U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F* L_0 = (U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F*)(&__this->___buttons);
 		uint8_t* L_1 = (uint8_t*)(&L_0->___FixedElementField);
 		uint32_t L_2 = ___0_index;
@@ -4145,6 +4326,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonsState_GetUnchecked_mC4D05E5776EC1
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:85>
 		bool L_5 = V_0;
 		return L_5;
 	}
@@ -4158,9 +4340,11 @@ IL2CPP_EXTERN_C  bool ButtonsState_GetUnchecked_mC4D05E5776EC19AF70558CD43A18E50
 	_returnValue = ButtonsState_GetUnchecked_mC4D05E5776EC19AF70558CD43A18E50DFAEF4276_inline(_thisAdjusted, ___0_index, method);
 	return _returnValue;
 }
+// Method Definition Index: 93617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_SetUnchecked_m3DA8C3D711F89AA225C83E5AA3C715B7070090B8 (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, uint32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:90>
 		U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F* L_0 = (U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F*)(&__this->___buttons);
 		uint8_t* L_1 = (uint8_t*)(&L_0->___FixedElementField);
 		uint32_t L_2 = ___0_index;
@@ -4168,6 +4352,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_SetUnchecked_m3DA8C3D711F89
 		int32_t L_4 = *((uint8_t*)L_3);
 		uint32_t L_5 = ___0_index;
 		*((int8_t*)L_3) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_4|((int32_t)(uint8_t)((int32_t)(1<<((int32_t)(((int32_t)((int32_t)L_5&7))&((int32_t)31)))))))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:91>
 		return;
 	}
 }
@@ -4178,9 +4363,11 @@ IL2CPP_EXTERN_C  void ButtonsState_SetUnchecked_m3DA8C3D711F89AA225C83E5AA3C715B
 	_thisAdjusted = reinterpret_cast<ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*>(__this + _offset);
 	ButtonsState_SetUnchecked_m3DA8C3D711F89AA225C83E5AA3C715B7070090B8_inline(_thisAdjusted, ___0_index, method);
 }
+// Method Definition Index: 93618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_ClearUnchecked_mFE649DCAA069241AB35FAD93B54C638CBCA83E1D (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, uint32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:96>
 		U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F* L_0 = (U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F*)(&__this->___buttons);
 		uint8_t* L_1 = (uint8_t*)(&L_0->___FixedElementField);
 		uint32_t L_2 = ___0_index;
@@ -4188,6 +4375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_ClearUnchecked_mFE649DCAA06
 		int32_t L_4 = *((uint8_t*)L_3);
 		uint32_t L_5 = ___0_index;
 		*((int8_t*)L_3) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_4&((int32_t)(uint8_t)((~((int32_t)(1<<((int32_t)(((int32_t)((int32_t)L_5&7))&((int32_t)31)))))))))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:97>
 		return;
 	}
 }
@@ -4198,11 +4386,13 @@ IL2CPP_EXTERN_C  void ButtonsState_ClearUnchecked_mFE649DCAA069241AB35FAD93B54C6
 	_thisAdjusted = reinterpret_cast<ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*>(__this + _offset);
 	ButtonsState_ClearUnchecked_mFE649DCAA069241AB35FAD93B54C638CBCA83E1D_inline(_thisAdjusted, ___0_index, method);
 }
+// Method Definition Index: 93619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonsState_IsPressed_m077940991B13B5E5E8C73997B82358A9022D37C3 (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, int32_t ___0_keyCode, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:101>
 		int32_t L_0 = ___0_keyCode;
 		bool L_1;
 		L_1 = ButtonsState_ShouldBeProcessed_m126DA2559EADCFC30EEDA11B38CB3AEA6DEA53C9_inline(L_0, NULL);
@@ -4232,6 +4422,7 @@ IL_0013:
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:102>
 		bool L_4 = V_0;
 		return L_4;
 	}
@@ -4245,6 +4436,7 @@ IL2CPP_EXTERN_C  bool ButtonsState_IsPressed_m077940991B13B5E5E8C73997B82358A902
 	_returnValue = ButtonsState_IsPressed_m077940991B13B5E5E8C73997B82358A9022D37C3(_thisAdjusted, ___0_keyCode, method);
 	return _returnValue;
 }
+// Method Definition Index: 93620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ButtonsState_GetAllPressed_m116B75F1006DB83D41784159F9144CC01160A42E (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4253,6 +4445,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ButtonsState_GetAllPressed_m11
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* L_0 = (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025*)il2cpp_codegen_object_new(U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025_il2cpp_TypeInfo_var);
 		U3CGetAllPressedU3Ed__8__ctor_m8C8552F70A8A8587348EA83D7C7FAA761FE2FAFC(L_0, ((int32_t)-2), NULL);
@@ -4272,11 +4465,13 @@ IL2CPP_EXTERN_C  RuntimeObject* ButtonsState_GetAllPressed_m116B75F1006DB83D4178
 	_returnValue = ButtonsState_GetAllPressed_m116B75F1006DB83D41784159F9144CC01160A42E(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_SetPressed_m83A234B0D8B922BC8797FB9DB61AF4B26545F9EA (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, int32_t ___0_keyCode, bool ___1_pressed, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:113>
 		int32_t L_0 = ___0_keyCode;
 		bool L_1;
 		L_1 = ButtonsState_ShouldBeProcessed_m126DA2559EADCFC30EEDA11B38CB3AEA6DEA53C9_inline(L_0, NULL);
@@ -4288,11 +4483,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_SetPressed_m83A234B0D8B922B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:114>
 		goto IL_0027;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:115>
 		bool L_3 = ___1_pressed;
 		V_1 = L_3;
 		bool L_4 = V_1;
@@ -4302,6 +4499,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:116>
 		int32_t L_5 = ___0_keyCode;
 		ButtonsState_SetUnchecked_m3DA8C3D711F89AA225C83E5AA3C715B7070090B8_inline(__this, L_5, NULL);
 		goto IL_0027;
@@ -4309,12 +4507,14 @@ IL_0010:
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:118>
 		int32_t L_6 = ___0_keyCode;
 		ButtonsState_ClearUnchecked_mFE649DCAA069241AB35FAD93B54C638CBCA83E1D_inline(__this, L_6, NULL);
 	}
 
 IL_0027:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:119>
 		return;
 	}
 }
@@ -4325,27 +4525,32 @@ IL2CPP_EXTERN_C  void ButtonsState_SetPressed_m83A234B0D8B922BC8797FB9DB61AF4B26
 	_thisAdjusted = reinterpret_cast<ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*>(__this + _offset);
 	ButtonsState_SetPressed_m83A234B0D8B922BC8797FB9DB61AF4B26545F9EA(_thisAdjusted, ___0_keyCode, ___1_pressed, method);
 }
+// Method Definition Index: 93622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_Reset_m2682450F34125FB2DB313B9F9528F27FCE18F10B (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:123>
 		V_0 = 0;
 		goto IL_0018;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:124>
 		U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F* L_0 = (U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F*)(&__this->___buttons);
 		uint8_t* L_1 = (uint8_t*)(&L_0->___FixedElementField);
 		int32_t L_2 = V_0;
 		*((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_1, L_2))) = (int8_t)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:123>
 		int32_t L_3 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:123>
 		int32_t L_4 = V_0;
 		V_1 = (bool)((((int64_t)((int64_t)L_4)) < ((int64_t)((int64_t)((int32_t)40))))? 1 : 0);
 		bool L_5 = V_1;
@@ -4355,6 +4560,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:125>
 		return;
 	}
 }
@@ -4365,6 +4571,7 @@ IL2CPP_EXTERN_C  void ButtonsState_Reset_m2682450F34125FB2DB313B9F9528F27FCE18F1
 	_thisAdjusted = reinterpret_cast<ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*>(__this + _offset);
 	ButtonsState_Reset_m2682450F34125FB2DB313B9F9528F27FCE18F10B(_thisAdjusted, method);
 }
+// Method Definition Index: 93623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ButtonsState_ToString_m0F4594EDB720B831AF8A808B19FB753687C6D4E0 (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4376,6 +4583,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ButtonsState_ToString_m0F4594EDB720
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:129>
 		RuntimeObject* L_0;
 		L_0 = ButtonsState_GetAllPressed_m116B75F1006DB83D41784159F9144CC01160A42E(__this, NULL);
 		String_t* L_1;
@@ -4386,6 +4594,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ButtonsState_ToString_m0F4594EDB720
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:130>
 		String_t* L_2 = V_0;
 		return L_2;
 	}
@@ -4407,8 +4616,10 @@ IL2CPP_EXTERN_C  String_t* ButtonsState_ToString_m0F4594EDB720B831AF8A808B19FB75
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAllPressedU3Ed__8__ctor_m8C8552F70A8A8587348EA83D7C7FAA761FE2FAFC (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		int32_t L_0 = ___0_U3CU3E1__state;
@@ -4419,12 +4630,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAllPressedU3Ed__8__ctor_m8C8552F70
 		return;
 	}
 }
+// Method Definition Index: 93625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAllPressedU3Ed__8_System_IDisposable_Dispose_mD67C2F0EAAAEE6926CD4AC4D2734CE54C47A13B0 (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		return;
 	}
 }
+// Method Definition Index: 93626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CGetAllPressedU3Ed__8_MoveNext_mFF4FCA890D6EFCE55889A3ED26B19FBEFA430A26 (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -4474,12 +4688,14 @@ IL_0016:
 IL_0018:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:106>
 		__this->___U3CindexU3E5__1 = 0;
 		goto IL_006a;
 	}
 
 IL_0029:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:107>
 		ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* L_3 = (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*)(&__this->___U3CU3E4__this);
 		uint32_t L_4 = __this->___U3CindexU3E5__1;
 		bool L_5;
@@ -4492,6 +4708,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:108>
 		uint32_t L_7 = __this->___U3CindexU3E5__1;
 		__this->___U3CU3E2__current = L_7;
 		__this->___U3CU3E1__state = 1;
@@ -4505,6 +4722,7 @@ IL_0053:
 
 IL_005a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:106>
 		uint32_t L_8 = __this->___U3CindexU3E5__1;
 		V_2 = ((int32_t)il2cpp_codegen_add((int32_t)L_8, 1));
 		uint32_t L_9 = V_2;
@@ -4513,6 +4731,7 @@ IL_005a:
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:106>
 		uint32_t L_10 = __this->___U3CindexU3E5__1;
 		V_3 = (bool)((((int32_t)((!(((uint32_t)L_10) <= ((uint32_t)((int32_t)319))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_11 = V_3;
@@ -4522,24 +4741,30 @@ IL_006a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:109>
 		return (bool)0;
 	}
 }
+// Method Definition Index: 93627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CGetAllPressedU3Ed__8_System_Collections_Generic_IEnumeratorU3CUnityEngine_KeyCodeU3E_get_Current_m9FA8FB822995457B3CDADEE6C0278F5E2C1067BF (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->___U3CU3E2__current;
 		return L_0;
 	}
 }
+// Method Definition Index: 93628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAllPressedU3Ed__8_System_Collections_IEnumerator_Reset_mB8C1C41D870E7EFAF0516AE611AAF503709BCB6F (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
 		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CGetAllPressedU3Ed__8_System_Collections_IEnumerator_Reset_mB8C1C41D870E7EFAF0516AE611AAF503709BCB6F_RuntimeMethod_var)));
 	}
 }
+// Method Definition Index: 93629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetAllPressedU3Ed__8_System_Collections_IEnumerator_get_Current_m395E0286389BAE77432556983BFB0C0AB9D3F2A4 (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4548,6 +4773,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetAllPressedU3Ed__8_System
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyCode_t75B9ECCC26D858F55040DDFF9523681E996D17E9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->___U3CU3E2__current;
 		int32_t L_1 = L_0;
@@ -4555,6 +4781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetAllPressedU3Ed__8_System
 		return L_2;
 	}
 }
+// Method Definition Index: 93630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetAllPressedU3Ed__8_System_Collections_Generic_IEnumerableU3CUnityEngine_KeyCodeU3E_GetEnumerator_m475A854517EAA3EA6300293F7DAD75C8592268C7 (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4563,6 +4790,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetAllPressedU3Ed__8_System
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* V_0 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
@@ -4603,8 +4831,10 @@ IL_0029:
 		return L_6;
 	}
 }
+// Method Definition Index: 93631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetAllPressedU3Ed__8_System_Collections_IEnumerable_GetEnumerator_mE300D47FFB199FE609D6FF18294D4A75BD88B7BA (U3CGetAllPressedU3Ed__8_tE9DBF3DD3A928210874A48C12F8C4BE8A3662025* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		RuntimeObject* L_0;
 		L_0 = U3CGetAllPressedU3Ed__8_System_Collections_Generic_IEnumerableU3CUnityEngine_KeyCodeU3E_GetEnumerator_m475A854517EAA3EA6300293F7DAD75C8592268C7(__this, NULL);
@@ -4705,9 +4935,11 @@ IL2CPP_EXTERN_C void NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_m
 IL2CPP_EXTERN_C void NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_marshal_com_cleanup(NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 93632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavigationEvent_set_timestamp_mA6CDDEB6A1C29A64AD4B42203ECAB1A628E88983 (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:57>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
@@ -4720,9 +4952,11 @@ IL2CPP_EXTERN_C  void NavigationEvent_set_timestamp_mA6CDDEB6A1C29A64AD4B42203EC
 	_thisAdjusted = reinterpret_cast<NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD*>(__this + _offset);
 	NavigationEvent_set_timestamp_mA6CDDEB6A1C29A64AD4B42203ECAB1A628E88983_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavigationEvent_get_eventSource_mD35D875FBB7FA557068DF25BB145292A6EF9FBA0 (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:58>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
@@ -4736,9 +4970,11 @@ IL2CPP_EXTERN_C  int32_t NavigationEvent_get_eventSource_mD35D875FBB7FA557068DF2
 	_returnValue = NavigationEvent_get_eventSource_mD35D875FBB7FA557068DF25BB145292A6EF9FBA0_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavigationEvent_set_eventSource_m74427FF1CC7AA5430F1FEF37F9BA4D50BE5CB2B3 (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:58>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
@@ -4751,9 +4987,11 @@ IL2CPP_EXTERN_C  void NavigationEvent_set_eventSource_m74427FF1CC7AA5430F1FEF37F
 	_thisAdjusted = reinterpret_cast<NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD*>(__this + _offset);
 	NavigationEvent_set_eventSource_m74427FF1CC7AA5430F1FEF37F9BA4D50BE5CB2B3_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavigationEvent_set_playerId_mA2E0FFCDFE0D345A8DFF67E567099CDF1A637F36 (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:59>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
@@ -4766,9 +5004,11 @@ IL2CPP_EXTERN_C  void NavigationEvent_set_playerId_mA2E0FFCDFE0D345A8DFF67E56709
 	_thisAdjusted = reinterpret_cast<NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD*>(__this + _offset);
 	NavigationEvent_set_playerId_mA2E0FFCDFE0D345A8DFF67E567099CDF1A637F36_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD NavigationEvent_get_eventModifiers_mA4BA9D05B5E5E327B9E5A1889202FA12518AB815 (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:60>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
@@ -4782,9 +5022,11 @@ IL2CPP_EXTERN_C  EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD Naviga
 	_returnValue = NavigationEvent_get_eventModifiers_mA4BA9D05B5E5E327B9E5A1889202FA12518AB815_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavigationEvent_set_eventModifiers_m1B4B8E45D1892C2357EF0933D51A613D3156076E (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:60>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
@@ -4797,6 +5039,7 @@ IL2CPP_EXTERN_C  void NavigationEvent_set_eventModifiers_m1B4B8E45D1892C2357EF09
 	_thisAdjusted = reinterpret_cast<NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD*>(__this + _offset);
 	NavigationEvent_set_eventModifiers_m1B4B8E45D1892C2357EF0933D51A613D3156076E_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NavigationEvent_ToString_mD59B9C574F8B542874908EF4266F0D9B09E06667 (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4823,6 +5066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NavigationEvent_ToString_mD59B9C574
 	String_t* G_B6_1 = NULL;
 	String_t* G_B6_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:64>
 		int32_t L_0 = __this->___type;
 		int32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(Type_tDA196B70B848DC5CD4982EBF31E0945B199A68C7_il2cpp_TypeInfo_var, &L_1);
@@ -4896,6 +5140,7 @@ IL_0060:
 
 IL_0068:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:67>
 		String_t* L_15 = V_0;
 		return L_15;
 	}
@@ -4909,6 +5154,7 @@ IL2CPP_EXTERN_C  String_t* NavigationEvent_ToString_mD59B9C574F8B542874908EF4266
 	_returnValue = NavigationEvent_ToString_mD59B9C574F8B542874908EF4266F0D9B09E06667(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavigationEvent_DetermineMoveDirection_m5005119A9F96003CE27FDDAC93357DE82BCB11D7 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_vec, float ___1_deadZone, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -4917,6 +5163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavigationEvent_DetermineMoveDirectio
 	int32_t G_B6_0 = 0;
 	int32_t G_B10_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:77>
 		float L_0;
 		L_0 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&___0_vec), NULL);
 		float L_1 = ___1_deadZone;
@@ -4929,12 +5176,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavigationEvent_DetermineMoveDirectio
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:78>
 		V_1 = 0;
 		goto IL_0059;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:80>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_vec;
 		float L_5 = L_4.___x;
 		float L_6;
@@ -4951,6 +5200,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:81>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = ___0_vec;
 		float L_12 = L_11.___x;
 		if ((((float)L_12) > ((float)(0.0f))))
@@ -4976,6 +5226,7 @@ IL_0042:
 
 IL_0045:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:82>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = ___0_vec;
 		float L_14 = L_13.___y;
 		if ((((float)L_14) > ((float)(0.0f))))
@@ -5001,6 +5252,7 @@ IL_0056:
 
 IL_0059:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:83>
 		int32_t L_15 = V_1;
 		return L_15;
 	}
@@ -5225,10 +5477,12 @@ IL2CPP_EXTERN_C void PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_mars
 IL2CPP_EXTERN_C void PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_marshal_com_cleanup(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 93640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PointerEvent_get_isPrimaryPointer_mEA57B41D6996C4107CDBE1133C92EBAE58EFA007 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:109>
 		int32_t L_0 = __this->___pointerIndex;
 		if (!L_0)
 		{
@@ -5261,9 +5515,11 @@ IL2CPP_EXTERN_C  bool PointerEvent_get_isPrimaryPointer_mEA57B41D6996C4107CDBE11
 	_returnValue = PointerEvent_get_isPrimaryPointer_mEA57B41D6996C4107CDBE1133C92EBAE58EFA007(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 PointerEvent_get_worldRay_m33290A34554F651A1E6A24FBA876D171679FAEA7 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:145>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___worldPosition;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1 = __this->___worldOrientation;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
@@ -5285,9 +5541,11 @@ IL2CPP_EXTERN_C  Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 PointerEvent_get_
 	_returnValue = PointerEvent_get_worldRay_m33290A34554F651A1E6A24FBA876D171679FAEA7(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PointerEvent_get_azimuth_m5FD6788924C58898C59D2D093790102216EA4B6E (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:164>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___tilt;
 		float L_1;
 		L_1 = InputManagerProvider_TiltToAzimuth_mC2FB72765B15A126F063508C9D56F63FA7B20FA9(L_0, NULL);
@@ -5303,9 +5561,11 @@ IL2CPP_EXTERN_C  float PointerEvent_get_azimuth_m5FD6788924C58898C59D2D093790102
 	_returnValue = PointerEvent_get_azimuth_m5FD6788924C58898C59D2D093790102216EA4B6E(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PointerEvent_get_altitude_m96D1D73F089B16CDFD1D199A07C310E5456124B4 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:165>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___tilt;
 		float L_1;
 		L_1 = InputManagerProvider_TiltToAltitude_m817A8B10D8C02599C90079F527B7748F704EF33F(L_0, NULL);
@@ -5321,9 +5581,11 @@ IL2CPP_EXTERN_C  float PointerEvent_get_altitude_m96D1D73F089B16CDFD1D199A07C310
 	_returnValue = PointerEvent_get_altitude_m96D1D73F089B16CDFD1D199A07C310E5456124B4(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E PointerEvent_get_timestamp_m5A833B8F7FC3F775DD8D6FA05E7A3AA86A3D5035 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:214>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = __this->___U3CtimestampU3Ek__BackingField;
 		return L_0;
 	}
@@ -5337,9 +5599,11 @@ IL2CPP_EXTERN_C  DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E PointerE
 	_returnValue = PointerEvent_get_timestamp_m5A833B8F7FC3F775DD8D6FA05E7A3AA86A3D5035_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerEvent_set_timestamp_m1332F1F26A4457114C873F78D1F8B486D65B5AD6 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:214>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
@@ -5352,9 +5616,11 @@ IL2CPP_EXTERN_C  void PointerEvent_set_timestamp_m1332F1F26A4457114C873F78D1F8B4
 	_thisAdjusted = reinterpret_cast<PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05*>(__this + _offset);
 	PointerEvent_set_timestamp_m1332F1F26A4457114C873F78D1F8B486D65B5AD6_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PointerEvent_get_eventSource_m433AD39B323BF13AE165F5F9D025444092FAEB33 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:215>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
@@ -5368,9 +5634,11 @@ IL2CPP_EXTERN_C  int32_t PointerEvent_get_eventSource_m433AD39B323BF13AE165F5F9D
 	_returnValue = PointerEvent_get_eventSource_m433AD39B323BF13AE165F5F9D025444092FAEB33_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerEvent_set_eventSource_mE12591C4D25BCF5EB9DD502688B73CC5F59A7AD0 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:215>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
@@ -5383,9 +5651,11 @@ IL2CPP_EXTERN_C  void PointerEvent_set_eventSource_mE12591C4D25BCF5EB9DD502688B7
 	_thisAdjusted = reinterpret_cast<PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05*>(__this + _offset);
 	PointerEvent_set_eventSource_mE12591C4D25BCF5EB9DD502688B73CC5F59A7AD0_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerEvent_set_playerId_m33852BB774BBD9AB5868145E1B1069658FEA4E2B (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:216>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
@@ -5398,9 +5668,11 @@ IL2CPP_EXTERN_C  void PointerEvent_set_playerId_m33852BB774BBD9AB5868145E1B10696
 	_thisAdjusted = reinterpret_cast<PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05*>(__this + _offset);
 	PointerEvent_set_playerId_m33852BB774BBD9AB5868145E1B1069658FEA4E2B_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD PointerEvent_get_eventModifiers_m5C238F94AA34FB172F4D7256E5D68E838E3C5A05 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:217>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
@@ -5414,9 +5686,11 @@ IL2CPP_EXTERN_C  EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD Pointe
 	_returnValue = PointerEvent_get_eventModifiers_m5C238F94AA34FB172F4D7256E5D68E838E3C5A05_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerEvent_set_eventModifiers_mECB5C87AE58191D859769627A924B1DF137C168A (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:217>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
@@ -5429,6 +5703,7 @@ IL2CPP_EXTERN_C  void PointerEvent_set_eventModifiers_mECB5C87AE58191D859769627A
 	_thisAdjusted = reinterpret_cast<PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05*>(__this + _offset);
 	PointerEvent_set_eventModifiers_mECB5C87AE58191D859769627A924B1DF137C168A_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PointerEvent_ToString_m7DA27740BA43C97712A917546C18AD0A1C2BCBA3 (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5472,6 +5747,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PointerEvent_ToString_m7DA27740BA43
 	String_t* G_B5_4 = NULL;
 	String_t* G_B9_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:221>
 		int32_t L_0;
 		L_0 = PointerEvent_get_eventSource_m433AD39B323BF13AE165F5F9D025444092FAEB33_inline(__this, NULL);
 		if ((((int32_t)L_0) == ((int32_t)4)))
@@ -5581,6 +5857,7 @@ IL_008b:
 IL_0096:
 	{
 		V_0 = G_B6_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:222>
 		int32_t L_33;
 		L_33 = PointerEvent_get_eventSource_m433AD39B323BF13AE165F5F9D025444092FAEB33_inline(__this, NULL);
 		if ((((int32_t)L_33) == ((int32_t)5)))
@@ -5641,18 +5918,21 @@ IL_00a7:
 IL_0107:
 	{
 		V_1 = G_B9_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:223>
 		int32_t L_58 = __this->___displayIndex;
 		int32_t L_59 = L_58;
 		RuntimeObject* L_60 = Box(il2cpp_defaults.int32_class, &L_59);
 		String_t* L_61;
 		L_61 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral7D6E5FDEB491DECEE73B5E99C4D07D62BEF05FFF, L_60, NULL);
 		V_2 = L_61;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:224>
 		String_t* L_62 = V_0;
 		String_t* L_63 = V_1;
 		String_t* L_64 = V_2;
 		String_t* L_65;
 		L_65 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_62, L_63, L_64, NULL);
 		V_3 = L_65;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:226>
 		int32_t L_66 = __this->___type;
 		V_5 = L_66;
 		int32_t L_67 = V_5;
@@ -5688,6 +5968,7 @@ IL_0107:
 
 IL_0155:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:229>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_69 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)5);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_70 = L_69;
 		int32_t L_71 = __this->___type;
@@ -5730,6 +6011,7 @@ IL_0155:
 
 IL_01a8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:231>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_89 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_90 = L_89;
 		int32_t L_91 = __this->___type;
@@ -5765,6 +6047,7 @@ IL_01a8:
 
 IL_01ed:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:234>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_105 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)6);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_106 = L_105;
 		int32_t L_107 = __this->___type;
@@ -5814,6 +6097,7 @@ IL_01ed:
 
 IL_024b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:236>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_129 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_130 = L_129;
 		int32_t L_131 = __this->___type;
@@ -5849,6 +6133,7 @@ IL_024b:
 
 IL_028d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:238>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_145 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9(L_145, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_145, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PointerEvent_ToString_m7DA27740BA43C97712A917546C18AD0A1C2BCBA3_RuntimeMethod_var)));
@@ -5856,6 +6141,7 @@ IL_028d:
 
 IL_0293:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:240>
 		String_t* L_146 = V_6;
 		return L_146;
 	}
@@ -5869,11 +6155,13 @@ IL2CPP_EXTERN_C  String_t* PointerEvent_ToString_m7DA27740BA43C97712A917546C18AD
 	_returnValue = PointerEvent_ToString_m7DA27740BA43C97712A917546C18AD0A1C2BCBA3(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t PointerEvent_ButtonFromButtonIndex_m4BA98848B3FA71D2A8FA446BEE3162F98EF0F256 (int32_t ___0_index, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:275>
 		int32_t L_0 = ___0_index;
 		if ((((int32_t)L_0) <= ((int32_t)((int32_t)31))))
 		{
@@ -5899,6 +6187,7 @@ IL_000f:
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:276>
 		uint32_t L_2 = V_0;
 		return L_2;
 	}
@@ -5927,10 +6216,12 @@ IL_0012:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_Set_m52DB679AB8DF80E2E34A72654B66F922DD835032 (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* __this, uint32_t ___0_button, bool ___1_pressed, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:249>
 		bool L_0 = ___1_pressed;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -5940,6 +6231,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_Set_m52DB679AB8DF80E2E34A72
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:250>
 		uint32_t L_2 = __this->____state;
 		uint32_t L_3 = ___0_button;
 		__this->____state = ((int32_t)((int32_t)L_2|(int32_t)L_3));
@@ -5948,6 +6240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_Set_m52DB679AB8DF80E2E34A72
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:252>
 		uint32_t L_4 = __this->____state;
 		uint32_t L_5 = ___0_button;
 		__this->____state = ((int32_t)((int32_t)L_4&((~((int32_t)L_5)))));
@@ -5955,6 +6248,7 @@ IL_0016:
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:253>
 		return;
 	}
 }
@@ -5965,10 +6259,12 @@ IL2CPP_EXTERN_C  void ButtonsState_Set_m52DB679AB8DF80E2E34A72654B66F922DD835032
 	_thisAdjusted = reinterpret_cast<ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996*>(__this + _offset);
 	ButtonsState_Set_m52DB679AB8DF80E2E34A72654B66F922DD835032_inline(_thisAdjusted, ___0_button, ___1_pressed, method);
 }
+// Method Definition Index: 93654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonsState_Get_mE6798B0C21BCA75C5CB52BDA200536F9EE3E9893 (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* __this, uint32_t ___0_button, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:258>
 		uint32_t L_0 = __this->____state;
 		uint32_t L_1 = ___0_button;
 		V_0 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) <= ((uint32_t)0)))? 1 : 0);
@@ -5977,6 +6273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonsState_Get_mE6798B0C21BCA75C5CB52B
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:259>
 		bool L_2 = V_0;
 		return L_2;
 	}
@@ -5990,10 +6287,13 @@ IL2CPP_EXTERN_C  bool ButtonsState_Get_mE6798B0C21BCA75C5CB52BDA200536F9EE3E9893
 	_returnValue = ButtonsState_Get_mE6798B0C21BCA75C5CB52BDA200536F9EE3E9893_inline(_thisAdjusted, ___0_button, method);
 	return _returnValue;
 }
+// Method Definition Index: 93655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonsState_Reset_mD96D8954FBCB9ED51CC3D35A0E8A7BAD6B3088AF (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:264>
 		__this->____state = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:265>
 		return;
 	}
 }
@@ -6004,6 +6304,7 @@ IL2CPP_EXTERN_C  void ButtonsState_Reset_mD96D8954FBCB9ED51CC3D35A0E8A7BAD6B3088
 	_thisAdjusted = reinterpret_cast<ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996*>(__this + _offset);
 	ButtonsState_Reset_mD96D8954FBCB9ED51CC3D35A0E8A7BAD6B3088AF_inline(_thisAdjusted, method);
 }
+// Method Definition Index: 93656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ButtonsState_ToString_mDE2CA355C9C0F9A18F6E52599AF852CAF5B73758 (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6014,6 +6315,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ButtonsState_ToString_mDE2CA355C9C0
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:269>
 		uint32_t L_0 = __this->____state;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(il2cpp_defaults.uint32_class, &L_1);
@@ -6025,6 +6327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ButtonsState_ToString_mDE2CA355C9C0
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:270>
 		String_t* L_4 = V_0;
 		return L_4;
 	}
@@ -6108,9 +6411,11 @@ IL2CPP_EXTERN_C void TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_ma
 IL2CPP_EXTERN_C void TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_marshal_com_cleanup(TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 93657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextInputEvent_set_timestamp_m44508CDEF51657A9AEAFB68194E0527AFD7F262B (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:24>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
@@ -6123,9 +6428,11 @@ IL2CPP_EXTERN_C  void TextInputEvent_set_timestamp_m44508CDEF51657A9AEAFB68194E0
 	_thisAdjusted = reinterpret_cast<TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A*>(__this + _offset);
 	TextInputEvent_set_timestamp_m44508CDEF51657A9AEAFB68194E0527AFD7F262B_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TextInputEvent_get_eventSource_mD08759B60A91AAC1DD74CD97AABA7F47C1332CF2 (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:25>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
@@ -6139,9 +6446,11 @@ IL2CPP_EXTERN_C  int32_t TextInputEvent_get_eventSource_mD08759B60A91AAC1DD74CD9
 	_returnValue = TextInputEvent_get_eventSource_mD08759B60A91AAC1DD74CD97AABA7F47C1332CF2_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextInputEvent_set_eventSource_m9489D4075B4EF62E68A557B4A569989C11382340 (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:25>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
@@ -6154,9 +6463,11 @@ IL2CPP_EXTERN_C  void TextInputEvent_set_eventSource_m9489D4075B4EF62E68A557B4A5
 	_thisAdjusted = reinterpret_cast<TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A*>(__this + _offset);
 	TextInputEvent_set_eventSource_m9489D4075B4EF62E68A557B4A569989C11382340_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextInputEvent_set_playerId_mCEC6B21B1EDC0D9E8244CF4519C5FDE05119AC2D (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:26>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
@@ -6169,9 +6480,11 @@ IL2CPP_EXTERN_C  void TextInputEvent_set_playerId_mCEC6B21B1EDC0D9E8244CF4519C5F
 	_thisAdjusted = reinterpret_cast<TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A*>(__this + _offset);
 	TextInputEvent_set_playerId_mCEC6B21B1EDC0D9E8244CF4519C5FDE05119AC2D_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD TextInputEvent_get_eventModifiers_m0C34160E76D9DE9F4D307C6EDF4BBF7319BB6E78 (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:27>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
@@ -6185,9 +6498,11 @@ IL2CPP_EXTERN_C  EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD TextIn
 	_returnValue = TextInputEvent_get_eventModifiers_m0C34160E76D9DE9F4D307C6EDF4BBF7319BB6E78_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextInputEvent_set_eventModifiers_mA544AB38AD48B6538B27806943DA654223501B2E (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:27>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
@@ -6200,6 +6515,7 @@ IL2CPP_EXTERN_C  void TextInputEvent_set_eventModifiers_mA544AB38AD48B6538B27806
 	_thisAdjusted = reinterpret_cast<TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A*>(__this + _offset);
 	TextInputEvent_set_eventModifiers_mA544AB38AD48B6538B27806943DA654223501B2E_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextInputEvent_ToString_m14C55E0242789C632CFE6B231E3C5844BB9C8ABB (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6212,6 +6528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextInputEvent_ToString_m14C55E0242
 	String_t* V_1 = NULL;
 	String_t* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:31>
 		Il2CppChar L_0 = __this->___character;
 		if (!L_0)
 		{
@@ -6236,6 +6553,7 @@ IL_0016:
 IL_001b:
 	{
 		V_0 = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:32>
 		Il2CppChar L_4 = __this->___character;
 		int32_t L_5 = ((int32_t)L_4);
 		RuntimeObject* L_6 = Box(il2cpp_defaults.int32_class, &L_5);
@@ -6248,6 +6566,7 @@ IL_001b:
 
 IL_0035:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:33>
 		String_t* L_9 = V_1;
 		return L_9;
 	}
@@ -6269,6 +6588,7 @@ IL2CPP_EXTERN_C  String_t* TextInputEvent_ToString_m14C55E0242789C632CFE6B231E3C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Subscribe_mDA1DA0F3B3EA77F679ED647F473D4491DD7B5F14 (EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* ___0_handler, int32_t ___1_priority, Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___2_playerId, TypeU5BU5D_t386A95FC3A42CDDC6693AD26E6C6B717BEFC82B3* ___3_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6291,8 +6611,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Subscribe_mDA1DA0F3B3EA77F
 	Comparison_1_t2018CA0ED02A280E24DB112F562FB22B91B0517D* G_B1_0 = NULL;
 	List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:37>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Bootstrap_mA2AA0ECBBE7FA4233E0CD4C988B3C3E1419AA130(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:39>
 		List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* L_0 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->____registrations;
 		il2cpp_codegen_initobj((&V_0), sizeof(Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7));
 		EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* L_1 = ___0_handler;
@@ -6310,6 +6632,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Subscribe_mDA1DA0F3B3EA77F
 		Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 L_6 = V_0;
 		NullCheck(L_0);
 		List_1_Add_m87C106126391B4F20D78F967F557F3B02E2A1353_inline(L_0, L_6, List_1_Add_m87C106126391B4F20D78F967F557F3B02E2A1353_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:46>
 		List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* L_7 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->____registrations;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_il2cpp_TypeInfo_var);
 		Comparison_1_t2018CA0ED02A280E24DB112F562FB22B91B0517D* L_8 = ((U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_il2cpp_TypeInfo_var))->___U3CU3E9__7_0;
@@ -6339,9 +6662,11 @@ IL_0064:
 	{
 		NullCheck(G_B2_1);
 		List_1_Sort_mE88F1DC9DD82A7FF1777CF71CAA2FBD48ABB3A7C(G_B2_1, G_B2_0, List_1_Sort_mE88F1DC9DD82A7FF1777CF71CAA2FBD48ABB3A7C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:47>
 		return;
 	}
 }
+// Method Definition Index: 93665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Unsubscribe_m6F860CB50CC55FADF5727DEDD868F25ED4848244 (EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* ___0_handler, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6364,6 +6689,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Unsubscribe_m6F860CB50CC55
 		NullCheck(L_1);
 		L_1->___handler = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___handler), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:51>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* L_3 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->____registrations;
 		U3CU3Ec__DisplayClass8_0_tABA7BC934EAA21D10FF7034A3373786D3B7D9727* L_4 = V_0;
@@ -6372,9 +6698,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Unsubscribe_m6F860CB50CC55
 		NullCheck(L_3);
 		int32_t L_6;
 		L_6 = List_1_RemoveAll_m2224DAF4660F4A3A216DB038DCFBC41B1456EE3C(L_3, L_5, List_1_RemoveAll_m2224DAF4660F4A3A216DB038DCFBC41B1456EE3C_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:52>
 		return;
 	}
 }
+// Method Definition Index: 93666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_SetEnabled_m03844ACF20D941DD6A13C8019B27EF93B1254D8E (bool ___0_enable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6385,9 +6713,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_SetEnabled_m03844ACF20D941
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:62>
 		bool L_0 = ___0_enable;
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsEnabled = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:64>
 		bool L_1 = ___0_enable;
 		V_0 = L_1;
 		bool L_2 = V_0;
@@ -6397,6 +6727,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_SetEnabled_m03844ACF20D941
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:65>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Initialize_m4C3C990C40682BA7B3AD847B6A35EA27080FB939(NULL);
 		goto IL_001a;
@@ -6404,15 +6735,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_SetEnabled_m03844ACF20D941
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:67>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Shutdown_mC7555B784CCBC1EC859FBD7374E866EC58939D0F(NULL);
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:68>
 		return;
 	}
 }
+// Method Definition Index: 93667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2 (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* ___0_ev, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6440,6 +6774,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Dispatch_m41F4C2A2ECC4B3FC
 	bool V_5 = false;
 	int32_t G_B7_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:75>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* L_0 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->____registrations;
 		NullCheck(L_0);
@@ -6453,14 +6788,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Dispatch_m41F4C2A2ECC4B3FC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:76>
 		goto IL_009d;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:78>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* L_3 = ___0_ev;
 		EventSanitizer_Inspect_m9B438E50B9AE5E6CAF8E03679C90D02D11ACCF73((&((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_sanitizer), L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:80>
 		List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* L_4 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->____registrations;
 		NullCheck(L_4);
 		Enumerator_t7C6C9B187BC566CC3B1B0C1686A9D10BC6044162 L_5;
@@ -6485,9 +6823,11 @@ FINALLY_008e:
 
 IL_0031_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:80>
 				Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 L_6;
 				L_6 = Enumerator_get_Current_m3145C3EF3136AF089B3A9EC67244726544BF32D0_inline((&V_1), Enumerator_get_Current_m3145C3EF3136AF089B3A9EC67244726544BF32D0_RuntimeMethod_var);
 				V_2 = L_6;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:82>
 				Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 L_7 = V_2;
 				HashSet_1_t0F16759FF079A28DCA2DCF39BA6A61B5D502A475* L_8 = L_7.____types;
 				NullCheck(L_8);
@@ -6529,11 +6869,13 @@ IL_0068_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:83>
 				goto IL_0083_1;
 			}
 
 IL_006e_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:85>
 				Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 L_17 = V_2;
 				EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* L_18 = L_17.___handler;
 				Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* L_19 = ___0_ev;
@@ -6548,6 +6890,7 @@ IL_006e_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:86>
 				goto IL_009d;
 			}
 
@@ -6557,6 +6900,7 @@ IL_0082_1:
 
 IL_0083_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:80>
 				bool L_22;
 				L_22 = Enumerator_MoveNext_mFB653CF0CA346A60DDC30D7AABE9F2C7898FA273((&V_1), Enumerator_MoveNext_mFB653CF0CA346A60DDC30D7AABE9F2C7898FA273_RuntimeMethod_var);
 				if (L_22)
@@ -6576,9 +6920,11 @@ IL_0083_1:
 
 IL_009d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:88>
 		return;
 	}
 }
+// Method Definition Index: 93668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Bootstrap_mA2AA0ECBBE7FA4233E0CD4C988B3C3E1419AA130 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6589,6 +6935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Bootstrap_mA2AA0ECBBE7FA42
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:120>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		bool L_0 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsEnabled;
 		V_0 = L_0;
@@ -6599,15 +6946,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Bootstrap_mA2AA0ECBBE7FA42
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:121>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Initialize_m4C3C990C40682BA7B3AD847B6A35EA27080FB939(NULL);
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:122>
 		return;
 	}
 }
+// Method Definition Index: 93669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Initialize_m4C3C990C40682BA7B3AD847B6A35EA27080FB939 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6625,6 +6975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Initialize_m4C3C990C40682B
 	RuntimeObject* G_B4_0 = NULL;
 	RuntimeObject* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:126>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		bool L_0 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsInitialized;
 		V_0 = L_0;
@@ -6635,13 +6986,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Initialize_m4C3C990C40682B
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:127>
 		goto IL_0054;
 	}
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:129>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F20EB((&((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_sanitizer), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:130>
 		RuntimeObject* L_2 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl;
 		RuntimeObject* L_3 = L_2;
 		if (L_3)
@@ -6663,6 +7017,7 @@ IL_0022:
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:132>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		bool L_4 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_focusChangedRegistered;
 		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
@@ -6673,25 +7028,30 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:134>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_6 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
 		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_6, NULL, (intptr_t)((void*)EventProvider_OnFocusChanged_m26FDB6E1AE2841953DCEE2110FF59D477EFC6D9B_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_add_focusChanged_m8C984ECC5D23BE2E395EEAEE58D028F2B95A7E85(L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:135>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_focusChangedRegistered = (bool)1;
 	}
 
 IL_004e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:137>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsInitialized = (bool)1;
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:138>
 		return;
 	}
 }
+// Method Definition Index: 93670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Shutdown_mC7555B784CCBC1EC859FBD7374E866EC58939D0F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6709,6 +7069,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Shutdown_mC7555B784CCBC1EC
 	RuntimeObject* G_B6_0 = NULL;
 	RuntimeObject* G_B5_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:142>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		bool L_0 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsInitialized;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
@@ -6719,13 +7080,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_Shutdown_mC7555B784CCBC1EC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:143>
 		goto IL_0049;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:145>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsInitialized = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:147>
 		bool L_2 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_focusChangedRegistered;
 		V_1 = L_2;
 		bool L_3 = V_1;
@@ -6735,8 +7099,10 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:149>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_focusChangedRegistered = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:150>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_4 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
 		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_4, NULL, (intptr_t)((void*)EventProvider_OnFocusChanged_m26FDB6E1AE2841953DCEE2110FF59D477EFC6D9B_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
@@ -6745,6 +7111,7 @@ IL_000f:
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:153>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		RuntimeObject* L_5 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl;
 		RuntimeObject* L_6 = L_5;
@@ -6767,9 +7134,11 @@ IL_0043:
 
 IL_0049:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:154>
 		return;
 	}
 }
+// Method Definition Index: 93671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_OnFocusChanged_m26FDB6E1AE2841953DCEE2110FF59D477EFC6D9B (bool ___0_focus, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6782,6 +7151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_OnFocusChanged_m26FDB6E1AE
 	RuntimeObject* G_B2_0 = NULL;
 	RuntimeObject* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:158>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl;
 		RuntimeObject* L_1 = L_0;
@@ -6805,9 +7175,11 @@ IL_000c:
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:159>
 		return;
 	}
 }
+// Method Definition Index: 93672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_NotifyUpdate_m30171685ED8559A5E59D74870573E49D70472608 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6824,6 +7196,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_NotifyUpdate_m30171685ED85
 	RuntimeObject* G_B8_0 = NULL;
 	RuntimeObject* G_B7_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:165>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
@@ -6865,13 +7238,16 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:166>
 		goto IL_004c;
 	}
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:168>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventSanitizer_BeforeProviderUpdate_m65F246118381B43BCAD668849185ECEF7C52C971((&((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_sanitizer), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:169>
 		RuntimeObject* L_5 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl;
 		RuntimeObject* L_6 = L_5;
 		if (L_6)
@@ -6893,15 +7269,18 @@ IL_003b:
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:170>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventSanitizer_AfterProviderUpdate_m3CD0CF9D1169DE1B1B9A96A564069E282B48E9AA((&((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_sanitizer), NULL);
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:171>
 		return;
 	}
 }
+// Method Definition Index: 93673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_SetInputSystemProvider_m6C3F39EF66599573B1E026947568F63F5E64C1DC (RuntimeObject* ___0_impl, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6913,13 +7292,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_SetInputSystemProvider_m6C
 	bool V_0 = false;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:188>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		bool L_0 = ((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsInitialized;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:189>
 		EventProvider_Shutdown_mC7555B784CCBC1EC859FBD7374E866EC58939D0F(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:192>
 		RuntimeObject* L_1 = ___0_impl;
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:196>
 		bool L_2 = V_0;
 		V_1 = L_2;
 		bool L_3 = V_1;
@@ -6929,15 +7312,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider_SetInputSystemProvider_m6C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:197>
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Initialize_m4C3C990C40682BA7B3AD847B6A35EA27080FB939(NULL);
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:198>
 		return;
 	}
 }
+// Method Definition Index: 93674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider__cctor_m43251A9D75881B0B1D5C406A64C912C587431E3C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6950,14 +7336,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventProvider__cctor_m43251A9D75881B0B1D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:15>
 		InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* L_0 = (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB*)il2cpp_codegen_object_new(InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB_il2cpp_TypeInfo_var);
 		InputManagerProvider__ctor_mC4E650E293572ED9614B1D46AEBF456AE57DE002(L_0, NULL);
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_impl), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:18>
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_implMockBackup = (RuntimeObject*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___s_implMockBackup), (void*)(RuntimeObject*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:69>
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsEnabled = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:70>
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->___m_IsInitialized = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:91>
 		List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* L_1 = (List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64*)il2cpp_codegen_object_new(List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64_il2cpp_TypeInfo_var);
 		List_1__ctor_m816E4BC1AB2E246F9D0A140078C09617C6A99E80(L_1, List_1__ctor_m816E4BC1AB2E246F9D0A140078C09617C6A99E80_RuntimeMethod_var);
 		((EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_StaticFields*)il2cpp_codegen_static_fields_for(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var))->____registrations = L_1;
@@ -7035,6 +7426,7 @@ IL2CPP_EXTERN_C void Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7_mars
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m58BE846E628A4649079FB42D8AB34515AA282D01 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7043,6 +7435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m58BE846E628A4649079FB42D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	//<source_info:<no-source>:1>
 	{
 		U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3* L_0 = (U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3*)il2cpp_codegen_object_new(U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3_il2cpp_TypeInfo_var);
 		U3CU3Ec__ctor_mED9C83795F0ABEE40F08C2F85108B8E7D5955E97(L_0, NULL);
@@ -7051,16 +7444,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m58BE846E628A4649079FB42D
 		return;
 	}
 }
+// Method Definition Index: 93676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mED9C83795F0ABEE40F08C2F85108B8E7D5955E97 (U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 93677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CSubscribeU3Eb__7_0_m8893FE4E30682299E2758449A17D64AEEA970B24 (U3CU3Ec_t737DD9364E4E5AAA1CB0DD34993194C75678EBF3* __this, Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 ___0_a, Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 ___1_b, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:46>
 		int32_t* L_0 = (int32_t*)(&(&___0_a)->___priority);
 		Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 L_1 = ___1_b;
 		int32_t L_2 = L_1.___priority;
@@ -7077,16 +7474,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CSubscribeU3Eb__7_0_m8893FE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0__ctor_m18BF4D3EA6B6828F6C695FA0CC3C0B0E5978B984 (U3CU3Ec__DisplayClass8_0_tABA7BC934EAA21D10FF7034A3373786D3B7D9727* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
 	}
 }
+// Method Definition Index: 93679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass8_0_U3CUnsubscribeU3Eb__0_m212C2E3859508EEC0163530A30BB19EF2602AB32 (U3CU3Ec__DisplayClass8_0_tABA7BC934EAA21D10FF7034A3373786D3B7D9727* __this, Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 ___0_x, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/EventProvider.cs:51>
 		Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 L_0 = ___0_x;
 		EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* L_1 = L_0.___handler;
 		EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* L_2 = __this->___handler;
@@ -7142,8 +7543,10 @@ IL2CPP_EXTERN_C  bool DelegatePInvokeWrapper_EventConsumer_t6D08A21A3FF574758C28
 
 	return static_cast<bool>(returnValue);
 }
+// Method Definition Index: 93680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventConsumer__ctor_m13E509A533F4CE57F96996623C7C0563465FBE65 (EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
 	__this->___method = ___1_method;
 	__this->___m_target = ___0_object;
@@ -7178,8 +7581,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventConsumer__ctor_m13E509A533F4CE57F96
 	}
 	__this->___extra_arg = (intptr_t)&EventConsumer_Invoke_mC05E15918C8BD865AE8900A34A4D3CD3869A1FC1_Multicast;
 }
+// Method Definition Index: 93681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventConsumer_Invoke_mC05E15918C8BD865AE8900A34A4D3CD3869A1FC1 (EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* __this, Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* ___0_ev, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef bool (*FunctionPointerType) (RuntimeObject*, Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_ev, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
@@ -7191,25 +7596,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventConsumer_Invoke_mC05E15918C8BD865AE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_Initialize_m26D2508B2B6EFF4B4A132617F43C48FA59E20A5D (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:30>
 		int32_t L_0;
 		L_0 = SystemInfo_get_operatingSystemFamily_mC8B13A7D2F34699EDDA4F7629F117C76F0C865FA(NULL);
 		__this->____operatingSystemFamily = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:31>
 		ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* L_1 = (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*)(&__this->____keyboardButtonsState);
 		ButtonsState_Reset_m2682450F34125FB2DB313B9F9528F27FCE18F10B(L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:32>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_2 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		EventModifiers_Reset_mF75724904B151CFD1F05B44D8C9851698A2D54C6(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:33>
 		return;
 	}
 }
+// Method Definition Index: 93687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_Shutdown_m058F84D37E692A94E6FF1CA8AFF19D52090DB91B (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:37>
 		return;
 	}
 }
+// Method Definition Index: 93688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_Update_mFF68FDC8AA0E8ABC536F4C583C98273CEE34EDBF (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7232,20 +7645,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_Update_mFF68FD
 	bool V_9 = false;
 	int32_t G_B11_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:41>
 		int32_t L_0;
 		L_0 = Event_GetEventCount_m5057138698EAA0B529F4FC7EDC96EDCB957F7FBC(NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:43>
 		V_1 = 0;
 		goto IL_0130;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:45>
 		int32_t L_1 = V_1;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_2 = __this->____ev;
 		Event_GetEventAtIndex_m6A5EC17990487B54E754E77B5A663E05B394ACB0(L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:46>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_3 = (Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)(&__this->____ev);
 		InputEventPartialProvider_UpdateEventModifiers_mC9202812FD6F7A0C31C3354C8B815850E7394464(__this, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:48>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_4 = __this->____ev;
 		NullCheck(L_4);
 		int32_t L_5;
@@ -7277,6 +7695,7 @@ IL_003f:
 
 IL_004e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:51>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_9 = __this->____ev;
 		NullCheck(L_9);
 		int32_t L_10;
@@ -7289,6 +7708,7 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:54>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_12 = (Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)(&__this->____ev);
 		KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 L_13;
 		L_13 = InputEventPartialProvider_ToKeyEvent_m23B05A6C3345993DFF882C6946420637B683427F(__this, L_12, NULL);
@@ -7298,6 +7718,7 @@ IL_004e:
 		V_5 = L_14;
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2((&V_5), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:55>
 		bool L_15 = __this->____sendNavigationEventOnTabKey;
 		V_6 = L_15;
 		bool L_16 = V_6;
@@ -7307,12 +7728,14 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:56>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_17 = (Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)(&__this->____ev);
 		InputEventPartialProvider_SendNextOrPreviousNavigationEventOnTabKeyDownEvent_mE5142DD9C59E0277E21522FCDDB9B8AACD4CF970(__this, L_17, NULL);
 	}
 
 IL_0097:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:60>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_18 = __this->____ev;
 		NullCheck(L_18);
 		Il2CppChar L_19;
@@ -7346,6 +7769,7 @@ IL_00b5:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:62>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_23 = (Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)(&__this->____ev);
 		TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A L_24;
 		L_24 = InputEventPartialProvider_ToTextInputEvent_m7F83D7D16705B11148556C3A79462EBBECDB0FF7(__this, L_23, NULL);
@@ -7364,6 +7788,7 @@ IL_00d8:
 
 IL_00db:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:67>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_26 = __this->____ev;
 		NullCheck(L_26);
 		int32_t L_27;
@@ -7376,6 +7801,7 @@ IL_00db:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:69>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_29 = (Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)(&__this->____ev);
 		TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A L_30;
 		L_30 = InputEventPartialProvider_ToTextInputEvent_m7F83D7D16705B11148556C3A79462EBBECDB0FF7(__this, L_29, NULL);
@@ -7389,11 +7815,13 @@ IL_00db:
 
 IL_010c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:71>
 		goto IL_012b;
 	}
 
 IL_010e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:73>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_32 = (Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)(&__this->____ev);
 		CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F L_33;
 		L_33 = InputEventPartialProvider_ToCommandEvent_mA848D18A0F630A577369D6C3B74B4882CC0CCBFC(__this, L_32, NULL);
@@ -7403,17 +7831,20 @@ IL_010e:
 		V_5 = L_34;
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2((&V_5), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:74>
 		goto IL_012b;
 	}
 
 IL_012b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:43>
 		int32_t L_35 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_35, 1));
 	}
 
 IL_0130:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:43>
 		int32_t L_36 = V_1;
 		int32_t L_37 = V_0;
 		V_9 = (bool)((((int32_t)L_36) < ((int32_t)L_37))? 1 : 0);
@@ -7424,13 +7855,16 @@ IL_0130:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:77>
 		return;
 	}
 }
+// Method Definition Index: 93689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_OnFocusChanged_m9CFB7961AE1C60AC5619EC605BD1DF255C76866D (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, bool ___0_focus, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:81>
 		bool L_0 = ___0_focus;
 		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 		bool L_1 = V_0;
@@ -7440,17 +7874,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_OnFocusChanged
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:84>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_2 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		EventModifiers_Reset_mF75724904B151CFD1F05B44D8C9851698A2D54C6(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:85>
 		ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* L_3 = (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*)(&__this->____keyboardButtonsState);
 		ButtonsState_Reset_m2682450F34125FB2DB313B9F9528F27FCE18F10B(L_3, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:87>
 		return;
 	}
 }
+// Method Definition Index: 93690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputEventPartialProvider_RequestCurrentState_m63E18B8DF17D1AD94E4685C2287596C0B7328857 (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7468,6 +7906,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputEventPartialProvider_RequestCurrent
 	memset((&V_3), 0, sizeof(V_3));
 	bool V_4 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:91>
 		int32_t L_0 = ___0_type;
 		V_1 = L_0;
 		int32_t L_1 = V_1;
@@ -7484,6 +7923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputEventPartialProvider_RequestCurrent
 
 IL_000b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:94>
 		il2cpp_codegen_initobj((&V_2), sizeof(KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931));
 		(&V_2)->___type = 4;
 		(&V_2)->___keyCode = 0;
@@ -7505,27 +7945,32 @@ IL_000b:
 		V_3 = L_8;
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2((&V_3), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:104>
 		V_4 = (bool)1;
 		goto IL_007b;
 	}
 
 IL_0076:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:106>
 		V_4 = (bool)0;
 		goto IL_007b;
 	}
 
 IL_007b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:108>
 		bool L_9 = V_4;
 		return L_9;
 	}
 }
+// Method Definition Index: 93691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E InputEventPartialProvider_GetTimestamp_m08C36E9210FF2911346E6472570BAEC1DD0C27CE (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** ___0_ev, const RuntimeMethod* method) 
 {
 	DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:115>
 		RationalTime_t18EE8DD0E51E2B1FCC58B6692D6A3C3E7C5100F0 L_0;
 		L_0 = Time_get_timeAsRational_m3E7FE457CCAB24F3D3CD1E454AC43FD0736DA987(NULL);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_1;
@@ -7536,10 +7981,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1C
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:116>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 93692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_UpdateEventModifiers_mC9202812FD6F7A0C31C3354C8B815850E7394464 (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** ___0_ev, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -7552,6 +7999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_UpdateEventMod
 	bool V_7 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:122>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_0 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_1 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_2 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_1);
@@ -7559,6 +8007,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_UpdateEventMod
 		bool L_3;
 		L_3 = Event_get_capsLock_m96978250936197432547F10654BDA72912FA3CD8(L_2, NULL);
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_0, ((int32_t)256), L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:123>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_4 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_5 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_6 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_5);
@@ -7566,6 +8015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_UpdateEventMod
 		bool L_7;
 		L_7 = Event_get_functionKey_mF242E910AD9A24DC00BEF57915D817369E51BEDE(L_6, NULL);
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_4, ((int32_t)1024), L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:124>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_8 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_9 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_10 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_9);
@@ -7573,6 +8023,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_UpdateEventMod
 		bool L_11;
 		L_11 = Event_get_numeric_m2731D0C083217F923383C2CAFB3DFA5E90886FFC(L_10, NULL);
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_8, ((int32_t)2048), L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:129>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_12 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_13 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_12);
 		NullCheck(L_13);
@@ -7608,12 +8059,14 @@ IL_005f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:131>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_19 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_20 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_19);
 		NullCheck(L_20);
 		int32_t L_21;
 		L_21 = Event_get_type_m8A825D6DA432B967DAA3E22E5C8571620A75F8A8(L_20, NULL);
 		V_1 = (bool)((((int32_t)L_21) == ((int32_t)4))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:132>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_22 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_23 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_22);
 		NullCheck(L_23);
@@ -7677,78 +8130,97 @@ IL_005f:
 
 IL_00b9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:135>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_27 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_28 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_27, 1, L_28, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:136>
 		goto IL_0159;
 	}
 
 IL_00cc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:138>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_29 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_30 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_29, 2, L_30, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:139>
 		goto IL_0159;
 	}
 
 IL_00dc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:141>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_31 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_32 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_31, 4, L_32, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:142>
 		goto IL_0159;
 	}
 
 IL_00ec:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:144>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_33 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_34 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_33, 8, L_34, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:145>
 		goto IL_0159;
 	}
 
 IL_00fc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:147>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_35 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_36 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_35, ((int32_t)16), L_36, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:148>
 		goto IL_0159;
 	}
 
 IL_010d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:150>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_37 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_38 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_37, ((int32_t)32), L_38, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:151>
 		goto IL_0159;
 	}
 
 IL_011e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:153>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_39 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_40 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_39, ((int32_t)64), L_40, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:154>
 		goto IL_0159;
 	}
 
 IL_012f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:156>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_41 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_42 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_41, ((int32_t)128), L_42, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:157>
 		goto IL_0159;
 	}
 
 IL_0143:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:159>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_43 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		bool L_44 = V_1;
 		EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline(L_43, ((int32_t)512), L_44, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:160>
 		goto IL_0159;
 	}
 
 IL_0157:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:162>
 		goto IL_0159;
 	}
 
@@ -7758,6 +8230,7 @@ IL_0159:
 
 IL_015a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:173>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_45 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_46 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_45);
 		NullCheck(L_46);
@@ -7774,6 +8247,7 @@ IL_015a:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:174>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_51 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_52 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_53 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_52);
@@ -7785,6 +8259,7 @@ IL_015a:
 
 IL_018c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:175>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_55 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_56 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_55);
 		NullCheck(L_56);
@@ -7801,6 +8276,7 @@ IL_018c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:176>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_61 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_62 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_63 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_62);
@@ -7812,6 +8288,7 @@ IL_018c:
 
 IL_01c0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:177>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_65 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_66 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_65);
 		NullCheck(L_66);
@@ -7828,6 +8305,7 @@ IL_01c0:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:178>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_71 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_72 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_73 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_72);
@@ -7839,6 +8317,7 @@ IL_01c0:
 
 IL_01f4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:179>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_75 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_76 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_75);
 		NullCheck(L_76);
@@ -7855,6 +8334,7 @@ IL_01f4:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:180>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* L_81 = (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD*)(&__this->____eventModifiers);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_82 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_83 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_82);
@@ -7866,9 +8346,11 @@ IL_01f4:
 
 IL_022e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:181>
 		return;
 	}
 }
+// Method Definition Index: 93693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 InputEventPartialProvider_ToKeyEvent_m23B05A6C3345993DFF882C6946420637B683427F (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** ___0_ev, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -7884,6 +8366,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyEvent_tCC737454044642F99DE2CDD2F11E792AE59
 	KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* G_B4_0 = NULL;
 	KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:186>
 		ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* L_0 = (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*)(&__this->____keyboardButtonsState);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_1 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_2 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_1);
@@ -7893,12 +8376,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyEvent_tCC737454044642F99DE2CDD2F11E792AE59
 		bool L_4;
 		L_4 = ButtonsState_IsPressed_m077940991B13B5E5E8C73997B82358A9022D37C3(L_0, L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:187>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_5 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_6 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_5);
 		NullCheck(L_6);
 		int32_t L_7;
 		L_7 = Event_get_type_m8A825D6DA432B967DAA3E22E5C8571620A75F8A8(L_6, NULL);
 		V_1 = (bool)((((int32_t)L_7) == ((int32_t)4))? 1 : 0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:188>
 		ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* L_8 = (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3*)(&__this->____keyboardButtonsState);
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_9 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_10 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_9);
@@ -7907,6 +8392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyEvent_tCC737454044642F99DE2CDD2F11E792AE59
 		L_11 = Event_get_keyCode_mADBB236A741F96D86E4A536E15FFECFD4C367B64(L_10, NULL);
 		bool L_12 = V_1;
 		ButtonsState_SetPressed_m83A234B0D8B922BC8797FB9DB61AF4B26545F9EA(L_8, L_11, L_12, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:190>
 		il2cpp_codegen_initobj((&V_2), sizeof(KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931));
 		bool L_13 = V_1;
 		if (L_13)
@@ -7970,10 +8456,12 @@ IL_004a:
 
 IL_009d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:202>
 		KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931 L_23 = V_3;
 		return L_23;
 	}
 }
+// Method Definition Index: 93694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A InputEventPartialProvider_ToTextInputEvent_m7F83D7D16705B11148556C3A79462EBBECDB0FF7 (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** ___0_ev, const RuntimeMethod* method) 
 {
 	TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A V_0;
@@ -7981,6 +8469,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInputEvent_t178912D1FB7425ABEAA189639883A
 	TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:206>
 		il2cpp_codegen_initobj((&V_0), sizeof(TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A));
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_0 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_1 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_0);
@@ -8003,10 +8492,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInputEvent_t178912D1FB7425ABEAA189639883A
 
 IL_004a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:214>
 		TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A L_7 = V_1;
 		return L_7;
 	}
 }
+// Method Definition Index: 93695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_SendNextOrPreviousNavigationEventOnTabKeyDownEvent_mE5142DD9C59E0277E21522FCDDB9B8AACD4CF970 (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** ___0_ev, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8027,6 +8518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider_SendNextOrPrev
 	int32_t G_B7_0 = 0;
 	NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* G_B7_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:218>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_0 = __this->____ev;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -8060,6 +8552,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:220>
 		il2cpp_codegen_initobj((&V_1), sizeof(NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD));
 		(&V_1)->___type = 1;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_5 = __this->____ev;
@@ -8107,9 +8600,11 @@ IL_0049:
 
 IL_0092:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:230>
 		return;
 	}
 }
+// Method Definition Index: 93696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F InputEventPartialProvider_ToCommandEvent_mA848D18A0F630A577369D6C3B74B4882CC0CCBFC (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** ___0_ev, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8132,6 +8627,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD2
 	int32_t G_B5_0 = 0;
 	CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* G_B5_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:262>
 		RuntimeObject* L_0 = __this->____IMGUICommandToInputForUICommandType;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_1 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_2 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_1);
@@ -8140,7 +8636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD2
 		L_3 = Event_get_commandName_m14F2015FA5A9050C3C42AF1BD9D0E85D4FF78C24(L_2, NULL);
 		NullCheck(L_0);
 		bool L_4;
-		L_4 = InterfaceFuncInvoker2< bool, String_t*, int32_t* >::Invoke(5, IDictionary_2_t9EEEAF0B710AF76755805D919F60C2D2556B66EC_il2cpp_TypeInfo_var, L_0, L_3, (&V_0));
+		L_4 = InterfaceFuncInvoker2< bool, String_t*, int32_t* >::Invoke(7, IDictionary_2_t9EEEAF0B710AF76755805D919F60C2D2556B66EC_il2cpp_TypeInfo_var, L_0, L_3, (&V_0));
 		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
 		bool L_5 = V_1;
 		if (!L_5)
@@ -8149,6 +8645,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:263>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_6 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_7 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_6);
 		NullCheck(L_7);
@@ -8162,6 +8659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CommandEvent_tCA81E54195CF66429904DCE8EE4DFD2
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:265>
 		il2cpp_codegen_initobj((&V_2), sizeof(CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F));
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB** L_10 = ___0_ev;
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_11 = *((Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB**)L_10);
@@ -8207,10 +8705,12 @@ IL_0051:
 
 IL_0091:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:274>
 		CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F L_18 = V_3;
 		return L_18;
 	}
 }
+// Method Definition Index: 93697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider__ctor_mAD089CB3ACA29F2E2BC600CB4A20263A58C50AF6 (InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8246,10 +8746,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider__ctor_mAD089CB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:17>
 		Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* L_0 = (Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB*)il2cpp_codegen_object_new(Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB_il2cpp_TypeInfo_var);
 		Event__ctor_m14342F32F62A39A8B8032286E2DCC07FEF72BFF4(L_0, NULL);
 		__this->____ev = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____ev), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputEventPartialProvider.cs:232>
 		Dictionary_2_t3521B8DAC75A77A2FB71FA74996594C144BA92FA* L_1 = (Dictionary_2_t3521B8DAC75A77A2FB71FA74996594C144BA92FA*)il2cpp_codegen_object_new(Dictionary_2_t3521B8DAC75A77A2FB71FA74996594C144BA92FA_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m68799818F1ED001F9669189459045B1BD0012CB8(L_1, Dictionary_2__ctor_m68799818F1ED001F9669189459045B1BD0012CB8_RuntimeMethod_var);
 		Dictionary_2_t3521B8DAC75A77A2FB71FA74996594C144BA92FA* L_2 = L_1;
@@ -8335,15 +8837,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputEventPartialProvider__ctor_mAD089CB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD InputManagerProvider_get__eventModifiers_m6EA95203111D83D273204A989AEEA7BE57182608 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:26>
 		InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* L_0 = __this->____inputEventPartialProvider;
 		NullCheck(L_0);
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_1 = L_0->____eventModifiers;
 		return L_1;
 	}
 }
+// Method Definition Index: 93699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider__ctor_mC4E650E293572ED9614B1D46AEBF456AE57DE002 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8357,9 +8862,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider__ctor_mC4E650E29357
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:20>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		__this->____compositionString = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____compositionString), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:22>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A L_1;
 		L_1 = Configuration_GetDefaultConfiguration_m7D9AA0B0BF4CEC1F2EF1710F2F7B2F0F8733E520(NULL);
 		__this->____configuration = L_1;
@@ -8379,26 +8886,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider__ctor_mC4E650E29357
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->____configuration))->___NavigatePreviousButton), (void*)NULL);
 		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:23>
 		Input_t965247F58C84B4223B8192EC828E67E285BA3A23* L_2 = (Input_t965247F58C84B4223B8192EC828E67E285BA3A23*)il2cpp_codegen_object_new(Input_t965247F58C84B4223B8192EC828E67E285BA3A23_il2cpp_TypeInfo_var);
 		Input__ctor_mCDB5543E0B17B8AB6A656EF3712510D72E2ED60C(L_2, NULL);
 		__this->____input = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____input), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:24>
 		Time_t99142530A23A50FA80D849F6980E4BC026B53D3E* L_3 = (Time_t99142530A23A50FA80D849F6980E4BC026B53D3E*)il2cpp_codegen_object_new(Time_t99142530A23A50FA80D849F6980E4BC026B53D3E_il2cpp_TypeInfo_var);
 		Time__ctor_m1EC45264C7D833596A95CE34AD9D709D75A21B96(L_3, NULL);
 		__this->____time = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____time), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:28>
 		NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF* L_4 = (NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF*)il2cpp_codegen_object_new(NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF_il2cpp_TypeInfo_var);
 		NavigationEventRepeatHelper__ctor_mBDEDDCB73A4F3F8F0AF20E463966BEAE4284C65D(L_4, NULL);
 		__this->____navigationEventRepeatHelper = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____navigationEventRepeatHelper), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:39>
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_5 = (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180*)il2cpp_codegen_object_new(Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m712893C2C48C47CCAFAD85A865C702E8D3D2B71F(L_5, Dictionary_2__ctor_m712893C2C48C47CCAFAD85A865C702E8D3D2B71F_RuntimeMethod_var);
 		__this->____touchFingerIdToFingerIndex = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____touchFingerIdToFingerIndex), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:46>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:46>
 		return;
 	}
 }
+// Method Definition Index: 93700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Initialize_m6D43886B1338BD826DF2A90099FD77903F8CEFC3 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8410,6 +8924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Initialize_m6D43886
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:57>
 		InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* L_0 = __this->____inputEventPartialProvider;
 		if (L_0)
 		{
@@ -8425,38 +8940,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Initialize_m6D43886
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:58>
 		InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* L_2 = __this->____inputEventPartialProvider;
 		NullCheck(L_2);
 		InputEventPartialProvider_Initialize_m26D2508B2B6EFF4B4A132617F43C48FA59E20A5D(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:59>
 		InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* L_3 = __this->____inputEventPartialProvider;
 		NullCheck(L_3);
 		L_3->____sendNavigationEventOnTabKey = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:61>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_4 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC70462F(L_4, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:63>
 		__this->____isPenPresent = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:64>
 		__this->____seenAtLeastOnePenPosition = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:65>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_5 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->____lastSeenPenPositionForDetection);
 		il2cpp_codegen_initobj(L_5, sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:66>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_6 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____penState);
 		PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC70462F(L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:67>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_7 = (PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945*)(&__this->____lastPenData);
 		il2cpp_codegen_initobj(L_7, sizeof(PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:69>
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_8 = __this->____touchFingerIdToFingerIndex;
 		NullCheck(L_8);
 		Dictionary_2_Clear_m9821889E928BB7EAEE9A7E81EDFC59651F7CBDD0(L_8, Dictionary_2_Clear_m9821889E928BB7EAEE9A7E81EDFC59651F7CBDD0_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:70>
 		__this->____touchNextFingerIndex = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:71>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_9 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
 		PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC70462F(L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:72>
 		return;
 	}
 }
+// Method Definition Index: 93701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Shutdown_mE988584ABA2B1758DAC933141D1F9763202B93D6 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:76>
 		return;
 	}
 }
+// Method Definition Index: 93702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Update_mDAB6B7A932DDFE1089BA5792743919A2B21F85CA (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8480,9 +9010,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Update_mDAB6B7A932D
 	int32_t G_B5_0 = 0;
 	int32_t G_B12_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:80>
 		InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* L_0 = __this->____inputEventPartialProvider;
 		NullCheck(L_0);
 		InputEventPartialProvider_Update_mFF68FDC8AA0E8ABC536F4C583C98273CEE34EDBF(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:82>
 		RuntimeObject* L_1 = __this->____time;
 		NullCheck(L_1);
 		RationalTime_t18EE8DD0E51E2B1FCC58B6692D6A3C3E7C5100F0 L_2;
@@ -8490,8 +9022,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Update_mDAB6B7A932D
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_3;
 		L_3 = RationalTime_op_Explicit_m107C1421DFCBD13210670FF2018BB685E2BF576C(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:84>
 		InputManagerProvider_DetectPen_mA2B3A042573149D98ECAFAA4E419CC66F5EF2A74(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:87>
 		V_1 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:88>
 		RuntimeObject* L_4 = __this->____input;
 		NullCheck(L_4);
 		bool L_5;
@@ -8504,6 +9039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Update_mDAB6B7A932D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:89>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_7 = V_0;
 		bool L_8;
 		L_8 = InputManagerProvider_CheckTouchEvents_m2E19A96BC0262F0724541F72B33525FFAAD9B3E3(__this, L_7, NULL);
@@ -8512,7 +9048,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_Update_mDAB6B7A932D
 
 IL_003e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:94>
 		V_2 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:95>
 		bool L_9 = V_1;
 		if (L_9)
 		{
@@ -8540,6 +9078,7 @@ IL_004c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:96>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_12 = V_0;
 		RuntimeObject* L_13 = __this->____input;
 		NullCheck(L_13);
@@ -8554,6 +9093,7 @@ IL_004c:
 
 IL_006b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:98>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_16 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____penState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC70462F(L_16, NULL);
@@ -8561,6 +9101,7 @@ IL_006b:
 
 IL_0077:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:102>
 		bool L_17 = V_2;
 		if (L_17)
 		{
@@ -8598,6 +9139,7 @@ IL_008b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:104>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_22 = V_0;
 		InputManagerProvider_CheckMouseEvents_mDCBAA0EB5BA6036CFA0AA533751CB533BE7E870D(__this, L_22, (bool)0, NULL);
 		goto IL_00b6;
@@ -8605,8 +9147,10 @@ IL_008b:
 
 IL_009e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:109>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_23 = V_0;
 		InputManagerProvider_CheckMouseEvents_mDCBAA0EB5BA6036CFA0AA533751CB533BE7E870D(__this, L_23, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:110>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_24 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_set_LastPositionValid_mFDF1E68670710967C93480FCAF23AEA96DE5D621_inline(L_24, (bool)0, NULL);
@@ -8614,6 +9158,7 @@ IL_009e:
 
 IL_00b6:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:114>
 		RuntimeObject* L_25 = __this->____input;
 		NullCheck(L_25);
 		bool L_26;
@@ -8626,23 +9171,30 @@ IL_00b6:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:115>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_28 = V_0;
 		InputManagerProvider_CheckMouseScroll_m3F1FEB3988B98DA7167CFFEF90A51629243A799C(__this, L_28, NULL);
 	}
 
 IL_00cf:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:117>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_29 = V_0;
 		InputManagerProvider_CheckIfIMEChanged_m0180C84089D1614F360CAD91D91ECDB66BDF4DF6(__this, L_29, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:119>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_30 = V_0;
 		InputManagerProvider_DirectionNavigation_mC0DDAD7BAE1018C72947BB0B30D93ACD47560438(__this, L_30, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:121>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_31 = V_0;
 		InputManagerProvider_SubmitCancelNavigation_m0316CAF1C7F73BAB2CF4E430C44F613EF33C7CCC(__this, L_31, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:123>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_32 = V_0;
 		InputManagerProvider_NextPreviousNavigation_m8D17555565CA6EE1E644E27627B457C757B27634(__this, L_32, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:124>
 		return;
 	}
 }
+// Method Definition Index: 93703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_CheckTouchEvents_m2E19A96BC0262F0724541F72B33525FFAAD9B3E3 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8689,20 +9241,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_CheckTouchEvents_m2
 	float G_B17_0 = 0.0f;
 	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B17_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:128>
 		V_0 = (bool)1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:129>
 		V_1 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:130>
 		V_2 = 0;
 		goto IL_0230;
 	}
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:132>
 		RuntimeObject* L_0 = __this->____input;
 		int32_t L_1 = V_2;
 		NullCheck(L_0);
 		Touch_t03E51455ED508492B3F278903A0114FA0E87B417 L_2;
 		L_2 = InterfaceFuncInvoker1< Touch_t03E51455ED508492B3F278903A0114FA0E87B417, int32_t >::Invoke(7, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_0, L_1);
 		V_3 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:134>
 		int32_t L_3;
 		L_3 = Touch_get_type_mB505EF2DCF13160DFA0C6AAF406DCB4CBED20745((&V_3), NULL);
 		if ((((int32_t)L_3) == ((int32_t)1)))
@@ -8732,11 +9289,13 @@ IL_0031:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:135>
 		goto IL_022c;
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:137>
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_6 = __this->____touchFingerIdToFingerIndex;
 		int32_t L_7;
 		L_7 = Touch_get_fingerId_mC1DCE93BFA0574960A3AE5329AE6C5F7E06962BD((&V_3), NULL);
@@ -8751,12 +9310,14 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:139>
 		int32_t L_10 = __this->____touchNextFingerIndex;
 		V_12 = L_10;
 		int32_t L_11 = V_12;
 		__this->____touchNextFingerIndex = ((int32_t)il2cpp_codegen_add(L_11, 1));
 		int32_t L_12 = V_12;
 		V_4 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:140>
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_13 = __this->____touchFingerIdToFingerIndex;
 		int32_t L_14;
 		L_14 = Touch_get_fingerId_mC1DCE93BFA0574960A3AE5329AE6C5F7E06962BD((&V_3), NULL);
@@ -8767,18 +9328,23 @@ IL_003c:
 
 IL_0086:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:144>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16;
 		L_16 = Touch_get_position_m41B9EB0F3F3E1BE98CEB388253A9E31979CB964A((&V_3), NULL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
 		L_17 = InputManagerProvider_MultiDisplayBottomLeftToPanelPosition_m65D469CB9946C2D86882FC517BBC691C585BA355(L_16, (&V_6), NULL);
 		V_5 = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:145>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
 		L_18 = Touch_get_deltaPosition_m2D51F960B74C94821ED0F6A09E44C80FD796D299((&V_3), NULL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19;
 		L_19 = InputManagerProvider_ScreenBottomLeftToPanelDelta_m560324B7D692193DD8589C4C57B3D38A1ADDAA14(L_18, NULL);
 		V_7 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:147>
 		V_8 = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:148>
 		V_9 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:150>
 		int32_t L_20;
 		L_20 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0((&V_3), NULL);
 		V_14 = L_20;
@@ -8815,49 +9381,65 @@ IL_0086:
 
 IL_00d4:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:154>
 		V_8 = 3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:155>
 		V_9 = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:156>
 		V_0 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:157>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_23 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_24 = ___0_currentTime;
 		uint32_t L_25 = V_9;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_OnButtonDown_m79BD7ABD8CD0C0632088E98AD39B160FCC05CE3F(L_23, L_24, L_25, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:158>
 		goto IL_0123;
 	}
 
 IL_00ee:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:162>
 		V_8 = 4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:163>
 		V_9 = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:164>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_26 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_27 = ___0_currentTime;
 		uint32_t L_28 = V_9;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(L_26, L_27, L_28, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:165>
 		goto IL_0123;
 	}
 
 IL_0106:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:169>
 		V_8 = 6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:170>
 		V_9 = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:171>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_29 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____touchState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_30 = ___0_currentTime;
 		uint32_t L_31 = V_9;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(L_29, L_30, L_31, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:172>
 		goto IL_0123;
 	}
 
 IL_011e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:176>
 		V_0 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:177>
 		goto IL_0123;
 	}
 
 IL_0123:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:181>
 		il2cpp_codegen_initobj((&V_15), sizeof(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05));
 		int32_t L_32 = V_8;
 		(&V_15)->___type = L_32;
@@ -8937,17 +9519,20 @@ IL_01b5:
 		V_16 = L_54;
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2((&V_16), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:205>
 		V_1 = (bool)1;
 	}
 
 IL_022c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:130>
 		int32_t L_55 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_55, 1));
 	}
 
 IL_0230:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:130>
 		int32_t L_56 = V_2;
 		RuntimeObject* L_57 = __this->____input;
 		NullCheck(L_57);
@@ -8961,6 +9546,7 @@ IL_0230:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:208>
 		bool L_60 = V_0;
 		V_18 = L_60;
 		bool L_61 = V_18;
@@ -8970,7 +9556,9 @@ IL_0230:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:210>
 		__this->____touchNextFingerIndex = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:211>
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_62 = __this->____touchFingerIdToFingerIndex;
 		NullCheck(L_62);
 		Dictionary_2_Clear_m9821889E928BB7EAEE9A7E81EDFC59651F7CBDD0(L_62, Dictionary_2_Clear_m9821889E928BB7EAEE9A7E81EDFC59651F7CBDD0_RuntimeMethod_var);
@@ -8978,6 +9566,7 @@ IL_0230:
 
 IL_0263:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:214>
 		bool L_63 = V_1;
 		V_19 = L_63;
 		goto IL_0268;
@@ -8985,10 +9574,12 @@ IL_0263:
 
 IL_0268:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:215>
 		bool L_64 = V_19;
 		return L_64;
 	}
 }
+// Method Definition Index: 93704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DetectPen_mA2B3A042573149D98ECAFAA4E419CC66F5EF2A74 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9005,6 +9596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DetectPen_mA2B3A042
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:219>
 		bool L_0 = __this->____isPenPresent;
 		V_1 = L_0;
 		bool L_1 = V_1;
@@ -9014,17 +9606,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DetectPen_mA2B3A042
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:220>
 		goto IL_0063;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:223>
 		RuntimeObject* L_2 = __this->____input;
 		NullCheck(L_2);
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945 L_3;
 		L_3 = InterfaceFuncInvoker0< PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945 >::Invoke(4, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_2);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = L_3.___position;
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:224>
 		bool L_5 = __this->____seenAtLeastOnePenPosition;
 		V_2 = L_5;
 		bool L_6 = V_2;
@@ -9034,6 +9629,7 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:226>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = __this->____lastSeenPenPositionForDetection;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
@@ -9042,6 +9638,7 @@ IL_000d:
 		float L_10;
 		L_10 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&V_4), NULL);
 		V_3 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:227>
 		float L_11 = V_3;
 		__this->____isPenPresent = (bool)((((int32_t)((!(((float)L_11) >= ((float)(0.00999999978f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		goto IL_0063;
@@ -9049,22 +9646,27 @@ IL_000d:
 
 IL_0053:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:231>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = V_0;
 		__this->____lastSeenPenPositionForDetection = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:232>
 		__this->____seenAtLeastOnePenPosition = (bool)1;
 	}
 
 IL_0063:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:234>
 		return;
 	}
 }
+// Method Definition Index: 93705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t InputManagerProvider_PenStatusToButton_m69F1EE1E22F7C8FD32FE8EFB0E2839C134EEF9D7 (int32_t ___0_status, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	uint32_t V_1 = 0;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:241>
 		int32_t L_0 = ___0_status;
 		V_0 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 		bool L_1 = V_0;
@@ -9074,12 +9676,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t InputManagerProvider_PenStatusToButt
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:242>
 		V_1 = 2;
 		goto IL_0021;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:243>
 		int32_t L_2 = ___0_status;
 		V_2 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_2&2))) <= ((uint32_t)0)))? 1 : 0);
 		bool L_3 = V_2;
@@ -9089,22 +9693,26 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:244>
 		V_1 = 4;
 		goto IL_0021;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:245>
 		V_1 = 1;
 		goto IL_0021;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:246>
 		uint32_t L_4 = V_1;
 		return L_4;
 	}
 }
+// Method Definition Index: 93706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_CheckPenEvent_m013C2084AC06E735B3172C0E7B48E61202BD8DF7 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* ___1_currentPenData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9136,10 +9744,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_CheckPenEvent_m013C
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	int32_t G_B17_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:251>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_0 = ___1_currentPenData;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = L_0->___position;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:252>
 		V_1 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:255>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_2 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____penState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		bool L_3;
@@ -9171,7 +9782,9 @@ IL_001e:
 IL_002f:
 	{
 		V_2 = G_B3_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:258>
 		V_4 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:259>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_9 = ___1_currentPenData;
 		int32_t L_10 = L_9->___contactType;
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_11 = (PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945*)(&__this->____lastPenData);
@@ -9184,6 +9797,7 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:261>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_14 = ___1_currentPenData;
 		int32_t L_15 = L_14->___contactType;
 		V_8 = L_15;
@@ -9213,39 +9827,49 @@ IL_0063:
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:265>
 		V_3 = 3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:266>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_19 = ___1_currentPenData;
 		int32_t L_20 = L_19->___penStatus;
 		uint32_t L_21;
 		L_21 = InputManagerProvider_PenStatusToButton_m69F1EE1E22F7C8FD32FE8EFB0E2839C134EEF9D7(L_20, NULL);
 		V_4 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:267>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_22 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____penState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_23 = ___0_currentTime;
 		uint32_t L_24 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_OnButtonDown_m79BD7ABD8CD0C0632088E98AD39B160FCC05CE3F(L_22, L_23, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:268>
 		goto IL_00b4;
 	}
 
 IL_008b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:271>
 		V_3 = 4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:274>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_25 = (PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945*)(&__this->____lastPenData);
 		int32_t L_26 = L_25->___penStatus;
 		uint32_t L_27;
 		L_27 = InputManagerProvider_PenStatusToButton_m69F1EE1E22F7C8FD32FE8EFB0E2839C134EEF9D7(L_26, NULL);
 		V_4 = L_27;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:275>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_28 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____penState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_29 = ___0_currentTime;
 		uint32_t L_30 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(L_28, L_29, L_30, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:276>
 		goto IL_00b4;
 	}
 
 IL_00b0:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:278>
 		V_3 = 1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:279>
 		goto IL_00b4;
 	}
 
@@ -9256,15 +9880,19 @@ IL_00b4:
 
 IL_00b7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:283>
 		V_3 = 1;
 	}
 
 IL_00b9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:285>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945* L_31 = ___1_currentPenData;
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945 L_32 = (*(PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945*)L_31);
 		__this->____lastPenData = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:287>
 		V_5 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:289>
 		int32_t L_33 = V_3;
 		if ((!(((uint32_t)L_33) == ((uint32_t)1))))
 		{
@@ -9303,6 +9931,7 @@ IL_00ed:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:292>
 		il2cpp_codegen_initobj((&V_10), sizeof(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05));
 		int32_t L_38 = V_3;
 		(&V_10)->___type = L_38;
@@ -9353,17 +9982,20 @@ IL_00ed:
 		V_11 = L_59;
 		il2cpp_codegen_runtime_class_init_inline(EventProvider_t0416574019F8F07AB1952FFAC4D65C5BC5534955_il2cpp_TypeInfo_var);
 		EventProvider_Dispatch_m41F4C2A2ECC4B3FC70C0FA8B7BF0E704EC3BE1B2((&V_11), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:312>
 		V_5 = (bool)1;
 	}
 
 IL_01d7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:315>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_60 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____penState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_61 = ___0_currentTime;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_62 = V_0;
 		int32_t L_63 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_OnMove_mFCF40645372BEA0B69DA5A5C4064BC6A11068972(L_60, L_61, L_62, L_63, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:316>
 		bool L_64 = V_5;
 		V_12 = L_64;
 		goto IL_01ec;
@@ -9371,10 +10003,12 @@ IL_01d7:
 
 IL_01ec:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:317>
 		bool L_65 = V_12;
 		return L_65;
 	}
 }
+// Method Definition Index: 93707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mDCBAA0EB5BA6036CFA0AA533751CB533BE7E870D (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, bool ___1_muted, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9417,6 +10051,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mD
 	int32_t G_B13_0 = 0;
 	PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* G_B13_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:321>
 		RuntimeObject* L_0 = __this->____input;
 		NullCheck(L_0);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
@@ -9426,6 +10061,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mD
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
 		L_3 = InputManagerProvider_MultiDisplayBottomLeftToPanelPosition_m65D469CB9946C2D86882FC517BBC691C585BA355(L_2, (&V_1), NULL);
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:323>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_4 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		bool L_5;
@@ -9438,6 +10074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mD
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:325>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_8 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
@@ -9446,6 +10083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mD
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10;
 		L_10 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_7, L_9, NULL);
 		V_3 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:326>
 		float L_11;
 		L_11 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&V_3), NULL);
 		V_4 = (bool)((((int32_t)((!(((float)L_11) >= ((float)(0.00999999978f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -9456,6 +10094,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mD
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:328>
 		bool L_13 = ___1_muted;
 		V_5 = (bool)((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
 		bool L_14 = V_5;
@@ -9465,6 +10104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mD
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:329>
 		il2cpp_codegen_initobj((&V_6), sizeof(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05));
 		(&V_6)->___type = 1;
 		(&V_6)->___pointerIndex = 0;
@@ -9508,6 +10148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseEvents_mD
 
 IL_012a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:351>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_26 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_27 = ___0_currentTime;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28 = V_0;
@@ -9523,6 +10164,7 @@ IL_013a:
 
 IL_013d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:355>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_30 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_31 = ___0_currentTime;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32 = V_0;
@@ -9533,16 +10175,19 @@ IL_013d:
 
 IL_014c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:357>
 		V_8 = 0;
 		goto IL_02f5;
 	}
 
 IL_0154:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:359>
 		int32_t L_34 = V_8;
 		uint32_t L_35;
 		L_35 = PointerEvent_ButtonFromButtonIndex_m4BA98848B3FA71D2A8FA446BEE3162F98EF0F256(L_34, NULL);
 		V_9 = L_35;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:360>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_36 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 L_37;
@@ -9552,24 +10197,28 @@ IL_0154:
 		bool L_39;
 		L_39 = ButtonsState_Get_mE6798B0C21BCA75C5CB52BDA200536F9EE3E9893_inline((&V_16), L_38, NULL);
 		V_10 = L_39;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:361>
 		RuntimeObject* L_40 = __this->____input;
 		int32_t L_41 = V_8;
 		NullCheck(L_40);
 		bool L_42;
 		L_42 = InterfaceFuncInvoker1< bool, int32_t >::Invoke(10, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_40, L_41);
 		V_11 = L_42;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:362>
 		RuntimeObject* L_43 = __this->____input;
 		int32_t L_44 = V_8;
 		NullCheck(L_43);
 		bool L_45;
 		L_45 = InterfaceFuncInvoker1< bool, int32_t >::Invoke(11, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_43, L_44);
 		V_12 = L_45;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:363>
 		RuntimeObject* L_46 = __this->____input;
 		int32_t L_47 = V_8;
 		NullCheck(L_46);
 		bool L_48;
 		L_48 = InterfaceFuncInvoker1< bool, int32_t >::Invoke(9, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_46, L_47);
 		V_13 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:365>
 		bool L_49 = V_10;
 		bool L_50 = V_11;
 		bool L_51 = V_12;
@@ -9577,6 +10226,7 @@ IL_0154:
 		ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC L_53;
 		L_53 = ButtonEventsIterator_FromState_m3A1648CAFC60259C46054D6F22F07B5430895BA3(L_49, L_50, L_51, L_52, NULL);
 		V_14 = L_53;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:366>
 		bool L_54 = V_10;
 		V_15 = L_54;
 		goto IL_02de;
@@ -9584,6 +10234,7 @@ IL_0154:
 
 IL_01bb:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:369>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_55 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_56 = ___0_currentTime;
 		uint32_t L_57 = V_9;
@@ -9592,9 +10243,11 @@ IL_01bb:
 		L_59 = ButtonEventsIterator_get_Current_m86D6845A6F6A4489F303ED060476EF59F67CD6DB((&V_14), NULL);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_OnButtonChange_m76D1C399434C6B40BB7E4880B0E3109744A91E65(L_55, L_56, L_57, L_58, L_59, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:370>
 		bool L_60;
 		L_60 = ButtonEventsIterator_get_Current_m86D6845A6F6A4489F303ED060476EF59F67CD6DB((&V_14), NULL);
 		V_15 = L_60;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:372>
 		bool L_61 = ___1_muted;
 		V_17 = (bool)((((int32_t)L_61) == ((int32_t)0))? 1 : 0);
 		bool L_62 = V_17;
@@ -9604,6 +10257,7 @@ IL_01bb:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:373>
 		il2cpp_codegen_initobj((&V_6), sizeof(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05));
 		bool L_63;
 		L_63 = ButtonEventsIterator_get_Current_m86D6845A6F6A4489F303ED060476EF59F67CD6DB((&V_14), NULL);
@@ -9683,6 +10337,7 @@ IL_02dd:
 
 IL_02de:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:367>
 		bool L_80;
 		L_80 = ButtonEventsIterator_MoveNext_m742C90ADEB41243BAA32EE2380C5831ED1792A74((&V_14), NULL);
 		V_18 = L_80;
@@ -9693,12 +10348,14 @@ IL_02de:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:357>
 		int32_t L_82 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_82, 1));
 	}
 
 IL_02f5:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:357>
 		int32_t L_83 = V_8;
 		V_19 = (bool)((((int32_t)L_83) < ((int32_t)5))? 1 : 0);
 		bool L_84 = V_19;
@@ -9708,9 +10365,11 @@ IL_02f5:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:395>
 		return;
 	}
 }
+// Method Definition Index: 93708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseScroll_m3F1FEB3988B98DA7167CFFEF90A51629243A799C (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9734,11 +10393,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseScroll_m3
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:399>
 		RuntimeObject* L_0 = __this->____input;
 		NullCheck(L_0);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = InterfaceFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(13, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:400>
 		float L_2;
 		L_2 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&V_0), NULL);
 		V_3 = (bool)((((float)L_2) < ((float)(0.00999999978f)))? 1 : 0);
@@ -9749,12 +10410,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckMouseScroll_m3
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:401>
 		goto IL_014f;
 	}
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:405>
 		V_2 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:406>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_4 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		bool L_5;
@@ -9767,11 +10431,13 @@ IL_0024:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:408>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_7 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
 		L_8 = PointerState_get_LastPosition_m994D92D93C3633D45DE22B239EB6AE38BFC8608E_inline(L_7, NULL);
 		V_1 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:409>
 		PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* L_9 = (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*)(&__this->____mouseState);
 		int32_t L_10;
 		L_10 = PointerState_get_LastDisplayIndex_m3873EF0EB7E68124D270FB3F7A2083F53604AA42_inline(L_9, NULL);
@@ -9781,6 +10447,7 @@ IL_0024:
 
 IL_0053:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:412>
 		RuntimeObject* L_11 = __this->____input;
 		NullCheck(L_11);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
@@ -9794,14 +10461,17 @@ IL_0053:
 
 IL_006b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:415>
 		float* L_15 = (float*)(&(&V_0)->___x);
 		float* L_16 = L_15;
 		float L_17 = *((float*)L_16);
 		*((float*)L_16) = (float)((float)il2cpp_codegen_multiply(L_17, (3.0f)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:416>
 		float* L_18 = (float*)(&(&V_0)->___y);
 		float* L_19 = L_18;
 		float L_20 = *((float*)L_19);
 		*((float*)L_19) = (float)((float)il2cpp_codegen_multiply(L_20, (-3.0f)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:418>
 		il2cpp_codegen_initobj((&V_5), sizeof(PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05));
 		(&V_5)->___type = 2;
 		(&V_5)->___pointerIndex = 0;
@@ -9845,9 +10515,11 @@ IL_006b:
 
 IL_014f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:438>
 		return;
 	}
 }
+// Method Definition Index: 93709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_NextPreviousNavigation_m8D17555565CA6EE1E644E27627B457C757B27634 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9876,6 +10548,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_NextPreviousNavigat
 	int32_t G_B12_0 = 0;
 	NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* G_B12_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:466>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A* L_0 = (Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A*)(&__this->____configuration);
 		String_t* L_1 = L_0->___NavigateNextButton;
 		bool L_2;
@@ -9923,6 +10596,7 @@ IL_002e:
 IL_002f:
 	{
 		V_0 = ((int32_t)il2cpp_codegen_add(G_B6_1, G_B6_0));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:469>
 		int32_t L_6 = V_0;
 		V_1 = (bool)((!(((uint32_t)L_6) <= ((uint32_t)0)))? 1 : 0);
 		bool L_7 = V_1;
@@ -9932,6 +10606,7 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:472>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_8;
 		L_8 = InputManagerProvider_get__eventModifiers_m6EA95203111D83D273204A989AEEA7BE57182608(__this, NULL);
 		V_3 = L_8;
@@ -9945,12 +10620,14 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:473>
 		int32_t L_11 = V_0;
 		V_0 = ((-L_11));
 	}
 
 IL_004f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:475>
 		il2cpp_codegen_initobj((&V_4), sizeof(NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD));
 		(&V_4)->___type = 1;
 		int32_t L_12 = V_0;
@@ -9996,9 +10673,11 @@ IL_0069:
 
 IL_00ae:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:485>
 		return;
 	}
 }
+// Method Definition Index: 93710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_SubmitCancelNavigation_m0316CAF1C7F73BAB2CF4E430C44F613EF33C7CCC (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10015,6 +10694,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_SubmitCancelNavigat
 	memset((&V_2), 0, sizeof(V_2));
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:489>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A* L_0 = (Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A*)(&__this->____configuration);
 		String_t* L_1 = L_0->___SubmitButton;
 		bool L_2;
@@ -10027,6 +10707,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_SubmitCancelNavigat
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:491>
 		il2cpp_codegen_initobj((&V_1), sizeof(NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD));
 		(&V_1)->___type = 2;
 		(&V_1)->___direction = 0;
@@ -10050,6 +10731,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_SubmitCancelNavigat
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:502>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A* L_9 = (Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A*)(&__this->____configuration);
 		String_t* L_10 = L_9->___CancelButton;
 		bool L_11;
@@ -10062,6 +10744,7 @@ IL_006d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:504>
 		il2cpp_codegen_initobj((&V_1), sizeof(NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD));
 		(&V_1)->___type = 3;
 		(&V_1)->___direction = 0;
@@ -10085,9 +10768,11 @@ IL_006d:
 
 IL_00d9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:514>
 		return;
 	}
 }
+// Method Definition Index: 93711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DirectionNavigation_mC0DDAD7BAE1018C72947BB0B30D93ACD47560438 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10111,6 +10796,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DirectionNavigation
 	memset((&V_8), 0, sizeof(V_8));
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:518>
 		ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340F68D6DE4E L_0;
 		L_0 = InputManagerProvider_ReadCurrentNavigationMoveVector_m90391AFBAB25185A1CD75A061EF9548C63533FCF(__this, NULL);
 		ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340F68D6DE4E L_1 = L_0;
@@ -10118,10 +10804,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DirectionNavigation
 		V_0 = L_2;
 		bool L_3 = L_1.___Item2;
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:519>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_0;
 		int32_t L_5;
 		L_5 = NavigationEvent_DetermineMoveDirection_m5005119A9F96003CE27FDDAC93357DE82BCB11D7(L_4, (0.600000024f), NULL);
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:520>
 		int32_t L_6 = V_2;
 		V_3 = (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
 		bool L_7 = V_3;
@@ -10131,6 +10819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DirectionNavigation
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:521>
 		NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF* L_8 = __this->____navigationEventRepeatHelper;
 		NullCheck(L_8);
 		NavigationEventRepeatHelper_Reset_m6DDC1E69A71E8F3B3AF2117D02D8C4A327FDD4BD(L_8, NULL);
@@ -10139,6 +10828,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_DirectionNavigation
 
 IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:522>
 		NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF* L_9 = __this->____navigationEventRepeatHelper;
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_10 = ___0_currentTime;
 		int32_t L_11 = V_2;
@@ -10154,9 +10844,11 @@ IL_0039:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:524>
 		int32_t L_15;
 		L_15 = InputManagerProvider_GetEventSourceFromPressedKey_mBE5F5992549A1F52995D999907E4151397D27077(__this, NULL);
 		V_5 = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:530>
 		int32_t L_16 = V_5;
 		if (L_16)
 		{
@@ -10184,11 +10876,13 @@ IL_0061:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:531>
 		V_5 = 2;
 	}
 
 IL_006a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:533>
 		il2cpp_codegen_initobj((&V_7), sizeof(NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD));
 		(&V_7)->___type = 1;
 		int32_t L_19 = V_2;
@@ -10212,9 +10906,11 @@ IL_006a:
 
 IL_00be:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:543>
 		return;
 	}
 }
+// Method Definition Index: 93712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckIfIMEChanged_m0180C84089D1614F360CAD91D91ECDB66BDF4DF6 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10230,11 +10926,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckIfIMEChanged_m
 	Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:547>
 		RuntimeObject* L_0 = __this->____input;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IInput_t6F8810ACEB06EC98FA87B2AF380632BEFB6EC092_il2cpp_TypeInfo_var, L_0);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:548>
 		String_t* L_2 = __this->____compositionString;
 		String_t* L_3 = V_0;
 		bool L_4;
@@ -10247,9 +10945,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckIfIMEChanged_m
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:550>
 		String_t* L_6 = V_0;
 		__this->____compositionString = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____compositionString), (void*)L_6);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:551>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_7 = ___0_currentTime;
 		String_t* L_8 = __this->____compositionString;
 		IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 L_9;
@@ -10264,25 +10964,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_CheckIfIMEChanged_m
 
 IL_0041:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:553>
 		return;
 	}
 }
+// Method Definition Index: 93713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputManagerProvider_OnFocusChanged_m8119E167E4487283D9A32651B6AFC2AD687B23FD (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, bool ___0_focus, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:557>
 		InputEventPartialProvider_tFDCEBCF4CA7DB1E3F965FD1825C5F355AB7B066B* L_0 = __this->____inputEventPartialProvider;
 		bool L_1 = ___0_focus;
 		NullCheck(L_0);
 		InputEventPartialProvider_OnFocusChanged_m9CFB7961AE1C60AC5619EC605BD1DF255C76866D(L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:558>
 		return;
 	}
 }
+// Method Definition Index: 93714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InputManagerProvider_GetEventSourceFromPressedKey_mBE5F5992549A1F52995D999907E4151397D27077 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t V_1 = 0;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:603>
 		bool L_0;
 		L_0 = InputManagerProvider_InputManagerKeyboardWasPressed_m459F43495C4ABBDA6C5797A7EE59B3CE04F0132E(__this, NULL);
 		V_0 = L_0;
@@ -10293,12 +10999,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InputManagerProvider_GetEventSourceFr
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:604>
 		V_1 = 1;
 		goto IL_0021;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:606>
 		bool L_2;
 		L_2 = InputManagerProvider_InputManagerJoystickWasPressed_mE8AD1DD4CC38C2C835DA7267CF7ABDCC239D0C08(__this, NULL);
 		V_2 = L_2;
@@ -10309,22 +11017,26 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:607>
 		V_1 = 2;
 		goto IL_0021;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:609>
 		V_1 = 0;
 		goto IL_0021;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:610>
 		int32_t L_4 = V_1;
 		return L_4;
 	}
 }
+// Method Definition Index: 93715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_InputManagerJoystickWasPressed_mE8AD1DD4CC38C2C835DA7267CF7ABDCC239D0C08 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10338,12 +11050,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_InputManagerJoystic
 	bool V_2 = false;
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:621>
 		V_0 = ((int32_t)350);
 		goto IL_0024;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:623>
 		RuntimeObject* L_0 = __this->____input;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -10357,18 +11071,21 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:625>
 		V_2 = (bool)1;
 		goto IL_0037;
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:621>
 		int32_t L_4 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add((int32_t)L_4, 1));
 	}
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:621>
 		int32_t L_5 = V_0;
 		V_3 = (bool)((((int32_t)((((int32_t)L_5) > ((int32_t)((int32_t)509)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_6 = V_3;
@@ -10378,16 +11095,19 @@ IL_0024:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:628>
 		V_2 = (bool)0;
 		goto IL_0037;
 	}
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:629>
 		bool L_7 = V_2;
 		return L_7;
 	}
 }
+// Method Definition Index: 93716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_InputManagerKeyboardWasPressed_m459F43495C4ABBDA6C5797A7EE59B3CE04F0132E (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10401,12 +11121,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_InputManagerKeyboar
 	bool V_2 = false;
 	bool V_3 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:640>
 		V_0 = 0;
 		goto IL_0020;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:642>
 		RuntimeObject* L_0 = __this->____input;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -10420,18 +11142,21 @@ IL_0005:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:644>
 		V_2 = (bool)1;
 		goto IL_0033;
 	}
 
 IL_001b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:640>
 		int32_t L_4 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add((int32_t)L_4, 1));
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:640>
 		int32_t L_5 = V_0;
 		V_3 = (bool)((((int32_t)((((int32_t)L_5) > ((int32_t)((int32_t)319)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_6 = V_3;
@@ -10441,16 +11166,19 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:647>
 		V_2 = (bool)0;
 		goto IL_0033;
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:648>
 		bool L_7 = V_2;
 		return L_7;
 	}
 }
+// Method Definition Index: 93717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_InputManagerGetAxisRawOrDefault_mCAC1086D4BE5A165891B8278F6CCC98AC936656F (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, String_t* ___0_axisName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10467,6 +11195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_InputManagerGetAxi
 	try
 	{
 		{
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:657>
 			String_t* L_0 = ___0_axisName;
 			bool L_1;
 			L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -10509,6 +11238,8 @@ IL_001d_1:
 CATCH_0020:
 	{
 		RuntimeObject* L_5 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:659>
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:661>
 		V_0 = (0.0f);
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_002a;
@@ -10516,10 +11247,12 @@ CATCH_0020:
 
 IL_002a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:663>
 		float L_6 = V_0;
 		return L_6;
 	}
 }
+// Method Definition Index: 93718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_InputManagerGetButtonDownOrDefault_m35FF0B2F0317D280A67BCAE8FBCCA540C77BD992 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, String_t* ___0_axisName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10537,10 +11270,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InputManagerProvider_InputManagerGetButt
 	try
 	{
 		{
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:672>
 			String_t* L_0 = ___0_axisName;
 			bool L_1;
 			L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
 			V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:673>
 			bool L_2 = V_0;
 			if (L_2)
 			{
@@ -10581,6 +11316,8 @@ IL_001e_1:
 CATCH_0021:
 	{
 		RuntimeObject* L_6 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:675>
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:677>
 		V_1 = (bool)0;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0027;
@@ -10588,10 +11325,12 @@ CATCH_0021:
 
 IL_0027:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:679>
 		bool L_7 = V_1;
 		return L_7;
 	}
 }
+// Method Definition Index: 93719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340F68D6DE4E InputManagerProvider_ReadCurrentNavigationMoveVector_m90391AFBAB25185A1CD75A061EF9548C63533FCF (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10612,6 +11351,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340
 	ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340F68D6DE4E V_8;
 	memset((&V_8), 0, sizeof(V_8));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:683>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A* L_0 = (Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A*)(&__this->____configuration);
 		String_t* L_1 = L_0->___HorizontalAxis;
 		float L_2;
@@ -10621,7 +11361,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340
 		float L_5;
 		L_5 = InputManagerProvider_InputManagerGetAxisRawOrDefault_mCAC1086D4BE5A165891B8278F6CCC98AC936656F(__this, L_4, NULL);
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), L_2, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:687>
 		V_1 = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:688>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A* L_6 = (Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A*)(&__this->____configuration);
 		String_t* L_7 = L_6->___HorizontalAxis;
 		bool L_8;
@@ -10634,6 +11376,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:690>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10 = V_0;
 		float L_11 = L_10.___x;
 		V_3 = (bool)((((float)L_11) < ((float)(0.0f)))? 1 : 0);
@@ -10644,12 +11387,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:691>
 		(&V_0)->___x = (-1.0f);
 		goto IL_0080;
 	}
 
 IL_0061:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:692>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = V_0;
 		float L_14 = L_13.___x;
 		V_4 = (bool)((((float)L_14) > ((float)(0.0f)))? 1 : 0);
@@ -10660,16 +11405,19 @@ IL_0061:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:693>
 		(&V_0)->___x = (1.0f);
 	}
 
 IL_0080:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:695>
 		V_1 = (bool)1;
 	}
 
 IL_0083:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:698>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A* L_16 = (Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A*)(&__this->____configuration);
 		String_t* L_17 = L_16->___VerticalAxis;
 		bool L_18;
@@ -10682,6 +11430,7 @@ IL_0083:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:700>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20 = V_0;
 		float L_21 = L_20.___y;
 		V_6 = (bool)((((float)L_21) < ((float)(0.0f)))? 1 : 0);
@@ -10692,12 +11441,14 @@ IL_0083:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:701>
 		(&V_0)->___y = (-1.0f);
 		goto IL_00db;
 	}
 
 IL_00bc:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:702>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23 = V_0;
 		float L_24 = L_23.___y;
 		V_7 = (bool)((((float)L_24) > ((float)(0.0f)))? 1 : 0);
@@ -10708,16 +11459,19 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:703>
 		(&V_0)->___y = (1.0f);
 	}
 
 IL_00db:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:704>
 		V_1 = (bool)1;
 	}
 
 IL_00de:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:707>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_26 = V_0;
 		bool L_27 = V_1;
 		ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340F68D6DE4E L_28;
@@ -10729,10 +11483,12 @@ IL_00de:
 
 IL_00e9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:708>
 		ValueTuple_2_tDBCAC88C96635D7EB29EBE0C3BEA340F68D6DE4E L_29 = V_8;
 		return L_29;
 	}
 }
+// Method Definition Index: 93720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 InputManagerProvider_ToIMECompositionEvent_m614B50ABA282C650D4B8683ABC3F8E045A95E7C1 (InputManagerProvider_tE26BF97C260354C50DA6CE1DEA9D897B7DE8B4FB* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, String_t* ___1_compositionString, const RuntimeMethod* method) 
 {
 	IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 V_0;
@@ -10740,6 +11496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IMECompositionEvent_tDB878E24C29EAF63886AD297
 	IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:712>
 		il2cpp_codegen_initobj((&V_0), sizeof(IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4));
 		String_t* L_0 = ___1_compositionString;
 		(&V_0)->___compositionString = L_0;
@@ -10758,10 +11515,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IMECompositionEvent_tDB878E24C29EAF63886AD297
 
 IL_003e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:720>
 		IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4 L_4 = V_1;
 		return L_4;
 	}
 }
+// Method Definition Index: 93721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_TiltToAzimuth_mC2FB72765B15A126F063508C9D56F63FA7B20FA9 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_tilt, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -10770,7 +11529,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_TiltToAzimuth_mC2F
 	bool V_3 = false;
 	float V_4 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:730>
 		V_0 = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:731>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_tilt;
 		float L_1 = L_0.___x;
 		V_1 = (bool)((((int32_t)((((float)L_1) == ((float)(0.0f)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -10781,6 +11542,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_TiltToAzimuth_mC2F
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:733>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___0_tilt;
 		float L_4 = L_3.___x;
 		float L_5;
@@ -10800,6 +11562,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_TiltToAzimuth_mC2F
 		float L_15;
 		L_15 = atan2f(((float)il2cpp_codegen_multiply(((-L_5)), L_8)), ((float)il2cpp_codegen_multiply(L_11, L_14)));
 		V_0 = ((float)il2cpp_codegen_subtract((1.57079637f), L_15));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:734>
 		float L_16 = V_0;
 		V_2 = (bool)((((float)L_16) < ((float)(0.0f)))? 1 : 0);
 		bool L_17 = V_2;
@@ -10809,12 +11572,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_TiltToAzimuth_mC2F
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:735>
 		float L_18 = V_0;
 		V_0 = ((float)il2cpp_codegen_add(L_18, (6.28318548f)));
 	}
 
 IL_006b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:737>
 		float L_19 = V_0;
 		V_3 = (bool)((((int32_t)((!(((float)L_19) >= ((float)(1.57079637f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		bool L_20 = V_3;
@@ -10824,6 +11589,7 @@ IL_006b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:738>
 		float L_21 = V_0;
 		V_0 = ((float)il2cpp_codegen_subtract(L_21, (1.57079637f)));
 		goto IL_008c;
@@ -10831,6 +11597,7 @@ IL_006b:
 
 IL_0084:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:740>
 		float L_22 = V_0;
 		V_0 = ((float)il2cpp_codegen_add(L_22, (4.71238899f)));
 	}
@@ -10841,6 +11608,7 @@ IL_008c:
 
 IL_008d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:743>
 		float L_23 = V_0;
 		V_4 = L_23;
 		goto IL_0092;
@@ -10848,10 +11616,12 @@ IL_008d:
 
 IL_0092:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:744>
 		float L_24 = V_4;
 		return L_24;
 	}
 }
+// Method Definition Index: 93722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputManagerProvider_AzimuthAndAlitutudeToTilt_m10AE8A5FD45782FC0F56618310B1BA386C3EB279 (float ___0_altitude, float ___1_azimuth, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -10859,7 +11629,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:754>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.0f), (0.0f), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:756>
 		float L_0 = ___1_azimuth;
 		float L_1;
 		L_1 = cosf(L_0);
@@ -10872,6 +11644,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		float L_6;
 		L_6 = atanf(((float)(((float)il2cpp_codegen_multiply(L_1, L_3))/L_5)));
 		(&V_0)->___x = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:757>
 		float L_7 = ___1_azimuth;
 		float L_8;
 		L_8 = cosf(L_7);
@@ -10884,6 +11657,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		float L_13;
 		L_13 = atanf(((float)(((float)il2cpp_codegen_multiply(L_8, L_10))/L_12)));
 		(&V_0)->___y = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:759>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = V_0;
 		V_1 = L_14;
 		goto IL_0056;
@@ -10891,14 +11665,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 
 IL_0056:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:760>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = V_1;
 		return L_15;
 	}
 }
+// Method Definition Index: 93723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_TiltToAltitude_m817A8B10D8C02599C90079F527B7748F704EF33F (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_tilt, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:770>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_tilt;
 		float L_1 = L_0.___x;
 		float L_2;
@@ -10915,10 +11692,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float InputManagerProvider_TiltToAltitude_m81
 
 IL_0026:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:771>
 		float L_7 = V_0;
 		return L_7;
 	}
 }
+// Method Definition Index: 93724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputManagerProvider_MultiDisplayBottomLeftToPanelPosition_m65D469CB9946C2D86882FC517BBC691C585BA355 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_position, int32_t* ___1_targetDisplay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10934,14 +11713,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:776>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_position;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = InputManagerProvider_MultiDisplayToLocalScreenPosition_mC429C7E2DC68889715F5FD241095FC6C8F829340(L_0, (&V_1), NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:777>
 		int32_t* L_2 = ___1_targetDisplay;
 		int32_t L_3;
 		L_3 = Nullable_1_GetValueOrDefault_m8D130DB7F2A1E694736B449176F9C26DB456597B_inline((&V_1), Nullable_1_GetValueOrDefault_m8D130DB7F2A1E694736B449176F9C26DB456597B_RuntimeMethod_var);
 		*((int32_t*)L_2) = (int32_t)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:778>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_0;
 		int32_t* L_5 = ___1_targetDisplay;
 		int32_t L_6 = *((int32_t*)L_5);
@@ -10953,10 +11735,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:779>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_2;
 		return L_8;
 	}
 }
+// Method Definition Index: 93725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputManagerProvider_MultiDisplayToLocalScreenPosition_mC429C7E2DC68889715F5FD241095FC6C8F829340 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_position, Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* ___1_targetDisplay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10972,6 +11756,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:784>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_position;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
 		L_1 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_0, NULL);
@@ -10979,6 +11764,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
 		L_2 = Display_RelativeMouseAt_m39BFC645EB81B36E705F1E9D3116EFC3995B9FE7(L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:785>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = V_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
 		L_4 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
@@ -10992,6 +11778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:787>
 		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* L_7 = ___1_targetDisplay;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = V_0;
 		float L_9 = L_8.___z;
@@ -10999,6 +11786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		memset((&L_10), 0, sizeof(L_10));
 		Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703((&L_10), il2cpp_codegen_cast_double_to_int<int32_t>(L_9), Nullable_1__ctor_m141FA88563AC0B5179132FB929EABD02C47FF703_RuntimeMethod_var);
 		*(Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:788>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12;
 		L_12 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_11, NULL);
@@ -11008,8 +11796,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 
 IL_0038:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:793>
 		Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* L_13 = ___1_targetDisplay;
 		il2cpp_codegen_initobj(L_13, sizeof(Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:795>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = ___0_position;
 		V_2 = L_14;
 		goto IL_0043;
@@ -11017,10 +11807,12 @@ IL_0038:
 
 IL_0043:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:796>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = V_2;
 		return L_15;
 	}
 }
+// Method Definition Index: 93726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputManagerProvider_ScreenBottomLeftToPanelPosition_m3D7C004A055685C3FD686B5EC787D09DCA47F231 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_position, int32_t ___1_targetDisplay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11035,9 +11827,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 	memset((&V_2), 0, sizeof(V_2));
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:802>
 		int32_t L_0;
 		L_0 = Screen_get_height_m01A3102DE71EE1FBEA51D09D6B0261CF864FE8F9(NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:803>
 		int32_t L_1 = ___1_targetDisplay;
 		if ((((int32_t)L_1) <= ((int32_t)0)))
 		{
@@ -11068,6 +11862,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:804>
 		il2cpp_codegen_runtime_class_init_inline(Display_t06A3B0F5169CA3C02A4D5171F27499A23D3581D1_il2cpp_TypeInfo_var);
 		DisplayU5BU5D_tAD77D7EE2B839E3EDA0D1C0028B64F867F400C7F* L_5 = ((Display_t06A3B0F5169CA3C02A4D5171F27499A23D3581D1_StaticFields*)il2cpp_codegen_static_fields_for(Display_t06A3B0F5169CA3C02A4D5171F27499A23D3581D1_il2cpp_TypeInfo_var))->___displays;
 		int32_t L_6 = ___1_targetDisplay;
@@ -11082,10 +11877,12 @@ IL_0018:
 
 IL_0029:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:805>
 		int32_t L_10 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = ___0_position;
 		float L_12 = L_11.___y;
 		(&___0_position)->___y = ((float)il2cpp_codegen_subtract(((float)L_10), L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:806>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = ___0_position;
 		V_2 = L_13;
 		goto IL_003d;
@@ -11093,18 +11890,22 @@ IL_0029:
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:807>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = V_2;
 		return L_14;
 	}
 }
+// Method Definition Index: 93727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 InputManagerProvider_ScreenBottomLeftToPanelDelta_m560324B7D692193DD8589C4C57B3D38A1ADDAA14 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_delta, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:813>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_delta;
 		float L_1 = L_0.___y;
 		(&___0_delta)->___y = ((-L_1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:814>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___0_delta;
 		V_0 = L_2;
 		goto IL_0013;
@@ -11112,6 +11913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:815>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = V_0;
 		return L_3;
 	}
@@ -11124,9 +11926,11 @@ IL_0013:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonEventsIterator_get_Current_m86D6845A6F6A4489F303ED060476EF59F67CD6DB (ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:820>
 		int32_t L_0 = __this->____bit;
 		return (bool)((((int32_t)((int32_t)(L_0%2))) == ((int32_t)0))? 1 : 0);
 	}
@@ -11140,6 +11944,7 @@ IL2CPP_EXTERN_C  bool ButtonEventsIterator_get_Current_m86D6845A6F6A4489F303ED06
 	_returnValue = ButtonEventsIterator_get_Current_m86D6845A6F6A4489F303ED060476EF59F67CD6DB(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonEventsIterator_MoveNext_m742C90ADEB41243BAA32EE2380C5831ED1792A74 (ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -11150,8 +11955,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonEventsIterator_MoveNext_m742C90ADE
 
 IL_0001:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:827>
 		int32_t L_0 = __this->____bit;
 		__this->____bit = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:828>
 		uint32_t L_1 = __this->____mask;
 		int32_t L_2 = __this->____bit;
 		V_0 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_1&((int32_t)(1<<((int32_t)(L_2&((int32_t)31)))))))) <= ((uint32_t)0)))? 1 : 0);
@@ -11162,12 +11969,14 @@ IL_0001:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:829>
 		V_1 = (bool)1;
 		goto IL_003f;
 	}
 
 IL_002d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:830>
 		int32_t L_4 = __this->____bit;
 		V_2 = (bool)((((int32_t)L_4) < ((int32_t)4))? 1 : 0);
 		bool L_5 = V_2;
@@ -11177,12 +11986,14 @@ IL_002d:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:831>
 		V_1 = (bool)0;
 		goto IL_003f;
 	}
 
 IL_003f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:832>
 		bool L_6 = V_1;
 		return L_6;
 	}
@@ -11196,10 +12007,13 @@ IL2CPP_EXTERN_C  bool ButtonEventsIterator_MoveNext_m742C90ADEB41243BAA32EE2380C
 	_returnValue = ButtonEventsIterator_MoveNext_m742C90ADEB41243BAA32EE2380C5831ED1792A74(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonEventsIterator_Reset_m178B46B30A239DE2E1A29E7AA98FF1513EDA17F0 (ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:837>
 		__this->____bit = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:838>
 		return;
 	}
 }
@@ -11210,9 +12024,11 @@ IL2CPP_EXTERN_C  void ButtonEventsIterator_Reset_m178B46B30A239DE2E1A29E7AA98FF1
 	_thisAdjusted = reinterpret_cast<ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC*>(__this + _offset);
 	ButtonEventsIterator_Reset_m178B46B30A239DE2E1A29E7AA98FF1513EDA17F0(_thisAdjusted, method);
 }
+// Method Definition Index: 93731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ButtonEventsIterator_System_Collections_IEnumerator_get_Current_mF2064D9D36208EBC155BF0F8150CC36B046AE329 (ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:840>
 		bool L_0;
 		L_0 = ButtonEventsIterator_get_Current_m86D6845A6F6A4489F303ED060476EF59F67CD6DB(__this, NULL);
 		bool L_1 = L_0;
@@ -11229,6 +12045,7 @@ IL2CPP_EXTERN_C  RuntimeObject* ButtonEventsIterator_System_Collections_IEnumera
 	_returnValue = ButtonEventsIterator_System_Collections_IEnumerator_get_Current_mF2064D9D36208EBC155BF0F8150CC36B046AE329(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC ButtonEventsIterator_FromState_m3A1648CAFC60259C46054D6F22F07B5430895BA3 (bool ___0_previous, bool ___1_down, bool ___2_up, bool ___3_current, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
@@ -11239,6 +12056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ButtonEventsIterator_tFE45D17ADBF94599745FCCF
 	int32_t G_B6_0 = 0;
 	int32_t G_B8_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:886>
 		bool L_0 = ___0_previous;
 		if (L_0)
 		{
@@ -11294,6 +12112,7 @@ IL_0013:
 IL_0014:
 	{
 		V_0 = G_B8_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:906>
 		il2cpp_codegen_initobj((&V_1), sizeof(ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC));
 		uint32_t L_4 = V_0;
 		(&V_1)->____mask = L_4;
@@ -11305,6 +12124,7 @@ IL_0014:
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:911>
 		ButtonEventsIterator_tFE45D17ADBF94599745FCCF173F7C131CA799FDC L_6 = V_2;
 		return L_6;
 	}
@@ -11411,6 +12231,7 @@ IL2CPP_EXTERN_C void Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A_mar
 	il2cpp_codegen_marshal_free_bstring(marshaled.___NavigatePreviousButton);
 	marshaled.___NavigatePreviousButton = NULL;
 }
+// Method Definition Index: 93733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A Configuration_GetDefaultConfiguration_m7D9AA0B0BF4CEC1F2EF1710F2F7B2F0F8733E520 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11429,6 +12250,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5DD3B406321203D1548CE79CEFC7BC
 	Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:934>
 		il2cpp_codegen_initobj((&V_0), sizeof(Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A));
 		(&V_0)->___HorizontalAxis = _stringLiteral7F8C014BD4810CC276D0F9F81A1E759C7B098B1E;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___HorizontalAxis), (void*)_stringLiteral7F8C014BD4810CC276D0F9F81A1E759C7B098B1E);
@@ -11451,6 +12273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5DD3B406321203D1548CE79CEFC7BC
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:945>
 		Configuration_t5DD3B406321203D1548CE79CEFC7BC377334057A L_1 = V_1;
 		return L_1;
 	}
@@ -11463,127 +12286,157 @@ IL_006d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Input_get_compositionString_mB0C5F6EDF4EA61E322409CDA57BA5972EF4CC5FF (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:970>
 		String_t* L_0;
 		L_0 = Input_get_compositionString_mC9E603E4FB61090827F77A3D509BF3AA0A48C9A9(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetKey_m143F347C1BF2BCFE2330359D7318E684658B9C48 (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, int32_t ___0_key, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:971>
 		int32_t L_0 = ___0_key;
 		bool L_1;
 		L_1 = Input_GetKey_mE5681EF775F3CEBA7EAD7C63984F7B34C8E8D434(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 93750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetButtonDown_m6ED6FBEE32B6076F56DB89A4B316444D8994321B (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, String_t* ___0_button, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:973>
 		String_t* L_0 = ___0_button;
 		bool L_1;
 		L_1 = Input_GetButtonDown_mEF5F80C9E8F04104E807D9CBD6F70CDB98751579(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 93751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Input_GetAxisRaw_m31C2CC87AFEC5B721423E889A0CECBBB11DFFD9B (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, String_t* ___0_axis, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:974>
 		String_t* L_0 = ___0_axis;
 		float L_1;
 		L_1 = Input_GetAxisRaw_m47C0CF8E090561A2F407A4E11D5F2A45044EB8E4(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 93752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945 Input_GetLastPenContactEvent_mFA79B07FFFB83A5B97B316FB3D54DDAD64C2B5A1 (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:976>
 		PenData_t2345B5FBD18D851528C5C18F8A667D4EF4690945 L_0;
 		L_0 = Input_GetLastPenContactEvent_mAB37B70407FDE3DE8230B55D3D4828DC50EAF0BF(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_get_touchSupported_mA03DB20C869A71C62146C06100C48AEDDE613BFC (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:977>
 		bool L_0;
 		L_0 = Input_get_touchSupported_m2A4FA398A793861AE1BC5971A1363552AB33BEEF(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Input_get_touchCount_mDF791D9E4EB9A794239D1D5299272FE4BFC6DB90 (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:978>
 		int32_t L_0;
 		L_0 = Input_get_touchCount_m057388BFC67A0F4CA53764B1022867ED81D01E39(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Touch_t03E51455ED508492B3F278903A0114FA0E87B417 Input_GetTouch_m4A451AFEFC34B96CF4A85BEA7D9EFA0769D0943C (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:979>
 		int32_t L_0 = ___0_index;
 		Touch_t03E51455ED508492B3F278903A0114FA0E87B417 L_1;
 		L_1 = Input_GetTouch_m75D99FE801A94279874FA8DC6B6ADAD35F5123B1(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 93756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_get_mousePresent_m777773D12B273EBC1CB0B4DC12FE9A16D9BD182D (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:980>
 		bool L_0;
 		L_0 = Input_get_mousePresent_mAD77FFD987CD5B998AFAD4DAECADBC76034026BF(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetMouseButton_m53E0B9639436CA047C8A5602DAB25FA891F77BA3 (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, int32_t ___0_button, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:981>
 		int32_t L_0 = ___0_button;
 		bool L_1;
 		L_1 = Input_GetMouseButton_m4995DD4A2D4F916565C1B1B5AAF7DF17C126B3EA(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 93758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetMouseButtonDown_m62C31D30523A36490729B45A386D0432A1CD4C85 (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, int32_t ___0_button, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:982>
 		int32_t L_0 = ___0_button;
 		bool L_1;
 		L_1 = Input_GetMouseButtonDown_m8DFC792D15FFF15D311614D5CC6C5D055E5A1DE3(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 93759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetMouseButtonUp_mE614D01A461910BECEFAF3BD0907B1FA7CB81D21 (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, int32_t ___0_button, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:983>
 		int32_t L_0 = ___0_button;
 		bool L_1;
 		L_1 = Input_GetMouseButtonUp_mBE89CC9C69BBEA9A863819E77EA54411B0476ED6(L_0, NULL);
 		return L_1;
 	}
 }
+// Method Definition Index: 93760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Input_get_mousePosition_m7C0B9B1C67FB19C0A6781F90A57FA7FC854D7BED (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:984>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		L_0 = Input_get_mousePosition_mFF21FBD2647DAE2A23BD4C45571CA95D05A0A42C(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Input_get_mouseScrollDelta_m058EEC260A2F79171D72B5DA481CCE662FBE3CA4 (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:985>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
 		L_0 = Input_get_mouseScrollDelta_mD112408E9182AA0F529179FF31E21D8DCD5CFA74(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Input__ctor_mCDB5543E0B17B8AB6A656EF3712510D72E2ED60C (Input_t965247F58C84B4223B8192EC828E67E285BA3A23* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
@@ -11597,16 +12450,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Input__ctor_mCDB5543E0B17B8AB6A656EF3712
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RationalTime_t18EE8DD0E51E2B1FCC58B6692D6A3C3E7C5100F0 Time_get_timeAsRational_mE38CB5C8B491BC642E877909F57DB50F3B6D7B6F (Time_t99142530A23A50FA80D849F6980E4BC026B53D3E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/InputManagerProvider.cs:995>
 		RationalTime_t18EE8DD0E51E2B1FCC58B6692D6A3C3E7C5100F0 L_0;
 		L_0 = Time_get_timeAsRational_m3E7FE457CCAB24F3D3CD1E454AC43FD0736DA987(NULL);
 		return L_0;
 	}
 }
+// Method Definition Index: 93765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Time__ctor_m1EC45264C7D833596A95CE34AD9D709D75A21B96 (Time_t99142530A23A50FA80D849F6980E4BC026B53D3E* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
@@ -11620,6 +12477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Time__ctor_m1EC45264C7D833596A95CE34AD9D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 93766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavigationEventRepeatHelper_Reset_m6DDC1E69A71E8F3B3AF2117D02D8C4A327FDD4BD (NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11629,14 +12487,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavigationEventRepeatHelper_Reset_m6DDC1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:17>
 		__this->___m_ConsecutiveMoveCount = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:18>
 		__this->___m_LastDirection = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:19>
 		il2cpp_codegen_runtime_class_init_inline(DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_il2cpp_TypeInfo_var);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ((DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_StaticFields*)il2cpp_codegen_static_fields_for(DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_il2cpp_TypeInfo_var))->___Zero;
 		__this->___m_PrevActionTime = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:20>
 		return;
 	}
 }
+// Method Definition Index: 93767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavigationEventRepeatHelper_ShouldSendMoveEvent_m2EC3A5BB1F22A0CC12DDB83D820744BA276C8261 (NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_timestamp, int32_t ___1_direction, bool ___2_axisButtonsWherePressedThisFrame, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11667,6 +12530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavigationEventRepeatHelper_ShouldSendMo
 	int32_t G_B11_0 = 0;
 	NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF* G_B11_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:24>
 		bool L_0 = ___2_axisButtonsWherePressedThisFrame;
 		if (L_0)
 		{
@@ -11736,6 +12600,7 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:34>
 		int32_t L_11 = ___1_direction;
 		int32_t L_12 = __this->___m_LastDirection;
 		if ((((int32_t)L_11) == ((int32_t)L_12)))
@@ -11762,33 +12627,41 @@ IL_0052:
 	{
 		NullCheck(G_B11_1);
 		G_B11_1->___m_ConsecutiveMoveCount = G_B11_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:35>
 		int32_t L_14 = ___1_direction;
 		__this->___m_LastDirection = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:36>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_15 = ___0_timestamp;
 		__this->___m_PrevActionTime = L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:37>
 		V_1 = (bool)1;
 		goto IL_006d;
 	}
 
 IL_0069:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:40>
 		V_1 = (bool)0;
 		goto IL_006d;
 	}
 
 IL_006d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:41>
 		bool L_16 = V_1;
 		return L_16;
 	}
 }
+// Method Definition Index: 93768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavigationEventRepeatHelper__ctor_mBDEDDCB73A4F3F8F0AF20E463966BEAE4284C65D (NavigationEventRepeatHelper_tF2D207BF8C6E1E3DA1FA14957CB77CEDA117ACDF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:12>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		DiscreteTime__ctor_m4C418077FFAE418E9353DCB69A9DD6E9034C3ACB_inline((&L_0), (0.5f), NULL);
 		__this->___m_InitialRepeatDelay = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/NavigationEventRepeatHelper.cs:13>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		DiscreteTime__ctor_m4C418077FFAE418E9353DCB69A9DD6E9034C3ACB_inline((&L_1), (0.100000001f), NULL);
@@ -11885,9 +12758,11 @@ IL2CPP_EXTERN_C void PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_mars
 IL2CPP_EXTERN_C void PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_marshal_com_cleanup(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 93769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t PointerState_get_LastPressedButton_m12CCDCF3247A0A4513EC22E7CFDAFCDF1A12D342 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:7>
 		uint32_t L_0 = __this->___U3CLastPressedButtonU3Ek__BackingField;
 		return L_0;
 	}
@@ -11901,9 +12776,11 @@ IL2CPP_EXTERN_C  uint32_t PointerState_get_LastPressedButton_m12CCDCF3247A0A4513
 	_returnValue = PointerState_get_LastPressedButton_m12CCDCF3247A0A4513EC22E7CFDAFCDF1A12D342_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_set_LastPressedButton_m4B75F3AD3146CB62D189140DC42A5245DAC37D22 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:7>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CLastPressedButtonU3Ek__BackingField = L_0;
 		return;
@@ -11916,9 +12793,11 @@ IL2CPP_EXTERN_C  void PointerState_set_LastPressedButton_m4B75F3AD3146CB62D18914
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_set_LastPressedButton_m4B75F3AD3146CB62D189140DC42A5245DAC37D22_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 PointerState_get_ButtonsState_m9C44C7CD402868FA0A4FB2542E98B9E7278C378B (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:10>
 		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 L_0 = __this->____buttonsState;
 		return L_0;
 	}
@@ -11932,9 +12811,11 @@ IL2CPP_EXTERN_C  ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 PointerS
 	_returnValue = PointerState_get_ButtonsState_m9C44C7CD402868FA0A4FB2542E98B9E7278C378B_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E PointerState_get_NextPressTime_m12D2DCC838A9BB0D21B1C3AD3A4580BFB5949FE2 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:12>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = __this->___U3CNextPressTimeU3Ek__BackingField;
 		return L_0;
 	}
@@ -11948,9 +12829,11 @@ IL2CPP_EXTERN_C  DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E PointerS
 	_returnValue = PointerState_get_NextPressTime_m12D2DCC838A9BB0D21B1C3AD3A4580BFB5949FE2_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_set_NextPressTime_m17CBA6464FE4DE8EB6646AC179F153CF52F9DA8C (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:12>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CNextPressTimeU3Ek__BackingField = L_0;
 		return;
@@ -11963,9 +12846,11 @@ IL2CPP_EXTERN_C  void PointerState_set_NextPressTime_m17CBA6464FE4DE8EB6646AC179
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_set_NextPressTime_m17CBA6464FE4DE8EB6646AC179F153CF52F9DA8C_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PointerState_get_ClickCount_m0378690A745AF06423CF6A01969FDEF06CCC09AA (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:13>
 		int32_t L_0 = __this->___U3CClickCountU3Ek__BackingField;
 		return L_0;
 	}
@@ -11979,9 +12864,11 @@ IL2CPP_EXTERN_C  int32_t PointerState_get_ClickCount_m0378690A745AF06423CF6A0196
 	_returnValue = PointerState_get_ClickCount_m0378690A745AF06423CF6A01969FDEF06CCC09AA_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC3431B1798CA17 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:13>
 		int32_t L_0 = ___0_value;
 		__this->___U3CClickCountU3Ek__BackingField = L_0;
 		return;
@@ -11994,9 +12881,11 @@ IL2CPP_EXTERN_C  void PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC34
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC3431B1798CA17_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerState_get_LastPosition_m994D92D93C3633D45DE22B239EB6AE38BFC8608E (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:15>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CLastPositionU3Ek__BackingField;
 		return L_0;
 	}
@@ -12010,9 +12899,11 @@ IL2CPP_EXTERN_C  Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerState_
 	_returnValue = PointerState_get_LastPosition_m994D92D93C3633D45DE22B239EB6AE38BFC8608E_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_set_LastPosition_mA58AB07C81F5D5D4D5BB8E2E01BF83F93730684B (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:15>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
 		__this->___U3CLastPositionU3Ek__BackingField = L_0;
 		return;
@@ -12025,9 +12916,11 @@ IL2CPP_EXTERN_C  void PointerState_set_LastPosition_mA58AB07C81F5D5D4D5BB8E2E01B
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_set_LastPosition_mA58AB07C81F5D5D4D5BB8E2E01BF83F93730684B_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PointerState_get_LastDisplayIndex_m3873EF0EB7E68124D270FB3F7A2083F53604AA42 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:16>
 		int32_t L_0 = __this->___U3CLastDisplayIndexU3Ek__BackingField;
 		return L_0;
 	}
@@ -12041,9 +12934,11 @@ IL2CPP_EXTERN_C  int32_t PointerState_get_LastDisplayIndex_m3873EF0EB7E68124D270
 	_returnValue = PointerState_get_LastDisplayIndex_m3873EF0EB7E68124D270FB3F7A2083F53604AA42_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_set_LastDisplayIndex_m76B16012DDA718A2E7A8AD333AABA80E1ED56040 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:16>
 		int32_t L_0 = ___0_value;
 		__this->___U3CLastDisplayIndexU3Ek__BackingField = L_0;
 		return;
@@ -12056,9 +12951,11 @@ IL2CPP_EXTERN_C  void PointerState_set_LastDisplayIndex_m76B16012DDA718A2E7A8AD3
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_set_LastDisplayIndex_m76B16012DDA718A2E7A8AD333AABA80E1ED56040_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PointerState_get_LastPositionValid_mB3A5D44574F272EA9EC2674A0D408AC8AC200C81 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:17>
 		bool L_0 = __this->___U3CLastPositionValidU3Ek__BackingField;
 		return L_0;
 	}
@@ -12072,9 +12969,11 @@ IL2CPP_EXTERN_C  bool PointerState_get_LastPositionValid_mB3A5D44574F272EA9EC267
 	_returnValue = PointerState_get_LastPositionValid_mB3A5D44574F272EA9EC2674A0D408AC8AC200C81_inline(_thisAdjusted, method);
 	return _returnValue;
 }
+// Method Definition Index: 93781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_set_LastPositionValid_mFDF1E68670710967C93480FCAF23AEA96DE5D621 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:17>
 		bool L_0 = ___0_value;
 		__this->___U3CLastPositionValidU3Ek__BackingField = L_0;
 		return;
@@ -12087,6 +12986,7 @@ IL2CPP_EXTERN_C  void PointerState_set_LastPositionValid_mFDF1E68670710967C93480
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_set_LastPositionValid_mFDF1E68670710967C93480FCAF23AEA96DE5D621_inline(_thisAdjusted, ___0_value, method);
 }
+// Method Definition Index: 93782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnButtonDown_m79BD7ABD8CD0C0632088E98AD39B160FCC05CE3F (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, uint32_t ___1_button, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12100,6 +13000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnButtonDown_m79BD7ABD8CD0C
 	int32_t V_1 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:23>
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		uint32_t L_0;
 		L_0 = PointerState_get_LastPressedButton_m12CCDCF3247A0A4513EC22E7CFDAFCDF1A12D342_inline(__this, NULL);
@@ -12136,29 +13037,35 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:24>
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC3431B1798CA17_inline(__this, 0, NULL);
 	}
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:26>
 		uint32_t L_6 = ___1_button;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_set_LastPressedButton_m4B75F3AD3146CB62D189140DC42A5245DAC37D22_inline(__this, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:27>
 		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* L_7 = (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996*)(&__this->____buttonsState);
 		uint32_t L_8 = ___1_button;
 		ButtonsState_Set_m52DB679AB8DF80E2E34A72654B66F922DD835032_inline(L_7, L_8, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:29>
 		int32_t L_9;
 		L_9 = PointerState_get_ClickCount_m0378690A745AF06423CF6A01969FDEF06CCC09AA_inline(__this, NULL);
 		V_1 = L_9;
 		int32_t L_10 = V_1;
 		PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC3431B1798CA17_inline(__this, ((int32_t)il2cpp_codegen_add(L_10, 1)), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:30>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_11 = ___0_currentTime;
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_12 = ((PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_StaticFields*)il2cpp_codegen_static_fields_for(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var))->___kClickDelay;
 		il2cpp_codegen_runtime_class_init_inline(DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_il2cpp_TypeInfo_var);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_13;
 		L_13 = DiscreteTime_op_Addition_m0DB4FE07119A6E109FA3FF6871F9A5681164705A_inline(L_11, L_12, NULL);
 		PointerState_set_NextPressTime_m17CBA6464FE4DE8EB6646AC179F153CF52F9DA8C_inline(__this, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:31>
 		return;
 	}
 }
@@ -12169,6 +13076,7 @@ IL2CPP_EXTERN_C  void PointerState_OnButtonDown_m79BD7ABD8CD0C0632088E98AD39B160
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_OnButtonDown_m79BD7ABD8CD0C0632088E98AD39B160FCC05CE3F(_thisAdjusted, ___0_currentTime, ___1_button, method);
 }
+// Method Definition Index: 93783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, uint32_t ___1_button, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12179,6 +13087,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnButtonUp_mCE8DE6B7E8D38FC
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:35>
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		uint32_t L_0;
 		L_0 = PointerState_get_LastPressedButton_m12CCDCF3247A0A4513EC22E7CFDAFCDF1A12D342_inline(__this, NULL);
@@ -12191,15 +13100,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnButtonUp_mCE8DE6B7E8D38FC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:36>
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC3431B1798CA17_inline(__this, 1, NULL);
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:37>
 		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* L_3 = (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996*)(&__this->____buttonsState);
 		uint32_t L_4 = ___1_button;
 		ButtonsState_Set_m52DB679AB8DF80E2E34A72654B66F922DD835032_inline(L_3, L_4, (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:38>
 		return;
 	}
 }
@@ -12210,6 +13122,7 @@ IL2CPP_EXTERN_C  void PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_OnButtonUp_mCE8DE6B7E8D38FCF45C848F49547998CA39C1EB6(_thisAdjusted, ___0_currentTime, ___1_button, method);
 }
+// Method Definition Index: 93784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnButtonChange_m76D1C399434C6B40BB7E4880B0E3109744A91E65 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, uint32_t ___1_button, bool ___2_previousState, bool ___3_newState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12222,6 +13135,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnButtonChange_m76D1C399434
 	bool V_1 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:42>
 		bool L_0 = ___3_newState;
 		if (!L_0)
 		{
@@ -12249,6 +13163,7 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:43>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_3 = ___0_currentTime;
 		uint32_t L_4 = ___1_button;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
@@ -12258,6 +13173,7 @@ IL_000c:
 
 IL_001b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:44>
 		bool L_5 = ___3_newState;
 		bool L_6 = ___2_previousState;
 		V_1 = (bool)((int32_t)(((((int32_t)L_5) == ((int32_t)0))? 1 : 0)&(int32_t)L_6));
@@ -12268,6 +13184,7 @@ IL_001b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:45>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_8 = ___0_currentTime;
 		uint32_t L_9 = ___1_button;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
@@ -12276,6 +13193,7 @@ IL_001b:
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:46>
 		return;
 	}
 }
@@ -12286,6 +13204,7 @@ IL2CPP_EXTERN_C  void PointerState_OnButtonChange_m76D1C399434C6B40BB7E4880B0E31
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_OnButtonChange_m76D1C399434C6B40BB7E4880B0E3109744A91E65(_thisAdjusted, ___0_currentTime, ___1_button, ___2_previousState, ___3_newState, method);
 }
+// Method Definition Index: 93785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnMove_mFCF40645372BEA0B69DA5A5C4064BC6A11068972 (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_currentTime, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_position, int32_t ___2_displayIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12295,12 +13214,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_OnMove_mFCF40645372BEA0B69D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:50>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___1_position;
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_set_LastPosition_mA58AB07C81F5D5D4D5BB8E2E01BF83F93730684B_inline(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:51>
 		int32_t L_1 = ___2_displayIndex;
 		PointerState_set_LastDisplayIndex_m76B16012DDA718A2E7A8AD333AABA80E1ED56040_inline(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:52>
 		PointerState_set_LastPositionValid_mFDF1E68670710967C93480FCAF23AEA96DE5D621_inline(__this, (bool)1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:53>
 		return;
 	}
 }
@@ -12311,6 +13234,7 @@ IL2CPP_EXTERN_C  void PointerState_OnMove_mFCF40645372BEA0B69DA5A5C4064BC6A11068
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_OnMove_mFCF40645372BEA0B69DA5A5C4064BC6A11068972(_thisAdjusted, ___0_currentTime, ___1_position, ___2_displayIndex, method);
 }
+// Method Definition Index: 93786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC70462F (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12323,21 +13247,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState_Reset_m6DD45B949BC56BA9C684
 	ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:57>
 		il2cpp_codegen_runtime_class_init_inline(PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935_il2cpp_TypeInfo_var);
 		PointerState_set_LastPressedButton_m4B75F3AD3146CB62D189140DC42A5245DAC37D22_inline(__this, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:58>
 		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 L_0;
 		L_0 = PointerState_get_ButtonsState_m9C44C7CD402868FA0A4FB2542E98B9E7278C378B_inline(__this, NULL);
 		V_0 = L_0;
 		ButtonsState_Reset_mD96D8954FBCB9ED51CC3D35A0E8A7BAD6B3088AF_inline((&V_0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:60>
 		il2cpp_codegen_runtime_class_init_inline(DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_il2cpp_TypeInfo_var);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_1 = ((DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_StaticFields*)il2cpp_codegen_static_fields_for(DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E_il2cpp_TypeInfo_var))->___Zero;
 		PointerState_set_NextPressTime_m17CBA6464FE4DE8EB6646AC179F153CF52F9DA8C_inline(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:61>
 		PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC3431B1798CA17_inline(__this, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:63>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		L_2 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		PointerState_set_LastPosition_mA58AB07C81F5D5D4D5BB8E2E01BF83F93730684B_inline(__this, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:64>
 		PointerState_set_LastDisplayIndex_m76B16012DDA718A2E7A8AD333AABA80E1ED56040_inline(__this, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:65>
 		PointerState_set_LastPositionValid_mFDF1E68670710967C93480FCAF23AEA96DE5D621_inline(__this, (bool)0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:66>
 		return;
 	}
 }
@@ -12348,6 +13280,7 @@ IL2CPP_EXTERN_C  void PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC7046
 	_thisAdjusted = reinterpret_cast<PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935*>(__this + _offset);
 	PointerState_Reset_m6DD45B949BC56BA9C68497B3F1178BCBFC70462F(_thisAdjusted, method);
 }
+// Method Definition Index: 93787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState__cctor_m86E5EB0D671A3824A4F65A796DAAB6423822DB64 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12357,6 +13290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PointerState__cctor_m86E5EB0D671A3824A4F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:19>
 		int32_t L_0;
 		L_0 = Event_GetDoubleClickTime_mF3D10CD927983547C6BF3479083B4155DE693826(NULL);
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_1;
@@ -12428,6 +13362,7 @@ IL2CPP_EXTERN_C void EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_ma
 IL2CPP_EXTERN_C void EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_marshal_com_cleanup(EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314_marshaled_com& marshaled)
 {
 }
+// Method Definition Index: 93788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F20EB (EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12441,9 +13376,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_Reset_m3B7D88555BBA84A9C4
 	int32_t V_1 = 0;
 	RuntimeObject* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:16>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_0 = (IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8*)(IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8*)SZArrayNew(IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8_il2cpp_TypeInfo_var, (uint32_t)0);
 		__this->____sanitizers = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sanitizers), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:26>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_1 = __this->____sanitizers;
 		V_0 = L_1;
 		V_1 = 0;
@@ -12452,12 +13389,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_Reset_m3B7D88555BBA84A9C4
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:26>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_2 = V_0;
 		int32_t L_3 = V_1;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		RuntimeObject* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:27>
 		RuntimeObject* L_6 = V_2;
 		NullCheck(L_6);
 		InterfaceActionInvoker0::Invoke(0, IEventSanitizer_tCD4ADA27B02A3019977E7A95A0CE4BE8B6FD6FAA_il2cpp_TypeInfo_var, L_6);
@@ -12467,6 +13406,7 @@ IL_0019:
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:26>
 		int32_t L_8 = V_1;
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_9 = V_0;
 		NullCheck(L_9);
@@ -12476,6 +13416,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:28>
 		return;
 	}
 }
@@ -12486,6 +13427,7 @@ IL2CPP_EXTERN_C  void EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F
 	_thisAdjusted = reinterpret_cast<EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314*>(__this + _offset);
 	EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F20EB(_thisAdjusted, method);
 }
+// Method Definition Index: 93789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_BeforeProviderUpdate_m65F246118381B43BCAD668849185ECEF7C52C971 (EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12499,6 +13441,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_BeforeProviderUpdate_m65F
 	int32_t V_2 = 0;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:32>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_0 = __this->____sanitizers;
 		V_0 = (bool)((((RuntimeObject*)(IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -12508,11 +13451,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_BeforeProviderUpdate_m65F
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:33>
 		EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F20EB(__this, NULL);
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:35>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_2 = __this->____sanitizers;
 		V_1 = L_2;
 		V_2 = 0;
@@ -12521,12 +13466,14 @@ IL_0015:
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:35>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_3 = V_1;
 		int32_t L_4 = V_2;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		RuntimeObject* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_3 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:36>
 		RuntimeObject* L_7 = V_3;
 		NullCheck(L_7);
 		InterfaceActionInvoker0::Invoke(1, IEventSanitizer_tCD4ADA27B02A3019977E7A95A0CE4BE8B6FD6FAA_il2cpp_TypeInfo_var, L_7);
@@ -12536,6 +13483,7 @@ IL_0021:
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:35>
 		int32_t L_9 = V_2;
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_10 = V_1;
 		NullCheck(L_10);
@@ -12545,6 +13493,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:37>
 		return;
 	}
 }
@@ -12555,6 +13504,7 @@ IL2CPP_EXTERN_C  void EventSanitizer_BeforeProviderUpdate_m65F246118381B43BCAD66
 	_thisAdjusted = reinterpret_cast<EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314*>(__this + _offset);
 	EventSanitizer_BeforeProviderUpdate_m65F246118381B43BCAD668849185ECEF7C52C971(_thisAdjusted, method);
 }
+// Method Definition Index: 93790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_AfterProviderUpdate_m3CD0CF9D1169DE1B1B9A96A564069E282B48E9AA (EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12568,6 +13518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_AfterProviderUpdate_m3CD0
 	int32_t V_2 = 0;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:41>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_0 = __this->____sanitizers;
 		V_0 = (bool)((((RuntimeObject*)(IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -12577,11 +13528,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_AfterProviderUpdate_m3CD0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:42>
 		EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F20EB(__this, NULL);
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:44>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_2 = __this->____sanitizers;
 		V_1 = L_2;
 		V_2 = 0;
@@ -12590,12 +13543,14 @@ IL_0015:
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:44>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_3 = V_1;
 		int32_t L_4 = V_2;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		RuntimeObject* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_3 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:45>
 		RuntimeObject* L_7 = V_3;
 		NullCheck(L_7);
 		InterfaceActionInvoker0::Invoke(2, IEventSanitizer_tCD4ADA27B02A3019977E7A95A0CE4BE8B6FD6FAA_il2cpp_TypeInfo_var, L_7);
@@ -12605,6 +13560,7 @@ IL_0021:
 
 IL_0030:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:44>
 		int32_t L_9 = V_2;
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_10 = V_1;
 		NullCheck(L_10);
@@ -12614,6 +13570,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:46>
 		return;
 	}
 }
@@ -12624,6 +13581,7 @@ IL2CPP_EXTERN_C  void EventSanitizer_AfterProviderUpdate_m3CD0CF9D1169DE1B1B9A96
 	_thisAdjusted = reinterpret_cast<EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314*>(__this + _offset);
 	EventSanitizer_AfterProviderUpdate_m3CD0CF9D1169DE1B1B9A96A564069E282B48E9AA(_thisAdjusted, method);
 }
+// Method Definition Index: 93791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_Inspect_m9B438E50B9AE5E6CAF8E03679C90D02D11ACCF73 (EventSanitizer_tA2DA48642359D0976C1DD4EEB2D45287D04BB314* __this, Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* ___0_ev, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12637,6 +13595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_Inspect_m9B438E50B9AE5E6C
 	int32_t V_2 = 0;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:50>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_0 = __this->____sanitizers;
 		V_0 = (bool)((((RuntimeObject*)(IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 		bool L_1 = V_0;
@@ -12646,11 +13605,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventSanitizer_Inspect_m9B438E50B9AE5E6C
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:51>
 		EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F20EB(__this, NULL);
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:53>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_2 = __this->____sanitizers;
 		V_1 = L_2;
 		V_2 = 0;
@@ -12659,12 +13620,14 @@ IL_0015:
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:53>
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_3 = V_1;
 		int32_t L_4 = V_2;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		RuntimeObject* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_3 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:54>
 		RuntimeObject* L_7 = V_3;
 		Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* L_8 = ___0_ev;
 		NullCheck(L_7);
@@ -12675,6 +13638,7 @@ IL_0021:
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:53>
 		int32_t L_10 = V_2;
 		IEventSanitizerU5BU5D_t8744AC823891D868A2FFE6C0BA4A9AE864981BC8* L_11 = V_1;
 		NullCheck(L_11);
@@ -12684,6 +13648,7 @@ IL_0031:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Sanitizer/EventSanitizer.cs:55>
 		return;
 	}
 }
@@ -12713,71 +13678,89 @@ IL2CPP_EXTERN_C  void EventSanitizer_Inspect_m9B438E50B9AE5E6CAF8E03679C90D02D11
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 93554
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandEvent_set_timestamp_m62E4D17DC8DDC56E6A98D5904AE2C24C5E0E0D7C_inline (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:53>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93555
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CommandEvent_get_eventSource_mAE9F153B7FBCF387F82996F35E9A181673800CDB_inline (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:54>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93556
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandEvent_set_eventSource_m05EB34E98BDAC88C0C63DAEBFB12E0B9D797644C_inline (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:54>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93557
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandEvent_set_playerId_mB59C516FBF8583564870DE3644754B4CA7DF3FDF_inline (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:55>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93558
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD CommandEvent_get_eventModifiers_mDE813197A28BFBB82027157E446A56BDA43E8AD8_inline (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:56>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93559
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandEvent_set_eventModifiers_m3BA5ECFBD39DCB518239F2063DAA8BA1DCDF8AF4_inline (CommandEvent_tCA81E54195CF66429904DCE8EE4DFD25BEEAC06F* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/CommandEvent.cs:56>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93562
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Event_get_type_m43E61FACF8BB047BB65240475858AB9B81E26D45_inline (Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/Event.cs:71>
 		int32_t L_0 = __this->____type;
 		return L_0;
 	}
 }
+// Method Definition Index: 93587
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool EventModifiers_IsPressed_m6BAC9B3EACDECA1760C524F4D763432C2FEC10D7_inline (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, uint32_t ___0_mod, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:47>
 		uint32_t L_0 = __this->____state;
 		uint32_t L_1 = ___0_mod;
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
+// Method Definition Index: 93595
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventModifiers_SetPressed_m33664B1E54F26DD03806889C9FE38D6079B00810_inline (EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD* __this, uint32_t ___0_modifier, bool ___1_pressed, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:61>
 		bool L_0 = ___1_pressed;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -12787,6 +13770,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventModifiers_SetPressed_m3
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:62>
 		uint32_t L_2 = __this->____state;
 		uint32_t L_3 = ___0_modifier;
 		__this->____state = ((int32_t)((int32_t)L_2|(int32_t)L_3));
@@ -12795,6 +13779,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventModifiers_SetPressed_m3
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:64>
 		uint32_t L_4 = __this->____state;
 		uint32_t L_5 = ___0_modifier;
 		__this->____state = ((int32_t)((int32_t)L_4&((~((int32_t)L_5)))));
@@ -12802,105 +13787,132 @@ IL_0016:
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/EventModifiers.cs:65>
 		return;
 	}
 }
+// Method Definition Index: 93601
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IMECompositionEvent_set_timestamp_mCF0C8F7EC4CFDA5B52381D5484A81EB8B4E5D1B8_inline (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:19>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93602
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t IMECompositionEvent_get_eventSource_m5A9262ED18044F734147AB4A65263C7E455B7CAB_inline (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:20>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93603
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IMECompositionEvent_set_eventSource_mFDE0BE60BC1C8AF8EFCC6437C538446E4FC45F8D_inline (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:20>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93604
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IMECompositionEvent_set_playerId_mD2E85CFEC4CCD2DCB0A3A09F73A588374BE27792_inline (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:21>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93605
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD IMECompositionEvent_get_eventModifiers_m4B212B13B5AA27343B784C20FA77266C1D741012_inline (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:22>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93606
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IMECompositionEvent_set_eventModifiers_m8E58584375A5E3CB51743803911AB4F1779C3035_inline (IMECompositionEvent_tDB878E24C29EAF63886AD297892F6408D74D9FE4* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/IMECompositionEvent.cs:22>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93608
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyEvent_set_timestamp_mA1AC56751009BD6C8EF3FC6D2892860D6AC03990_inline (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:45>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93609
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyEvent_get_eventSource_m9A74264E7C276EEFA5F603C1EA12BC23034CDE0D_inline (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:46>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93610
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyEvent_set_eventSource_m472DC90E7A9CC0B04F163CF606ACEF997493D0C5_inline (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:46>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93611
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyEvent_set_playerId_m013ACE8EB81283F1EA7D201C1AC7E918E422304B_inline (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:47>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93612
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD KeyEvent_get_eventModifiers_mF90EB0DF537425D3D09B1E095A2B9D24EE448782_inline (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:48>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93613
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyEvent_set_eventModifiers_mBD0AFAC76018A0CCCDD5338471370A4B36C740E8_inline (KeyEvent_tCC737454044642F99DE2CDD2F11E792AE596F931* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:48>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93616
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ButtonsState_GetUnchecked_mC4D05E5776EC19AF70558CD43A18E50DFAEF4276_inline (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, uint32_t ___0_index, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:84>
 		U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F* L_0 = (U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F*)(&__this->___buttons);
 		uint8_t* L_1 = (uint8_t*)(&L_0->___FixedElementField);
 		uint32_t L_2 = ___0_index;
@@ -12912,13 +13924,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ButtonsState_GetUnchecked_mC
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:85>
 		bool L_5 = V_0;
 		return L_5;
 	}
 }
+// Method Definition Index: 93617
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_SetUnchecked_m3DA8C3D711F89AA225C83E5AA3C715B7070090B8_inline (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, uint32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:90>
 		U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F* L_0 = (U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F*)(&__this->___buttons);
 		uint8_t* L_1 = (uint8_t*)(&L_0->___FixedElementField);
 		uint32_t L_2 = ___0_index;
@@ -12926,12 +13941,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_SetUnchecked_m3
 		int32_t L_4 = *((uint8_t*)L_3);
 		uint32_t L_5 = ___0_index;
 		*((int8_t*)L_3) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_4|((int32_t)(uint8_t)((int32_t)(1<<((int32_t)(((int32_t)((int32_t)L_5&7))&((int32_t)31)))))))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:91>
 		return;
 	}
 }
+// Method Definition Index: 93618
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_ClearUnchecked_mFE649DCAA069241AB35FAD93B54C638CBCA83E1D_inline (ButtonsState_tDD5A3F9241886C7E1BA2975DF6E7045C321583E3* __this, uint32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:96>
 		U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F* L_0 = (U3CbuttonsU3Ee__FixedBuffer_t32316838CB3560CC83CB36DE00B3352EF9FF122F*)(&__this->___buttons);
 		uint8_t* L_1 = (uint8_t*)(&L_0->___FixedElementField);
 		uint32_t L_2 = ___0_index;
@@ -12939,16 +13957,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_ClearUnchecked_
 		int32_t L_4 = *((uint8_t*)L_3);
 		uint32_t L_5 = ___0_index;
 		*((int8_t*)L_3) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_4&((int32_t)(uint8_t)((~((int32_t)(1<<((int32_t)(((int32_t)((int32_t)L_5&7))&((int32_t)31)))))))))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:97>
 		return;
 	}
 }
+// Method Definition Index: 93615
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ButtonsState_ShouldBeProcessed_m126DA2559EADCFC30EEDA11B38CB3AEA6DEA53C9_inline (int32_t ___0_keyCode, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:77>
 		int32_t L_0 = ___0_keyCode;
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:78>
 		uint32_t L_1 = V_0;
 		V_1 = (bool)((((int32_t)((!(((uint32_t)L_1) <= ((uint32_t)((int32_t)319))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		goto IL_0011;
@@ -12956,59 +13978,74 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ButtonsState_ShouldBeProcess
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/KeyEvent.cs:79>
 		bool L_2 = V_1;
 		return L_2;
 	}
 }
+// Method Definition Index: 93632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavigationEvent_set_timestamp_mA6CDDEB6A1C29A64AD4B42203ECAB1A628E88983_inline (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:57>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93633
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavigationEvent_get_eventSource_mD35D875FBB7FA557068DF25BB145292A6EF9FBA0_inline (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:58>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavigationEvent_set_eventSource_m74427FF1CC7AA5430F1FEF37F9BA4D50BE5CB2B3_inline (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:58>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavigationEvent_set_playerId_mA2E0FFCDFE0D345A8DFF67E567099CDF1A637F36_inline (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:59>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93636
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD NavigationEvent_get_eventModifiers_mA4BA9D05B5E5E327B9E5A1889202FA12518AB815_inline (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:60>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavigationEvent_set_eventModifiers_m1B4B8E45D1892C2357EF0933D51A613D3156076E_inline (NavigationEvent_t33FC4003A394B4773A3C23C5B0C134D749E544BD* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/NavigationEvent.cs:60>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 69273
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:281>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -13016,13 +14053,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))));
 	}
 }
+// Method Definition Index: 93646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PointerEvent_get_eventSource_m433AD39B323BF13AE165F5F9D025444092FAEB33_inline (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:215>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69136
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13032,72 +14072,92 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:733>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___forwardVector;
 		return L_0;
 	}
 }
+// Method Definition Index: 68260
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_origin, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_direction, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Ray.cs:17>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_origin;
 		__this->___m_Origin = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Ray.cs:18>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_direction;
 		__this->___m_Direction = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Ray.cs:19>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Direction);
 		Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline(L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Ray.cs:20>
 		return;
 	}
 }
+// Method Definition Index: 93644
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E PointerEvent_get_timestamp_m5A833B8F7FC3F775DD8D6FA05E7A3AA86A3D5035_inline (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:214>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = __this->___U3CtimestampU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93645
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerEvent_set_timestamp_m1332F1F26A4457114C873F78D1F8B486D65B5AD6_inline (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:214>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93647
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerEvent_set_eventSource_mE12591C4D25BCF5EB9DD502688B73CC5F59A7AD0_inline (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:215>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93648
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerEvent_set_playerId_m33852BB774BBD9AB5868145E1B1069658FEA4E2B_inline (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:216>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93649
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD PointerEvent_get_eventModifiers_m5C238F94AA34FB172F4D7256E5D68E838E3C5A05_inline (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:217>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93650
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerEvent_set_eventModifiers_mECB5C87AE58191D859769627A924B1DF137C168A_inline (PointerEvent_tC25A522EBDFCAF2CDEEE1D70428C281F78C1FA05* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:217>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_Set_m52DB679AB8DF80E2E34A72654B66F922DD835032_inline (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* __this, uint32_t ___0_button, bool ___1_pressed, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:249>
 		bool L_0 = ___1_pressed;
 		V_0 = L_0;
 		bool L_1 = V_0;
@@ -13107,6 +14167,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_Set_m52DB679AB8
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:250>
 		uint32_t L_2 = __this->____state;
 		uint32_t L_3 = ___0_button;
 		__this->____state = ((int32_t)((int32_t)L_2|(int32_t)L_3));
@@ -13115,6 +14176,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_Set_m52DB679AB8
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:252>
 		uint32_t L_4 = __this->____state;
 		uint32_t L_5 = ___0_button;
 		__this->____state = ((int32_t)((int32_t)L_4&((~((int32_t)L_5)))));
@@ -13122,13 +14184,16 @@ IL_0016:
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:253>
 		return;
 	}
 }
+// Method Definition Index: 93654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ButtonsState_Get_mE6798B0C21BCA75C5CB52BDA200536F9EE3E9893_inline (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* __this, uint32_t ___0_button, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:258>
 		uint32_t L_0 = __this->____state;
 		uint32_t L_1 = ___0_button;
 		V_0 = (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) <= ((uint32_t)0)))? 1 : 0);
@@ -13137,76 +14202,97 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ButtonsState_Get_mE6798B0C21
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:259>
 		bool L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 93655
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ButtonsState_Reset_mD96D8954FBCB9ED51CC3D35A0E8A7BAD6B3088AF_inline (ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:264>
 		__this->____state = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/PointerEvent.cs:265>
 		return;
 	}
 }
+// Method Definition Index: 93657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextInputEvent_set_timestamp_m44508CDEF51657A9AEAFB68194E0527AFD7F262B_inline (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:24>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CtimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93658
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TextInputEvent_get_eventSource_mD08759B60A91AAC1DD74CD97AABA7F47C1332CF2_inline (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:25>
 		int32_t L_0 = __this->___U3CeventSourceU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93659
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextInputEvent_set_eventSource_m9489D4075B4EF62E68A557B4A569989C11382340_inline (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:25>
 		int32_t L_0 = ___0_value;
 		__this->___U3CeventSourceU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93660
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextInputEvent_set_playerId_mCEC6B21B1EDC0D9E8244CF4519C5FDE05119AC2D_inline (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:26>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CplayerIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD TextInputEvent_get_eventModifiers_m0C34160E76D9DE9F4D307C6EDF4BBF7319BB6E78_inline (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:27>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = __this->___U3CeventModifiersU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93662
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextInputEvent_set_eventModifiers_mA544AB38AD48B6538B27806943DA654223501B2E_inline (TextInputEvent_t178912D1FB7425ABEAA189639883A2966679C87A* __this, EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Events/TextInputEvent.cs:27>
 		EventModifiers_t4B1B8EBE011383F2D6236E6B9F99AB156BCE35DD L_0 = ___0_value;
 		__this->___U3CeventModifiersU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93681
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool EventConsumer_Invoke_mC05E15918C8BD865AE8900A34A4D3CD3869A1FC1_inline (EventConsumer_t6D08A21A3FF574758C289118775786B6D35754F3* __this, Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215* ___0_ev, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	typedef bool (*FunctionPointerType) (RuntimeObject*, Event_tDC1CE7179A25C1AC33BD07C5B4F161045A672215*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_ev, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
+// Method Definition Index: 93781
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerState_set_LastPositionValid_mFDF1E68670710967C93480FCAF23AEA96DE5D621_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:17>
 		bool L_0 = ___0_value;
 		__this->___U3CLastPositionValidU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 69289
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13216,29 +14302,36 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:657>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }
+// Method Definition Index: 93771
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 PointerState_get_ButtonsState_m9C44C7CD402868FA0A4FB2542E98B9E7278C378B_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:10>
 		ButtonsState_tC596C9B742AF4FDB4D32B05551EEDB23D243E996 L_0 = __this->____buttonsState;
 		return L_0;
 	}
 }
+// Method Definition Index: 93774
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PointerState_get_ClickCount_m0378690A745AF06423CF6A01969FDEF06CCC09AA_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:13>
 		int32_t L_0 = __this->___U3CClickCountU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69278
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:561>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -13254,25 +14347,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
+// Method Definition Index: 93780
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool PointerState_get_LastPositionValid_mB3A5D44574F272EA9EC2674A0D408AC8AC200C81_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:17>
 		bool L_0 = __this->___U3CLastPositionValidU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93776
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerState_get_LastPosition_m994D92D93C3633D45DE22B239EB6AE38BFC8608E_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:15>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CLastPositionU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69287
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:640>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
 		float L_1 = L_0.___x;
@@ -13284,28 +14383,36 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
+// Method Definition Index: 93778
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PointerState_get_LastDisplayIndex_m3873EF0EB7E68124D270FB3F7A2083F53604AA42_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:16>
 		int32_t L_0 = __this->___U3CLastDisplayIndexU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 69258
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:57>
 		return;
 	}
 }
+// Method Definition Index: 69288
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:644>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_v;
 		float L_1 = L_0.___x;
@@ -13318,6 +14425,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_4;
 	}
 }
+// Method Definition Index: 69134
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13327,13 +14435,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:721>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }
+// Method Definition Index: 69149
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:810>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_rhs;
 		bool L_2;
@@ -13341,6 +14452,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Inequality_m9F170
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
+// Method Definition Index: 67697
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E DiscreteTime_op_Addition_m0DB4FE07119A6E109FA3FF6871F9A5681164705A_inline (DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_lhs, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___1_rhs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13352,6 +14464,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D
 	DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:178>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_lhs;
 		int64_t L_1 = L_0.___Value;
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_2 = ___1_rhs;
@@ -13365,14 +14478,17 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:178>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_5 = V_0;
 		return L_5;
 	}
 }
+// Method Definition Index: 67695
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DiscreteTime_op_GreaterThan_m4A48D5AA863805AD442F156393C469D0934614CC_inline (DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_lhs, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___1_rhs, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:166>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_lhs;
 		int64_t L_1 = L_0.___Value;
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_2 = ___1_rhs;
@@ -13383,10 +14499,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DiscreteTime_op_GreaterThan_
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:166>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 67688
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DiscreteTime__ctor_m4C418077FFAE418E9353DCB69A9DD6E9034C3ACB_inline (DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E* __this, float ___0_v, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13396,72 +14514,90 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DiscreteTime__ctor_m4C418077
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:104>
 		float L_0 = ___0_v;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		double L_1;
 		L_1 = bankers_round(((double)il2cpp_codegen_multiply(((double)L_0), (141120000.0))));
 		__this->___Value = il2cpp_codegen_cast_double_to_int<int64_t>(L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:104>
 		return;
 	}
 }
+// Method Definition Index: 93769
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t PointerState_get_LastPressedButton_m12CCDCF3247A0A4513EC22E7CFDAFCDF1A12D342_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:7>
 		uint32_t L_0 = __this->___U3CLastPressedButtonU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93770
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerState_set_LastPressedButton_m4B75F3AD3146CB62D189140DC42A5245DAC37D22_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:7>
 		uint32_t L_0 = ___0_value;
 		__this->___U3CLastPressedButtonU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93772
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E PointerState_get_NextPressTime_m12D2DCC838A9BB0D21B1C3AD3A4580BFB5949FE2_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:12>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = __this->___U3CNextPressTimeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 93773
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerState_set_NextPressTime_m17CBA6464FE4DE8EB6646AC179F153CF52F9DA8C_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:12>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_value;
 		__this->___U3CNextPressTimeU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93775
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerState_set_ClickCount_m8DC9D4E3E11FB38CA977A6D45DC3431B1798CA17_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:13>
 		int32_t L_0 = ___0_value;
 		__this->___U3CClickCountU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93777
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerState_set_LastPosition_mA58AB07C81F5D5D4D5BB8E2E01BF83F93730684B_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:15>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
 		__this->___U3CLastPositionU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 93779
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PointerState_set_LastDisplayIndex_m76B16012DDA718A2E7A8AD333AABA80E1ED56040_inline (PointerState_t941C910E8B3EACFFAC3594DB09ABBD7ED424E935* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/InputForUI/Provider/PointerState.cs:16>
 		int32_t L_0 = ___0_value;
 		__this->___U3CLastDisplayIndexU3Ek__BackingField = L_0;
 		return;
 	}
 }
+// Method Definition Index: 67696
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DiscreteTime_op_GreaterThanOrEqual_mD69438C4FC9FC68FE36C92E0FFBDB312B3111829_inline (DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___0_lhs, DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E ___1_rhs, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:174>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_0 = ___0_lhs;
 		int64_t L_1 = L_0.___Value;
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_2 = ___1_rhs;
@@ -13472,10 +14608,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DiscreteTime_op_GreaterThanO
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:174>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
+// Method Definition Index: 67689
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DiscreteTime__ctor_m3FABABCE6AA9AB19DA94B348BD8753FC415F0323_inline (DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E* __this, double ___0_v, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13485,16 +14623,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DiscreteTime__ctor_m3FABABCE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:108>
 		double L_0 = ___0_v;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		double L_1;
 		L_1 = bankers_round(((double)il2cpp_codegen_multiply(L_0, (141120000.0))));
 		__this->___Value = il2cpp_codegen_cast_double_to_int<int64_t>(L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:108>
 		return;
 	}
 }
+// Method Definition Index: 11386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m87C106126391B4F20D78F967F557F3B02E2A1353_gshared_inline (List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* __this, Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 ___0_item, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	RegistrationU5BU5D_t271BF69399E0872E50E104AB16B3284A59056D09* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
@@ -13530,42 +14672,53 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 11375
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m22984E970FC9099179932CC30004D6B912012F95_gshared_inline (List_1_t08DDDF84D3AEA5E13828BE225CE2A4720A7CFB64* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____size;
 		return L_0;
 	}
 }
+// Method Definition Index: 11436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 Enumerator_get_Current_m3145C3EF3136AF089B3A9EC67244726544BF32D0_gshared_inline (Enumerator_t7C6C9B187BC566CC3B1B0C1686A9D10BC6044162* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		Registration_t4882E3A82099DD20B2E91917C08BD4D2216F21D7 L_0 = __this->____current;
 		return L_0;
 	}
 }
+// Method Definition Index: 77697
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HashSet_1_get_Count_m6569C17BC1C7EE2A7D2AFF4110EE75938C4FB16A_gshared_inline (HashSet_1_t2EC13BE6E93BB0C99D5CF97A25799B40FD6CBAF4* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->____count;
 		return L_0;
 	}
 }
+// Method Definition Index: 2219
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Nullable_1_GetValueOrDefault_m8D130DB7F2A1E694736B449176F9C26DB456597B_gshared_inline (Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28* __this, const RuntimeMethod* method) 
 {
+	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = __this->___value;
 		return L_0;
 	}
 }
+// Method Definition Index: 69123
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:436>
 		float L_0;
 		L_0 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:437>
 		float L_1 = V_0;
 		V_1 = (bool)((((float)L_1) > ((float)(9.99999975E-06f)))? 1 : 0);
 		bool L_2 = V_1;
@@ -13575,12 +14728,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:439>
 		float L_3 = __this->___x;
 		float L_4 = V_0;
 		__this->___x = ((float)(L_3/L_4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:440>
 		float L_5 = __this->___y;
 		float L_6 = V_0;
 		__this->___y = ((float)(L_5/L_6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:441>
 		float L_7 = __this->___z;
 		float L_8 = V_0;
 		__this->___z = ((float)(L_7/L_8));
@@ -13589,16 +14745,21 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A
 
 IL_0042:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:445>
 		__this->___x = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:446>
 		__this->___y = (0.0f);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:447>
 		__this->___z = (0.0f);
 	}
 
 IL_0065:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:449>
 		return;
 	}
 }
+// Method Definition Index: 69148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -13607,21 +14768,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D
 	float V_3 = 0.0f;
 	bool V_4 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:799>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_rhs;
 		float L_3 = L_2.___x;
 		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:800>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_lhs;
 		float L_5 = L_4.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_rhs;
 		float L_7 = L_6.___y;
 		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:801>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_lhs;
 		float L_9 = L_8.___z;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_rhs;
 		float L_11 = L_10.___z;
 		V_2 = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:802>
 		float L_12 = V_0;
 		float L_13 = V_0;
 		float L_14 = V_1;
@@ -13629,6 +14794,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D
 		float L_16 = V_2;
 		float L_17 = V_2;
 		V_3 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_12, L_13)), ((float)il2cpp_codegen_multiply(L_14, L_15)))), ((float)il2cpp_codegen_multiply(L_16, L_17))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:803>
 		float L_18 = V_3;
 		V_4 = (bool)((((float)L_18) < ((float)(9.99999944E-11f)))? 1 : 0);
 		goto IL_0043;
@@ -13636,15 +14802,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D
 
 IL_0043:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:804>
 		bool L_19 = V_4;
 		return L_19;
 	}
 }
+// Method Definition Index: 67691
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E DiscreteTime_FromTicks_m0AF37F302A6729B9C86ACBBBF3CA26471DF131BC_inline (int64_t ___0_v, const RuntimeMethod* method) 
 {
 	DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:124>
 		int64_t L_0 = ___0_v;
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -13655,10 +14824,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DiscreteTime_t0954C3B93A9A500A04D
 
 IL_000b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:124>
 		DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E L_2 = V_0;
 		return L_2;
 	}
 }
+// Method Definition Index: 69128
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13668,6 +14839,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:672>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -13680,11 +14852,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		return ((float)L_6);
 	}
 }
+// Method Definition Index: 67690
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DiscreteTime__ctor_m5DF0E73E12BD613EE452B88012E01EF83E70383E_inline (DiscreteTime_t0954C3B93A9A500A04D33E309649C1CD2780C41E* __this, int64_t ___0_v, int32_t ___1__, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:120>
 		int64_t L_0 = ___0_v;
 		__this->___Value = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Time/DiscreteTime.cs:120>
 		return;
 	}
 }

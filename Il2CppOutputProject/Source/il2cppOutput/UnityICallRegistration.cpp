@@ -1,5 +1,153 @@
 void RegisterAllStrippedInternalCalls()
 {
+	//Start Registrations for type : Unity.Baselib.LowLevel.Binding
+
+		//System.Boolean Unity.Baselib.LowLevel.Binding::Baselib_NetworkAddress_HostnameLookupCheckStatus(Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress_HostnameLookupHandle*,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_NetworkAddress_HostnameLookupCheckStatus();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_NetworkAddress_HostnameLookupCheckStatus();
+
+		//System.Double Unity.Baselib.LowLevel.Binding::Baselib_Timer_GetTimeSinceStartupInSeconds()
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Timer_GetTimeSinceStartupInSeconds();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Timer_GetTimeSinceStartupInSeconds();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_ErrorState_Explain(Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*,System.Byte*,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState_ExplainVerbosity)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_ErrorState_Explain();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_ErrorState_Explain();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_DequeueRecv_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_CompletionResult*,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_DequeueRecv_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_DequeueRecv_Injected();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_DequeueSend_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_CompletionResult*,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_DequeueSend_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_DequeueSend_Injected();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_ScheduleRecv_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Request*,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ScheduleRecv_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ScheduleRecv_Injected();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_ScheduleSend_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Request*,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ScheduleSend_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ScheduleSend_Injected();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_Socket_TCP_Recv_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,System.IntPtr,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Recv_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Recv_Injected();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_Socket_TCP_Send_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,System.IntPtr,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Send_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Send_Injected();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_Socket_UDP_Recv_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,Unity.Baselib.LowLevel.Binding/Baselib_Socket_Message*,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_UDP_Recv_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_UDP_Recv_Injected();
+
+		//System.UInt32 Unity.Baselib.LowLevel.Binding::Baselib_Socket_UDP_Send_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,Unity.Baselib.LowLevel.Binding/Baselib_Socket_Message*,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_UDP_Send_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_UDP_Send_Injected();
+
+		//System.UInt64 Unity.Baselib.LowLevel.Binding::Baselib_Timer_GetHighPrecisionTimerTicks()
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Timer_GetHighPrecisionTimerTicks();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Timer_GetHighPrecisionTimerTicks();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Memory_AllocatePages_Injected(System.UInt64,System.UInt64,System.UInt64,Unity.Baselib.LowLevel.Binding/Baselib_Memory_PageState,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*,Unity.Baselib.LowLevel.Binding/Baselib_Memory_PageAllocation&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Memory_AllocatePages_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Memory_AllocatePages_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Memory_GetPageSizeInfo(Unity.Baselib.LowLevel.Binding/Baselib_Memory_PageSizeInfo*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Memory_GetPageSizeInfo();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Memory_GetPageSizeInfo();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Memory_ReleasePages_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Memory_PageAllocation&,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Memory_ReleasePages_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Memory_ReleasePages_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_NetworkAddress_Encode(Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress_Family,System.Byte*,System.UInt16,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_NetworkAddress_Encode();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_NetworkAddress_Encode();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Buffer_Deregister_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Buffer&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Buffer_Deregister_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Buffer_Deregister_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Buffer_Register_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Memory_PageAllocation&,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Buffer&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Buffer_Register_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Buffer_Register_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Endpoint_Create_Injected(Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_BufferSlice&,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Endpoint&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Endpoint_Create_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Endpoint_Create_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Endpoint_GetNetworkAddress_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Endpoint&,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Endpoint_GetNetworkAddress_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Endpoint_GetNetworkAddress_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_Close_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_Close_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_Close_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_Create_Injected(Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress_AddressReuse,System.UInt32,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*,Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_Create_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_Create_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_GetNetworkAddress_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_GetNetworkAddress_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_GetNetworkAddress_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_SetIPv4DontFragHeader_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,System.Int32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_SetIPv4DontFragHeader_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_SetIPv4DontFragHeader_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_Bind_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress_AddressReuse,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Bind_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Bind_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_Close_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Close_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Close_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_Create_Injected(Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress_Family,Unity.Baselib.LowLevel.Binding/Baselib_Socket_Protocol,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*,Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Create_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Create_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_GetAddress_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_GetAddress_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_GetAddress_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_Poll(Unity.Baselib.LowLevel.Binding/Baselib_Socket_PollFd*,System.UInt32,System.UInt32,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Poll();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_Poll();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_TCP_Accept_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*,Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Accept_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Accept_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_TCP_Connect_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress_AddressReuse,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Connect_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Connect_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Socket_TCP_Listen_Injected(Unity.Baselib.LowLevel.Binding/Baselib_Socket_Handle&,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Listen_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Socket_TCP_Listen_Injected();
+
+		//System.Void Unity.Baselib.LowLevel.Binding::Baselib_Timer_WaitForAtLeast(System.UInt32)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_Timer_WaitForAtLeast();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_Timer_WaitForAtLeast();
+
+		//Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress_HostnameLookupHandle* Unity.Baselib.LowLevel.Binding::Baselib_NetworkAddress_HostnameLookup(System.Byte*,Unity.Baselib.LowLevel.Binding/Baselib_NetworkAddress*,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_NetworkAddress_HostnameLookup();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_NetworkAddress_HostnameLookup();
+
+		//Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_ProcessStatus Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_ProcessRecv_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ProcessRecv_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ProcessRecv_Injected();
+
+		//Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_ProcessStatus Unity.Baselib.LowLevel.Binding::Baselib_RegisteredNetwork_Socket_UDP_ProcessSend_Injected(Unity.Baselib.LowLevel.Binding/Baselib_RegisteredNetwork_Socket_UDP&,Unity.Baselib.LowLevel.Binding/Baselib_ErrorState*)
+		void Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ProcessSend_Injected();
+		Register_Unity_Baselib_LowLevel_Binding_Baselib_RegisteredNetwork_Socket_UDP_ProcessSend_Injected();
+
+	//End Registrations for type : Unity.Baselib.LowLevel.Binding
+
 	//Start Registrations for type : Unity.Burst.LowLevel.BurstCompilerService
 
 		//System.Boolean Unity.Burst.LowLevel.BurstCompilerService::LoadBurstLibrary_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
@@ -406,6 +554,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_Unity_Profiling_LowLevel_Unsafe_ProfilerUnsafeUtility_BeginSample();
 		Register_Unity_Profiling_LowLevel_Unsafe_ProfilerUnsafeUtility_BeginSample();
 
+		//System.Void Unity.Profiling.LowLevel.Unsafe.ProfilerUnsafeUtility::BeginSampleWithMetadata(System.IntPtr,System.Int32,System.Void*)
+		void Register_Unity_Profiling_LowLevel_Unsafe_ProfilerUnsafeUtility_BeginSampleWithMetadata();
+		Register_Unity_Profiling_LowLevel_Unsafe_ProfilerUnsafeUtility_BeginSampleWithMetadata();
+
 		//System.Void Unity.Profiling.LowLevel.Unsafe.ProfilerUnsafeUtility::EndSample(System.IntPtr)
 		void Register_Unity_Profiling_LowLevel_Unsafe_ProfilerUnsafeUtility_EndSample();
 		Register_Unity_Profiling_LowLevel_Unsafe_ProfilerUnsafeUtility_EndSample();
@@ -423,6 +575,54 @@ void RegisterAllStrippedInternalCalls()
 		Register_Unity_Profiling_LowLevel_Unsafe_ProfilerUnsafeUtility_CreateCounterValue__Unmanaged();
 
 	//End Registrations for type : Unity.Profiling.LowLevel.Unsafe.ProfilerUnsafeUtility
+
+	//Start Registrations for type : Unity.TLS.LowLevel.Binding
+
+		//System.Int32 Unity.TLS.LowLevel.Binding::unitytls_client_init(Unity.TLS.LowLevel.Binding/unitytls_client*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_init();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_init();
+
+		//System.UInt32 Unity.TLS.LowLevel.Binding::unitytls_client_get_errorsState(Unity.TLS.LowLevel.Binding/unitytls_client*,System.UInt64*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_errorsState();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_errorsState();
+
+		//System.UInt32 Unity.TLS.LowLevel.Binding::unitytls_client_get_handshake_state(Unity.TLS.LowLevel.Binding/unitytls_client*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_handshake_state();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_handshake_state();
+
+		//System.UInt32 Unity.TLS.LowLevel.Binding::unitytls_client_get_role(Unity.TLS.LowLevel.Binding/unitytls_client*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_role();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_role();
+
+		//System.UInt32 Unity.TLS.LowLevel.Binding::unitytls_client_get_state(Unity.TLS.LowLevel.Binding/unitytls_client*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_state();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_get_state();
+
+		//System.UInt32 Unity.TLS.LowLevel.Binding::unitytls_client_handshake(Unity.TLS.LowLevel.Binding/unitytls_client*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_handshake();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_handshake();
+
+		//System.UInt32 Unity.TLS.LowLevel.Binding::unitytls_client_read_data(Unity.TLS.LowLevel.Binding/unitytls_client*,System.Byte*,System.UIntPtr,System.UIntPtr*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_read_data();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_read_data();
+
+		//System.UInt32 Unity.TLS.LowLevel.Binding::unitytls_client_send_data(Unity.TLS.LowLevel.Binding/unitytls_client*,System.Byte*,System.UIntPtr)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_send_data();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_send_data();
+
+		//System.Void Unity.TLS.LowLevel.Binding::unitytls_client_destroy(Unity.TLS.LowLevel.Binding/unitytls_client*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_destroy();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_destroy();
+
+		//System.Void Unity.TLS.LowLevel.Binding::unitytls_client_init_config(Unity.TLS.LowLevel.Binding/unitytls_client_config*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_init_config();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_init_config();
+
+		//Unity.TLS.LowLevel.Binding/unitytls_client* Unity.TLS.LowLevel.Binding::unitytls_client_create(System.UInt32,Unity.TLS.LowLevel.Binding/unitytls_client_config*)
+		void Register_Unity_TLS_LowLevel_Binding_unitytls_client_create();
+		Register_Unity_TLS_LowLevel_Binding_unitytls_client_create();
+
+	//End Registrations for type : Unity.TLS.LowLevel.Binding
 
 	//Start Registrations for type : UnityEngine.AnimationCurve
 
@@ -454,21 +654,97 @@ void RegisterAllStrippedInternalCalls()
 
 	//Start Registrations for type : UnityEngine.Animator
 
+		//System.Boolean UnityEngine.Animator::GetBoolID_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Animator_GetBoolID_Injected();
+		Register_UnityEngine_Animator_GetBoolID_Injected();
+
+		//System.Boolean UnityEngine.Animator::HasState_Injected(System.IntPtr,System.Int32,System.Int32)
+		void Register_UnityEngine_Animator_HasState_Injected();
+		Register_UnityEngine_Animator_HasState_Injected();
+
+		//System.Boolean UnityEngine.Animator::IsInTransition_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Animator_IsInTransition_Injected();
+		Register_UnityEngine_Animator_IsInTransition_Injected();
+
+		//System.Boolean UnityEngine.Animator::IsParameterControlledByCurveID_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Animator_IsParameterControlledByCurveID_Injected();
+		Register_UnityEngine_Animator_IsParameterControlledByCurveID_Injected();
+
 		//System.Boolean UnityEngine.Animator::get_hasBoundPlayables_Injected(System.IntPtr)
 		void Register_UnityEngine_Animator_get_hasBoundPlayables_Injected();
 		Register_UnityEngine_Animator_get_hasBoundPlayables_Injected();
+
+		//System.Int32 UnityEngine.Animator::GetIntegerID_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Animator_GetIntegerID_Injected();
+		Register_UnityEngine_Animator_GetIntegerID_Injected();
 
 		//System.Int32 UnityEngine.Animator::StringToHash_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_Animator_StringToHash_Injected();
 		Register_UnityEngine_Animator_StringToHash_Injected();
 
+		//System.Int32 UnityEngine.Animator::get_layerCount_Injected(System.IntPtr)
+		void Register_UnityEngine_Animator_get_layerCount_Injected();
+		Register_UnityEngine_Animator_get_layerCount_Injected();
+
+		//System.IntPtr UnityEngine.Animator::get_runtimeAnimatorController_Injected(System.IntPtr)
+		void Register_UnityEngine_Animator_get_runtimeAnimatorController_Injected();
+		Register_UnityEngine_Animator_get_runtimeAnimatorController_Injected();
+
+		//System.Single UnityEngine.Animator::GetFloatID_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Animator_GetFloatID_Injected();
+		Register_UnityEngine_Animator_GetFloatID_Injected();
+
+		//System.Single UnityEngine.Animator::GetLayerWeight_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Animator_GetLayerWeight_Injected();
+		Register_UnityEngine_Animator_GetLayerWeight_Injected();
+
+		//System.Void UnityEngine.Animator::CrossFade_Injected(System.IntPtr,System.Int32,System.Single,System.Int32,System.Single,System.Single)
+		void Register_UnityEngine_Animator_CrossFade_Injected();
+		Register_UnityEngine_Animator_CrossFade_Injected();
+
+		//System.Void UnityEngine.Animator::GetAnimatorStateInfo_Injected(System.IntPtr,System.Int32,UnityEngine.StateInfoIndex,UnityEngine.AnimatorStateInfo&)
+		void Register_UnityEngine_Animator_GetAnimatorStateInfo_Injected();
+		Register_UnityEngine_Animator_GetAnimatorStateInfo_Injected();
+
+		//System.Void UnityEngine.Animator::GetAnimatorTransitionInfo_Injected(System.IntPtr,System.Int32,UnityEngine.AnimatorTransitionInfo&)
+		void Register_UnityEngine_Animator_GetAnimatorTransitionInfo_Injected();
+		Register_UnityEngine_Animator_GetAnimatorTransitionInfo_Injected();
+
+		//System.Void UnityEngine.Animator::Play_Injected(System.IntPtr,System.Int32,System.Int32,System.Single)
+		void Register_UnityEngine_Animator_Play_Injected();
+		Register_UnityEngine_Animator_Play_Injected();
+
 		//System.Void UnityEngine.Animator::ResetTriggerString_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_Animator_ResetTriggerString_Injected();
 		Register_UnityEngine_Animator_ResetTriggerString_Injected();
 
+		//System.Void UnityEngine.Animator::SetBoolID_Injected(System.IntPtr,System.Int32,System.Boolean)
+		void Register_UnityEngine_Animator_SetBoolID_Injected();
+		Register_UnityEngine_Animator_SetBoolID_Injected();
+
+		//System.Void UnityEngine.Animator::SetFloatID_Injected(System.IntPtr,System.Int32,System.Single)
+		void Register_UnityEngine_Animator_SetFloatID_Injected();
+		Register_UnityEngine_Animator_SetFloatID_Injected();
+
+		//System.Void UnityEngine.Animator::SetIntegerID_Injected(System.IntPtr,System.Int32,System.Int32)
+		void Register_UnityEngine_Animator_SetIntegerID_Injected();
+		Register_UnityEngine_Animator_SetIntegerID_Injected();
+
+		//System.Void UnityEngine.Animator::SetLayerWeight_Injected(System.IntPtr,System.Int32,System.Single)
+		void Register_UnityEngine_Animator_SetLayerWeight_Injected();
+		Register_UnityEngine_Animator_SetLayerWeight_Injected();
+
 		//System.Void UnityEngine.Animator::SetTriggerString_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_Animator_SetTriggerString_Injected();
 		Register_UnityEngine_Animator_SetTriggerString_Injected();
+
+		//System.Void UnityEngine.Animator::Update_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Animator_Update_Injected();
+		Register_UnityEngine_Animator_Update_Injected();
+
+		//UnityEngine.AnimatorControllerParameter[] UnityEngine.Animator::get_parameters_Injected(System.IntPtr)
+		void Register_UnityEngine_Animator_get_parameters_Injected();
+		Register_UnityEngine_Animator_get_parameters_Injected();
 
 	//End Registrations for type : UnityEngine.Animator
 
@@ -494,11 +770,75 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Application_OpenURL_Injected();
 		Register_UnityEngine_Application_OpenURL_Injected();
 
+		//System.Void UnityEngine.Application::get_cloudProjectId_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_cloudProjectId_Injected();
+		Register_UnityEngine_Application_get_cloudProjectId_Injected();
+
+		//System.Void UnityEngine.Application::get_identifier_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_identifier_Injected();
+		Register_UnityEngine_Application_get_identifier_Injected();
+
+		//System.Void UnityEngine.Application::get_installerName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_installerName_Injected();
+		Register_UnityEngine_Application_get_installerName_Injected();
+
+		//System.Void UnityEngine.Application::get_productName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_productName_Injected();
+		Register_UnityEngine_Application_get_productName_Injected();
+
+		//System.Void UnityEngine.Application::get_streamingAssetsPath_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_streamingAssetsPath_Injected();
+		Register_UnityEngine_Application_get_streamingAssetsPath_Injected();
+
+		//System.Void UnityEngine.Application::get_unityVersion_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_unityVersion_Injected();
+		Register_UnityEngine_Application_get_unityVersion_Injected();
+
+		//System.Void UnityEngine.Application::get_version_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Application_get_version_Injected();
+		Register_UnityEngine_Application_get_version_Injected();
+
+		//System.Void UnityEngine.Application::set_runInBackground(System.Boolean)
+		void Register_UnityEngine_Application_set_runInBackground();
+		Register_UnityEngine_Application_set_runInBackground();
+
+		//UnityEngine.ApplicationInstallMode UnityEngine.Application::get_installMode()
+		void Register_UnityEngine_Application_get_installMode();
+		Register_UnityEngine_Application_get_installMode();
+
+		//UnityEngine.ApplicationSandboxType UnityEngine.Application::get_sandboxType()
+		void Register_UnityEngine_Application_get_sandboxType();
+		Register_UnityEngine_Application_get_sandboxType();
+
+		//UnityEngine.NetworkReachability UnityEngine.Application::get_internetReachability()
+		void Register_UnityEngine_Application_get_internetReachability();
+		Register_UnityEngine_Application_get_internetReachability();
+
 		//UnityEngine.RuntimePlatform UnityEngine.Application::get_platform()
 		void Register_UnityEngine_Application_get_platform();
 		Register_UnityEngine_Application_get_platform();
 
+		//UnityEngine.SystemLanguage UnityEngine.Application::get_systemLanguage()
+		void Register_UnityEngine_Application_get_systemLanguage();
+		Register_UnityEngine_Application_get_systemLanguage();
+
 	//End Registrations for type : UnityEngine.Application
+
+	//Start Registrations for type : UnityEngine.AsyncOperation
+
+		//System.Boolean UnityEngine.AsyncOperation::get_isDone_Injected(System.IntPtr)
+		void Register_UnityEngine_AsyncOperation_get_isDone_Injected();
+		Register_UnityEngine_AsyncOperation_get_isDone_Injected();
+
+		//System.Void UnityEngine.AsyncOperation::InternalDestroy(System.IntPtr)
+		void Register_UnityEngine_AsyncOperation_InternalDestroy();
+		Register_UnityEngine_AsyncOperation_InternalDestroy();
+
+		//System.Void UnityEngine.AsyncOperation::InternalSetManagedObject(System.IntPtr,UnityEngine.AsyncOperation)
+		void Register_UnityEngine_AsyncOperation_InternalSetManagedObject();
+		Register_UnityEngine_AsyncOperation_InternalSetManagedObject();
+
+	//End Registrations for type : UnityEngine.AsyncOperation
 
 	//Start Registrations for type : UnityEngine.Audio.ScriptableProcessorBindings
 
@@ -669,6 +1009,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Camera::get_pixelRect_Injected(System.IntPtr,UnityEngine.Rect&)
 		void Register_UnityEngine_Camera_get_pixelRect_Injected();
 		Register_UnityEngine_Camera_get_pixelRect_Injected();
+
+		//System.Void UnityEngine.Camera::set_orthographicSize_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Camera_set_orthographicSize_Injected();
+		Register_UnityEngine_Camera_set_orthographicSize_Injected();
 
 		//System.Void UnityEngine.Camera::set_rect_Injected(System.IntPtr,UnityEngine.Rect&)
 		void Register_UnityEngine_Camera_set_rect_Injected();
@@ -1362,6 +1706,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_GameObject_TryGetComponentFastPath_Injected();
 		Register_UnityEngine_GameObject_TryGetComponentFastPath_Injected();
 
+		//System.Void UnityEngine.GameObject::get_scene_Injected(System.IntPtr,UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_GameObject_get_scene_Injected();
+		Register_UnityEngine_GameObject_get_scene_Injected();
+
 		//System.Void UnityEngine.GameObject::set_layer_Injected(System.IntPtr,System.Int32)
 		void Register_UnityEngine_GameObject_set_layer_Injected();
 		Register_UnityEngine_GameObject_set_layer_Injected();
@@ -1840,6 +2188,22 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Hash128
 
+	//Start Registrations for type : UnityEngine.Identifiers.Identifiers
+
+		//System.Void UnityEngine.Identifiers.Identifiers::GetInstallationId_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Identifiers_Identifiers_GetInstallationId_Injected();
+		Register_UnityEngine_Identifiers_Identifiers_GetInstallationId_Injected();
+
+		//System.Void UnityEngine.Identifiers.Identifiers::GetUserId_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Identifiers_Identifiers_GetUserId_Injected();
+		Register_UnityEngine_Identifiers_Identifiers_GetUserId_Injected();
+
+		//System.Void UnityEngine.Identifiers.Identifiers::SetUserId_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Identifiers_Identifiers_SetUserId_Injected();
+		Register_UnityEngine_Identifiers_Identifiers_SetUserId_Injected();
+
+	//End Registrations for type : UnityEngine.Identifiers.Identifiers
+
 	//Start Registrations for type : UnityEngine.ImageConversion
 
 		//System.Void UnityEngine.ImageConversion::EncodeToPNG_Injected(System.IntPtr,UnityEngine.Bindings.BlittableArrayWrapper&)
@@ -2028,6 +2392,34 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Jobs.TransformAccessArray
 
+	//Start Registrations for type : UnityEngine.Joint
+
+		//System.Void UnityEngine.Joint::set_connectedBody_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Joint_set_connectedBody_Injected();
+		Register_UnityEngine_Joint_set_connectedBody_Injected();
+
+		//System.Void UnityEngine.Joint::set_connectedMassScale_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Joint_set_connectedMassScale_Injected();
+		Register_UnityEngine_Joint_set_connectedMassScale_Injected();
+
+		//System.Void UnityEngine.Joint::set_massScale_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Joint_set_massScale_Injected();
+		Register_UnityEngine_Joint_set_massScale_Injected();
+
+	//End Registrations for type : UnityEngine.Joint
+
+	//Start Registrations for type : UnityEngine.Joint2D
+
+		//System.IntPtr UnityEngine.Joint2D::get_connectedBody_Injected(System.IntPtr)
+		void Register_UnityEngine_Joint2D_get_connectedBody_Injected();
+		Register_UnityEngine_Joint2D_get_connectedBody_Injected();
+
+		//System.Void UnityEngine.Joint2D::set_connectedBody_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Joint2D_set_connectedBody_Injected();
+		Register_UnityEngine_Joint2D_set_connectedBody_Injected();
+
+	//End Registrations for type : UnityEngine.Joint2D
+
 	//Start Registrations for type : UnityEngine.JsonUtility
 
 		//System.Object UnityEngine.JsonUtility::FromJsonInternal_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Object,System.Type)
@@ -2095,6 +2487,18 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_Light_get_type_Injected();
 
 	//End Registrations for type : UnityEngine.Light
+
+	//Start Registrations for type : UnityEngine.LowLevel.PlayerLoop
+
+		//System.Void UnityEngine.LowLevel.PlayerLoop::SetPlayerLoopInternal(UnityEngine.LowLevel.PlayerLoopSystemInternal[])
+		void Register_UnityEngine_LowLevel_PlayerLoop_SetPlayerLoopInternal();
+		Register_UnityEngine_LowLevel_PlayerLoop_SetPlayerLoopInternal();
+
+		//UnityEngine.LowLevel.PlayerLoopSystemInternal[] UnityEngine.LowLevel.PlayerLoop::GetCurrentPlayerLoopInternal()
+		void Register_UnityEngine_LowLevel_PlayerLoop_GetCurrentPlayerLoopInternal();
+		Register_UnityEngine_LowLevel_PlayerLoop_GetCurrentPlayerLoopInternal();
+
+	//End Registrations for type : UnityEngine.LowLevel.PlayerLoop
 
 	//Start Registrations for type : UnityEngine.LowLevelPhysics2D.PhysicsLowLevelScripting2D
 
@@ -2382,6 +2786,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Mathf_GammaToLinearSpace();
 		Register_UnityEngine_Mathf_GammaToLinearSpace();
 
+		//System.Single UnityEngine.Mathf::HalfToFloat(System.UInt16)
+		void Register_UnityEngine_Mathf_HalfToFloat();
+		Register_UnityEngine_Mathf_HalfToFloat();
+
 		//System.Void UnityEngine.Mathf::CorrelatedColorTemperatureToRGB_Injected(System.Single,UnityEngine.Color&)
 		void Register_UnityEngine_Mathf_CorrelatedColorTemperatureToRGB_Injected();
 		Register_UnityEngine_Mathf_CorrelatedColorTemperatureToRGB_Injected();
@@ -2559,6 +2967,142 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_NameFormatter_FormatVariableName_Injected();
 
 	//End Registrations for type : UnityEngine.NameFormatter
+
+	//Start Registrations for type : UnityEngine.Networking.CertificateHandler
+
+		//System.Void UnityEngine.Networking.CertificateHandler::ReleaseFromScripting_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_CertificateHandler_ReleaseFromScripting_Injected();
+		Register_UnityEngine_Networking_CertificateHandler_ReleaseFromScripting_Injected();
+
+	//End Registrations for type : UnityEngine.Networking.CertificateHandler
+
+	//Start Registrations for type : UnityEngine.Networking.DownloadHandler
+
+		//System.Byte* UnityEngine.Networking.DownloadHandler::InternalGetByteArray_Injected(System.IntPtr,System.Int32&)
+		void Register_UnityEngine_Networking_DownloadHandler_InternalGetByteArray_Injected();
+		Register_UnityEngine_Networking_DownloadHandler_InternalGetByteArray_Injected();
+
+		//System.Void UnityEngine.Networking.DownloadHandler::GetContentType_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_DownloadHandler_GetContentType_Injected();
+		Register_UnityEngine_Networking_DownloadHandler_GetContentType_Injected();
+
+		//System.Void UnityEngine.Networking.DownloadHandler::ReleaseFromScripting_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_DownloadHandler_ReleaseFromScripting_Injected();
+		Register_UnityEngine_Networking_DownloadHandler_ReleaseFromScripting_Injected();
+
+	//End Registrations for type : UnityEngine.Networking.DownloadHandler
+
+	//Start Registrations for type : UnityEngine.Networking.DownloadHandlerBuffer
+
+		//System.IntPtr UnityEngine.Networking.DownloadHandlerBuffer::Create(UnityEngine.Networking.DownloadHandlerBuffer)
+		void Register_UnityEngine_Networking_DownloadHandlerBuffer_Create();
+		Register_UnityEngine_Networking_DownloadHandlerBuffer_Create();
+
+	//End Registrations for type : UnityEngine.Networking.DownloadHandlerBuffer
+
+	//Start Registrations for type : UnityEngine.Networking.UnityWebRequest
+
+		//System.Boolean UnityEngine.Networking.UnityWebRequest::get_isModifiable_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_get_isModifiable_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_get_isModifiable_Injected();
+
+		//System.Int64 UnityEngine.Networking.UnityWebRequest::get_responseCode_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_get_responseCode_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_get_responseCode_Injected();
+
+		//System.IntPtr UnityEngine.Networking.UnityWebRequest::BeginWebRequest_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_BeginWebRequest_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_BeginWebRequest_Injected();
+
+		//System.IntPtr UnityEngine.Networking.UnityWebRequest::Create()
+		void Register_UnityEngine_Networking_UnityWebRequest_Create();
+		Register_UnityEngine_Networking_UnityWebRequest_Create();
+
+		//System.String[] UnityEngine.Networking.UnityWebRequest::GetResponseHeaderKeys_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_GetResponseHeaderKeys_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_GetResponseHeaderKeys_Injected();
+
+		//System.Void UnityEngine.Networking.UnityWebRequest::Abort_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_Abort_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_Abort_Injected();
+
+		//System.Void UnityEngine.Networking.UnityWebRequest::GetHTTPStatusString_Injected(System.Int64,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UnityWebRequest_GetHTTPStatusString_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_GetHTTPStatusString_Injected();
+
+		//System.Void UnityEngine.Networking.UnityWebRequest::GetResponseHeader_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UnityWebRequest_GetResponseHeader_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_GetResponseHeader_Injected();
+
+		//System.Void UnityEngine.Networking.UnityWebRequest::GetUrl_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UnityWebRequest_GetUrl_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_GetUrl_Injected();
+
+		//System.Void UnityEngine.Networking.UnityWebRequest::GetWebErrorString_Injected(UnityEngine.Networking.UnityWebRequest/UnityWebRequestError,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UnityWebRequest_GetWebErrorString_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_GetWebErrorString_Injected();
+
+		//System.Void UnityEngine.Networking.UnityWebRequest::Release_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_Release_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_Release_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/Result UnityEngine.Networking.UnityWebRequest::get_result_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_get_result_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_get_result_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::GetError_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_GetError_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_GetError_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::InternalSetRequestHeader_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UnityWebRequest_InternalSetRequestHeader_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_InternalSetRequestHeader_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::SetCustomMethod_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UnityWebRequest_SetCustomMethod_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_SetCustomMethod_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::SetDownloadHandler_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_SetDownloadHandler_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_SetDownloadHandler_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::SetMethod_Injected(System.IntPtr,UnityEngine.Networking.UnityWebRequest/UnityWebRequestMethod)
+		void Register_UnityEngine_Networking_UnityWebRequest_SetMethod_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_SetMethod_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::SetTimeoutMsec_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Networking_UnityWebRequest_SetTimeoutMsec_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_SetTimeoutMsec_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::SetUploadHandler_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Networking_UnityWebRequest_SetUploadHandler_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_SetUploadHandler_Injected();
+
+		//UnityEngine.Networking.UnityWebRequest/UnityWebRequestError UnityEngine.Networking.UnityWebRequest::SetUrl_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UnityWebRequest_SetUrl_Injected();
+		Register_UnityEngine_Networking_UnityWebRequest_SetUrl_Injected();
+
+	//End Registrations for type : UnityEngine.Networking.UnityWebRequest
+
+	//Start Registrations for type : UnityEngine.Networking.UploadHandler
+
+		//System.Void UnityEngine.Networking.UploadHandler::InternalSetContentType_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_Networking_UploadHandler_InternalSetContentType_Injected();
+		Register_UnityEngine_Networking_UploadHandler_InternalSetContentType_Injected();
+
+		//System.Void UnityEngine.Networking.UploadHandler::ReleaseFromScripting_Injected(System.IntPtr)
+		void Register_UnityEngine_Networking_UploadHandler_ReleaseFromScripting_Injected();
+		Register_UnityEngine_Networking_UploadHandler_ReleaseFromScripting_Injected();
+
+	//End Registrations for type : UnityEngine.Networking.UploadHandler
+
+	//Start Registrations for type : UnityEngine.Networking.UploadHandlerRaw
+
+		//System.IntPtr UnityEngine.Networking.UploadHandlerRaw::Create(UnityEngine.Networking.UploadHandlerRaw,System.Byte*,System.Int32)
+		void Register_UnityEngine_Networking_UploadHandlerRaw_Create();
+		Register_UnityEngine_Networking_UploadHandlerRaw_Create();
+
+	//End Registrations for type : UnityEngine.Networking.UploadHandlerRaw
 
 	//Start Registrations for type : UnityEngine.Object
 
@@ -2792,6 +3336,30 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.PlayerConnectionInternal
 
+	//Start Registrations for type : UnityEngine.PlayerPrefs
+
+		//System.Boolean UnityEngine.PlayerPrefs::HasKey_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_HasKey_Injected();
+		Register_UnityEngine_PlayerPrefs_HasKey_Injected();
+
+		//System.Boolean UnityEngine.PlayerPrefs::TrySetSetString_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_TrySetSetString_Injected();
+		Register_UnityEngine_PlayerPrefs_TrySetSetString_Injected();
+
+		//System.Void UnityEngine.PlayerPrefs::DeleteKey_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_DeleteKey_Injected();
+		Register_UnityEngine_PlayerPrefs_DeleteKey_Injected();
+
+		//System.Void UnityEngine.PlayerPrefs::GetString_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_GetString_Injected();
+		Register_UnityEngine_PlayerPrefs_GetString_Injected();
+
+		//System.Void UnityEngine.PlayerPrefs::Save()
+		void Register_UnityEngine_PlayerPrefs_Save();
+		Register_UnityEngine_PlayerPrefs_Save();
+
+	//End Registrations for type : UnityEngine.PlayerPrefs
+
 	//Start Registrations for type : UnityEngine.Profiling.Profiler
 
 		//System.Void UnityEngine.Profiling.Profiler::BeginSampleImpl_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.IntPtr)
@@ -2838,6 +3406,18 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Quaternion_Internal_Inverse_Injected();
 		Register_UnityEngine_Quaternion_Internal_Inverse_Injected();
 
+		//System.Void UnityEngine.Quaternion::Internal_LerpUnclamped_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Quaternion_Internal_LerpUnclamped_Injected();
+		Register_UnityEngine_Quaternion_Internal_LerpUnclamped_Injected();
+
+		//System.Void UnityEngine.Quaternion::Internal_Lerp_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Quaternion_Internal_Lerp_Injected();
+		Register_UnityEngine_Quaternion_Internal_Lerp_Injected();
+
+		//System.Void UnityEngine.Quaternion::Internal_SlerpUnclamped_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Quaternion_Internal_SlerpUnclamped_Injected();
+		Register_UnityEngine_Quaternion_Internal_SlerpUnclamped_Injected();
+
 		//System.Void UnityEngine.Quaternion::Internal_Slerp_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
 		void Register_UnityEngine_Quaternion_Internal_Slerp_Injected();
 		Register_UnityEngine_Quaternion_Internal_Slerp_Injected();
@@ -2846,6 +3426,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Quaternion_Internal_ToAxisAngleRad();
 		Register_UnityEngine_Quaternion_Internal_ToAxisAngleRad();
 
+		//System.Void UnityEngine.Quaternion::Internal_ToEulerRad_Injected(UnityEngine.Quaternion&,UnityEngine.Vector3&)
+		void Register_UnityEngine_Quaternion_Internal_ToEulerRad_Injected();
+		Register_UnityEngine_Quaternion_Internal_ToEulerRad_Injected();
+
 	//End Registrations for type : UnityEngine.Quaternion
 
 	//Start Registrations for type : UnityEngine.Random
@@ -2853,6 +3437,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Int32 UnityEngine.Random::RandomRangeInt(System.Int32,System.Int32)
 		void Register_UnityEngine_Random_RandomRangeInt();
 		Register_UnityEngine_Random_RandomRangeInt();
+
+		//System.Single UnityEngine.Random::get_value()
+		void Register_UnityEngine_Random_get_value();
+		Register_UnityEngine_Random_get_value();
 
 	//End Registrations for type : UnityEngine.Random
 
@@ -3192,6 +3780,258 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.ResourcesAPIInternal
 
+	//Start Registrations for type : UnityEngine.Rigidbody
+
+		//System.Boolean UnityEngine.Rigidbody::IsSleeping_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_IsSleeping_Injected();
+		Register_UnityEngine_Rigidbody_IsSleeping_Injected();
+
+		//System.Boolean UnityEngine.Rigidbody::get_isKinematic_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_isKinematic_Injected();
+		Register_UnityEngine_Rigidbody_get_isKinematic_Injected();
+
+		//System.Boolean UnityEngine.Rigidbody::get_useGravity_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_useGravity_Injected();
+		Register_UnityEngine_Rigidbody_get_useGravity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::MovePosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_MovePosition_Injected();
+		Register_UnityEngine_Rigidbody_MovePosition_Injected();
+
+		//System.Void UnityEngine.Rigidbody::MoveRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_MoveRotation_Injected();
+		Register_UnityEngine_Rigidbody_MoveRotation_Injected();
+
+		//System.Void UnityEngine.Rigidbody::Sleep_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_Sleep_Injected();
+		Register_UnityEngine_Rigidbody_Sleep_Injected();
+
+		//System.Void UnityEngine.Rigidbody::WakeUp_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_WakeUp_Injected();
+		Register_UnityEngine_Rigidbody_WakeUp_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_angularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_get_angularVelocity_Injected();
+		Register_UnityEngine_Rigidbody_get_angularVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_linearVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_get_linearVelocity_Injected();
+		Register_UnityEngine_Rigidbody_get_linearVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_position_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_get_position_Injected();
+		Register_UnityEngine_Rigidbody_get_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_rotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_get_rotation_Injected();
+		Register_UnityEngine_Rigidbody_get_rotation_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_angularVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_set_angularVelocity_Injected();
+		Register_UnityEngine_Rigidbody_set_angularVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_interpolation_Injected(System.IntPtr,UnityEngine.RigidbodyInterpolation)
+		void Register_UnityEngine_Rigidbody_set_interpolation_Injected();
+		Register_UnityEngine_Rigidbody_set_interpolation_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_isKinematic_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Rigidbody_set_isKinematic_Injected();
+		Register_UnityEngine_Rigidbody_set_isKinematic_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_linearVelocity_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_set_linearVelocity_Injected();
+		Register_UnityEngine_Rigidbody_set_linearVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_position_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_set_position_Injected();
+		Register_UnityEngine_Rigidbody_set_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_rotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_set_rotation_Injected();
+		Register_UnityEngine_Rigidbody_set_rotation_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_useGravity_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Rigidbody_set_useGravity_Injected();
+		Register_UnityEngine_Rigidbody_set_useGravity_Injected();
+
+		//UnityEngine.RigidbodyInterpolation UnityEngine.Rigidbody::get_interpolation_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody_get_interpolation_Injected();
+		Register_UnityEngine_Rigidbody_get_interpolation_Injected();
+
+	//End Registrations for type : UnityEngine.Rigidbody
+
+	//Start Registrations for type : UnityEngine.Rigidbody2D
+
+		//System.Boolean UnityEngine.Rigidbody2D::IsSleeping_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_IsSleeping_Injected();
+		Register_UnityEngine_Rigidbody2D_IsSleeping_Injected();
+
+		//System.Single UnityEngine.Rigidbody2D::get_angularVelocity_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_get_angularVelocity_Injected();
+		Register_UnityEngine_Rigidbody2D_get_angularVelocity_Injected();
+
+		//System.Single UnityEngine.Rigidbody2D::get_gravityScale_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_get_gravityScale_Injected();
+		Register_UnityEngine_Rigidbody2D_get_gravityScale_Injected();
+
+		//System.Single UnityEngine.Rigidbody2D::get_rotation_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_get_rotation_Injected();
+		Register_UnityEngine_Rigidbody2D_get_rotation_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::MovePosition_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_MovePosition_Injected();
+		Register_UnityEngine_Rigidbody2D_MovePosition_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::MoveRotation_Quaternion_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody2D_MoveRotation_Quaternion_Injected();
+		Register_UnityEngine_Rigidbody2D_MoveRotation_Quaternion_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::Sleep_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_Sleep_Injected();
+		Register_UnityEngine_Rigidbody2D_Sleep_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::WakeUp_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_WakeUp_Injected();
+		Register_UnityEngine_Rigidbody2D_WakeUp_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::get_linearVelocity_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_get_linearVelocity_Injected();
+		Register_UnityEngine_Rigidbody2D_get_linearVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::get_position_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_get_position_Injected();
+		Register_UnityEngine_Rigidbody2D_get_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_angularVelocity_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody2D_set_angularVelocity_Injected();
+		Register_UnityEngine_Rigidbody2D_set_angularVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_bodyType_Injected(System.IntPtr,UnityEngine.RigidbodyType2D)
+		void Register_UnityEngine_Rigidbody2D_set_bodyType_Injected();
+		Register_UnityEngine_Rigidbody2D_set_bodyType_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_gravityScale_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody2D_set_gravityScale_Injected();
+		Register_UnityEngine_Rigidbody2D_set_gravityScale_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_interpolation_Injected(System.IntPtr,UnityEngine.RigidbodyInterpolation2D)
+		void Register_UnityEngine_Rigidbody2D_set_interpolation_Injected();
+		Register_UnityEngine_Rigidbody2D_set_interpolation_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_linearVelocity_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_set_linearVelocity_Injected();
+		Register_UnityEngine_Rigidbody2D_set_linearVelocity_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_position_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_set_position_Injected();
+		Register_UnityEngine_Rigidbody2D_set_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_rotation_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody2D_set_rotation_Injected();
+		Register_UnityEngine_Rigidbody2D_set_rotation_Injected();
+
+		//UnityEngine.RigidbodyInterpolation2D UnityEngine.Rigidbody2D::get_interpolation_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_get_interpolation_Injected();
+		Register_UnityEngine_Rigidbody2D_get_interpolation_Injected();
+
+		//UnityEngine.RigidbodyType2D UnityEngine.Rigidbody2D::get_bodyType_Injected(System.IntPtr)
+		void Register_UnityEngine_Rigidbody2D_get_bodyType_Injected();
+		Register_UnityEngine_Rigidbody2D_get_bodyType_Injected();
+
+	//End Registrations for type : UnityEngine.Rigidbody2D
+
+	//Start Registrations for type : UnityEngine.SceneManagement.Scene
+
+		//System.Boolean UnityEngine.SceneManagement.Scene::GetIsLoadedInternal_Injected(UnityEngine.SceneManagement.SceneHandle&)
+		void Register_UnityEngine_SceneManagement_Scene_GetIsLoadedInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_GetIsLoadedInternal_Injected();
+
+		//System.Boolean UnityEngine.SceneManagement.Scene::IsValidInternal_Injected(UnityEngine.SceneManagement.SceneHandle&)
+		void Register_UnityEngine_SceneManagement_Scene_IsValidInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_IsValidInternal_Injected();
+
+		//System.Int32 UnityEngine.SceneManagement.Scene::GetBuildIndexInternal_Injected(UnityEngine.SceneManagement.SceneHandle&)
+		void Register_UnityEngine_SceneManagement_Scene_GetBuildIndexInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_GetBuildIndexInternal_Injected();
+
+		//System.Int32 UnityEngine.SceneManagement.Scene::GetRootCountInternal_Injected(UnityEngine.SceneManagement.SceneHandle&)
+		void Register_UnityEngine_SceneManagement_Scene_GetRootCountInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_GetRootCountInternal_Injected();
+
+		//System.Void UnityEngine.SceneManagement.Scene::GetNameInternal_Injected(UnityEngine.SceneManagement.SceneHandle&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SceneManagement_Scene_GetNameInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_GetNameInternal_Injected();
+
+		//System.Void UnityEngine.SceneManagement.Scene::GetPathInternal_Injected(UnityEngine.SceneManagement.SceneHandle&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SceneManagement_Scene_GetPathInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_GetPathInternal_Injected();
+
+		//System.Void UnityEngine.SceneManagement.Scene::GetRootGameObjectsInternal_Injected(UnityEngine.SceneManagement.SceneHandle&,System.Object)
+		void Register_UnityEngine_SceneManagement_Scene_GetRootGameObjectsInternal_Injected();
+		Register_UnityEngine_SceneManagement_Scene_GetRootGameObjectsInternal_Injected();
+
+	//End Registrations for type : UnityEngine.SceneManagement.Scene
+
+	//Start Registrations for type : UnityEngine.SceneManagement.SceneManager
+
+		//System.Boolean UnityEngine.SceneManagement.SceneManager::SetActiveScene_Injected(UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManager_SetActiveScene_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_SetActiveScene_Injected();
+
+		//System.Int32 UnityEngine.SceneManagement.SceneManager::get_sceneCount()
+		void Register_UnityEngine_SceneManagement_SceneManager_get_sceneCount();
+		Register_UnityEngine_SceneManagement_SceneManager_get_sceneCount();
+
+		//System.IntPtr UnityEngine.SceneManagement.SceneManager::UnloadSceneAsyncInternal_Injected(UnityEngine.SceneManagement.Scene&,UnityEngine.SceneManagement.UnloadSceneOptions)
+		void Register_UnityEngine_SceneManagement_SceneManager_UnloadSceneAsyncInternal_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_UnloadSceneAsyncInternal_Injected();
+
+		//System.Void UnityEngine.SceneManagement.SceneManager::GetActiveScene_Injected(UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManager_GetActiveScene_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_GetActiveScene_Injected();
+
+		//System.Void UnityEngine.SceneManagement.SceneManager::GetSceneAt_Injected(System.Int32,UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManager_GetSceneAt_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_GetSceneAt_Injected();
+
+		//System.Void UnityEngine.SceneManagement.SceneManager::GetSceneByName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManager_GetSceneByName_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_GetSceneByName_Injected();
+
+		//System.Void UnityEngine.SceneManagement.SceneManager::MoveGameObjectToScene_Injected(System.IntPtr,UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManager_MoveGameObjectToScene_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_MoveGameObjectToScene_Injected();
+
+	//End Registrations for type : UnityEngine.SceneManagement.SceneManager
+
+	//Start Registrations for type : UnityEngine.SceneManagement.SceneManagerAPIInternal
+
+		//System.Int32 UnityEngine.SceneManagement.SceneManagerAPIInternal::GetNumScenesInBuildSettings()
+		void Register_UnityEngine_SceneManagement_SceneManagerAPIInternal_GetNumScenesInBuildSettings();
+		Register_UnityEngine_SceneManagement_SceneManagerAPIInternal_GetNumScenesInBuildSettings();
+
+		//System.IntPtr UnityEngine.SceneManagement.SceneManagerAPIInternal::LoadSceneAsyncNameIndexInternal_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32,UnityEngine.SceneManagement.LoadSceneParameters&,System.Boolean)
+		void Register_UnityEngine_SceneManagement_SceneManagerAPIInternal_LoadSceneAsyncNameIndexInternal_Injected();
+		Register_UnityEngine_SceneManagement_SceneManagerAPIInternal_LoadSceneAsyncNameIndexInternal_Injected();
+
+		//System.Void UnityEngine.SceneManagement.SceneManagerAPIInternal::GetSceneByBuildIndex_Injected(System.Int32,UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManagerAPIInternal_GetSceneByBuildIndex_Injected();
+		Register_UnityEngine_SceneManagement_SceneManagerAPIInternal_GetSceneByBuildIndex_Injected();
+
+	//End Registrations for type : UnityEngine.SceneManagement.SceneManagerAPIInternal
+
+	//Start Registrations for type : UnityEngine.SceneManagement.SceneUtility
+
+		//System.Int32 UnityEngine.SceneManagement.SceneUtility::GetBuildIndexByScenePath_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SceneManagement_SceneUtility_GetBuildIndexByScenePath_Injected();
+		Register_UnityEngine_SceneManagement_SceneUtility_GetBuildIndexByScenePath_Injected();
+
+		//System.Void UnityEngine.SceneManagement.SceneUtility::GetScenePathByBuildIndex_Injected(System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SceneManagement_SceneUtility_GetScenePathByBuildIndex_Injected();
+		Register_UnityEngine_SceneManagement_SceneUtility_GetScenePathByBuildIndex_Injected();
+
+	//End Registrations for type : UnityEngine.SceneManagement.SceneUtility
+
 	//Start Registrations for type : UnityEngine.Screen
 
 		//System.Boolean UnityEngine.Screen::get_fullScreen()
@@ -3209,6 +4049,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Single UnityEngine.Screen::get_dpi()
 		void Register_UnityEngine_Screen_get_dpi();
 		Register_UnityEngine_Screen_get_dpi();
+
+		//System.Void UnityEngine.Screen::get_currentResolution_Injected(UnityEngine.Resolution&)
+		void Register_UnityEngine_Screen_get_currentResolution_Injected();
+		Register_UnityEngine_Screen_get_currentResolution_Injected();
 
 		//UnityEngine.ScreenOrientation UnityEngine.Screen::GetScreenOrientation()
 		void Register_UnityEngine_Screen_GetScreenOrientation();
@@ -3490,6 +4334,22 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_SystemInfo_SupportsTextureFormatNative();
 		Register_UnityEngine_SystemInfo_SupportsTextureFormatNative();
 
+		//System.Int32 UnityEngine.SystemInfo::GetGraphicsDeviceID()
+		void Register_UnityEngine_SystemInfo_GetGraphicsDeviceID();
+		Register_UnityEngine_SystemInfo_GetGraphicsDeviceID();
+
+		//System.Int32 UnityEngine.SystemInfo::GetGraphicsDeviceVendorID()
+		void Register_UnityEngine_SystemInfo_GetGraphicsDeviceVendorID();
+		Register_UnityEngine_SystemInfo_GetGraphicsDeviceVendorID();
+
+		//System.Int32 UnityEngine.SystemInfo::GetGraphicsMemorySize()
+		void Register_UnityEngine_SystemInfo_GetGraphicsMemorySize();
+		Register_UnityEngine_SystemInfo_GetGraphicsMemorySize();
+
+		//System.Int32 UnityEngine.SystemInfo::GetGraphicsShaderLevel()
+		void Register_UnityEngine_SystemInfo_GetGraphicsShaderLevel();
+		Register_UnityEngine_SystemInfo_GetGraphicsShaderLevel();
+
 		//System.Int32 UnityEngine.SystemInfo::GetMaxRenderTextureSize()
 		void Register_UnityEngine_SystemInfo_GetMaxRenderTextureSize();
 		Register_UnityEngine_SystemInfo_GetMaxRenderTextureSize();
@@ -3498,9 +4358,49 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_SystemInfo_GetMaxTextureSize();
 		Register_UnityEngine_SystemInfo_GetMaxTextureSize();
 
+		//System.Int32 UnityEngine.SystemInfo::GetPhysicalMemoryMB()
+		void Register_UnityEngine_SystemInfo_GetPhysicalMemoryMB();
+		Register_UnityEngine_SystemInfo_GetPhysicalMemoryMB();
+
+		//System.Int32 UnityEngine.SystemInfo::GetProcessorCount()
+		void Register_UnityEngine_SystemInfo_GetProcessorCount();
+		Register_UnityEngine_SystemInfo_GetProcessorCount();
+
+		//System.Int32 UnityEngine.SystemInfo::GetProcessorFrequencyMHz()
+		void Register_UnityEngine_SystemInfo_GetProcessorFrequencyMHz();
+		Register_UnityEngine_SystemInfo_GetProcessorFrequencyMHz();
+
 		//System.Int64 UnityEngine.SystemInfo::MaxGraphicsBufferSize()
 		void Register_UnityEngine_SystemInfo_MaxGraphicsBufferSize();
 		Register_UnityEngine_SystemInfo_MaxGraphicsBufferSize();
+
+		//System.Void UnityEngine.SystemInfo::GetDeviceModel_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetDeviceModel_Injected();
+		Register_UnityEngine_SystemInfo_GetDeviceModel_Injected();
+
+		//System.Void UnityEngine.SystemInfo::GetGraphicsDeviceName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetGraphicsDeviceName_Injected();
+		Register_UnityEngine_SystemInfo_GetGraphicsDeviceName_Injected();
+
+		//System.Void UnityEngine.SystemInfo::GetGraphicsDeviceVendor_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetGraphicsDeviceVendor_Injected();
+		Register_UnityEngine_SystemInfo_GetGraphicsDeviceVendor_Injected();
+
+		//System.Void UnityEngine.SystemInfo::GetGraphicsDeviceVersion_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetGraphicsDeviceVersion_Injected();
+		Register_UnityEngine_SystemInfo_GetGraphicsDeviceVersion_Injected();
+
+		//System.Void UnityEngine.SystemInfo::GetOperatingSystem_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetOperatingSystem_Injected();
+		Register_UnityEngine_SystemInfo_GetOperatingSystem_Injected();
+
+		//System.Void UnityEngine.SystemInfo::GetProcessorModel_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetProcessorModel_Injected();
+		Register_UnityEngine_SystemInfo_GetProcessorModel_Injected();
+
+		//System.Void UnityEngine.SystemInfo::GetProcessorType_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_SystemInfo_GetProcessorType_Injected();
+		Register_UnityEngine_SystemInfo_GetProcessorType_Injected();
 
 		//UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.SystemInfo::GetCompatibleFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormatUsage)
 		void Register_UnityEngine_SystemInfo_GetCompatibleFormat();
@@ -4026,6 +4926,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Time_get_deltaTime();
 		Register_UnityEngine_Time_get_deltaTime();
 
+		//System.Single UnityEngine.Time::get_fixedDeltaTime()
+		void Register_UnityEngine_Time_get_fixedDeltaTime();
+		Register_UnityEngine_Time_get_fixedDeltaTime();
+
 		//System.Single UnityEngine.Time::get_fixedUnscaledTime()
 		void Register_UnityEngine_Time_get_fixedUnscaledTime();
 		Register_UnityEngine_Time_get_fixedUnscaledTime();
@@ -4134,6 +5038,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Transform_GetParent_Injected();
 		Register_UnityEngine_Transform_GetParent_Injected();
 
+		//System.IntPtr UnityEngine.Transform::GetRoot_Injected(System.IntPtr)
+		void Register_UnityEngine_Transform_GetRoot_Injected();
+		Register_UnityEngine_Transform_GetRoot_Injected();
+
 		//System.Void UnityEngine.Transform::InverseTransformPoint_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
 		void Register_UnityEngine_Transform_InverseTransformPoint_Injected();
 		Register_UnityEngine_Transform_InverseTransformPoint_Injected();
@@ -4149,6 +5057,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Transform::SetParent_Injected(System.IntPtr,System.IntPtr,System.Boolean)
 		void Register_UnityEngine_Transform_SetParent_Injected();
 		Register_UnityEngine_Transform_SetParent_Injected();
+
+		//System.Void UnityEngine.Transform::SetPositionAndRotation_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Transform_SetPositionAndRotation_Injected();
+		Register_UnityEngine_Transform_SetPositionAndRotation_Injected();
 
 		//System.Void UnityEngine.Transform::TransformDirection_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
 		void Register_UnityEngine_Transform_TransformDirection_Injected();
@@ -4205,6 +5117,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Transform::set_position_Injected(System.IntPtr,UnityEngine.Vector3&)
 		void Register_UnityEngine_Transform_set_position_Injected();
 		Register_UnityEngine_Transform_set_position_Injected();
+
+		//System.Void UnityEngine.Transform::set_rotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Transform_set_rotation_Injected();
+		Register_UnityEngine_Transform_set_rotation_Injected();
 
 	//End Registrations for type : UnityEngine.Transform
 
@@ -4532,6 +5448,14 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.UnhandledExceptionHandler
 
+	//Start Registrations for type : UnityEngine.UnityConsent.EndUserConsent
+
+		//System.Void UnityEngine.UnityConsent.EndUserConsent::GetConsentState_Injected(UnityEngine.UnityConsent.ConsentState&)
+		void Register_UnityEngine_UnityConsent_EndUserConsent_GetConsentState_Injected();
+		Register_UnityEngine_UnityConsent_EndUserConsent_GetConsentState_Injected();
+
+	//End Registrations for type : UnityEngine.UnityConsent.EndUserConsent
+
 	//Start Registrations for type : UnityEngine.UnityLogWriter
 
 		//System.Void UnityEngine.UnityLogWriter::WriteStringToUnityLogImpl_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
@@ -4539,6 +5463,18 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_UnityLogWriter_WriteStringToUnityLogImpl_Injected();
 
 	//End Registrations for type : UnityEngine.UnityLogWriter
+
+	//Start Registrations for type : UnityEngine.Vector3
+
+		//System.Void UnityEngine.Vector3::Internal_SlerpUnclamped_Injected(UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,UnityEngine.Vector3&)
+		void Register_UnityEngine_Vector3_Internal_SlerpUnclamped_Injected();
+		Register_UnityEngine_Vector3_Internal_SlerpUnclamped_Injected();
+
+		//System.Void UnityEngine.Vector3::Internal_Slerp_Injected(UnityEngine.Vector3&,UnityEngine.Vector3&,System.Single,UnityEngine.Vector3&)
+		void Register_UnityEngine_Vector3_Internal_Slerp_Injected();
+		Register_UnityEngine_Vector3_Internal_Slerp_Injected();
+
+	//End Registrations for type : UnityEngine.Vector3
 
 	//Start Registrations for type : UnityEngineInternal.DisplayInternal
 

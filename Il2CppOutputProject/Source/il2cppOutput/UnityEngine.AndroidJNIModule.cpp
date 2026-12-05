@@ -382,30 +382,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA0534D6E2AE4D67A6BD8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+// Method Definition Index: 95835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_country_m4CF55D4A3CFD71553C727DB60A539CBD1D732456 (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:10>
 		String_t* L_0 = __this->___U3CcountryU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_language_m78BC34CC08937A1B4B6B70518179902C0824AA73 (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:11>
 		String_t* L_0 = __this->___U3ClanguageU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidLocale__ctor_m9E07C7046CD091CDB042C5D34B156C71DCAB38B2 (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, String_t* ___0__country, String_t* ___1__language, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:13>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:15>
 		String_t* L_0 = ___0__country;
 		__this->___U3CcountryU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CcountryU3Ek__BackingField), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:16>
 		String_t* L_1 = ___1__language;
 		__this->___U3ClanguageU3Ek__BackingField = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClanguageU3Ek__BackingField), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:17>
 		return;
 	}
 }
@@ -599,146 +608,187 @@ IL2CPP_EXTERN_C void AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2
 	il2cpp_codegen_marshal_free_bstring(marshaled.___U3CprimaryLocaleLanguageU3Ek__BackingField);
 	marshaled.___U3CprimaryLocaleLanguageU3Ek__BackingField = NULL;
 }
+// Method Definition Index: 95838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:37>
 		int32_t L_0 = __this->___U3CcolorModeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_densityDpi_m6DCB1B6665634092B927CB51572C6C906B70A8C9 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:38>
 		int32_t L_0 = __this->___U3CdensityDpiU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidConfiguration_get_fontScale_m22CED04AD4608BB978F7332836F19FE43095484B (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:39>
 		float L_0 = __this->___U3CfontScaleU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_fontWeightAdjustment_mE46C6D355401711B3048E9FE63003D6BD7083B04 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:40>
 		int32_t L_0 = __this->___U3CfontWeightAdjustmentU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboard_mE9C11E5BB3F8EC3599A296CD137A09F998C1052C (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:41>
 		int32_t L_0 = __this->___U3CkeyboardU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_hardKeyboardHidden_mE3102E5F9769936ACB6151FF777F4EF372EB8A34 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:42>
 		int32_t L_0 = __this->___U3ChardKeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboardHidden_m0BAEC76E37F070768AF06E39BEB9B2F654D89007 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:43>
 		int32_t L_0 = __this->___U3CkeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileCountryCode_m9CA2BB13341BBDC11E5B650CF1B85B6D40303728 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:44>
 		int32_t L_0 = __this->___U3CmobileCountryCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95846
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileNetworkCode_mC013A6F34F638F8F401A239441D1DB8C5918EF63 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:45>
 		int32_t L_0 = __this->___U3CmobileNetworkCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigation_m60398238358F9FB7E2859FC0E906FB2E10316431 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:46>
 		int32_t L_0 = __this->___U3CnavigationU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigationHidden_m6FDF5368AF77535033F4039A0D31A304A87D9F5E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:47>
 		int32_t L_0 = __this->___U3CnavigationHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_orientation_mB50EB15E1DCAD234EC7921E8F41F8AF5678F7207 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:48>
 		int32_t L_0 = __this->___U3CorientationU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenHeightDp_m50773C7C10A7C117D47C651570138D4322D07FD1 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:49>
 		int32_t L_0 = __this->___U3CscreenHeightDpU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenWidthDp_m20B096B98845195E74BEB7CBCC80B2FD7A164AD9 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:50>
 		int32_t L_0 = __this->___U3CscreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_smallestScreenWidthDp_mDA11BF662C316CA2DAD21D113C22AEFD5CF75645 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:51>
 		int32_t L_0 = __this->___U3CsmallestScreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:52>
 		int32_t L_0 = __this->___U3CscreenLayoutU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_touchScreen_m88019DA5E4BF5F1425386D3A537615EAA777F583 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:53>
 		int32_t L_0 = __this->___U3CtouchScreenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:54>
 		int32_t L_0 = __this->___U3CuiModeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleCountry_m3BF98232E5121A9957EE0771B2FE96D59A07FED9 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:55>
 		String_t* L_0 = __this->___U3CprimaryLocaleCountryU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleLanguage_m6036D7716067E3C52579AEF10AB67FA5E2AF034F (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:56>
 		String_t* L_0 = __this->___U3CprimaryLocaleLanguageU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -752,6 +802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C
 	AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* V_1 = NULL;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:63>
 		String_t* L_0;
 		L_0 = AndroidConfiguration_get_primaryLocaleCountry_m3BF98232E5121A9957EE0771B2FE96D59A07FED9_inline(__this, NULL);
 		if (L_0)
@@ -781,6 +832,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:64>
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_3 = (AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1*)(AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1*)SZArrayNew(AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1_il2cpp_TypeInfo_var, (uint32_t)0);
 		V_1 = L_3;
 		goto IL_003f;
@@ -788,6 +840,7 @@ IL_0015:
 
 IL_0022:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:65>
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_4 = (AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1*)(AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1*)SZArrayNew(AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1_il2cpp_TypeInfo_var, (uint32_t)1);
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_5 = L_4;
 		String_t* L_6;
@@ -805,74 +858,92 @@ IL_0022:
 
 IL_003f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:66>
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_9 = V_1;
 		return L_9;
 	}
 }
+// Method Definition Index: 95859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorModeHdr_mDA12A1054FBF6C71ED9FF1884E4E86FAA485714E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:70>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)12))));
 	}
 }
+// Method Definition Index: 95860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorModeWideColorGamut_m7062BAD7638613D42A5265ADF40EA2F05C7FF630 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:71>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&3)));
 	}
 }
+// Method Definition Index: 95861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutDirection_mF0650B4F3641A6167FF33D7EA519C4EB7B7990BA (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:72>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)192))));
 	}
 }
+// Method Definition Index: 95862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutLong_m4BF5DEC402CC76D24A77B2AE05FB80A6FEB49E2E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:73>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)48))));
 	}
 }
+// Method Definition Index: 95863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutRound_m98C9A129BAE1454BB9BD605D84217A06B09BC008 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:74>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)768))));
 	}
 }
+// Method Definition Index: 95864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutSize_mA18253406CBD702D355073E0FA1A182AA428BA71 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:75>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)15))));
 	}
 }
+// Method Definition Index: 95865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiModeNight_m3561F470AF4D4BC9AFC6583DE93F861CF8FFEFEC (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:76>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)48))));
 	}
 }
+// Method Definition Index: 95866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiModeType_mCC57F1E35C09495E9A3FD7CBD57778131E4A4D8E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:77>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)15))));
 	}
 }
+// Method Definition Index: 95867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4EDDA524358A9BD9D83833DD2A0124DEADB45 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -927,9 +998,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 	bool V_3 = false;
 	String_t* V_4 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:115>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:117>
 		StringBuilder_t* L_1 = V_0;
 		int32_t L_2;
 		L_2 = AndroidConfiguration_get_colorModeHdr_mDA12A1054FBF6C71ED9FF1884E4E86FAA485714E(__this, NULL);
@@ -940,6 +1013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_1);
 		StringBuilder_t* L_6;
 		L_6 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_1, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:118>
 		StringBuilder_t* L_7 = V_0;
 		int32_t L_8;
 		L_8 = AndroidConfiguration_get_colorModeWideColorGamut_m7062BAD7638613D42A5265ADF40EA2F05C7FF630(__this, NULL);
@@ -950,6 +1024,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_7);
 		StringBuilder_t* L_12;
 		L_12 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_7, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:119>
 		StringBuilder_t* L_13 = V_0;
 		int32_t L_14;
 		L_14 = AndroidConfiguration_get_densityDpi_m6DCB1B6665634092B927CB51572C6C906B70A8C9_inline(__this, NULL);
@@ -960,6 +1035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_13);
 		StringBuilder_t* L_18;
 		L_18 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_13, L_17, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:120>
 		StringBuilder_t* L_19 = V_0;
 		float L_20;
 		L_20 = AndroidConfiguration_get_fontScale_m22CED04AD4608BB978F7332836F19FE43095484B_inline(__this, NULL);
@@ -970,6 +1046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_19);
 		StringBuilder_t* L_24;
 		L_24 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_19, L_23, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:121>
 		StringBuilder_t* L_25 = V_0;
 		int32_t L_26;
 		L_26 = AndroidConfiguration_get_fontWeightAdjustment_mE46C6D355401711B3048E9FE63003D6BD7083B04_inline(__this, NULL);
@@ -980,6 +1057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_25);
 		StringBuilder_t* L_30;
 		L_30 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_25, L_29, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:122>
 		StringBuilder_t* L_31 = V_0;
 		int32_t L_32;
 		L_32 = AndroidConfiguration_get_keyboard_mE9C11E5BB3F8EC3599A296CD137A09F998C1052C_inline(__this, NULL);
@@ -990,6 +1068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_31);
 		StringBuilder_t* L_36;
 		L_36 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_31, L_35, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:123>
 		StringBuilder_t* L_37 = V_0;
 		int32_t L_38;
 		L_38 = AndroidConfiguration_get_hardKeyboardHidden_mE3102E5F9769936ACB6151FF777F4EF372EB8A34_inline(__this, NULL);
@@ -1000,6 +1079,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_37);
 		StringBuilder_t* L_42;
 		L_42 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_37, L_41, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:124>
 		StringBuilder_t* L_43 = V_0;
 		int32_t L_44;
 		L_44 = AndroidConfiguration_get_keyboardHidden_m0BAEC76E37F070768AF06E39BEB9B2F654D89007_inline(__this, NULL);
@@ -1010,6 +1090,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_43);
 		StringBuilder_t* L_48;
 		L_48 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_43, L_47, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:125>
 		StringBuilder_t* L_49 = V_0;
 		int32_t L_50;
 		L_50 = AndroidConfiguration_get_mobileCountryCode_m9CA2BB13341BBDC11E5B650CF1B85B6D40303728_inline(__this, NULL);
@@ -1020,6 +1101,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_49);
 		StringBuilder_t* L_54;
 		L_54 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_49, L_53, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:126>
 		StringBuilder_t* L_55 = V_0;
 		int32_t L_56;
 		L_56 = AndroidConfiguration_get_mobileNetworkCode_mC013A6F34F638F8F401A239441D1DB8C5918EF63_inline(__this, NULL);
@@ -1030,6 +1112,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_55);
 		StringBuilder_t* L_60;
 		L_60 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_55, L_59, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:127>
 		StringBuilder_t* L_61 = V_0;
 		int32_t L_62;
 		L_62 = AndroidConfiguration_get_navigation_m60398238358F9FB7E2859FC0E906FB2E10316431_inline(__this, NULL);
@@ -1040,6 +1123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_61);
 		StringBuilder_t* L_66;
 		L_66 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_61, L_65, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:128>
 		StringBuilder_t* L_67 = V_0;
 		int32_t L_68;
 		L_68 = AndroidConfiguration_get_navigationHidden_m6FDF5368AF77535033F4039A0D31A304A87D9F5E_inline(__this, NULL);
@@ -1050,6 +1134,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_67);
 		StringBuilder_t* L_72;
 		L_72 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_67, L_71, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:129>
 		StringBuilder_t* L_73 = V_0;
 		int32_t L_74;
 		L_74 = AndroidConfiguration_get_orientation_mB50EB15E1DCAD234EC7921E8F41F8AF5678F7207_inline(__this, NULL);
@@ -1060,6 +1145,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_73);
 		StringBuilder_t* L_78;
 		L_78 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_73, L_77, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:130>
 		StringBuilder_t* L_79 = V_0;
 		int32_t L_80;
 		L_80 = AndroidConfiguration_get_screenHeightDp_m50773C7C10A7C117D47C651570138D4322D07FD1_inline(__this, NULL);
@@ -1070,6 +1156,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_79);
 		StringBuilder_t* L_84;
 		L_84 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_79, L_83, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:131>
 		StringBuilder_t* L_85 = V_0;
 		int32_t L_86;
 		L_86 = AndroidConfiguration_get_screenWidthDp_m20B096B98845195E74BEB7CBCC80B2FD7A164AD9_inline(__this, NULL);
@@ -1080,6 +1167,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_85);
 		StringBuilder_t* L_90;
 		L_90 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_85, L_89, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:132>
 		StringBuilder_t* L_91 = V_0;
 		int32_t L_92;
 		L_92 = AndroidConfiguration_get_smallestScreenWidthDp_mDA11BF662C316CA2DAD21D113C22AEFD5CF75645_inline(__this, NULL);
@@ -1090,6 +1178,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_91);
 		StringBuilder_t* L_96;
 		L_96 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_91, L_95, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:133>
 		StringBuilder_t* L_97 = V_0;
 		int32_t L_98;
 		L_98 = AndroidConfiguration_get_screenLayoutDirection_mF0650B4F3641A6167FF33D7EA519C4EB7B7990BA(__this, NULL);
@@ -1100,6 +1189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_97);
 		StringBuilder_t* L_102;
 		L_102 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_97, L_101, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:134>
 		StringBuilder_t* L_103 = V_0;
 		int32_t L_104;
 		L_104 = AndroidConfiguration_get_screenLayoutSize_mA18253406CBD702D355073E0FA1A182AA428BA71(__this, NULL);
@@ -1110,6 +1200,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_103);
 		StringBuilder_t* L_108;
 		L_108 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_103, L_107, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:135>
 		StringBuilder_t* L_109 = V_0;
 		int32_t L_110;
 		L_110 = AndroidConfiguration_get_screenLayoutLong_m4BF5DEC402CC76D24A77B2AE05FB80A6FEB49E2E(__this, NULL);
@@ -1120,6 +1211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_109);
 		StringBuilder_t* L_114;
 		L_114 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_109, L_113, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:136>
 		StringBuilder_t* L_115 = V_0;
 		int32_t L_116;
 		L_116 = AndroidConfiguration_get_screenLayoutRound_m98C9A129BAE1454BB9BD605D84217A06B09BC008(__this, NULL);
@@ -1130,6 +1222,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_115);
 		StringBuilder_t* L_120;
 		L_120 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_115, L_119, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:137>
 		StringBuilder_t* L_121 = V_0;
 		int32_t L_122;
 		L_122 = AndroidConfiguration_get_touchScreen_m88019DA5E4BF5F1425386D3A537615EAA777F583_inline(__this, NULL);
@@ -1140,6 +1233,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_121);
 		StringBuilder_t* L_126;
 		L_126 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_121, L_125, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:138>
 		StringBuilder_t* L_127 = V_0;
 		int32_t L_128;
 		L_128 = AndroidConfiguration_get_uiModeNight_m3561F470AF4D4BC9AFC6583DE93F861CF8FFEFEC(__this, NULL);
@@ -1150,6 +1244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_127);
 		StringBuilder_t* L_132;
 		L_132 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_127, L_131, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:139>
 		StringBuilder_t* L_133 = V_0;
 		int32_t L_134;
 		L_134 = AndroidConfiguration_get_uiModeType_mCC57F1E35C09495E9A3FD7CBD57778131E4A4D8E(__this, NULL);
@@ -1160,6 +1255,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_133);
 		StringBuilder_t* L_138;
 		L_138 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_133, L_137, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:141>
 		StringBuilder_t* L_139 = V_0;
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_140;
 		L_140 = AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E(__this, NULL);
@@ -1171,12 +1267,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_139);
 		StringBuilder_t* L_144;
 		L_144 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_139, L_143, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:142>
 		V_1 = 0;
 		goto IL_02df;
 	}
 
 IL_02ad:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:144>
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_145;
 		L_145 = AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E(__this, NULL);
 		int32_t L_146 = V_1;
@@ -1184,6 +1282,7 @@ IL_02ad:
 		int32_t L_147 = L_146;
 		AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* L_148 = (L_145)->GetAt(static_cast<il2cpp_array_size_t>(L_147));
 		V_2 = L_148;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:145>
 		StringBuilder_t* L_149 = V_0;
 		int32_t L_150 = V_1;
 		int32_t L_151 = L_150;
@@ -1201,12 +1300,14 @@ IL_02ad:
 		NullCheck(L_149);
 		StringBuilder_t* L_158;
 		L_158 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_149, L_157, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:142>
 		int32_t L_159 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_159, 1));
 	}
 
 IL_02df:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:142>
 		int32_t L_160 = V_1;
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_161;
 		L_161 = AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E(__this, NULL);
@@ -1219,6 +1320,7 @@ IL_02df:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:148>
 		StringBuilder_t* L_163 = V_0;
 		NullCheck(L_163);
 		String_t* L_164;
@@ -1229,6 +1331,7 @@ IL_02df:
 
 IL_02f9:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:149>
 		String_t* L_165 = V_4;
 		return L_165;
 	}
@@ -1340,156 +1443,200 @@ IL_02f9:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
+// Method Definition Index: 95856
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleCountry_m3BF98232E5121A9957EE0771B2FE96D59A07FED9_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:55>
 		String_t* L_0 = __this->___U3CprimaryLocaleCountryU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95857
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleLanguage_m6036D7716067E3C52579AEF10AB67FA5E2AF034F_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:56>
 		String_t* L_0 = __this->___U3CprimaryLocaleLanguageU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95838
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:37>
 		int32_t L_0 = __this->___U3CcolorModeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95853
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:52>
 		int32_t L_0 = __this->___U3CscreenLayoutU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95855
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:54>
 		int32_t L_0 = __this->___U3CuiModeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95839
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_densityDpi_m6DCB1B6665634092B927CB51572C6C906B70A8C9_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:38>
 		int32_t L_0 = __this->___U3CdensityDpiU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95840
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AndroidConfiguration_get_fontScale_m22CED04AD4608BB978F7332836F19FE43095484B_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:39>
 		float L_0 = __this->___U3CfontScaleU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95841
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_fontWeightAdjustment_mE46C6D355401711B3048E9FE63003D6BD7083B04_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:40>
 		int32_t L_0 = __this->___U3CfontWeightAdjustmentU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95842
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboard_mE9C11E5BB3F8EC3599A296CD137A09F998C1052C_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:41>
 		int32_t L_0 = __this->___U3CkeyboardU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95843
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_hardKeyboardHidden_mE3102E5F9769936ACB6151FF777F4EF372EB8A34_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:42>
 		int32_t L_0 = __this->___U3ChardKeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboardHidden_m0BAEC76E37F070768AF06E39BEB9B2F654D89007_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:43>
 		int32_t L_0 = __this->___U3CkeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95845
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileCountryCode_m9CA2BB13341BBDC11E5B650CF1B85B6D40303728_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:44>
 		int32_t L_0 = __this->___U3CmobileCountryCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95846
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileNetworkCode_mC013A6F34F638F8F401A239441D1DB8C5918EF63_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:45>
 		int32_t L_0 = __this->___U3CmobileNetworkCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95847
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigation_m60398238358F9FB7E2859FC0E906FB2E10316431_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:46>
 		int32_t L_0 = __this->___U3CnavigationU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95848
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigationHidden_m6FDF5368AF77535033F4039A0D31A304A87D9F5E_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:47>
 		int32_t L_0 = __this->___U3CnavigationHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_orientation_mB50EB15E1DCAD234EC7921E8F41F8AF5678F7207_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:48>
 		int32_t L_0 = __this->___U3CorientationU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95850
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenHeightDp_m50773C7C10A7C117D47C651570138D4322D07FD1_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:49>
 		int32_t L_0 = __this->___U3CscreenHeightDpU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenWidthDp_m20B096B98845195E74BEB7CBCC80B2FD7A164AD9_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:50>
 		int32_t L_0 = __this->___U3CscreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95852
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_smallestScreenWidthDp_mDA11BF662C316CA2DAD21D113C22AEFD5CF75645_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:51>
 		int32_t L_0 = __this->___U3CsmallestScreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_touchScreen_m88019DA5E4BF5F1425386D3A537615EAA777F583_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:53>
 		int32_t L_0 = __this->___U3CtouchScreenU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95835
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_country_m4CF55D4A3CFD71553C727DB60A539CBD1D732456_inline (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:10>
 		String_t* L_0 = __this->___U3CcountryU3Ek__BackingField;
 		return L_0;
 	}
 }
+// Method Definition Index: 95836
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_language_m78BC34CC08937A1B4B6B70518179902C0824AA73_inline (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:11>
 		String_t* L_0 = __this->___U3ClanguageU3Ek__BackingField;
 		return L_0;
 	}
