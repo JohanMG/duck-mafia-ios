@@ -37,6 +37,7 @@ extern void BagItemInstance_get_Height_mB2D5FB3A085413F6D1A3AAF114A701E6E2D66FE8
 extern void BagItemInstance_get_Category_m6FF158411029B2D083B3E218588469B48CB56961 (void);
 extern void BagItemInstance__ctor_mC30171BE22171D2BEB830A2C5BA4F0DFF31191AF (void);
 extern void BagItemInstance_CanMergeWith_m763A9EBD894F1F0E68F340813290747452BAB498 (void);
+extern void BagPieceView_get_PrefabLocalScale_m9373D966D2019285840E44A2E0E53DE166C91602 (void);
 extern void BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606 (void);
 extern void BagPieceView_get_Instance_m3A8C980FAAC29B945E3354DA6F03387436C9278B (void);
 extern void BagPieceView_set_Instance_m7FD0C79D1175ED62A0ECC00B646C4FBAE44D7170 (void);
@@ -48,9 +49,8 @@ extern void BagPieceView_SetTrayHomeWorld_m6ECE8039246CB472B15150CD2B7B2CFCE2F5F
 extern void BagPieceView_ReturnToTrayHome_m8E9D1CEA2D9D53558204BC9C74C02DA434038CE6 (void);
 extern void BagPieceView_RefreshVisual_m288273079C7DB71E17E1B945ECA2D43FF14CECDD (void);
 extern void BagPieceView_SetSortingOrderOffset_mF7E59FE0314C81AB1E02E40513F81DB9F30D2776 (void);
-extern void BagPieceView_GetTileColor_m0B974398E4F096D79336CD6D4FECAB337A1BD791 (void);
+extern void BagPieceView_CacheBaseSortingOrders_m219F26AFBDCFF5F07FE414D55076CB9C04A04CF5 (void);
 extern void BagPieceView__ctor_m05D05692DB58CAAD959C807A5608C8129D06CD2A (void);
-extern void BagPieceView__cctor_m2B110D8E2FC04FA74A68F9AA6CFD0B69FE097433 (void);
 extern void BagSummonButton_TriggerSummon_mC9F9E4842FD680EF831D85ABC2D860E363AA62EA (void);
 extern void BagSummonButton__ctor_mA72654F379635433634EA62B3A78B6B9ACC5C084 (void);
 extern void CoreCatalogAdapter_ToCoreDefinition_m594A64CEEA76D6C40F0CC42AD5B6ABA4B691EF65 (void);
@@ -148,7 +148,9 @@ extern void GridInventoryController_UnregisterPlacedView_m8F8D8ECA23652BAA3DBFED
 extern void GridInventoryController_SnapPieceToGrid_m5814104E74CAE6A3EFA0D08E27E94AB7F0A1A6E5 (void);
 extern void GridInventoryController_WorldToCell_mE54BC0293C161A6FDCD54FEB7ECAE39FB363AE77 (void);
 extern void GridInventoryController_WorldCenterToAnchorCell_m0199171B6F52B9546544AD7871BCC7A23A782743 (void);
+extern void GridInventoryController_GetCellWorldPosition_mDB20E5DABE4E734CD7572BB064E2DD6EDDEB2526 (void);
 extern void GridInventoryController_CellToLocalPosition_m673929D49F922AE73DC8C5A78860308E2177DC29 (void);
+extern void GridInventoryController_TryFindNearestSlot_m00F37EC12154C760005CB32BF74331202944ECAF (void);
 extern void GridInventoryController_HighlightFootprint_mA0739964C13115C66DC6BE8D7F18CBC6CDFB90CD (void);
 extern void GridInventoryController_ClearHighlights_m630C55E878515B5436C0F8A615E17762B9B44DA7 (void);
 extern void GridInventoryController_RegisterTrayPieceInternal_mE7ADB59F5B25940554BBDFFD841C97FEA7D91440 (void);
@@ -159,8 +161,8 @@ extern void GridInventoryController_ExportCurrentBoardSnapshot_mC53B9331164D14A0
 extern void GridInventoryController_BuildCoreCatalog_m5BE27EBAD0AD61BC3A676AE7D98F3822439F5944 (void);
 extern void GridInventoryController_RefreshAllCellVisuals_mD88E96F814F6AF642F44C9E1B01D4F4883650B96 (void);
 extern void GridInventoryController__ctor_mACCE6119A19E79EC4DCA56A16FB85C65024C12D6 (void);
-extern void GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C54_0_mDF4A541EDF23A1979F8EADAD4E6E052BBAA63CD5 (void);
-extern void GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C80_0_m0305DD3F60CFD2B3146E841A48597B5B808DD669 (void);
+extern void GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C51_0_m7EB56A71A98BDA4E68D501D348CAAA56EF96A319 (void);
+extern void GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C79_0_mF18B3E7C9467535B02A7A1294B317F6B2DBEB6BB (void);
 extern void GridInventorySystem_get_Width_mC7A61A65AED336794DB84F84502F6EE193A4AC00 (void);
 extern void GridInventorySystem_get_Height_m3CB61DE2E9E01B3EFC9D4C57EED7C058F00503EE (void);
 extern void GridInventorySystem_get_PlacedItems_mBB6F9A0330C548BD63F07803EB0E23B9AA128A4B (void);
@@ -200,7 +202,7 @@ extern void GridInventorySystem_ClearItemCells_mF48CB2CB25D46BC08B4DF0299B81A695
 extern void GridInventorySystem_RefreshStateAndNotify_m6AD907403D7E88870CC0256A885F379AC21C4291 (void);
 extern void GridInventorySystem_RecalculateConnections_m9DD31AEB8ED360BEEF7F0E5656D0A8469B84409C (void);
 extern void GridInventorySystem__cctor_mE164C4D5E5332444ABE6907A6698AAA656AD66EB (void);
-static Il2CppMethodPointer s_methodPointers[194] = 
+static Il2CppMethodPointer s_methodPointers[196] = 
 {
 	BagConnection_get_Character_m148AA5C8A5A349EEB7E04A1A3AE6ED98246E6360,
 	BagConnection_get_Weapon_mB70F5232658EA5070F70C7E2FE6496822826956E,
@@ -232,6 +234,7 @@ static Il2CppMethodPointer s_methodPointers[194] =
 	BagItemInstance_get_Category_m6FF158411029B2D083B3E218588469B48CB56961,
 	BagItemInstance__ctor_mC30171BE22171D2BEB830A2C5BA4F0DFF31191AF,
 	BagItemInstance_CanMergeWith_m763A9EBD894F1F0E68F340813290747452BAB498,
+	BagPieceView_get_PrefabLocalScale_m9373D966D2019285840E44A2E0E53DE166C91602,
 	BagPieceView_get_ItemData_m0BE651D06CC629A4D1CF5EE1CCBE2D54C21A8606,
 	BagPieceView_get_Instance_m3A8C980FAAC29B945E3354DA6F03387436C9278B,
 	BagPieceView_set_Instance_m7FD0C79D1175ED62A0ECC00B646C4FBAE44D7170,
@@ -243,9 +246,8 @@ static Il2CppMethodPointer s_methodPointers[194] =
 	BagPieceView_ReturnToTrayHome_m8E9D1CEA2D9D53558204BC9C74C02DA434038CE6,
 	BagPieceView_RefreshVisual_m288273079C7DB71E17E1B945ECA2D43FF14CECDD,
 	BagPieceView_SetSortingOrderOffset_mF7E59FE0314C81AB1E02E40513F81DB9F30D2776,
-	BagPieceView_GetTileColor_m0B974398E4F096D79336CD6D4FECAB337A1BD791,
+	BagPieceView_CacheBaseSortingOrders_m219F26AFBDCFF5F07FE414D55076CB9C04A04CF5,
 	BagPieceView__ctor_m05D05692DB58CAAD959C807A5608C8129D06CD2A,
-	BagPieceView__cctor_m2B110D8E2FC04FA74A68F9AA6CFD0B69FE097433,
 	BagSummonButton_TriggerSummon_mC9F9E4842FD680EF831D85ABC2D860E363AA62EA,
 	BagSummonButton__ctor_mA72654F379635433634EA62B3A78B6B9ACC5C084,
 	CoreCatalogAdapter_ToCoreDefinition_m594A64CEEA76D6C40F0CC42AD5B6ABA4B691EF65,
@@ -344,7 +346,9 @@ static Il2CppMethodPointer s_methodPointers[194] =
 	GridInventoryController_SnapPieceToGrid_m5814104E74CAE6A3EFA0D08E27E94AB7F0A1A6E5,
 	GridInventoryController_WorldToCell_mE54BC0293C161A6FDCD54FEB7ECAE39FB363AE77,
 	GridInventoryController_WorldCenterToAnchorCell_m0199171B6F52B9546544AD7871BCC7A23A782743,
+	GridInventoryController_GetCellWorldPosition_mDB20E5DABE4E734CD7572BB064E2DD6EDDEB2526,
 	GridInventoryController_CellToLocalPosition_m673929D49F922AE73DC8C5A78860308E2177DC29,
+	GridInventoryController_TryFindNearestSlot_m00F37EC12154C760005CB32BF74331202944ECAF,
 	GridInventoryController_HighlightFootprint_mA0739964C13115C66DC6BE8D7F18CBC6CDFB90CD,
 	GridInventoryController_ClearHighlights_m630C55E878515B5436C0F8A615E17762B9B44DA7,
 	GridInventoryController_RegisterTrayPieceInternal_mE7ADB59F5B25940554BBDFFD841C97FEA7D91440,
@@ -355,8 +359,8 @@ static Il2CppMethodPointer s_methodPointers[194] =
 	GridInventoryController_BuildCoreCatalog_m5BE27EBAD0AD61BC3A676AE7D98F3822439F5944,
 	GridInventoryController_RefreshAllCellVisuals_mD88E96F814F6AF642F44C9E1B01D4F4883650B96,
 	GridInventoryController__ctor_mACCE6119A19E79EC4DCA56A16FB85C65024C12D6,
-	GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C54_0_mDF4A541EDF23A1979F8EADAD4E6E052BBAA63CD5,
-	GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C80_0_m0305DD3F60CFD2B3146E841A48597B5B808DD669,
+	GridInventoryController_U3CDealSymmetricRoundU3Eg__SpawnByIdU7C51_0_m7EB56A71A98BDA4E68D501D348CAAA56EF96A319,
+	GridInventoryController_U3CBuildCoreCatalogU3Eg__AddPoolU7C79_0_mF18B3E7C9467535B02A7A1294B317F6B2DBEB6BB,
 	GridInventorySystem_get_Width_mC7A61A65AED336794DB84F84502F6EE193A4AC00,
 	GridInventorySystem_get_Height_m3CB61DE2E9E01B3EFC9D4C57EED7C058F00503EE,
 	GridInventorySystem_get_PlacedItems_mBB6F9A0330C548BD63F07803EB0E23B9AA128A4B,
@@ -410,7 +414,7 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[5] =
 	{ 0x06000031, ItemStatEntry_GetValueForLevel_mB889F2AEAF4478A871959261A84A360216A30761_AdjustorThunk },
 	{ 0x0600006B, ExpansionOverlapRequest__ctor_mF89A0FEE9E8C4EAFF0F0391B3925B92856965CDA_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[194] = 
+static const int32_t s_InvokerIndices[196] = 
 {
 	14759,
 	14759,
@@ -442,6 +446,7 @@ static const int32_t s_InvokerIndices[194] =
 	14679,
 	5861,
 	8096,
+	14961,
 	14759,
 	14759,
 	11504,
@@ -453,13 +458,12 @@ static const int32_t s_InvokerIndices[194] =
 	14970,
 	14970,
 	11426,
-	19688,
-	14970,
-	24522,
 	14970,
 	14970,
-	22797,
-	20050,
+	14970,
+	14970,
+	22795,
+	20048,
 	10021,
 	14759,
 	14759,
@@ -555,6 +559,8 @@ static const int32_t s_InvokerIndices[194] =
 	2106,
 	2901,
 	4572,
+	4572,
+	967,
 	1804,
 	14970,
 	11504,
@@ -566,7 +572,7 @@ static const int32_t s_InvokerIndices[194] =
 	14970,
 	14970,
 	5830,
-	20801,
+	20799,
 	14679,
 	14679,
 	14759,
@@ -589,11 +595,11 @@ static const int32_t s_InvokerIndices[194] =
 	4451,
 	2175,
 	2047,
-	950,
-	952,
-	2047,
-	2047,
 	949,
+	951,
+	2047,
+	2047,
+	948,
 	3644,
 	8096,
 	9312,
@@ -605,13 +611,13 @@ static const int32_t s_InvokerIndices[194] =
 	11504,
 	14970,
 	14970,
-	24522,
+	24520,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_CasualBands_Runtime_CodeGenModule;
 const Il2CppCodeGenModule g_CasualBands_Runtime_CodeGenModule = 
 {
 	"CasualBands.Runtime.dll",
-	194,
+	196,
 	s_methodPointers,
 	5,
 	s_adjustorThunks,

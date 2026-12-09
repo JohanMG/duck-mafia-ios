@@ -86,9 +86,9 @@ extern void PlayButtonPhaseTrigger_add_OnLocalSoloCombatTriggered_m85D4A4704F87F
 extern void PlayButtonPhaseTrigger_remove_OnLocalSoloCombatTriggered_mF1C4881CE544740AB89C66499310173D5A1E27B3 (void);
 extern void PlayButtonPhaseTrigger_RequestEndPreparation_mB78F36ECCB39CDBC875C930A0474AB3C70CAF51E (void);
 extern void PlayButtonPhaseTrigger__ctor_m2DF8F600A4048D75ECCB2158E3FE695F18A12CEA (void);
+extern void OpponentMiniatureView_Awake_m7B1F0A6771C1FA7D34BEAE7EB71EF65AF16EF39E (void);
 extern void OpponentMiniatureView_RenderSnapshot_m4D9D56A9E932D434D010F7BD112D4BF6B5BC540C (void);
-extern void OpponentMiniatureView_CreateMiniQuad_m7749563A260E886651A3164D7A28F7AD48B0A629 (void);
-extern void OpponentMiniatureView_ClearRenderers_m2831956EF6F49D90BB9A9AFDE254834768566952 (void);
+extern void OpponentMiniatureView_CachePreplacedSlots_m0125049BFE87ECDB3DA06AAB36ED354A42BAFCA4 (void);
 extern void OpponentMiniatureView__ctor_m09CA8382D26090C42C53528AFFA570A68B65EAE3 (void);
 extern void PvpGameController_Awake_mE63BA49D7A9614AAD76A7FAFB412940E024C30A3 (void);
 extern void PvpGameController_OnEnable_m50193D3A54E43E0EF525A3CFC4E682974F4ED09C (void);
@@ -172,12 +172,9 @@ extern void PvpMatchNetworkManager___getTypeName_m8865C8EF2BC935A9CFE1C0DE6D42E2
 extern void PlacedPiecePublicNet_Equals_mAED1BFF7878C37909A1F7CA13812D2CD23E1CD82 (void);
 extern void OpponentBoardSnapshotNet_FromCore_mB52523C9A39F6647BEDA9138E84DB7EDC53690F4 (void);
 extern void OpponentBoardSnapshotNet_ToCore_m3E262A979D572DA7E51723421E308F6384826C38 (void);
-extern void ResponsiveCameraScaler_Awake_m8374FD0CF65DA48F9869E35ADF34E3E9406B016B (void);
-extern void ResponsiveCameraScaler_Update_m13BA4A544B808E33292F1E0BEA838711174B673C (void);
-extern void ResponsiveCameraScaler_ApplyScale_mE7544B167042ADD85B0CBE8748967A7548CC46DA (void);
 extern void ResponsiveCameraScaler__ctor_m5CF9DE322CB647A26EEAE1687022E5044B1F653A (void);
 extern void NetworkVariableSerializationHelper_InitializeSerialization_m76B847FB35F9A8CC842B80B60BAAAF0944EF803E (void);
-static Il2CppMethodPointer s_methodPointers[188] = 
+static Il2CppMethodPointer s_methodPointers[185] = 
 {
 	CasualBandsHudController_get_SearchMatchButton_mC3AC2B90F74EF2D07DDFAF266A25C0A3294CB0F3,
 	CasualBandsHudController_get_PlaySoloGhostButton_mE1923A0C8B2996236A745D35929E43266F7507BC,
@@ -263,9 +260,9 @@ static Il2CppMethodPointer s_methodPointers[188] =
 	PlayButtonPhaseTrigger_remove_OnLocalSoloCombatTriggered_mF1C4881CE544740AB89C66499310173D5A1E27B3,
 	PlayButtonPhaseTrigger_RequestEndPreparation_mB78F36ECCB39CDBC875C930A0474AB3C70CAF51E,
 	PlayButtonPhaseTrigger__ctor_m2DF8F600A4048D75ECCB2158E3FE695F18A12CEA,
+	OpponentMiniatureView_Awake_m7B1F0A6771C1FA7D34BEAE7EB71EF65AF16EF39E,
 	OpponentMiniatureView_RenderSnapshot_m4D9D56A9E932D434D010F7BD112D4BF6B5BC540C,
-	OpponentMiniatureView_CreateMiniQuad_m7749563A260E886651A3164D7A28F7AD48B0A629,
-	OpponentMiniatureView_ClearRenderers_m2831956EF6F49D90BB9A9AFDE254834768566952,
+	OpponentMiniatureView_CachePreplacedSlots_m0125049BFE87ECDB3DA06AAB36ED354A42BAFCA4,
 	OpponentMiniatureView__ctor_m09CA8382D26090C42C53528AFFA570A68B65EAE3,
 	PvpGameController_Awake_mE63BA49D7A9614AAD76A7FAFB412940E024C30A3,
 	PvpGameController_OnEnable_m50193D3A54E43E0EF525A3CFC4E682974F4ED09C,
@@ -362,9 +359,6 @@ static Il2CppMethodPointer s_methodPointers[188] =
 	NULL,
 	NULL,
 	NULL,
-	ResponsiveCameraScaler_Awake_m8374FD0CF65DA48F9869E35ADF34E3E9406B016B,
-	ResponsiveCameraScaler_Update_m13BA4A544B808E33292F1E0BEA838711174B673C,
-	ResponsiveCameraScaler_ApplyScale_mE7544B167042ADD85B0CBE8748967A7548CC46DA,
 	ResponsiveCameraScaler__ctor_m5CF9DE322CB647A26EEAE1687022E5044B1F653A,
 	NetworkVariableSerializationHelper_InitializeSerialization_m76B847FB35F9A8CC842B80B60BAAAF0944EF803E,
 };
@@ -419,7 +413,7 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[24] =
 	{ 0x060000A9, PlacedPiecePublicNet_Equals_mAED1BFF7878C37909A1F7CA13812D2CD23E1CD82_AdjustorThunk },
 	{ 0x060000AC, OpponentBoardSnapshotNet_ToCore_m3E262A979D572DA7E51723421E308F6384826C38_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[188] = 
+static const int32_t s_InvokerIndices[185] = 
 {
 	14759,
 	14759,
@@ -443,8 +437,8 @@ static const int32_t s_InvokerIndices[188] =
 	14970,
 	14970,
 	11504,
-	24369,
-	23274,
+	24367,
+	23272,
 	14759,
 	14555,
 	14555,
@@ -460,9 +454,9 @@ static const int32_t s_InvokerIndices[188] =
 	14970,
 	14759,
 	9868,
-	20045,
-	18376,
-	24522,
+	20043,
+	18375,
+	24520,
 	14759,
 	14759,
 	11296,
@@ -493,7 +487,7 @@ static const int32_t s_InvokerIndices[188] =
 	11504,
 	11504,
 	14759,
-	24432,
+	24430,
 	14555,
 	11504,
 	11504,
@@ -505,9 +499,9 @@ static const int32_t s_InvokerIndices[188] =
 	11504,
 	14970,
 	14970,
-	11504,
-	874,
 	14970,
+	11504,
+	5354,
 	14970,
 	14970,
 	14970,
@@ -530,7 +524,7 @@ static const int32_t s_InvokerIndices[188] =
 	9868,
 	14970,
 	14970,
-	24522,
+	24520,
 	14970,
 	11504,
 	14970,
@@ -580,18 +574,18 @@ static const int32_t s_InvokerIndices[188] =
 	14970,
 	14970,
 	14970,
-	18937,
-	18937,
-	18937,
-	18937,
-	18937,
-	18937,
-	18937,
+	18936,
+	18936,
+	18936,
+	18936,
+	18936,
+	18936,
+	18936,
 	14759,
 	-1,
 	8112,
 	-1,
-	22828,
+	22826,
 	14759,
 	-1,
 	-1,
@@ -605,10 +599,7 @@ static const int32_t s_InvokerIndices[188] =
 	-1,
 	-1,
 	14970,
-	14970,
-	14970,
-	14970,
-	24522,
+	24520,
 };
 static const Il2CppTokenRangePair s_rgctxIndices[3] = 
 {
@@ -653,7 +644,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_CasualBands_Networking_CodeGenModule
 const Il2CppCodeGenModule g_CasualBands_Networking_CodeGenModule = 
 {
 	"CasualBands.Networking.dll",
-	188,
+	185,
 	s_methodPointers,
 	24,
 	s_adjustorThunks,

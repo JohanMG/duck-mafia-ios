@@ -2105,13 +2105,6 @@ struct Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6
 	int32_t ___from;
 	int32_t ___count;
 };
-struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D 
-{
-	float ___m_XMin;
-	float ___m_YMin;
-	float ___m_Width;
-	float ___m_Height;
-};
 struct RequiredByNativeCodeAttribute_t86B11F2BA12BB463CE3258E64E16B43484014FCA  : public Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA
 {
 	bool ___U3COptionalU3Ek__BackingField;
@@ -2163,11 +2156,6 @@ struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7
 {
 	float ___x;
 	float ___y;
-};
-struct Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A 
-{
-	int32_t ___m_X;
-	int32_t ___m_Y;
 };
 struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
 {
@@ -5694,12 +5682,6 @@ struct NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036
 	NativeHashMap_2_t531A8C9D6E02B13A97DD089372B536809AF092E8 ___m_ConnectionPayloads;
 	NativeList_1_tCFEA7428111C7EC0E35D8A73935C63873810271B ___m_HostnameLookups;
 };
-struct SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
-{
-	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ____rect;
-	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ____lastSafeArea;
-	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ____lastScreenSize;
-};
 struct ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	RuntimeObject* ___U3CServicesU3Ek__BackingField;
@@ -7438,18 +7420,15 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12633[5] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12634[2] = 
 {
 	static_cast<int32_t>(offsetof(ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06, ___Initialized)),static_cast<int32_t>(offsetof(ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06, ___InitializeFailed)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12636[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12649[8] = 
 {
 	static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___tabName)),static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___button)),static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___backgroundImage)),static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___layoutElement)),static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___iconTransform)),static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___pageRoot)),static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___baseIconAnchoredPos)),static_cast<int32_t>(offsetof(BottomNavTabEntry_t97E9F7454F6906FFA896B779488C7E9E8C216AC6, ___iconPosCaptured)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12637[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12650[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_0_t108863E6525A3CD7D51E9012FDD56F6D307C0465, ___captured)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_0_t108863E6525A3CD7D51E9012FDD56F6D307C0465, ___U3CU3E4__this)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12638[13] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12651[13] = 
 {
 	static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___selectedSprite)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___deselectedSprite)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___tabs)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___defaultTabIndex)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___baseFlexibleWidth)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___selectedFlexibleWidth)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___selectedIconScale)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___selectedIconLiftY)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___transitionSpeed)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ____barRect)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ____selectedIndex)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ____isAnimating)),static_cast<int32_t>(offsetof(BottomNavBarController_tA9C9B4A400834A08F0BE8B4C2ACB87760676C51C, ___OnTabSelected)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12639[3] = 
-{
-	static_cast<int32_t>(offsetof(SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7, ____rect)),static_cast<int32_t>(offsetof(SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7, ____lastSafeArea)),static_cast<int32_t>(offsetof(SafeAreaFitter_tD707C05AD93D9A13EA35F7135F582B9EDB9346C7, ____lastScreenSize)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12654[2] = 
 {
 	0,static_cast<int32_t>(offsetof(EngineInstallationId_tD34B294F39E285757308AF1A03474ACFD513A9CA, ___Identifier)),};

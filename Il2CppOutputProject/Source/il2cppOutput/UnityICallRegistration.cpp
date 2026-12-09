@@ -3226,10 +3226,6 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Object_ForceLoadFromInstanceID_Injected();
 		Register_UnityEngine_Object_ForceLoadFromInstanceID_Injected();
 
-		//System.IntPtr UnityEngine.Object::Internal_CloneSingleWithParent_Injected(System.IntPtr,System.IntPtr,System.Boolean)
-		void Register_UnityEngine_Object_Internal_CloneSingleWithParent_Injected();
-		Register_UnityEngine_Object_Internal_CloneSingleWithParent_Injected();
-
 		//System.IntPtr UnityEngine.Object::Internal_CloneSingle_Injected(System.IntPtr)
 		void Register_UnityEngine_Object_Internal_CloneSingle_Injected();
 		Register_UnityEngine_Object_Internal_CloneSingle_Injected();
@@ -4189,10 +4185,6 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Screen::get_currentResolution_Injected(UnityEngine.Resolution&)
 		void Register_UnityEngine_Screen_get_currentResolution_Injected();
 		Register_UnityEngine_Screen_get_currentResolution_Injected();
-
-		//System.Void UnityEngine.Screen::get_safeArea_Injected(UnityEngine.Rect&)
-		void Register_UnityEngine_Screen_get_safeArea_Injected();
-		Register_UnityEngine_Screen_get_safeArea_Injected();
 
 		//UnityEngine.ScreenOrientation UnityEngine.Screen::GetScreenOrientation()
 		void Register_UnityEngine_Screen_GetScreenOrientation();
