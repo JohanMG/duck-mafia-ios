@@ -762,6 +762,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Animator_Update_Injected();
 		Register_UnityEngine_Animator_Update_Injected();
 
+		//System.Void UnityEngine.Animator::set_speed_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Animator_set_speed_Injected();
+		Register_UnityEngine_Animator_set_speed_Injected();
+
 		//UnityEngine.AnimatorControllerParameter[] UnityEngine.Animator::get_parameters_Injected(System.IntPtr)
 		void Register_UnityEngine_Animator_get_parameters_Injected();
 		Register_UnityEngine_Animator_get_parameters_Injected();
@@ -3226,6 +3230,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Object_ForceLoadFromInstanceID_Injected();
 		Register_UnityEngine_Object_ForceLoadFromInstanceID_Injected();
 
+		//System.IntPtr UnityEngine.Object::Internal_CloneSingleWithParent_Injected(System.IntPtr,System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Object_Internal_CloneSingleWithParent_Injected();
+		Register_UnityEngine_Object_Internal_CloneSingleWithParent_Injected();
+
 		//System.IntPtr UnityEngine.Object::Internal_CloneSingle_Injected(System.IntPtr)
 		void Register_UnityEngine_Object_Internal_CloneSingle_Injected();
 		Register_UnityEngine_Object_Internal_CloneSingle_Injected();
@@ -4424,19 +4432,39 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Sprite
 
+	//Start Registrations for type : UnityEngine.SpriteMask
+
+		//System.Void UnityEngine.SpriteMask::set_sprite_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_SpriteMask_set_sprite_Injected();
+		Register_UnityEngine_SpriteMask_set_sprite_Injected();
+
+	//End Registrations for type : UnityEngine.SpriteMask
+
 	//Start Registrations for type : UnityEngine.SpriteRenderer
 
 		//System.IntPtr UnityEngine.SpriteRenderer::get_sprite_Injected(System.IntPtr)
 		void Register_UnityEngine_SpriteRenderer_get_sprite_Injected();
 		Register_UnityEngine_SpriteRenderer_get_sprite_Injected();
 
+		//System.Void UnityEngine.SpriteRenderer::get_color_Injected(System.IntPtr,UnityEngine.Color&)
+		void Register_UnityEngine_SpriteRenderer_get_color_Injected();
+		Register_UnityEngine_SpriteRenderer_get_color_Injected();
+
 		//System.Void UnityEngine.SpriteRenderer::set_color_Injected(System.IntPtr,UnityEngine.Color&)
 		void Register_UnityEngine_SpriteRenderer_set_color_Injected();
 		Register_UnityEngine_SpriteRenderer_set_color_Injected();
 
+		//System.Void UnityEngine.SpriteRenderer::set_flipX_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_SpriteRenderer_set_flipX_Injected();
+		Register_UnityEngine_SpriteRenderer_set_flipX_Injected();
+
 		//System.Void UnityEngine.SpriteRenderer::set_hasSpriteChangeEvents_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_SpriteRenderer_set_hasSpriteChangeEvents_Injected();
 		Register_UnityEngine_SpriteRenderer_set_hasSpriteChangeEvents_Injected();
+
+		//System.Void UnityEngine.SpriteRenderer::set_maskInteraction_Injected(System.IntPtr,UnityEngine.SpriteMaskInteraction)
+		void Register_UnityEngine_SpriteRenderer_set_maskInteraction_Injected();
+		Register_UnityEngine_SpriteRenderer_set_maskInteraction_Injected();
 
 		//System.Void UnityEngine.SpriteRenderer::set_sprite_Injected(System.IntPtr,System.IntPtr)
 		void Register_UnityEngine_SpriteRenderer_set_sprite_Injected();
@@ -4946,9 +4974,17 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_TextMesh_get_color_Injected();
 		Register_UnityEngine_TextMesh_get_color_Injected();
 
+		//System.Void UnityEngine.TextMesh::set_alignment_Injected(System.IntPtr,UnityEngine.TextAlignment)
+		void Register_UnityEngine_TextMesh_set_alignment_Injected();
+		Register_UnityEngine_TextMesh_set_alignment_Injected();
+
 		//System.Void UnityEngine.TextMesh::set_anchor_Injected(System.IntPtr,UnityEngine.TextAnchor)
 		void Register_UnityEngine_TextMesh_set_anchor_Injected();
 		Register_UnityEngine_TextMesh_set_anchor_Injected();
+
+		//System.Void UnityEngine.TextMesh::set_characterSize_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_TextMesh_set_characterSize_Injected();
+		Register_UnityEngine_TextMesh_set_characterSize_Injected();
 
 		//System.Void UnityEngine.TextMesh::set_color_Injected(System.IntPtr,UnityEngine.Color&)
 		void Register_UnityEngine_TextMesh_set_color_Injected();
@@ -4957,6 +4993,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.TextMesh::set_fontSize_Injected(System.IntPtr,System.Int32)
 		void Register_UnityEngine_TextMesh_set_fontSize_Injected();
 		Register_UnityEngine_TextMesh_set_fontSize_Injected();
+
+		//System.Void UnityEngine.TextMesh::set_fontStyle_Injected(System.IntPtr,UnityEngine.FontStyle)
+		void Register_UnityEngine_TextMesh_set_fontStyle_Injected();
+		Register_UnityEngine_TextMesh_set_fontStyle_Injected();
 
 		//System.Void UnityEngine.TextMesh::set_font_Injected(System.IntPtr,System.IntPtr)
 		void Register_UnityEngine_TextMesh_set_font_Injected();
@@ -5092,6 +5132,26 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.Texture3D
 
+	//Start Registrations for type : UnityEngine.Tilemaps.Tilemap
+
+		//System.Void UnityEngine.Tilemaps.Tilemap::RefreshTile_Injected(System.IntPtr,UnityEngine.Vector3Int&)
+		void Register_UnityEngine_Tilemaps_Tilemap_RefreshTile_Injected();
+		Register_UnityEngine_Tilemaps_Tilemap_RefreshTile_Injected();
+
+		//System.Void UnityEngine.Tilemaps.Tilemap::RefreshTilesNative_Injected(System.IntPtr,System.Void*,System.Int32)
+		void Register_UnityEngine_Tilemaps_Tilemap_RefreshTilesNative_Injected();
+		Register_UnityEngine_Tilemaps_Tilemap_RefreshTilesNative_Injected();
+
+	//End Registrations for type : UnityEngine.Tilemaps.Tilemap
+
+	//Start Registrations for type : UnityEngine.Tilemaps.TilemapRenderer
+
+		//System.Void UnityEngine.Tilemaps.TilemapRenderer::OnSpriteAtlasRegistered_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_Tilemaps_TilemapRenderer_OnSpriteAtlasRegistered_Injected();
+		Register_UnityEngine_Tilemaps_TilemapRenderer_OnSpriteAtlasRegistered_Injected();
+
+	//End Registrations for type : UnityEngine.Tilemaps.TilemapRenderer
+
 	//Start Registrations for type : UnityEngine.Time
 
 		//System.Double UnityEngine.Time::get_realtimeSinceStartupAsDouble()
@@ -5137,6 +5197,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Time::get_timeAsRational_Injected(Unity.IntegerTime.RationalTime&)
 		void Register_UnityEngine_Time_get_timeAsRational_Injected();
 		Register_UnityEngine_Time_get_timeAsRational_Injected();
+
+		//System.Void UnityEngine.Time::set_timeScale(System.Single)
+		void Register_UnityEngine_Time_set_timeScale();
+		Register_UnityEngine_Time_set_timeScale();
 
 	//End Registrations for type : UnityEngine.Time
 
